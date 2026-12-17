@@ -35350,6 +35350,26 @@
         "Cuisson : déposez les filets sur une plaque de cuisson et enfournez 8 à 10 min à 180 °C, jusqu'à ce que la croûte soit bien dorée et le poisson juste cuit à cœur.",
         "Service : vérifiez la cuisson du poisson et servez aussitôt pour garder tout le croustillant de la croûte."
       ]
+    },
+    {
+      "id": "tech:021",
+      "t": "Caramel",
+      "cat": "Technique",
+      "min": 20,
+      "serv": 2,
+      "img": "img/techniques/caramel.jpg",
+      "desc": "Du sucre, un peu de maîtrise et une belle couleur ambrée : la base de sauces et desserts ultra gourmands. Intermédiaire. (Mission Culinaire — HelloFresh)",
+      "ing": [
+        "100 ml de crème entière",
+        "100 g de sucre",
+        "105 g de beurre doux",
+        "Fleur de sel"
+      ],
+      "steps": [
+        "Caramélisation : faites fondre le beurre dans une casserole à feu moyen. Ajoutez le sucre et laissez cuire sans remuer, jusqu'à obtenir une belle couleur ambrée.",
+        "Décuisson : hors du feu, versez progressivement la crème chaude en filet, en mélangeant. Attention aux projections.",
+        "Finition : terminez par une pincée de fleur de sel."
+      ]
     }
   ],
   "official": {
