@@ -26,10 +26,15 @@ def load():
     return [r for i, r in rec.items() if i not in gone]
 
 
+DEST = {}  # adresse redirigée -> page d'arrivée
+
+
 def moved(a, b):
     """Vrai si on arrive sur un autre site, ou sur l'accueil alors qu'on demandait une page."""
     def site(host):
         return '.'.join((host or '').split('.')[-2:])
+    if a.hostname == 'pin.it':  # lien court : il mène normalement à pinterest.com
+        return 'pinterest.' not in (b.hostname or '')
     return site(a.hostname) != site(b.hostname) or (len(a.path) > 1 and b.path in ('', '/') and not b.query)
 
 
@@ -47,7 +52,10 @@ def probe(url):
         req = urllib.request.Request(safe, headers={'User-Agent': UA, 'Accept': '*/*', 'Range': 'bytes=0-1023'})
         with urllib.request.urlopen(req, timeout=15) as res:
             res.read(1024)
-            return 'redirigé' if moved(parts, urllib.parse.urlsplit(res.geturl())) else 'ok'
+            if moved(parts, urllib.parse.urlsplit(res.geturl())):
+                DEST[url] = res.geturl()
+                return 'redirigé'
+            return 'ok'
     except urllib.error.HTTPError as e:
         return 'mort' if e.code in (404, 410) else 'ok' if e.code == 416 else 'incertain'
     except Exception:
@@ -89,10 +97,15 @@ def main(dest):
                                ('redirigé', 'source', 'Pages sources redirigées ailleurs')):
         rows = [(t, i, u) for u in uses if res[u] == state for k, t, i in uses[u] if k == kind]
         lines += [f'## {title} ({len(rows)})', '']
-        lines += [f"- {t.replace('|', ' ').strip()} (`{i}`) : <{u}>" for t, i, u in sorted(rows)[:100]] or ['Aucune.']
+        lines += [f"- {t.replace('|', ' ').strip()} (`{i}`) : <{u}>" + (f' → <{DEST[u]}>' if u in DEST else '') for t, i, u in sorted(rows)[:100]] or ['Aucune.']
         if len(rows) > 100:
             lines.append(f'- … et {len(rows) - 100} autres')
         lines.append('')
+    hosts = collections.Counter(urllib.parse.urlsplit(u).netloc for u in uses
+                                if res[u] == 'incertain' and any(k == 'photo' for k, _, _ in uses[u]))
+    lines += [f'## Photos sans réponse claire, par site ({sum(hosts.values())})', '']
+    lines += [f'- {h} : {n}' for h, n in hosts.most_common(40)] or ['Aucune.']
+    lines += ['', 'Ces photos peuvent très bien s\'afficher dans l\'app : seul le robot est refusé.', '']
     pathlib.Path(dest).write_text('\n'.join(lines), encoding='utf-8')
     print(lines[0])
 
