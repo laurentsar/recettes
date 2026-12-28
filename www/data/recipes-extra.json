@@ -35370,6 +35370,50 @@
         "Décuisson : hors du feu, versez progressivement la crème chaude en filet, en mélangeant. Attention aux projections.",
         "Finition : terminez par une pincée de fleur de sel."
       ]
+    },
+    {
+      "id": "tmx:118",
+      "t": "Galette des rois à la crème d'amande au Thermomix",
+      "cat": "Dessert, Gâteaux, Thermomix",
+      "min": 15,
+      "serv": 8,
+      "img": "img/photos/tmx-118.jpg",
+      "desc": "Recette Thermomix : pâte feuilletée express maison et crème d'amande, avec un chiquetage marguerite. Niveau moyen, 15 min de préparation, 1 h 20 au total.",
+      "ing": [
+        "PÂTE FEUILLETÉE EXPRESS :",
+        "200 g de beurre demi-sel, préalablement congelé et en morceaux (1-2 cm)",
+        "200 g de farine de blé, et un peu pour le plan de travail",
+        "90 g d'eau froide",
+        "CRÈME D'AMANDE :",
+        "100 g de sucre en poudre",
+        "100 g d'amandes en poudre",
+        "10 g de fécule de maïs",
+        "10 g de sucre vanillé maison",
+        "10 g de rhum (facultatif)",
+        "100 g de beurre doux, mou",
+        "1 œuf",
+        "MONTAGE ET FINITION :",
+        "1 œuf, battu à la fourchette",
+        "2 pincées de sel",
+        "1 fève"
+      ],
+      "steps": [
+        "PÂTE FEUILLETÉE EXPRESS",
+        "Mettre le beurre, la farine et l'eau froide dans le bol, puis mixer 20 sec/vitesse 6. Retirer la pâte du bol, former une boule puis l'aplatir en un carré approximatif. Envelopper la pâte de film alimentaire et réfrigérer 20 minutes ou placer 5 minutes au congélateur. Nettoyer le bol.",
+        "Déballer la pâte sur le plan de travail légèrement fariné. À l'aide d'un rouleau à pâtisserie, l'abaisser en un rectangle dont la longueur fait 3 fois la largeur (60 × 20 cm). Plier la pâte en trois et la faire pivoter d'un quart de tour de manière à avoir le pli sur la gauche. Renouveler l'opération complète 2 fois, puis filmer la pâte de nouveau et réfrigérer 20 minutes ou placer 5 minutes au congélateur avant utilisation.",
+        "Préchauffer le four à 180 °C (Th. 6). Tapisser une plaque de four de papier cuisson et réserver.",
+        "CRÈME D'AMANDE",
+        "Mettre le sucre en poudre dans le bol et mixer 10 sec/vitesse 10 pour obtenir du sucre glace.",
+        "Ajouter les amandes en poudre, la fécule de maïs, le sucre vanillé, le rhum, le beurre et l'œuf, puis mélanger 35 sec/vitesse 3.",
+        "MONTAGE ET FINITION",
+        "Déballer la pâte et la couper en deux à l'aide de la spatule. À l'aide d'un rouleau à pâtisserie, abaisser chaque pâton en un disque en veillant à ce que l'un soit légèrement plus grand que l'autre (1 cm environ). Poser le plus petit des disques sur la plaque préparée et réserver.",
+        "Garnir le disque posé sur la plaque d'une couche homogène de crème d'amande en laissant le pourtour libre sur 1 cm pour la soudure. Ajouter la fève, puis humidifier légèrement le pourtour du disque à l'aide d'un pinceau de cuisine. Poser délicatement le grand disque sur l'ensemble, puis souder les bords en appuyant légèrement avec les doigts.",
+        "Pour une jolie finition, réaliser un chiquetage marguerite. Pour cela, poser les doigts sur la pâte, au bord de la galette, en les écartant légèrement. Avec le côté non tranchant d'une lame de couteau, ramener légèrement la pâte vers les doigts à espaces réguliers (2-3 cm), sans l'inciser, de manière à former des pétales. Battre l'œuf et le sel à la fourchette puis dorer la galette à l'aide du pinceau.",
+        "Enfourner et cuire 40 minutes à 180 °C. Servir tiède.",
+        "💡 VARIANTE — Chiquetage classique : posez l'index et le majeur à plat sur le bord de la pâte et, avec le côté non tranchant d'une lame de couteau, ramenez légèrement la pâte entre les deux doigts. Décalez ensuite vos doigts d'½ cm et renouvelez l'opération de manière à obtenir un crantage régulier tout autour."
+      ],
+      "url": "",
+      "vid": ""
     }
   ],
   "official": {
