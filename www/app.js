@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.30';
+const APP_VERSION = '4.31';
 
 let ALL = [];
 let BASE = [];
@@ -497,7 +497,7 @@ function dietFilter(r){ return !state.diet || dietOf(r, state.diet); }
 function _glutenHidden(r){
   const h = [flat(r.t)].concat((r.ing || []).map(flat)).join(' | ').replace(/sans gluten/g, ' ');
   return (/\bsoja\b/.test(h) && /\bsauces? (de )?soja\b(?! sans)/.test(h) && !/\btamari\b/.test(h))
-    || /\b(bieres?|panko|panure|seitan|malt|naans?|pitas?|wraps?|buns?|baguettes?|gnocchis?|raviolis?|ramen|udon|soba|filo|phyllo|genoise|speculoos|cookies?|oreos?|granola|cornflakes|surimi|teriyaki|hoisin|worcester\w*|boudoirs?|croutons?|cordon bleu|pizzas?|levain|filo|galettes? de ble|crepes?|cannellonis?|orecchiettes?|nuggets)\b/.test(h)
+    || /\b(bieres?|panko|panure|seitan|malt|naans?|pitas?|wraps?|buns?|baguettes?|gnocchis?|raviolis?|ramen|udon|soba|filo|phyllo|genoise|speculoos|cookies?|oreos?|granola|cornflakes|surimi|teriyaki|hoisin|worcester\w*|boudoirs?|croutons?|cordon bleu|pizzas?|levain|filo|galettes? de ble|crepes?|cannellonis?|orecchiettes?|nuggets|(?:preparations?|melanges?|mix) (?:pour|a) (?:gateaux?|cakes?|brownies?|muffins?|pancakes?))\b/.test(h)
     || /\bc (a (s|soupe|c|cafe) )?(de )?soja\b|\bpains?\b|\bfarines?\b(?! (de |d )?(riz|mais|sarrasin|coco|pois|chataignes?|manioc|quinoa|teff|sorgho|lupin|lentilles?|feves?|potiron|amandes?|tapioca|ble noir))/.test(h)
     || /\bnouilles?\b(?! de riz)|\bvermicelles?\b(?! de (riz|soja))/.test(h)
     || /\bpates?\b(?! (de|d) (curry|amandes?|piments?|miso|sesame|pistaches?|cacahuetes?|tomates?|crevettes?|fruits?|haricots?|dattes?)| a tartiner)/.test(h);

@@ -64,7 +64,7 @@ const _VEG_NOT = /\b(concentre|coulis|sauce|jus|fecule|huile|ketchup|sechees?|po
 const MAIN_FRUIT = {
   'Pomme': _w('pommes?'), 'Poire': _w('poires?'), 'Banane': _w('bananes?'), 'Fraise': _w('fraises?|fraisier'), 'Framboise': _w('framboises?|framboisier'),
   'Pêche': _w('peches?'), 'Abricot': _w('abricots?'), 'Citron': _w('citrons?|citronnade|citronnee?s?|lemon|yuzu'), 'Orange': _w('oranges?|orangettes?|clementines?|mandarines?'), 'Mangue': _w('mangues?'),
-  'Ananas': _w('ananas'), 'Cerise': _w('cerises?|griottes?'), 'Myrtille': _w('myrtilles?'), 'Kiwi': _w('kiwis?'), 'Melon': _w('melons?|pasteques?'), 'Rhubarbe': _w('rhubarbe'),
+  'Ananas': _w('ananas'), 'Cerise': _w('(?<!tomates? )cerises?|griottes?'), 'Myrtille': _w('myrtilles?'), 'Kiwi': _w('kiwis?'), 'Melon': _w('melons?|pasteques?'), 'Rhubarbe': _w('rhubarbe'),
   'Coco': _w('coco'), 'Prune': _w('prunes?|mirabelles?|quetsches?|pruneaux?'), 'Figue': _w('figues?'), 'Fruits rouges': _w('fruits rouges|fruits des bois'), 'Châtaigne': _w('chataignes?|marrons?'),
 };
 const _FRUIT_NOT = /\b(jus|zestes?|extrait|aromes?|huile|vinaigre|liqueur|fleur|eau|decor|confiture|facultati)/;
