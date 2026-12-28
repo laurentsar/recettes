@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.21';
+const APP_VERSION = '4.22';
 
 let ALL = [];
 let BASE = [];
@@ -60,7 +60,7 @@ function tidyRecipe(r){
   }
   return out;
 }
-function refreshAll(){ ALL = mergeEdits(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderGrid(); }
+function refreshAll(){ ALL = mergeEdits(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderGrid(); }
 
 /* ---------- extra : suppressions + surcharges + recettes custom ---------- */
 function applyExtra(recipes, extra){
@@ -367,7 +367,7 @@ function todayKey(){ const d=new Date(); return d.getFullYear()*10000 + (d.getMo
 function pickDaily(){
   const m = monthNow();
   const scored = ALL.map(r=>({r, hits: seasonalHits(r,m)})).filter(x=>x.hits.length>0)
-    .sort((a,b)=> b.hits.length - a.hits.length);
+    .sort((a,b)=> (isRealPhoto(b.r)?1:0) - (isRealPhoto(a.r)?1:0) || b.hits.length - a.hits.length);
   const pool = scored.slice(0, 30);
   if (!pool.length) return null;
   return pool[ todayKey() % pool.length ];
@@ -634,6 +634,7 @@ function renderChips(){
     <button class="chip quick-chip" id="scroll-btn">📱 Scroll</button>
     ${state.ing ? `<button class="chip ing-chip active" id="ing-filter-btn">${esc(ingLabel)}</button>` : ''}
     ${stockSort ? `<button class="chip active" id="stock-sort-btn" title="Arrêter le tri par stocks">🧺 Mes stocks ✕</button>` : ''}
+    ${rateSort ? `<button class="chip active" id="rate-sort-btn" title="Arrêter le tri par note">⭐ Mieux notées ✕</button>` : ''}
     <div class="cat-multi">
       <button class="chip ${nSel?'active':''}" id="cat-btn"${nSel ? '' : ' hidden'}>${esc(catLabel)} ▾</button>
       <div class="cat-panel" id="cat-panel" hidden></div>
@@ -647,6 +648,10 @@ function renderChips(){
   if (ib) ib.addEventListener('click', ()=>{ state.ing=null; renderChips(); renderGrid(); });
   const sm = document.getElementById('stock-menu-btn');
   if (sm) sm.textContent = stockSort ? '🧺 Arrêter le tri par stocks' : '🧺 Trier par mes stocks';
+  const rm = document.getElementById('rate-menu-btn');
+  if (rm) rm.textContent = rateSort ? '⭐ Arrêter le tri par note' : '⭐ Trier par note (mieux notées)';
+  const rb = document.getElementById('rate-sort-btn');
+  if (rb) rb.addEventListener('click', toggleRateSort);
   const sb = document.getElementById('stock-sort-btn');
   if (sb) sb.addEventListener('click', toggleStockSort);
   document.getElementById('quick-btn').addEventListener('click', () => openQuick());
@@ -906,14 +911,16 @@ function card(r, cov, famN){
   const img = r.img
     ? `<img class="thumb" src="${esc(r.img)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph>🍽️</div>'">`
     : `<div class="ph">🍽️</div>`;
-  const meta = [r.min? '⏱️ '+fmtMin(totalMinutes(r)):'', r.serv? '🍽️ '+r.serv : '', catList(r).join(', ')].filter(Boolean).slice(0,2).join(' · ');
+  const _d = difficulty(r);
+  const meta = [r.min? '⏱️ '+fmtMin(totalMinutes(r)):'', _d.ico+' '+_d.lbl, r.serv? '🍽️ '+r.serv : '', catList(r).join(', ')].filter(Boolean).slice(0,2).join(' · ');
+  const _ck = cookedInfo(r);
   const miss = cov ? cov.total - cov.covered : 0;
   const stock = cov ? `<div class="stock-cov ${miss?'':'ok'}">🧺 ${cov.covered}/${cov.total} en stock · ${miss ? `manque ${miss}` : 'tout y est'}</div>` : '';
   const vars = variantBadges(r);
   const f = famN && FAMS.get(String(r.id));
   const title = f ? f.name : r.t;
   const fam = f ? `<div class="fbadge">🔀 ${famN} déclinaisons</div>` : '';
-  return `<div class="rcard ${fav}" data-id="${esc(r.id)}">${img}
+  return `<div class="rcard ${fav}" data-id="${esc(r.id)}"><div class="thumb-wrap">${img}${ratingBadge(r)}${_ck ? `<span class="ck-badge">✅${_ck.n > 1 ? ' ×'+_ck.n : ''}</span>` : ''}</div>
     <div class="info"><div class="rt">${esc(title)}</div>${fam}${vars}<div class="meta">${esc(meta)}</div>${stock}</div></div>`;
 }
 const GRID_PG = 48;
@@ -949,13 +956,15 @@ function renderGrid(){
   if (!state.cats.length) [_gList, _gFam] = collapseFamilies(_gList);
   _gPage = 0; _gCov = null;
   const _nDecl = [..._gFam.values()].reduce((a, n) => a + n - 1, 0);
+  if (rateSort) _gList = sortByRating(_gList);
   if (stockSort) _gList = sortByStock(_gList);
   const _dietLabel = {sansgluten:'sans gluten',proteines:'riches en protéines',antiinflamm:'anti-inflammatoires',vegetarien:'végétariennes',vegan:'vegan',keto:'keto',rapide:'rapides (≤30 min)'}[state.diet] || '';
   elStatus.textContent = `${_gList.length} recette${_gList.length>1?'s':''}`
     + (_nDecl ? ` (+ ${_nDecl} déclinaison${_nDecl>1?'s':''})` : '')
     + (_dietLabel ? ` ${_dietLabel}` : '')
     + (state.fav?' en favoris':'')
-    + (_gCov ? ` · ${_gCov.size} avec des produits en stock, en tête` : '');
+    + (_gCov ? ` · ${_gCov.size} avec des produits en stock, en tête` : '')
+    + (rateSort ? ' · les mieux notées en tête' : '');
   if(_gObs){ _gObs.disconnect(); _gObs=null; }
   elGrid.innerHTML = '';
   updateGridFold();
@@ -967,12 +976,13 @@ function renderGrid(){
    cherche ou filtre, ou dans les autres onglets, les résultats s'affichent. */
 let gridOpen = false;
 function gridFoldable(){
-  return appMode === 'recipes' && !state.q && !state.cats.length && !state.fav && !state.ing && !state.diet && !stockSort;
+  return appMode === 'recipes' && !state.q && !state.cats.length && !state.fav && !state.ing && !state.diet && !stockSort && !rateSort;
 }
 function updateGridFold(){
   const btn = document.getElementById('all-toggle');
   const fold = gridFoldable();
   const sc = document.querySelector('#cats .shortcuts'); if (sc) sc.hidden = !fold;
+  const hf = document.getElementById('home-feeds'); if (hf) hf.classList.toggle('off', !fold);
   btn.hidden = !fold;
   elStatus.hidden = fold;
   elGrid.hidden = fold && !gridOpen;
@@ -1129,11 +1139,13 @@ function openDetail(id){
   const tags = [
     `<button class="tag cat tag-cat-btn" title="${catList(r).length?'Modifier les catégories':'Ajouter une catégorie'}">${catLabel}</button>`,
     r.area?`<span class="tag">📍 ${esc(r.area)}</span>`:'',
-    r.serv?`<span class="tag">🍽️ ${esc(servTxt(r.serv))}</span>`:'',
+    !baseServ(r) && r.serv?`<span class="tag">🍽️ ${esc(servTxt(r.serv))}</span>`:'',
+    (()=>{ const x = recipeRating(r); return x ? `<span class="tag tag-rate">⭐ ${fmtRate(x.v)}/5 · ${x.n} avis</span>` : ''; })(),
+    (()=>{ const d = difficulty(r); return `<span class="tag tag-diff d${d.k}">${d.ico} ${d.lbl}</span>`; })(),
     ..._dietTags,
   ].join('');
   const sk = SEASON[monthNow()] || [];
-  const ing = r.ing.length ? `<div class="d-sec">Ingrédients</div>${stockSummaryHtml(r)}<ul class="ing">${
+  const ing = r.ing.length ? `<div class="d-sec">Ingrédients</div>${servCtlHtml(r)}${stockSummaryHtml(r)}<ul class="ing">${
     ingDisplayItems(r).map((it,k)=>{
       if (it.head) return `<li class="ing-head">${esc(it.head)}</li>`;
       const s = seasonHitsInText(it.text, sk).length > 0;
@@ -1142,12 +1154,12 @@ function openDetail(id){
   const stepIt = stepItems(r.steps);
   const steps = stepIt.filter(it => it.text);
   const stepsHtml = steps.length ? `<div class="d-sec">Préparation</div><ol class="steps">${
-    stepIt.map(it=> it.head ? `<li class="step-head">${esc(it.head)}</li>` : `<li>${esc(it.text)}</li>`).join('')}</ol>` : '';
+    stepIt.map(it=> it.head ? `<li class="step-head">${esc(it.head)}</li>` : `<li>${timerize(esc(it.text), r.t)}</li>`).join('')}</ol>` : '';
   const hasIng = (r.ing||[]).length > 0;
   const cookBtn = (steps.length || hasIng) ? `<div class="d-cook-row">
     ${hasIng ? `<button class="d-ing-btn">📋 Ingrédients</button>` : ''}
     ${steps.length ? `<button class="d-cook-btn">🍳 Réaliser</button>` : ''}
-  </div>${hasIng ? `<button class="d-done-btn">✅ Je l'ai cuisinée</button>` : ''}` : '';
+  </div>${hasIng ? `<button class="d-done-btn">✅ Je l'ai faite</button>` : ''}` : '';
   const links = [
     r.url?`<a class="src" href="${esc(r.url)}" target="_blank" rel="noopener">🔗 Source</a>`:'',
     r.vid?`<a href="${esc(r.vid)}" target="_blank" rel="noopener">▶️ Vidéo</a>`:'',
@@ -1191,6 +1203,7 @@ function openDetail(id){
         <div class="d-meta">${tags}</div>
         ${timesHtml(r)}
         ${r.desc?`<div class="desc">${esc(r.desc)}</div>`:''}
+        ${cookedBlockHtml(r)}
         <div class="d-main">
         ${ing}${stepsHtml}${cookBtn}
         ${links?`<div class="d-links">${links}</div>`:''}
@@ -1199,14 +1212,18 @@ function openDetail(id){
         <div class="d-official" hidden></div>
       </div>
     </div>`;
+  const _keepScroll = elDetail.dataset.id === String(r.id) && !elDetail.hidden ? (elDetail.querySelector('.d-scroll') || {}).scrollTop : 0;
+  elDetail.dataset.id = String(r.id);
   elDetail.hidden = false;
+  if (_keepScroll) elDetail.querySelector('.d-scroll').scrollTop = _keepScroll;
   if (window._wlAcquire) window._wlAcquire();
   document.body.style.overflow='hidden';
+  bindServCtl(elDetail, r, ()=> openDetail(r.id));
   elDetail.querySelector('.d-back').addEventListener('click', closeDetail);
   const cookBtnEl = elDetail.querySelector('.d-cook-btn');
   if (cookBtnEl) cookBtnEl.addEventListener('click', ()=> openCook(r.id));
   const doneBtnEl = elDetail.querySelector('.d-done-btn');
-  if (doneBtnEl) doneBtnEl.addEventListener('click', ()=> openDeduct(r));
+  if (doneBtnEl) doneBtnEl.addEventListener('click', ()=> markCooked(r));
   const ingBtnEl = elDetail.querySelector('.d-ing-btn');
   if (ingBtnEl) ingBtnEl.addEventListener('click', ()=> openCook(r.id, 'ings'));
   elDetail.querySelector('.d-fav').addEventListener('click', (e)=>{
@@ -1489,7 +1506,7 @@ function showUndoBar(title, details, onUndo){
 function lowerIfCaps(t){ return t === t.toUpperCase() ? t.toLowerCase() : t; }
 function ingDisplayItems(r){
   const out = [];
-  for (const line of (r.ing || [])){
+  for (const line of scaledIngs(r)){
     const l = String(line).trim();
     if (!l) continue;
     const head = l.match(/^([^:()\d]{1,40}):\s*(.*)$/);
@@ -1524,7 +1541,7 @@ function openCook(id, initialTab='steps'){
   for (const it of _it){ if (it.head) _sec = it.head; else { cookSteps.push(it.text); cookSecs.push(_sec); } }
   if(initialTab==='steps' && !cookSteps.length){ toast('Aucune étape de préparation'); return; }
   cookStep = 0;
-  cookIngMap = buildIngMap(r.ing||[]);
+  cookIngMap = buildIngMap(scaledIngs(r));
   const ingList = cookIngListHtml(r);
   const hasSteps = cookSteps.length > 0;
   elCook.innerHTML = `
@@ -1593,14 +1610,14 @@ function renderCookStep(){
   document.getElementById('cook-counter').textContent = `Étape ${cookStep+1} / ${total}`;
   document.getElementById('cook-progress-bar').style.width = Math.round(((cookStep+1)/total)*100)+'%';
   const sec = cookSecs[cookStep];
-  document.getElementById('cook-step-text').innerHTML = (sec ? `<div class="cook-step-sec">${esc(sec)}</div>` : '') + enrichStep(cookSteps[cookStep], cookIngMap);
+  document.getElementById('cook-step-text').innerHTML = (sec ? `<div class="cook-step-sec">${esc(sec)}</div>` : '') + timerize(enrichStep(cookSteps[cookStep], cookIngMap), cookRecipe ? cookRecipe.t : '') + stepIngsHtml(cookSteps[cookStep], cookIngMap);
   document.getElementById('cook-prev').disabled = cookStep === 0;
   document.getElementById('cook-next').textContent = cookStep === total-1 ? '✓ Terminer' : 'Suivant →';
 }
 
 function cookGoNext(){
   if(cookStep < cookSteps.length-1){ cookStep++; renderCookStep(); speakCookStep(); }
-  else{ const r = cookRecipe; closeCook(); openDeduct(r); }
+  else{ const r = cookRecipe; closeCook(); markCooked(r); }
 }
 function cookGoPrev(){
   if(cookStep > 0){ cookStep--; renderCookStep(); speakCookStep(); }
@@ -1842,14 +1859,15 @@ function renderImportPanel(){
       <button class="imp-tab active" data-tab="url">🌐 Site</button>
       <button class="imp-tab" data-tab="video">📹 Vidéo</button>
       <button class="imp-tab" data-tab="file">📁 Fichier</button>
-      <button class="imp-tab" data-tab="text">📝 Texte</button>
+      <button class="imp-tab" data-tab="text">✋ Texte</button>
+      <button class="imp-tab" data-tab="batch">📚 Lot</button>
     </div>
     <div class="imp-body">
       <div id="imp-tab-url" class="imp-pane">
-        <label class="ef"><span>URL du site recette</span>
-          <input id="imp-url" type="url" placeholder="https://www.marmiton.org/…" autocomplete="off"></label>
+        <label class="ef"><span>Lien de la recette</span>
+          <div class="imp-row"><input id="imp-url" type="url" placeholder="https://…" autocomplete="off"><button class="imp-paste" data-target="imp-url">📋 Coller</button></div></label>
         <button class="imp-go" id="imp-url-btn">Extraire la recette</button>
-        <div class="imp-note">Compatible avec Marmiton, 750g, AllRecipes, Cuisineaz…</div>
+        <div class="imp-note">💡 Le plus rapide : sur une recette dans Chrome, Pinterest, Instagram ou Facebook, touche <b>Partager → Recettes</b>. Le lien s'importe tout seul.<br>Si le site n'est pas reconnu, tu choisis les lignes à la main (✋ sélection).</div>
       </div>
       <div id="imp-tab-video" class="imp-pane" hidden>
         <label class="ef"><span>URL de la vidéo YouTube</span>
@@ -1866,9 +1884,16 @@ function renderImportPanel(){
         </div>
       </div>
       <div id="imp-tab-text" class="imp-pane" hidden>
-        <label class="ef"><span>Coller le texte de la recette</span>
+        <label class="ef"><span>Coller le texte de la recette <button class="imp-paste" data-target="imp-text">📋 Coller</button></span>
           <textarea id="imp-text" rows="10" placeholder="Titre\n\nIngrédients :\n– 200g de farine\n– 2 œufs\n\nPréparation :\n1. Mélanger…"></textarea></label>
-        <button class="imp-go" id="imp-text-btn">Analyser le texte</button>
+        <button class="imp-go" id="imp-sel-btn">✋ Choisir les lignes (titre, ingrédients, étapes)</button>
+        <button class="imp-go imp-go2" id="imp-text-btn">⚡ Analyse automatique</button>
+      </div>
+      <div id="imp-tab-batch" class="imp-pane" hidden>
+        <label class="ef"><span>Plusieurs liens, un par ligne <button class="imp-paste" data-target="imp-batch">📋 Coller</button></span>
+          <textarea id="imp-batch" rows="9" placeholder="https://…\nhttps://…"></textarea></label>
+        <button class="imp-go" id="imp-batch-btn">📚 Tout importer</button>
+        <div class="imp-note">Les recettes reconnues sont ajoutées directement ; les doublons sont ignorés.</div>
       </div>
     </div>
     <div id="imp-result" hidden></div>`;
@@ -1884,7 +1909,19 @@ function renderImportPanel(){
     });
   });
   document.getElementById('imp-url-btn').addEventListener('click', ()=>{
-    const u = document.getElementById('imp-url').value.trim(); if(u) doImportUrl(u);
+    const u = document.getElementById('imp-url').value.trim(); if(u) importFromUrl(u);
+  });
+  elImport.querySelectorAll('.imp-paste').forEach(b => b.addEventListener('click', async (e)=>{
+    e.preventDefault();
+    const t = await pasteFromClipboard(b.dataset.target);
+    if (t && b.dataset.target === 'imp-url' && /^https?:\/\//.test(t)) importFromUrl(t);
+  }));
+  document.getElementById('imp-sel-btn').addEventListener('click', ()=>{
+    const t = document.getElementById('imp-text').value;
+    openSelection(t.split(/\r?\n/).map(l=>l.trim()).filter(Boolean), {});
+  });
+  document.getElementById('imp-batch-btn').addEventListener('click', ()=>{
+    importBatch(document.getElementById('imp-batch').value.split(/\s+/));
   });
   document.getElementById('imp-yt-btn').addEventListener('click', ()=>{
     const u = document.getElementById('imp-yt').value.trim(); if(u) doImportYoutube(u);
@@ -1953,9 +1990,12 @@ function jsonLdToRecipe(r){
   const str = s=> typeof s==='string'?s:s?.text||s?.name||'';
   const ing = (r.recipeIngredient||[]).map(i=>'– '+String(i).trim());
   const stepsRaw = r.recipeInstructions||'';
-  const steps = Array.isArray(stepsRaw)
-    ? stepsRaw.map(str).filter(Boolean).join('\n')
-    : String(stepsRaw);
+  // Étapes regroupées en sections (HowToSection) : titre de section en majuscules + ses étapes.
+  const flatSteps = (arr)=> (Array.isArray(arr) ? arr : [arr]).flatMap(x =>
+    x && typeof x === 'object' && (x['@type'] === 'HowToSection' || x.itemListElement)
+      ? [ (x.name ? String(x.name).toUpperCase() : ''), ...flatSteps(x.itemListElement || []) ]
+      : [str(x)]).filter(Boolean);
+  const steps = Array.isArray(stepsRaw) ? flatSteps(stepsRaw).join('\n') : String(stepsRaw);
   let min=0;
   const pt = r.totalTime||r.cookTime||'';
   if(pt){ const m=pt.match(/PT(?:(\d+)H)?(?:(\d+)M)?/); if(m) min=(+m[1]||0)*60+(+m[2]||0); }
@@ -2049,7 +2089,7 @@ async function doImportImage(file){
           impLoading(`Reconnaissance de texte… ${Math.round(m.progress*100)}%`);
       }
     });
-    showImportPreview(parseRecipeText(text));
+    openSelection(text.split(/\r?\n/).map(l=>l.trim()).filter(Boolean), {});
   }catch(e){ impError('OCR impossible : '+(e.message||'')); }
 }
 
@@ -2094,13 +2134,14 @@ function showImportPreview(data){
       <div class="imp-ok">✓ Vérifiez et corrigez avant d'importer</div>
       <label class="ef"><span>Titre *</span><input id="ip-t" value="${esc(data.t||'')}"></label>
       <label class="ef"><span>Catégorie</span><input id="ip-cat" value="${esc(data.cat||'')}"></label>
+      ${data.img ? `<img class="ip-img-prev" src="${esc(data.img)}" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
       <label class="ef"><span>Image (URL)</span><input id="ip-img" value="${esc(data.img||'')}"></label>
       <label class="ef"><span>Description</span><textarea id="ip-desc" rows="2">${esc(data.desc||'')}</textarea></label>
       <label class="ef"><span>Ingrédients (un par ligne)</span><textarea id="ip-ing" rows="7">${esc((data.ing||[]).join('\n'))}</textarea></label>
       <label class="ef"><span>Préparation</span><textarea id="ip-steps" rows="9">${esc(data.steps||'')}</textarea></label>
       <button class="imp-save">⬇ Enregistrer comme nouvelle recette</button>
     </div>`;
-  el.querySelector('.imp-save').addEventListener('click', ()=> saveImportedRecipe(data.url||'', data.vid||''));
+  el.querySelector('.imp-save').addEventListener('click', ()=> saveImportedRecipe(data.url||'', data.vid||'', data));
   el.scrollIntoView({ behavior:'smooth' });
 }
 
@@ -2113,7 +2154,7 @@ function findDuplicate(t, url){
   const k = dupKey(t), u = urlKey(url);
   return ALL.find(r => (u && urlKey(r.url) === u) || (k && dupKey(r.t) === k));
 }
-function saveImportedRecipe(url='', vid=''){
+function saveImportedRecipe(url='', vid='', data={}){
   const t = document.getElementById('ip-t').value.trim();
   if(!t){ toast('Le titre est obligatoire'); return; }
   const dup = findDuplicate(t, url);
@@ -2127,7 +2168,7 @@ function saveImportedRecipe(url='', vid=''){
     desc: document.getElementById('ip-desc').value.trim(),
     ing, steps: document.getElementById('ip-steps').value.trim(),
     img: document.getElementById('ip-img').value.trim(),
-    min:0, serv:0, url, vid, area:'',
+    min:+data.min||0, serv:data.serv||0, url, vid, area:'',
   };
   imports.push(r); saveImports(); refreshAll();
   closeImport();
@@ -2264,28 +2305,28 @@ function applyLeafMode(leaf){
     elSearch.hidden = true;
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
     loadCocktails();
   } else if (isDiet){
     state.cats = [];
     state.diet = leaf;
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
     elSearch.hidden = false;
     renderGrid();
   } else if (MODE_CAT[leaf]){
     state.cats = [MODE_CAT[leaf]];
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
     elSearch.hidden = false;
     renderGrid();
   } else if (leaf === 'recipes'){
     state.cats = [];
     document.getElementById('cats').hidden = false;
     document.getElementById('daily').hidden = false;
-    document.getElementById('cellar-home').hidden = false;
+    document.getElementById('cellar-home').hidden = false; document.getElementById('home-feeds').hidden = false;
     elSearch.hidden = !(searchOpen || elSearch.value);   // accueil épuré : la recherche s'ouvre depuis le menu ⋯
     renderGrid();
   } else {
@@ -4038,7 +4079,7 @@ function renderPlanWeek(){
   const fmt = d => d.toLocaleDateString('fr-FR', {day:'numeric', month:'short'});
   document.getElementById('plan-week-label').textContent = `${fmt(mon)} – ${fmt(end)}`;
   const todayKey = dateKey(new Date());
-  let html = '<div class="plan-grid">';
+  let html = `<button class="plan-gaspi-btn" id="plan-gaspi-btn">♻️ Remplir les soirs libres avec mes stocks (anti-gaspi)</button><div class="plan-grid">`;
   for (let i = 0; i < 7; i++){
     const d = new Date(mon); d.setDate(mon.getDate() + i);
     const dk = dateKey(d);
@@ -4053,6 +4094,7 @@ function renderPlanWeek(){
   }
   html += '</div>';
   pane.innerHTML = html;
+  pane.querySelector('#plan-gaspi-btn').addEventListener('click', fillAntiGaspiWeek);
   pane.querySelectorAll('.plan-add-btn').forEach(btn=>{
     btn.addEventListener('click', ()=> openPlanPicker(btn.dataset.date, btn.dataset.meal));
   });
@@ -4116,7 +4158,7 @@ function renderPlanCourses(){
   const checked = planChecked[weekKey] || {};
   const byRecipe = assigned.map(({r, day, meal})=>{
     const icon = meal === 'lunch' ? '🍽️' : '🌙';
-    const ings = (r.ing||[]).map((ing, i)=>{
+    const ings = scaledIngs(r).map((ing, i)=>{
       const ck = `${r.id}_${i}`;
       return `<li class="plan-ing-item${checked[ck]?' done':''}" data-ck="${esc(ck)}"><span class="plan-ing-check"></span><span>${esc(ing)}</span></li>`;
     }).join('');
@@ -4145,7 +4187,7 @@ function renderPlanCourses(){
   document.getElementById('plan-copy-btn').addEventListener('click', ()=>{
     const text = assigned.map(({r, day, meal})=>{
       const label = meal === 'lunch' ? 'Midi' : 'Soir';
-      const ings = (r.ing||[]).map(i=> `  - ${i}`).join('\n');
+      const ings = scaledIngs(r).map(i=> `  - ${i}`).join('\n');
       return `${day} ${label} — ${r.t}\n${ings}`;
     }).join('\n\n');
     navigator.clipboard.writeText(text).then(()=> toast('Liste copiée ✓')).catch(()=> toast('Copie impossible'));
@@ -4343,6 +4385,8 @@ async function init(){
   buildCats();
   renderDaily();
   renderCellarHome();
+  renderHomeFeeds();
+  initShareTarget();
   renderGrid();
   setTimeout(()=>{ if (navigator.onLine !== false) prefetchOfficialSteps(); }, 4000);
   // Index de la recherche express préparé en tâche de fond : ouverture instantanée.
@@ -4365,6 +4409,7 @@ async function init(){
   document.getElementById('cat-menu-btn').addEventListener('click', (e)=>{ e.stopPropagation(); document.getElementById('more-menu').hidden=true; if (appMode !== 'recipes') switchMode('recipes');
     const panel = document.getElementById('cat-panel'); if (panel){ panel.hidden = false; fillCatPanel(panel); panel.scrollIntoView({block:'nearest'}); } });
   document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
+  document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
   document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
   document.getElementById('wz-prev').addEventListener('click', wizardPrev);

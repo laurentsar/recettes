@@ -29,6 +29,7 @@
           <button id="cat-menu-btn" class="more-menu-item">🏷️ Catégories</button>
           <button id="ing-menu-btn" class="more-menu-item">🥕 Recherche par ingrédient</button>
           <button id="stock-menu-btn" class="more-menu-item">🧺 Trier par mes stocks</button>
+          <button id="rate-menu-btn" class="more-menu-item">⭐ Trier par note (mieux notées)</button>
           <button id="wizard-btn" class="more-menu-item">🔎 Recherche express</button>
           <button id="scroll-menu-btn" class="more-menu-item">📱 Mode Scroll (mes stocks d'abord)</button>
           <div class="more-menu-sep"></div>
@@ -64,6 +65,7 @@
   <main id="main">
     <div id="daily"></div>
     <div id="cellar-home"></div>
+    <div id="home-feeds"></div>
     <button id="all-toggle" class="all-toggle" hidden aria-expanded="false"></button>
     <div id="status" class="status"></div>
     <div id="grid"></div>
@@ -257,8 +259,10 @@
     </div>
   </div>
 
+  <script src="extras.js"></script>
+  <script src="import-plus.js"></script>
   <script src="app.js"></script>
-  <script>window.UPDATE_REPO='laurentsar/recettes';window.APP_VERSION='4.15';</script>
+  <script>window.UPDATE_REPO='laurentsar/recettes';window.APP_VERSION=APP_VERSION;</script>
   <script src="update-check.js" defer></script>
   <script>window.BACKUP_APP = 'recettes-app'; window.BACKUP_SKIP = [/^recipesData$/];</script>
   <script src="autobackup.js"></script>

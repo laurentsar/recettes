@@ -884,3 +884,65 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .sc-prod.late{background:#c0392b}
 .sc-miss{margin-top:7px;font-size:.8em;color:rgba(255,255,255,.75)}
 .sc-empty{color:#fff;text-align:center;padding:40vh 20px 0}
+
+/* ===== v4.22 : envie & ergonomie ===== */
+.rcard .thumb-wrap{position:relative}
+.rate-badge{position:absolute;left:6px;bottom:6px;background:rgba(20,13,8,.82);color:#ffd27a;font-size:.72em;font-weight:800;padding:2px 7px;border-radius:999px;backdrop-filter:blur(4px)}
+.rate-badge small{color:#e8d9c6;font-weight:500}
+.ck-badge{position:absolute;right:6px;top:6px;background:rgba(46,125,50,.9);color:#fff;font-size:.7em;font-weight:800;padding:2px 6px;border-radius:999px}
+.tag-rate{background:rgba(255,193,7,.14)!important;border-color:rgba(255,193,7,.45)!important;color:#ffd27a!important}
+.tag-diff.d1{color:#a5d6a7}.tag-diff.d2{color:#ffcc80}.tag-diff.d3{color:#ef9a9a}
+.serv-ctl{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+.serv-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:1.3em;font-weight:700;cursor:pointer}
+.serv-btn:disabled{opacity:.35}
+.serv-val{font-weight:700}.serv-val small{color:var(--muted);font-weight:400}
+.tmr-btn{display:inline;border:1px solid rgba(224,122,63,.55);background:rgba(224,122,63,.14);color:var(--accent);border-radius:8px;padding:0 5px;font:inherit;font-weight:700;cursor:pointer}
+#timers-bar{position:fixed;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 10px);z-index:200;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.tmr{pointer-events:auto;display:flex;align-items:center;gap:10px;background:#3a2416;border:1px solid var(--accent);border-radius:14px;padding:8px 12px;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+.tmr.ring{background:#7a2e12;animation:tmrPulse 1s infinite}
+@keyframes tmrPulse{50%{transform:scale(1.02)}}
+.tmr-lbl{flex:1;font-size:.82em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tmr-left{font-weight:800;font-size:1.15em;font-variant-numeric:tabular-nums}
+.tmr-add,.tmr-x{border:none;background:rgba(255,255,255,.1);color:var(--text);border-radius:8px;padding:5px 9px;font-weight:700;cursor:pointer}
+.cook-step-ings{margin-top:18px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:.62em;line-height:1.5}
+.csi-h{color:var(--muted);font-weight:700;margin-bottom:4px}
+.csi{display:inline-block;margin:2px 10px 2px 0}.csi b{color:var(--accent)}
+.ck-block{margin:10px 0;padding:10px 12px;border-radius:12px;background:rgba(46,125,50,.12);border:1px solid rgba(76,175,80,.4)}
+.ck-h{font-weight:700;color:#a5d6a7}.ck-note{margin-top:5px;font-size:.9em}.ck-note small{color:var(--muted)}
+.ck-overlay{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center}
+.ck-sheet{width:100%;max-width:520px;background:var(--bg2);border-radius:18px 18px 0 0;padding:18px 16px calc(env(safe-area-inset-bottom) + 16px)}
+.ck-t{font-weight:800;font-size:1.05em;margin-bottom:10px}.ck-sub{color:var(--muted);font-size:.85em}
+.ck-stars{display:flex;gap:6px;margin:6px 0 12px}
+.ck-star{background:none;border:none;font-size:2em;color:#8d7a64;cursor:pointer;padding:0 2px}.ck-star.on{color:#ffc107}
+.ck-text{width:100%;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px;font:inherit}
+.ck-actions{display:flex;gap:10px;margin-top:12px}
+.ck-actions button{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700;font-size:1em}
+.ck-actions .ck-save{background:var(--accent);border-color:var(--accent);color:#fff}
+#home-feeds{margin:0 0 6px}#home-feeds.off{display:none}
+.hf-sec{margin:0 0 14px}
+#home-feeds .feed-strip{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+#home-feeds .feed-strip::-webkit-scrollbar{display:none}
+.plan-gaspi-btn{display:block;width:100%;margin:0 0 12px;padding:12px;border-radius:12px;border:1px solid rgba(124,179,66,.55);background:rgba(124,179,66,.14);color:#cde8a6;font-weight:700;font-size:.95em;cursor:pointer}
+#cook:not([hidden]) ~ #timers-bar{bottom:calc(env(safe-area-inset-bottom) + 86px)}
+
+/* ===== import façon My Recipe Box ===== */
+.imp-row{display:flex;gap:8px}.imp-row input{flex:1;min-width:0}
+.imp-paste{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:6px 10px;font-weight:700;font-size:.85em;cursor:pointer;white-space:nowrap}
+.imp-go2{background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important}
+.ip-img-prev{width:100%;max-height:200px;object-fit:cover;border-radius:12px}
+.sel-wrap{display:flex;flex-direction:column;gap:10px}
+.sel-help{font-size:.86em;color:var(--muted);line-height:1.4}
+.sel-tools{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0}
+.sel-tool,.sel-range{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:7px 11px;font-weight:700;font-size:.82em;cursor:pointer}
+.sel-tool span{background:rgba(255,255,255,.15);border-radius:999px;padding:0 6px;margin-left:3px}
+.sel-tool.on,.sel-range.on{outline:2px solid var(--text)}
+.sel-lines{max-height:58vh;overflow-y:auto;border:1px solid var(--line);border-radius:12px}
+.sel-line{padding:9px 12px;border-bottom:1px solid var(--line);font-size:.88em;line-height:1.35;cursor:pointer;border-left:5px solid transparent}
+.sel-line.k-x{color:var(--muted)}
+.k-t{border-left-color:#ffb74d!important}.sel-line.k-t{background:rgba(255,183,77,.14);font-weight:800}
+.k-ing{border-left-color:#81c784!important}.sel-line.k-ing{background:rgba(129,199,132,.12)}
+.k-st{border-left-color:#64b5f6!important}.sel-line.k-st{background:rgba(100,181,246,.12)}
+.k-d{border-left-color:#ba68c8!important}.sel-line.k-d{background:rgba(186,104,200,.12)}
+.sel-tool.k-t,.sel-tool.k-ing,.sel-tool.k-st,.sel-tool.k-d,.sel-tool.k-x{border-left-width:5px}
+.sel-line.anchor{outline:2px dashed var(--accent)}
+.imp-batch-l{font-size:.86em;padding:5px 0;border-bottom:1px solid var(--line)}
