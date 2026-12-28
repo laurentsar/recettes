@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.29';
+const APP_VERSION = '4.30';
 
 let ALL = [];
 let BASE = [];

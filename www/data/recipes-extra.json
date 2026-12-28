@@ -1017,9 +1017,22 @@
     },
     {
       "id": "sauce:005",
-      "steps": "Mélanger le fromage blanc avec les herbes fraîches. Ajouter le jus de citron. Saler et poivrer. Mélanger et réfrigérer 10 min. Servir bien frais avec des crudités, du saumon ou des légumes grillés.",
-      "img": "img/photos/sauce-005.jpg",
-      "desc": "Sauce légère et fraîche au fromage blanc, ciboulette et persil — idéale avec les légumes et le poisson.\n\n📷 Photo : Marianne Casamance — CC BY-SA 4.0, Wikimedia Commons"
+      "steps": [
+        "Fouetter le fromage blanc. Ciseler la ciboulette. Incorporer la ciboulette au fromage blanc. Saler et poivrer. Servir frais."
+      ],
+      "img": "https://static.750g.com/images/1200-675/8dfb961dad9cf256c61be8e283acc534/sauce-fromage-blanc-ciboulette.jpg",
+      "desc": "Cette sauce est idéale pour accompagner vos terrines de poissons.\n\n📌 Recette 750g de paty66.",
+      "t": "Sauce fromage blanc ciboulette",
+      "ing": [
+        "500 g de fromage blanc",
+        "20 branches de ciboulette",
+        "Sel",
+        "Poivre"
+      ],
+      "url": "https://www.750g.com/sauce-fromage-blanc-ciboulette-r90387.htm",
+      "min": 15,
+      "serv": "6 personnes",
+      "cat": "Sauce, Condiment"
     },
     {
       "id": "sauce:006",
@@ -2472,8 +2485,29 @@
     },
     {
       "id": "espagne:026",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Polvor%C3%B3n_de_Estepa.jpg/500px-Polvor%C3%B3n_de_Estepa.jpg",
-      "cat": "Espagne, Dessert, Biscuit"
+      "img": "https://static.750g.com/images/1200-675/4f82c7d9d69dafc7c709b3f776cae46c/polvorones-sevillanos.jpeg",
+      "cat": "Espagne, Dessert, Biscuit",
+      "t": "Polvorones sevillanos",
+      "desc": "Découvrez les saveurs de l\"Espagne avec les polvorones sevillanos.\n\n📌 Recette 750g de Anne-Charlotte.",
+      "ing": [
+        "175 g de farine tamisée",
+        "150 g de sucre glace",
+        "100 g de saindoux",
+        "50 g de poudre d'amandes",
+        "1 c. à c. de cannelle en poudre"
+      ],
+      "steps": [
+        "Préchauffer le four à 230°C. Étaler la farine sur une plaque de four et faire griller quelques minutes à 230°C et laisser refroidir.",
+        "Mixer au robot, le mélange poudre d'amandes, farine et sucre glace. Ajouter au mélange la cannelle. Incorporer le saint doux par petits morceaux et bien travailler le mélange ( terminer de mélanger à la main) jusqu'à l'obtention d'une pâte ferme et homogène. Mettre au frais au minimum 1/2 heure, recouvert d'un film alimentaire.",
+        "Préchauffer le four à 180°C.",
+        "Au bout du temps de repos, étaler la pâte à l'aide d'un rouleau à tarte entre 2 feuilles de papier sulfurisé jusqu'à obtenir une épaisseur de 1 cm. Découper à l'aide d'un emporte-pièce des ronds de pâte de 6 cm de diamètre.",
+        "Avec les chutes de pâte, reformer une boule et recommencer les opérations ci-dessus.",
+        "Disposer les ronds de pâte sur une plaque de four recouverte de papier sulfurisé et enfourné pour 15 à 20 minutes à 180°C. Laisser refroidir sur la plaque (ne pas essayer de les retirer avant car ils risqueraient de s'émietter ou de se casser).",
+        "Saupoudrer de sucre glace et envelopper délicatement chaque friandise dans un petit papier."
+      ],
+      "url": "https://www.750g.com/polvorones-sevillanos-r93034.htm",
+      "min": 65,
+      "serv": "4 personnes"
     },
     {
       "id": "espagne:028",
@@ -3484,7 +3518,8 @@
     {
       "id": "dropbox:fa013719-0f25-477a-809c-0ba868e29038",
       "img": "img/illus/dropbox-fa013719-0f25-477a-809c-0ba868e29038.jpg",
-      "cat": "Dessert, Tarte sucrée"
+      "cat": "Dessert, Tarte sucrée",
+      "gone": true
     },
     {
       "id": "tmx:002",
@@ -4564,6 +4599,15 @@
     {
       "id": "dropbox:-1082993759",
       "img": ""
+    },
+    {
+      "id": "dropbox:318012834",
+      "url": "https://www.mona-project.com/food/couscous-ultime-vege-de-yotam-ottolenghi/",
+      "img": "https://themonaproject.wpcomstaging.com/wp-content/uploads/2018/01/couscous-ultime-yotam-ottolenghi-the-mona-project.jpg?w=803"
+    },
+    {
+      "id": "dropbox:-1606532073",
+      "img": "https://fr-chatelaine.mblycdn.com/uploads/frch/2019/10/RisottoChouFriseKaleCitron_615x500.jpg"
     }
   ],
   "recipes": [
@@ -7594,21 +7638,28 @@
     },
     {
       "id": "tomate:002",
-      "t": "Tomates Farcies Thon & Avocat",
+      "t": "Tomate farcie au thon maison",
       "cat": "Entrée, Été",
-      "min": 15,
-      "serv": 4,
-      "desc": "Thon, avocat crémeux et oignon rouge — fraîcheur et onctuosité dans une tomate.",
+      "min": 17,
+      "serv": "4 personnes",
+      "desc": "Tomate farcie avec un mélange à la base de thon, très facile et très léger pour un repas rapide.\n\n📌 Recette 750g de Communauté 750g.",
       "ing": [
-        "4 grosses tomates",
-        "1 boîte de thon au naturel",
-        "1 avocat mûr",
-        "Jus d'½ citron",
-        "¼ d'oignon rouge finement haché",
-        "Sel, poivre"
+        "Jus de citron",
+        "Sel",
+        "Poivre",
+        "Un peu de fromage râpé",
+        "Fromage crémeux",
+        "4 tomates à farcir",
+        "1/4 d'un poivron",
+        "1 boite du thon saupiquet nature"
       ],
-      "steps": "Évider les tomates. Écraser l'avocat avec le jus de citron.\nMélanger avec le thon émietté et l'oignon rouge.\nAssaisonner. Farcir les tomates. Servir frais.\n\n💡 L'avocat noircit rapidement — préparer et servir dans l'heure.",
-      "img": "img/illus/tomate-002.jpg"
+      "steps": [
+        "Préchauffez le four à 220°C pendant la préparation. Dans une casserole, mettez de l'eau à bouillir avec du sel. On coupe ensuite le haut des tomates et on vide les cœurs dans une poêle. Placez les tomates évidées dans l'eau bouillante avec les chapeaux pendant 5 minutes.",
+        "On place la poêle à chauffer et on ajoute le thon (préalablement bien émietté) aux cœurs des tomates. On coupe les poivrons en petits morceaux qu'on vient rajouter dans la poêle avec un filet de jus de citron. Poivrez, salez et mélangez le tout. On ajoute maintenant deux cuillères à soupe de fromage crémeux, bien mélangez pour qu'il fonde dans l'ensemble puis éteignez le gaz.",
+        "On sort les tomates de l'eau bouillante que l'on vient placer dans un plat en pyrex. Remplissez les tomates avec la préparation et couvrez de fromage râpé. Enfin refermez la tomate avec sa tête. Placez le plat pendant 10 mn au four à 180°C (le plus bas possible). Et voilà, vos tomates farcies au thon sont prêtes à être dégustées !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/6d793386bbf8de1d91d64a3a3839184a/tomate-farcie-au-thon-maison.png",
+      "url": "https://www.750g.com/tomate-farcie-au-thon-r73688.htm"
     },
     {
       "id": "tomate:003",
@@ -7650,21 +7701,30 @@
     },
     {
       "id": "tomate:005",
-      "t": "Tomates Farcies Thon & Maïs",
+      "t": "Tomates farcies au thon rapides",
       "cat": "Entrée, Été",
-      "min": 12,
-      "serv": 4,
-      "desc": "Thon, maïs sucré, mayo et oignon — colorée, douce et appréciée par tous, petits et grands.",
+      "min": 35,
+      "serv": "6 personnes",
+      "desc": "Simple, rapide et diététique, un petit plat qui devrait convenir à tous !\n\n📌 Recette 750g de Loulou.",
       "ing": [
-        "4 grosses tomates",
-        "1 boîte de thon au naturel",
-        "80 g de maïs en boîte égoutté",
-        "2 c. à soupe de mayonnaise",
-        "¼ d'oignon finement haché",
-        "Sel, poivre"
+        "Emmental râpé",
+        "10 cl crème fraîche",
+        "Mélange des 5 baies",
+        "Sel",
+        "2 boîtes de thon blanc",
+        "Moutarde",
+        "6 tomates moyennes"
       ],
-      "steps": "Évider les tomates. Mélanger thon, maïs, mayo et oignon.\nAssaisonner. Farcir. Servir frais.\n\n💡 Ajouter un peu de poivron rouge haché pour la couleur et le croquant.",
-      "img": "img/illus/tomate-005.jpg"
+      "steps": [
+        "Coupez les tomates en deux dans le sens de la largeur, épépinez-les de façon à les farcir.",
+        "Préparer la farce : Mélangez de la moutarde avec le sel, les baies et les herbes de provence, ajoutez le thon émietté. Mélangez puis ajoutez la crème fraîche.",
+        "Farcir les tomates avec la préparation.",
+        "Gratinez les tomates avec de l'emmental râpé.",
+        "Mettre au four environ 20 minutes, de façon à ce que le fromage soit bien fondu.",
+        "Vous pouvez aussi accompagner vos tomates par du riz ou une salade."
+      ],
+      "img": "https://static.750g.com/images/1200-675/4d515f5db5e6c0961e959788d6303ef1/tomates-farcies-au-thon-rapides.png",
+      "url": "https://www.750g.com/tomates-farcies-au-thon-r57935.htm"
     },
     {
       "id": "tomate:006",
@@ -12964,32 +13024,33 @@
     },
     {
       "id": "france:037",
-      "t": "Caillettes Ardéchoises",
+      "t": "Caillettes ardéchoises",
       "cat": "France, Plat",
       "region": "Ardèche / Drôme",
-      "min": 75,
-      "serv": 6,
-      "desc": "Boulettes de charcuterie artisanale enveloppées dans la crépine, spécialité de l'Ardèche et de la Drôme. Servies chaudes ou froides en charcuterie.",
+      "min": 45,
+      "serv": "4 personnes",
+      "desc": "Viande de porc mixée avec des blettes enroulés dans de la crépine.\n\n📌 Recette 750g de Communauté 750g, notée 4,0/5 sur 18 avis (décembre 2026).",
       "ing": [
-        "500 g de chair à saucisse",
-        "200 g de foie de porc haché",
-        "200 g d'épinards (ou blettes) blanchis et pressés",
-        "4 gousses d'ail hachées",
-        "1 bouquet de persil haché",
-        "2 c. à soupe d'herbes de Provence",
-        "1 c. à café de 4-épices",
-        "Sel, poivre",
-        "Crépine de porc (trempée dans l'eau froide avant utilisation)"
+        "20 g de saindoux",
+        "150 g de lard gras",
+        "150 g de crépine de porc",
+        "sel",
+        "poivre",
+        "250 g de mou de porc",
+        "250 g de foie de porc",
+        "250 g d'épinards surgelés",
+        "100 g de pissenlits",
+        "1 gousse d'ail",
+        "1 oignon",
+        "250 g de feuilles de bettes"
       ],
       "steps": [
-        "Mélanger chair à saucisse, foie haché, épinards pressés et hachés, ail, persil, herbes de Provence et 4-épices. Saler et poivrer généreusement.",
-        "Former des boules de la taille d'une mandarine (env. 150 g chacune).",
-        "Essorer la crépine. Envelopper chaque boule dans un morceau de crépine en la faisant bien adhérer.",
-        "Disposer dans un plat à gratin huilé. Enfourner à 180°C pendant 45-50 min jusqu'à belle coloration dorée.",
-        "Arroser avec le jus de cuisson à mi-cuisson.",
-        "💡 Se conservent 5 jours au frigo. Délicieuses froides en charcuterie avec cornichons et moutarde."
+        "Nettoyer et éplucher tous les légumes. Dans un faitout, faire bouillir de l'eau et y plonger les bettes, les épinards et les pissenlits (on peut ajouter des orties et des coquelicots) pendant 10 minutes. Les égoutter et les hacher. Hacher l'ail, l'oignon, le foie et le mou de porc et 50 ou 60 g de lard gras. Faire fondre le saindoux dans une poêle et y dorer l'oignon. Ajouter la viande, les herbes et l'ail, saler et poivrer généreusement.",
+        "Cuire pendant 5 minutes en remuant. Préchauffer le four à 275 °C. Mettre la crépine dans un grand saladier avec de l'eau. Avec les mains, façonner 8 boulettes de cette farce, à peu près de la taille d'une mandarine. Égoutter la crépine, la couper en 8 morceaux et envelopper une boulette dans chacun d'eux. Disposer ces caillettes, serrées, dans un plat en terre.",
+        "Couper le reste du lard en tranches et en poser une sur chaque boulette. Enfourner pour 15 minutes. Servir bien chaud. Les caillettes se conservent aussi dans des pots en grès, recouvertes de saindoux. On les sert chaudes, revenues dans du saindoux, ou froides, avec une salade de pissenlits."
       ],
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Caillette_ard%C3%A9choise.jpg/500px-Caillette_ard%C3%A9choise.jpg"
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Caillette_ard%C3%A9choise.jpg/500px-Caillette_ard%C3%A9choise.jpg",
+      "url": "https://www.750g.com/caillettes-ardechoises-r3331.htm"
     },
     {
       "id": "arabe:001",
@@ -13237,29 +13298,29 @@
     },
     {
       "id": "arabe:010",
-      "t": "Umm Ali (Pain Perdu aux Noix)",
+      "t": "Umm Ali",
       "cat": "Monde arabe, Dessert, Viennoiserie",
-      "desc": "Dessert chaud égyptien : morceaux de pâte feuilletée cuits dans de la crème avec noix, raisins et noix de coco.",
+      "desc": "Un pudding moelleux et crémeux, aux raisins et noix, servi tiède : un délice.\n\n📌 Recette 750g de tellou.",
       "min": 35,
-      "serv": "6 personnes",
+      "serv": "4 personnes",
       "ing": [
-        "6 feuilles de pâte feuilletée cuite",
-        "500 ml de lait",
-        "200 ml de crème liquide",
-        "50 g de sucre",
-        "50 g de noix concassées",
-        "50 g d'amandes effilées",
-        "50 g de raisins secs",
-        "50 g de noix de coco râpée",
-        "cannelle moulue"
+        "1 c à c d'essence de vanille",
+        "1l d'eau",
+        "250 ml de crème semi-épaisse",
+        "1 boite de lait concentré sucré (environ 400g)",
+        "3 c à s de pistaches non sales hâchées grossièrement",
+        "4 c à s raisins secs",
+        "3 c à s noix de coco râpée",
+        "3 c à s d'amandes effilées",
+        "600g de pain arabe découpé en petits bouts"
       ],
       "steps": [
-        "Émietter grossièrement la pâte feuilletée dans un plat.",
-        "Mélanger lait, crème et sucre, porter à ébullition.",
-        "Verser sur la pâte, parsemer noix, raisins et coco.",
-        "Gratiner au four 200°C 20 min jusqu'à dorure. Servir chaud."
+        "Dans un plat à gratin, mélanger le pain et les fruits secs.",
+        "Dans une casserole, faire chauffer le lait concentré, l'eau et l'essence de vanille. Dès que le mélange commence à bouillir, le verser dans le plat à gratin et laisser reposer jusqu'à ce que le pain ait absorbé une grosse partie du liquide.",
+        "Préchauffer le four à 200°C. Répartir ensuite la crème sur le mélange et enfourner pour : 40mn si vous aimez le pudding compact. Pratique à emporter au bureau, à découper en cubes pour les brunch, à emmener en pique nique. 5mn avec la fonction grill, jusqu'à ce que la crème soit brune, si vous aimez les desserts qui coulent, comme les riz-au-lait, tapioca etc...Servir chaud immédiatement après le grill dans ce cas. Le Umm Ali est servi chaud."
       ],
-      "img": "img/illus/arabe-010.jpg"
+      "img": "https://static.750g.com/images/1200-675/ca05b6aaffbf9cb16dec5d417ee0b5ee/umm-ali.jpeg",
+      "url": "https://www.750g.com/umm-ali-r81666.htm"
     },
     {
       "id": "tapas:001",
@@ -15128,7 +15189,7 @@
         "Collez la dernière partie avec une pointe de fromage frais",
         "Dégustez bien frais."
       ],
-      "img": "https://static.750g.com/images/1200-675/default/placeholder-img-default-emerald.png",
+      "img": "img/illus/wrap-033.jpg",
       "url": "https://www.750g.com/wraps-de-printemps-au-st-moret-r-r83588.htm"
     },
     {
@@ -16064,29 +16125,27 @@
     },
     {
       "id": "cocotte:010",
-      "t": "Œuf Cocotte Saucisse & Pommes de Terre",
+      "t": "Œufs cocotte en pomme de terre",
       "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte roboratif à la saucisse fumée et pommes de terre sautées.",
-      "min": 25,
-      "serv": "2 personnes",
+      "desc": "Un œuf cocotte qui change ! Cette fois on mange le contenu et le contenant !\n\n📌 Recette 750g de Juju.",
+      "min": 50,
+      "serv": "4 personnes",
       "ing": [
-        "4 œufs",
-        "4 cs de crème fraîche",
-        "100 g de saucisse fumée en rondelles",
-        "120 g de pommes de terre cuites en dés",
-        "sel, poivre",
-        "beurre",
-        "ciboulette"
+        "4 pommes de terre",
+        "8 tranches de lard",
+        "4 oeufs",
+        "4 c. à c. de crème fraîche",
+        "1 poignée de gruyère râpé",
+        "Poivre",
+        "Sel"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Lavez les pommes de terre et plongez les dans l'eau bouillante pendant une vingtaine de minutes.",
+        "Lorsque les pommes de terre sont cuitent laissez les refroidir. Ensuite coupez le haut de la pomme de terre et videz un peu de contenant. Salez, poivrez, entourez les pommes de terre de deux tranches de lard que vous ferez tenir avec un pic en bois pour la cuisson. Déposez une cuillère a café de crème dans chaque pomme de terre et le blanc d'œuf (sans le jaune !).",
+        "Enfournez dans un four chaud a 180 degré pendant une quinzaine de minutes selon votre four. Lorsque le blanc est cuit (il n'est plus transparent) sortir les pommes de terre, ajoutez 1 jaune d'œuf dans chaque contenant et un peu de gruyère, remettre au four 5/10 minutes. Sortir, enlevez le pic et servir avec une salade !"
       ],
-      "img": "img/illus/cocotte-010.jpg"
+      "img": "https://static.750g.com/images/1200-675/c4494d2e7ec7be8e71b2ef1534346104/oeufs-cocotte-en-pomme-de-terre.jpeg",
+      "url": "https://www.750g.com/oeufs-cocotte-en-pomme-de-terre-r89133.htm"
     },
     {
       "id": "cocotte:011",
@@ -17795,26 +17854,30 @@
     },
     {
       "id": "cocktail:exo11",
-      "t": "Cocktail Deluxe Fruits Exotiques",
+      "t": "Cocktail de fruits exotiques",
       "cat": "Cocktail sans alcool",
-      "desc": "Grand cocktail festif aux fruits exotiques frais, ananas, mangue et passion",
-      "min": 10,
-      "serv": 4,
+      "desc": "Un bon cocktail aux fruits.\n\n📌 Recette 750g de amandiine13.",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
-        "200 ml jus d'ananas",
-        "1 mangue en dés",
-        "2 fruits de la passion",
-        "200 ml eau pétillante",
-        "fruits frais variés pour décorer",
-        "glaçons"
+        "5 pincées de muscade râpée",
+        "5 pincées de cannelle en poudre",
+        "5 à 6 glaçons",
+        "25 cl de jus d'abricots",
+        "25 cl de jus de pommes",
+        "25 cl de jus d'ananas",
+        "25 cl de jus de goyaves",
+        "25 cl de jus de fruits de la passion",
+        "25 cl de jus d'oranges"
       ],
       "steps": [
-        "Mixer la mangue en dés et filtrer le jus.",
-        "Mélanger jus d'ananas, jus de mangue et pulpe de passion.",
-        "Verser sur des glaçons dans une grande carafe ou verres.",
-        "Compléter avec l'eau pétillante. Décorer généreusement de fruits frais."
+        "Mélanger les jus de pommes, d'oranges, d'ananas, d'abricots, de goyaves et de fruits de la passion dans une carafe.",
+        "Ajouter la muscade, la cannelle et les glaçons.",
+        "Laisser au frais pendant 30 min.",
+        "Déguster."
       ],
-      "img": "img/illus/cocktail-exo11.jpg"
+      "img": "img/illus/cocktail-exo11.jpg",
+      "url": "https://www.750g.com/cocktail-de-fruits-exotiques-r53330.htm"
     },
     {
       "id": "shake:013",
@@ -20722,30 +20785,22 @@
     },
     {
       "id": "moule:015",
-      "t": "Moules au Chorizo",
-      "cat": "Moules, Plat",
-      "desc": "Le chorizo relâche son huile pimentée dans un jus à la tomate.",
-      "min": 25,
-      "serv": 4,
+      "t": "Moules au chorizo",
+      "cat": "Plat",
+      "desc": "Des moules en papillote sur le barbecue avec du chorizo en lanière, du piment d'espelette, et du beurre\n\n📌 Recette 750g de Communauté 750g.",
+      "min": 40,
+      "serv": "4 personnes",
       "ing": [
-        "2 kg de moules",
-        "150 g de chorizo",
-        "1 oignon",
-        "2 gousses d'ail",
-        "200 g de tomates concassées",
-        "15 cl de vin blanc sec",
-        "1 c. à s. d'huile d'olive",
-        "Persil"
+        "Piment d'Espelette",
+        "150 g de beurre",
+        "200 g de chorizo",
+        "2 kg de moules"
       ],
       "steps": [
-        "Gratter et laver les moules, retirer les barbes et jeter celles qui sont cassées ou restent ouvertes.",
-        "Couper le chorizo en rondelles, émincer l'oignon et l'ail.",
-        "Faire revenir le chorizo dans l'huile 2 min, puis ajouter oignon et ail 3 min.",
-        "Ajouter les tomates concassées et le vin blanc, laisser mijoter 5 min.",
-        "Ajouter les moules, couvrir et cuire 5 min à feu vif.",
-        "Parsemer de persil et servir."
+        "Laver les moules et les réserver. Couper le chorizo en lanière et le mélanger dans du beurre mou. Tout mettre dans une papillote doublée, et laissez sur le barbecue (fermé de préférence) environ 15 min."
       ],
-      "img": "img/moules/07.jpg"
+      "img": "https://static.750g.com/images/1200-675/aa452d826350d85991941009f71f8278/moules-au-chorizo.png",
+      "url": "https://www.750g.com/moules-au-chorizo-r10326.htm"
     },
     {
       "id": "moule:016",
@@ -24685,51 +24740,53 @@
     },
     {
       "id": "tatin:002",
-      "t": "Tatin Chèvre Miel",
+      "t": "Chèvre en tatin adoucie au miel",
       "cat": "Plat, Tatin salée",
-      "desc": "Chèvre fondant, miel, noix et thym, servie avec de la roquette.",
-      "min": 45,
-      "serv": 4,
+      "desc": "Mélange subtil de chèvre, miel et poires : une vraie gourmandise !\n\n📌 Recette 750g de Sanhaji.",
+      "min": 35,
+      "serv": "8 personnes",
       "ing": [
-        "1 pâte à pizza",
-        "1 bûche de chèvre frais (150 g)",
-        "2 c. à s. de miel",
-        "40 g de noix",
-        "Thym",
-        "Roquette"
+        "1 c. à s. d'huile d'olive",
+        "Beurre",
+        "Sel",
+        "3 c. à s. de miel",
+        "1 c. à c. de cannelle",
+        "5 poires",
+        "1 bûche de bûchette de chèvre",
+        "1 pâte feuilletée"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Huiler un moule à manqué de 26-28 cm.",
-        "Verser le miel au fond du moule, parsemer de thym, puis disposer les rondelles de chèvre et les noix.",
-        "Recouvrir avec la pâte à pizza en rentrant les bords à l'intérieur du moule, et piquer à la fourchette.",
-        "Cuire 25-30 min, jusqu'à ce que la pâte soit bien dorée.",
-        "Laisser tiédir 5 min puis retourner sur un plat. Garnir de roquette au moment de servir."
+        "Peler les poires, ôter le trognon et les pépins. Les détailler en dés de 1 cm. Couper la bûche de chèvre en rondelles épaisses de 0,5 cm. Préchauffer le four à Th6 - 180°C.",
+        "Dans une poêle, faire fondre doucement le miel dans l'huile chaude. Puis ajouter les poires et la cannelle sans cesser de remuer, jusqu'à obtenir une belle coloration (5 min).",
+        "Recouvrir un moule de 25 cm de diamètre de papier sulfurisé légèrement beurré. Répartir le mélange de poires dans le moule. Déposer dessus le chèvre de façon homogène, puis la pâte feuilletée, en repliant bien les bords vers l'intérieur du moule.",
+        "Cuire au four pendant 20 min. Puis, retourner le moule sur une grille. Déguster tiède."
       ],
-      "img": "img/tatins/02.jpg"
+      "img": "https://static.750g.com/images/1200-675/c3fbdcdc50ecfd5a13f19f9fdd941a70/chevre-en-tatin-adoucie-au-miel.png",
+      "url": "https://www.750g.com/chevre-en-tatin-adoucie-au-miel-r59770.htm"
     },
     {
       "id": "tatin:003",
-      "t": "Tatin aux Oignons Caramélisés",
+      "t": "Tatin d'oignons caramélisés",
       "cat": "Plat, Tatin salée",
-      "desc": "Oignons rouges caramélisés au balsamique et fromage gratiné.",
+      "desc": "Les fans d'oignons vont se régaler quand aux autres il faut vraiment goûter !!\n\n📌 Recette 750g de la cuisine de juju.",
       "min": 55,
-      "serv": 4,
+      "serv": "4 personnes",
       "ing": [
-        "1 pâte à pizza",
-        "4 oignons rouges",
-        "2 c. à s. de sucre roux",
-        "2 c. à s. de vinaigre balsamique",
-        "60 g de fromage râpé",
-        "Origan"
+        "2 c. à s. de miel",
+        "3 c. à s. d'eau",
+        "1 c. à c. de romarin",
+        "1 c. à c. d'origan",
+        "1 kg d'oignon",
+        "7 cl de vin blanc",
+        "1 pâte feuilletée"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Huiler un moule à manqué de 26-28 cm.",
-        "Faire fondre les oignons émincés 10 min à la poêle avec le sucre et le balsamique, puis les étaler au fond du moule. Parsemer d'origan et de fromage.",
-        "Recouvrir avec la pâte à pizza en rentrant les bords à l'intérieur du moule, et piquer à la fourchette.",
-        "Cuire 25-30 min, jusqu'à ce que la pâte soit bien dorée.",
-        "Laisser tiédir 5 min puis retourner sur un plat. Servir chaud."
+        "Éplucher les oignons et couper les en rondelles. Faire chauffer un peu d'huile dans une cocotte et mettre les oignons, puis le miel, l'eau, le vin blanc. Couvrir et laisser cuire jusqu'à caramélisation (15 min environ).",
+        "Saler et ajouter les herbes. Préchauffer le four à 180°.",
+        "Placer une feuille de papier sulfurisé au fond d'un moule à tarte, verser dessus la préparation à base d'oignons, recouvrir d'une pâte feuilletée. Bien rentrer les bords de la pâte et percer de 3/4 trous. Enfourner pour environ 35 min."
       ],
-      "img": "img/tatins/03.jpg"
+      "img": "https://static.750g.com/images/1200-675/9ecb74bb548a4039c6c8e2c2bdab424e/tatin-d-oignons-caramelises.jpg",
+      "url": "https://www.750g.com/tatin-doignons-caramelises-r91906.htm"
     },
     {
       "id": "tatin:004",
@@ -26777,29 +26834,37 @@
     },
     {
       "id": "boeuf:016",
-      "t": "Bœuf Lentement Mijoté aux Légumes",
-      "cat": "Bœuf, Plat, Viande",
-      "desc": "Mijoté longue cuisson aux carottes, champignons et céleri.",
-      "min": 240,
-      "serv": 6,
+      "t": "Bœuf mijoté aux légumes d'automne",
+      "cat": "Plat",
+      "desc": "Un plat d'automne savoureux qui remet au goût du jour un légume peu connu , le panais....\n\n📌 Recette 750g de Communauté 750g.",
+      "min": 115,
+      "serv": "4 personnes",
       "ing": [
-        "1,2 kg de bœuf à mijoter",
-        "4 carottes",
-        "250 g de champignons",
-        "2 branches de céleri",
-        "1 oignon",
-        "75 cl de bouillon de bœuf",
-        "1 c. à soupe de concentré de tomate",
-        "Huile, sel, poivre"
+        "Sel",
+        "Poivre",
+        "Une branche de thym",
+        "Un peu de persil haché",
+        "Deux cuillères à soupe d'huile",
+        "1 cuillère de farine",
+        "20 cl de vin rouge",
+        "1/2 litre d'eau",
+        "1 bouilloncube",
+        "2 gousses d'ail coupées en morceaux",
+        "2 oignons coupés en morceaux",
+        "400 g de carottes coupées en rondelles",
+        "400 g de potiron coupé en gros cubes",
+        "400 g de panais coupé en rondelles",
+        "100 g de lard fumé coupé en lardons",
+        "600 à 700 g de bœuf à mijoter (« bœuf bourguignon »)coupé en cubes"
       ],
       "steps": [
-        "Faire dorer le bœuf en cubes dans une cocotte, réserver.",
-        "Faire revenir oignon, carottes et céleri en morceaux 5 min, ajouter le concentré de tomate.",
-        "Remettre la viande, verser le bouillon, saler, poivrer.",
-        "Couvrir et cuire 3 h à feu très doux (ou 8 h en mijoteuse).",
-        "Ajouter les champignons 30 min avant la fin. Servir bien chaud."
+        "Faire revenir la viande de boeuf à feu vif dans un cocotte et tourner pour que toutes les faces soient dorées ; ajouter les oignons et cuire jusqu'à ceux qu'ils soient un peu transparents. Saupoudrer de la farine. Saler un peu, poivrer et ajouter le thym. Mélanger. Ajouter le lard, puis un tiers des carottes et l'ail épluché. Verser le vin et le bouillon.",
+        "Maintenir le feu vif jusqu'à ce que ça bouillonne. Ensuite, baisser le feu très doux, couvrir puis laisser mijoter pendant 1h 30 en vérifiant qu'il reste suffisamment de liquide pour que ça n'attache pas. Éventuellement, rajouter un peu d'eau.",
+        "Cuire à la vapeur les légumes restants (20 minutes au cuiseur vapeur ou 10 minutes à l'autocuiseur).",
+        "Servir avec un peu de persil haché en décoration. Pour les gros appétit, je sers avec des frites ou des pommes de terre vapeur."
       ],
-      "img": "img/boeuf/16.jpg"
+      "img": "https://static.750g.com/images/1200-675/9158d54c1aaced375fb9d2fde5c6e8ad/boeuf-mijote-aux-legumes-d-automne.png",
+      "url": "https://www.750g.com/boeuf-mijote-aux-legumes-dautomne-r43643.htm"
     },
     {
       "id": "flan:001",
@@ -26829,27 +26894,29 @@
     },
     {
       "id": "flan:002",
-      "t": "Flan au Chocolat",
-      "cat": "Dessert, Flan, Chocolat",
-      "desc": "Un flan dense et fondant au chocolat noir.",
-      "min": 70,
-      "serv": 8,
+      "t": "Flan pâtissier au chocolat",
+      "cat": "Dessert, Flan",
+      "desc": "Un délicieux flan pâtissier mais au chocolat pour encore plus de gourmandise !\n\n📌 Recette 750g de Trinidad du blog Les petits plats de Trinidad, notée 4,1/5 sur 29 avis (décembre 2026).",
+      "min": 140,
+      "serv": "6 personnes",
       "ing": [
-        "75 cl de lait",
-        "25 cl de crème liquide",
-        "5 œufs",
-        "100 g de sucre",
-        "150 g de chocolat noir"
+        "60 g de fécule de maïs",
+        "180 g de chocolat noir 70%",
+        "4 oeufs",
+        "180 g de sucre en poudre ou sucre semoule",
+        "750 g de lait demi-écrémé",
+        "1 pâte brisée"
       ],
       "steps": [
-        "Préchauffer le four à 160 °C.",
-        "Chauffer lait et crème, y faire fondre le chocolat en morceaux.",
-        "Fouetter les œufs avec le sucre, verser le mélange chocolaté en fouettant.",
-        "Verser dans le moule, cuire au bain-marie 50 min à 1 h : le centre doit être pris mais encore légèrement tremblotant.",
-        "Laisser refroidir puis réfrigérer au moins 4 h. Passer une lame autour et démouler sur un plat."
+        "Beurrez un cercle de 22 cm de diamètre ou un moule de même diamètre. Étalez la pâte et posez là sur le cercle ou le moule. Retirez l'excédent. Mettez 2 heures au réfrigérateur.",
+        "Fouettez le sucre avec les oeufs et la maïzena. En parallèle faite bouillir le lait. Versez progressivement le lait chaud sur le mélange aux oeufs en fouettant sans cesse. Transvasez le mélange dans la casserole et cuisez à petit bouillon en remuant sans cesse, jusqu'à ce que le mélange épaississe.",
+        "Retirez du feu et ajoutez le chocolat. Mélangez bien jusqu'à ce que le chocolat ait bien fondu. Mettez ce mélange dans un plat à gratin peu profond et mettez un film plastique au contact de la crème. Laissez refroidir. Chauffez le four à 180°c.",
+        "Sortez le moule du réfrigérateur. Versez dedans la crème au chocolat froide. Enfournez pour 1h environ.",
+        "Sortez du four et laissez refroidir, puis démoulez et gardez au frais. Dégustez bien frais."
       ],
-      "img": "img/flans/02.jpg",
-      "pair": "af:018"
+      "img": "https://static.750g.com/images/1200-675/3df99d4059d66f11f4a0b7a6572c62c8/flan-patissier-au-chocolat.png",
+      "pair": "af:018",
+      "url": "https://www.750g.com/flan-patissier-au-chocolat-r42735.htm"
     },
     {
       "id": "flan:003",
@@ -26877,27 +26944,24 @@
     },
     {
       "id": "flan:004",
-      "t": "Flan Coco et Caramel",
+      "t": "Flan coco",
       "cat": "Dessert, Flan",
-      "desc": "Flan exotique au lait de coco et noix de coco râpée, sous un caramel blond.",
-      "min": 70,
-      "serv": 8,
+      "desc": "Flan coco plus que rapide à faire... et à déguster !\n\n📌 Recette 750g de Chef Damien.",
+      "min": 55,
+      "serv": "8 personnes",
       "ing": [
-        "40 cl de lait de coco",
-        "1 boîte de lait concentré sucré (397 g)",
-        "40 cl de lait",
-        "5 œufs",
-        "50 g de noix de coco râpée",
-        "100 g de sucre (caramel)"
+        "4 oeufs",
+        "50 cl de lait de coco",
+        "1 petit verre de lait demi-écrémé",
+        "10 g de beurre",
+        "1 boite de lait concentré sucré"
       ],
       "steps": [
-        "Préparer le caramel : faire fondre 100 g de sucre à sec dans une casserole jusqu'à coloration ambrée, le verser au fond d'un moule à flan de 20 cm.",
-        "Préchauffer le four à 160 °C.",
-        "Mixer lait de coco, lait concentré, lait, œufs et noix de coco râpée.",
-        "Verser dans le moule, cuire au bain-marie 50 min à 1 h : le centre doit être pris mais encore légèrement tremblotant.",
-        "Laisser refroidir puis réfrigérer au moins 4 h. Passer une lame autour et démouler sur un plat."
+        "Cassez 4 œufs dans un saladier et mélangez avec un fouet. Versez le lait concentré sucré, le lait de coco et un peu de lait. Mélangez bien.",
+        "Beurrez un moule et versez la préparation dedans. Mettez au four à 200 C° ou Th.6/7, 40 à 45 minutes. Surveillez bien la cuisson. Laissez refroidir à température ambiante et seulement après réservez au frigo."
       ],
-      "img": "img/flans/04.jpg"
+      "img": "https://static.750g.com/images/1200-675/f2088888c494885a0bc6c1b3d1d4b1cc/flan-coco.jpg",
+      "url": "https://www.750g.com/flan-coco-r98327.htm"
     },
     {
       "id": "flan:005",
@@ -26926,27 +26990,27 @@
     },
     {
       "id": "flan:006",
-      "t": "Flan à la Vanille",
+      "t": "Flan à la vanille",
       "cat": "Dessert, Flan",
-      "desc": "Flan sans caramel, bien vanillé, à la texture crémeuse.",
-      "min": 70,
-      "serv": 8,
+      "desc": "Encore meilleure si le sucre vanillé est replacé par la gousse de vanille\n\n📌 Recette 750g de heunet nathalie.",
+      "min": 50,
+      "serv": "4 personnes",
       "ing": [
-        "75 cl de lait",
-        "25 cl de crème liquide",
-        "6 œufs",
-        "130 g de sucre",
-        "2 gousses de vanille"
+        "5 ml de vanille (liquide ou poudre)",
+        "50g de farine",
+        "2 œufs",
+        "100g de sucre",
+        "325g de lait entier bouillant"
       ],
       "steps": [
-        "Préchauffer le four à 160 °C.",
-        "Chauffer lait et crème avec les gousses de vanille fendues et grattées, infuser 15 min.",
-        "Fouetter œufs et sucre, verser le lait vanillé filtré.",
-        "Verser dans le moule, cuire au bain-marie 50 min à 1 h : le centre doit être pris mais encore légèrement tremblotant.",
-        "Laisser refroidir puis réfrigérer au moins 4 h. Passer une lame autour et démouler sur un plat."
+        "Pour 1 moule à 6 tartelettes Faites préchauffer le four à th 7 (210°C) sans la grille",
+        "Chauffer le lait au micro onde 3 min 30 à 750watts.",
+        "Mélanger sucre, farine, oeufs, vanille. Ajouter le lait bouillant et mélanger.",
+        "Répartir la préparation dans les alvéoles et cuire pendant 35 min. Laisser refroidir avant de démouler."
       ],
-      "img": "img/flans/06.jpg",
-      "pair": "af:016"
+      "img": "https://static.750g.com/images/1200-675/555ba3f3e7976bc5dbad6e7990d2ca8a/flan-a-la-vanille.png",
+      "pair": "af:016",
+      "url": "https://www.750g.com/flan-a-la-vanille-r54871.htm"
     },
     {
       "id": "flan:007",
@@ -27049,31 +27113,28 @@
     },
     {
       "id": "flan:011",
-      "t": "Cheesecake Japonais (Flan Soufflé)",
+      "t": "Cheesecake japonais",
       "cat": "Dessert, Flan, Cheesecake",
-      "desc": "Le cotton cheesecake : un flan au fromage aérien, qui tremble comme un soufflé.",
-      "min": 90,
-      "serv": 8,
+      "desc": "Le cheesecake japonais est un gâteau au fromage très léger limite soufflé. Il a une texture de sponge cake et il contient moins de fromage et de sucre que le cheesecake classique.\n\n📌 Recette 750g de Nadia Paprikas.",
+      "min": 110,
+      "serv": "6 personnes",
       "ing": [
-        "250 g de fromage frais (type Philadelphia)",
-        "50 g de beurre",
-        "100 ml de lait",
-        "5 œufs",
-        "60 g de farine",
-        "20 g de maïzena",
-        "130 g de sucre",
-        "1 c. à soupe de jus de citron",
-        "Sucre glace"
+        "160 g de fromage à tartiner style cream cheese",
+        "20 g de beurre",
+        "5 cl de lait",
+        "40 g de farine",
+        "4 oeufs",
+        "80 g de sucre"
       ],
       "steps": [
-        "Préchauffer le four à 160 °C. Chemiser un moule de 20 cm de papier cuisson (fond et bords hauts).",
-        "Faire fondre fromage, beurre et lait au bain-marie, lisser. Hors du feu, ajouter les jaunes, puis farine et maïzena tamisées, et le citron.",
-        "Monter les blancs en neige en ajoutant le sucre petit à petit jusqu'à un bec souple.",
-        "Incorporer les blancs délicatement en trois fois, verser dans le moule.",
-        "Cuire au bain-marie 25 min à 160 °C puis 50 min à 140 °C. Laisser 15 min four éteint porte entrouverte.",
-        "Démouler tiède, saupoudrer de sucre glace. Se déguste tiède ou froid."
+        "Préchauffez le four à 160°C. Dans un saladier, mettez le fromage puis écrasez-le avec une fourchette jusqu'à obtenir une texture lisse.",
+        "Ajoutez le beurre ramolli. Versez de l'eau chaude dans une grande casserole puis placez le saladier dans la casserole pour un effet bain-marie et mélangez les ingrédients avec un fouet jusqu'à ce que le beurre soit fondu. Ajoutez le lait et mélangez bien puis retirez le saladier du bain-marie. Ajoutez la farine tamisée et mélangez.",
+        "Séparez les blancs d'œufs des jaunes. Ajoutez les jaunes d'œufs dans le saladier et mélangez soigneusement. Montez les blancs en neige et dès que ca commence à mousser, ajoutez le sucre petit à petit tout en fouettant jusqu'à obtenir des blancs en neige fermes. Ajoutez les blancs en neige en trois fois sur la préparation au fromage et mélangez délicatement avec une maryse.",
+        "Beurrez un moule à génoise de 24 cm de diamètre et qui sera assez haut (sinon, mettez de la hauteur en le chemisant avec du papier sulfurisé) puis versez dedans la préparation. Mettez à cuire pendant 20 minutes puis ouvrez le four pendant 5 secondes afin que l'humidité s'échappe puis baissez le four à 110°C pour 60 minutes de cuisson. C'est encore meilleur si vous placez le moule dans un grand plat de cuisson rempli à moitié d'eau chaude.",
+        "Sortez le cheesecake du four et démoulez-le en le plaçant dans une assiette. Saupoudrez de sucre glace. Dégustez."
       ],
-      "img": "img/flans/12.jpg"
+      "img": "https://static.750g.com/images/1200-675/ef7f7790fb733f39d0100faf626b7860/cheesecake-japonais-fluffy.jpg",
+      "url": "https://www.750g.com/cheesecake-japonais-r208120.htm"
     },
     {
       "id": "flan:012",
@@ -28492,28 +28553,32 @@
     },
     {
       "id": "asie:031",
-      "t": "Petits Pains Farcis à la Viande Poêlés (Pan-Fried Meat Buns)",
-      "cat": "Asie, Plat, Apéritif, Viande",
-      "min": 50,
-      "serv": "8 pains",
-      "img": "img/new2/bun1.jpg",
-      "desc": "Petits pains moelleux à la pâte au yaourt (sans levure), farcis de viande, carotte et oignon nouveau, dorés à la poêle puis cuits à la vapeur.",
+      "t": "Pains farcis à la viande",
+      "cat": "Asie, Plat, Apéritif",
+      "min": 155,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/c8188c8c8336e99c77ce7e9944cb794e/recette-pain-farcis-a-la-viande.jpg",
+      "desc": "Pour 8 pains\n\n📌 Recette 750g de cuisiniere tunisienne.",
       "ing": [
-        "Farce : 100 g de viande hachée, 40 g d'oignon nouveau haché, 1 petite carotte en julienne, 1 cm de gingembre râpé, 1 gousse d'ail râpée, 1 c. à soupe de sauce d'huître, 1 c. à soupe d'eau, 1/2 c. à soupe d'huile de sésame, 1/4 c. à café de sucre",
-        "Pâte : 130 g de farine, 30 g de fécule de maïs, 1/2 c. à café de levure chimique, 1/4 c. à café de sel, 125 g de yaourt nature non sucré",
-        "Huile pour la cuisson"
+        "450 g de farine",
+        "1 sachet de levure de boulanger",
+        "22,5 cl d'eau",
+        "4 c. à s. d'huile d'olive",
+        "Sel",
+        "500 g de boeuf haché",
+        "2 oignons hachés",
+        "Persil",
+        "2 gousses d'ail hachées",
+        "1 cm de gingembre haché",
+        "Sel",
+        "Poivre"
       ],
       "steps": [
-        "Farce : mélanger la viande, l'oignon nouveau, la carotte, le gingembre, l'ail, la sauce d'huître, l'eau, l'huile de sésame et le sucre. Réserver.",
-        "Pâte : fouetter la farine, la fécule, la levure et le sel, ajouter le yaourt et mélanger jusqu'à obtenir une pâte souple.",
-        "Pétrir 3 à 4 min sur un plan fariné jusqu'à ce qu'elle soit lisse, couvrir et laisser reposer 15 à 20 min.",
-        "Diviser en parts égales, aplatir chaque boule, garnir de farce, refermer en pinçant bien les bords.",
-        "Chauffer un peu d'huile dans une poêle à feu moyen, poser les pains soudure en dessous et dorer le fond.",
-        "Ajouter 2 à 3 c. à soupe d'eau, couvrir et cuire 8 à 10 min à feu doux.",
-        "Retirer le couvercle et cuire encore 2 à 3 min pour qu'ils redeviennent croustillants. Servir chaud avec une sauce soja.",
-        "Astuce : une pincée de poivre blanc ou de piment dans la farce pour plus de goût."
+        "Préparation pour la pâte : Dans un saladier, mélanger la farine, l'eau, l'huile et une pincée de sel. Pétrir jusqu'à ce que la pâte soit lisse et élastique. Former une boule de pâte, couvrir et laisser reposer 2 heures.",
+        "Préparation de la farce : Mélanger tous les ingrédients dans un bol, pétrir avec les mains pour tout mélanger. Saler et poivrer. Réalisation des pains : Fariner le plan de travail. Huiler un plat ou une planche à découper. Diviser la boule de pâte en huit portions égales. Prendre une portion de pâte, l'étaler en un rond de pâte d'environ 12 centimètres de diamètres et 1 centimètre d'épaisseur. Diviser la farce en 8 boules. Prendre une portion de farce et la poser au milieu de cercle de pâte. Tasser un peu la farce, étirer les bords de la pâte et replier les sur la garniture. Faire ainsi tout le tour afin de recouvrir toute la garniture de pâte, de bien l'emballer. Appuyer ensuite sur le pancake farci avec la main, il doit faire environ 2,5 centimètres d'épaisseur et 8 centimètres de diamètre. Répéter l'opération avec les 7 autres portions de pâte et les poser au fur et à mesure sur le plateau huilé, mettre 20 minutes au frigo (ne pas les laisser trop longtemps sinon la pâte va commencer à croûter).",
+        "Cuisson des pains : Faire chauffer une grande poêle sur feu doux à moyen. Ajouter un filet d'huile et poser chaque pain coté plié vers le bas. Appuyer dessus doucement avec une spatule pour les aplatir jusqu'à ce que les pains fassent 1 centimètre d'épaisseur pour 10 centimètres de diamètre. La poêle ne doit pas être trop chaude sinon les pains vont dorer avant que la farce ne soit cuite. Quand les pains sont bien dorés, les retourner et faire dorer l'autre coté (compter minimum 5 minutes de cuisson de chaque côté). Vous pouvez couper en deux le premier pain pour vérifier que la cuisson est bonne si vous n'êtes pas sûr. Servir avec de la sauce piment et de la sauce soja. On peut rajouter du fromage type mozzarella dans la farce."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pains-farcis-a-la-viande-r60374.htm",
       "vid": ""
     },
     {
@@ -28814,26 +28879,27 @@
     },
     {
       "id": "pain:003",
-      "t": "Pain Sans Pétrissage (No-Knead Bread)",
+      "t": "Pain sans pétrissage",
       "cat": "Boulangerie, Pain",
-      "min": 1140,
-      "serv": "1 pain",
-      "img": "img/new2/hb3.jpg",
-      "desc": "Pain maison, recette « Homemade & Holiday Bread ».",
+      "min": 100,
+      "serv": "4 personnes",
+      "img": "https://static.750g.com/images/1200-675/a292e088aad41a3f45b6fd54e5d1e5cb/pain-sans-petrissage.jpeg",
+      "desc": "C'est une recette ultra simple, il faut remuer à la cuillère en bois, laisser lever la pâte pendant une heure, et cuire. Pas besoin de pétrir ni de façonner le pain. Tous les gens qui ont peur de se lancer dans la boulange, devraient commencer par cette recette !\n\n📌 Recette 750g de Mamzelle Eva du blog Pour ceux qui aiment cuisiner, notée 4,2/5 sur 262 avis (décembre 2026).",
       "ing": [
-        "375 g de farine",
-        "360 ml d'eau tiède",
-        "1,5 g de levure boulangère instantanée",
-        "9 g de sel"
+        "500 g de farine de blé blanche (T55)",
+        "30 cl d'eau",
+        "7 cl de lait",
+        "1 sachet de levure de boulanger sèche",
+        "1 c. à c. de sucre",
+        "1 c. à c. de sel"
       ],
       "steps": [
-        "Mélanger tous les ingrédients à la cuillère jusqu'à ce qu'il ne reste plus de farine sèche : pas besoin de pétrir.",
-        "Couvrir et laisser reposer 12 à 18 h à température ambiante.",
-        "Verser la pâte sur un plan fariné, la replier sur elle-même pour former une boule, laisser reposer 30 min.",
-        "Préchauffer le four à 240 °C avec une cocotte en fonte et son couvercle.",
-        "Déposer la boule dans la cocotte brûlante, couvrir et cuire 30 min, puis découvrir et cuire 10 à 15 min jusqu'à ce que la croûte soit bien dorée."
+        "Versez le sachet de levure dans une tasse avec le sucre, et ajoutez deux c à c de lait tiède. Laissez reposer 10 min. Dans un saladier, versez la farine et le sel. Mélangez et faites un puits. Versez au centre la levure, l'eau et le lait tiédi. Mélangez à l'aide d'une cuillère en bois, jusqu'à l'obtention d'une pâte homogène mais très collante.",
+        "Saupoudrez d'une épaisse couche de farine, couvrez d'un torchon et laissez lever entre une heure et une heure et demie. (La pâte doit tripler de volume, je l'ai mise à côté de mon radiateur, et une heure a suffit.) Préchauffez le four à 240°C (Th. 8). Posez un plat rempli d'eau dans le four. Laissez préchauffer 10 min.",
+        "Couvrez le plan de travail de farine, et versez la pâte dessus (elle va bien s'étaler.) Farinez-la généreusement, et donnez lui grossièrement la forme d'un rectangle. Coupez à l'aide d'une corne des pâtons. J'ai prélevé 4 pâtons. Placez ces parts dans des empreintes afin d'éviter que la pâte ne s'étale trop.",
+        "Mettez les pains au four, vaporisez d'eau les pains et la porte du four, et laissez cuire 20-25 min (en fonction de la taille des pains.) Laissez refroidir sur une grille."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pain-sans-petrissage-r42447.htm",
       "vid": "",
       "af": "https://www.moulinex.fr/recette/detail/PRO/pain-sans-petrissage/2594035"
     },
@@ -28867,33 +28933,30 @@
     },
     {
       "id": "pain:005",
-      "t": "Pain à Effeuiller Ail et Parmesan (Garlic Parmesan Pull-Apart)",
+      "t": "Pain à l'ail et au parmesan maison",
       "cat": "Boulangerie, Pain, Apéritif",
-      "min": 140,
-      "serv": "1 pain",
-      "img": "img/new2/hb5.jpg",
-      "desc": "Pain maison, recette « Homemade & Holiday Bread ».",
+      "min": 70,
+      "serv": "8 personnes",
+      "img": "https://static.750g.com/images/1200-675/d0d1b6c840aff3524aae430fcf22a9b5/pain-a-l-ail-et-au-parmesan-maison.png",
+      "desc": "J'ai été très tentée de réaliser un pain avec ma super nouvelle machine à pain que j'adore. J'y ai mis de l'ail haché (une demi gousse d'ail seulement, et je me demande si je n'aurais pas pu en mettre une entière tellement c'est bon...) et du parmesan râpé. Au moment du démoulage, l'odeur de l'ail et du parmesan a embaumé la cuisine, je n'ai pas pu m'empêcher de m'en couper une tranche en guise de goûter...\n\n📌 Recette 750g de Nadège du blog Cooking Nadoo.",
       "ing": [
-        "345 g de farine",
-        "180 ml de lait tiède",
-        "7 g de levure boulangère instantanée",
-        "25 g de sucre",
-        "1 gros œuf",
-        "42 g de beurre doux fondu",
-        "6 g de sel",
-        "4 gousses d'ail hachées",
-        "75 g de parmesan râpé",
-        "115 g de mozzarella râpée",
-        "8 g de persil haché"
+        "29 cl d'eau",
+        "1 c. à s. de sucre en poudre ou sucre semoule",
+        "1,5 c. à c. de sel",
+        "1 c. à s. d'huile d'olive",
+        "½ gousse d'ail",
+        "20 g de parmesan râpé",
+        "450 g de farine",
+        "1 sachet de levure sèche"
       ],
       "steps": [
-        "Mélanger la farine, le sucre, la levure et le sel, ajouter le lait tiède, l'œuf et 20 g de beurre fondu. Pétrir 8 à 10 min.",
-        "Laisser lever 1 h à couvert.",
-        "Mélanger le reste du beurre fondu avec l'ail et le persil ; mélanger parmesan et mozzarella.",
-        "Étaler la pâte en rectangle, la badigeonner de beurre à l'ail, parsemer de fromages, découper en carrés et les empiler debout dans un moule à cake beurré.",
-        "Laisser lever 40 min, puis cuire 30 à 35 min à 180 °C (couvrir d'aluminium si le dessus colore trop vite)."
+        "Épluchez l'ail et hachez-le finement. Dans la cuve de la machine à pain, versez l'eau froide.",
+        "Ajoutez le sucre en poudre, le sel, l'huile d'olive, l'ail haché, le parmesan râpé, puis la farine T55, en veillant à recouvrir tout le liquide.",
+        "Faites un petit puits dans la farine, peu profond, puis ajoutez-y la levure sans la faire entrer en contact avec un autre ingrédient.",
+        "Mettez la cuve dans la machine à pain, fermez le couvercle puis choisissez le programme 'Pain basique', 1 kilogramme.",
+        "Une fois le pain terminé, sortez la cuve de la machine, démoulez le pain et laissez-le refroidir sur une grille pendant 1 heure avant de le couper et d'enlever les pales de pétrissage."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pain-a-lail-et-au-parmesan-r64428.htm",
       "vid": ""
     },
     {
@@ -29047,30 +29110,30 @@
     },
     {
       "id": "jarret:005",
-      "t": "Jarret de Porc Laqué au Miel et aux Épices Douces",
-      "cat": "Plat, Viande, Porc, Asie",
-      "min": 180,
-      "serv": 4,
+      "t": "Jarret de Porc d'antan aux épices et au miel de pays",
+      "cat": "Plat",
+      "min": 225,
+      "serv": "4 personnes",
       "img": "img/new2/jar5.jpg",
-      "desc": "Jarret braisé, cuisson lente pour une viande qui se détache de l'os.",
+      "desc": "Recette de l'Auberge du Double Six à Gamaches (80)\n\n📌 Recette 750g de Communauté 750g, notée 4,2/5 sur 16 avis (décembre 2026).",
       "ing": [
-        "2 jarrets de porc",
-        "3 c. à soupe de miel",
-        "2 c. à soupe de sauce soja",
-        "1 c. à café de cinq-épices",
-        "2 gousses d'ail",
-        "1 morceau de gingembre frais",
-        "20 cl de bouillon de volaille",
-        "1 pincée de sel",
-        "1 pincée de poivre"
+        "4 cuillères à soupe d'épices mélangées",
+        "¼ l de fond de veau",
+        "2 cuillères à soupe de miel de pays",
+        "1 bouquet garni",
+        "Clou de girofle",
+        "Gros sel",
+        "2 carottes, 2 oignons, 1 poireau, 1 blanc de céleri",
+        "2 jarrets de porc (arrière si possible)"
       ],
       "steps": [
-        "Préchauffer le four à 160 °C. Mélanger le miel, la sauce soja, le cinq-épices, l'ail et le gingembre râpés.",
-        "Saler, poivrer les jarrets et les dorer dans une cocotte avec un filet d'huile.",
-        "Verser le bouillon et la moitié du mélange au miel, couvrir et enfourner 2 h 30.",
-        "Découvrir, badigeonner du reste de laque et cuire encore 30 min à 200 °C en arrosant toutes les 10 min, jusqu'à ce que les jarrets soient bien laqués."
+        "Cuire les jarrets au bouillon avec tous les légumes à frémissement pendant 3 heures et ½ .",
+        "Dès qu'ils sont cuits, refroidir les jarrets puis les désosser.",
+        "Recouvrir du miel et des épices.",
+        "Faire caraméliser à four chaud, puis sortir et déglacer.",
+        "Servir avec le fond de veau."
       ],
-      "url": "",
+      "url": "https://www.750g.com/jarret-de-porc-dantan-aux-epices-et-au-miel-de-pays-r40507.htm",
       "vid": ""
     },
     {
@@ -32390,28 +32453,25 @@
     },
     {
       "id": "pain:009",
-      "t": "Pain Complet",
+      "t": "Pain complet maison",
       "cat": "Boulangerie, Pain",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_03.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 90,
+      "serv": null,
+      "img": "https://static.750g.com/images/1200-675/90d2781d02e2bebc25fe61409b839d22/pain-complet-maison.jpeg",
+      "desc": "pain complet a la map\n\n📌 Recette 750g de soucibou0808.",
       "ing": [
-        "500 g de farine complète T150",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "350 ml d'eau tiède",
-        "1 c. à soupe de miel",
-        "10 g de sel"
+        "25 g de levure de boulanger fraîche",
+        "500 g de farine de blé semi-complète (T110)",
+        "1 c. à c. de sel",
+        "30 cl d'eau"
       ],
       "steps": [
-        "Mélanger la farine et le sel d'un côté ; délayer la levure dans l'eau (ou le liquide) tiède.",
-        "Verser le liquide sur la farine et mélanger, puis pétrir 10 min (la pâte reste un peu collante, c'est normal avec la farine complète).",
-        "Couvrir et laisser lever 1 h à 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
-        "Façonner en boule ou en bâtard, poser sur une plaque farinée ou dans un moule à cake.",
-        "Couvrir et laisser lever encore 45 min.",
-        "Inciser, cuire 35 à 40 min à 220 °C avec un bol d'eau dans le four."
+        "Mettre tous les ingrédients dans la machine a pain et sélectionner le programme pâte.",
+        "A la fin du programme sortir la pâte et former des petites boules. Laisser lever une petite heure.",
+        "Préchauffer le four a 180°C et mettre dans le four, un plat avec un peu d'eau afin que le pain soit croustillant.",
+        "Enfournez le pain et surveillez la cuisson. Laissez refroidir avant de déguster."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pain-complet-r77581.htm",
       "vid": ""
     },
     {
@@ -32469,29 +32529,24 @@
     },
     {
       "id": "pain:013",
-      "t": "Pain au Yaourt",
+      "t": "Petits pains au yaourt",
       "cat": "Boulangerie, Pain",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_07.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 30,
+      "serv": "4 personnes",
+      "img": "https://static.750g.com/images/1200-675/0bd44aa5491fa84774ade0100c223673/petits-pains-au-yaourt.png",
+      "desc": "Des petits pains délicieux au petit déjeuner ou au goûter ! Rapide à faire !\n\n📌 Recette 750g de Kokille du blog Cuisine Solo.",
       "ing": [
-        "500 g de farine T55",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "1 yaourt nature (125 g)",
-        "200 ml d'eau tiède",
-        "1 c. à soupe de sucre",
-        "10 g de sel"
+        "1 sachet de sucre vanillé",
+        "½ sachet de levure chimique",
+        "200 g de farine",
+        "1 yaourt nature"
       ],
       "steps": [
-        "Mélanger la farine et le sel d'un côté ; délayer la levure dans l'eau (ou le liquide) tiède.",
-        "Verser le liquide sur la farine et mélanger, puis ajouter le yaourt et pétrir 10 min jusqu'à obtenir une pâte souple.",
-        "Couvrir et laisser lever 1 h à 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
-        "Façonner en boule ou placer dans un moule à cake huilé.",
-        "Couvrir et laisser lever encore 45 min.",
-        "Cuire 30 à 35 min à 200 °C."
+        "Dans un saladier, verser la farine et la mélanger à la levure. Ajouter le sucre et enfin le yaourt. Pétrir le tout jusqu'à l'obtention d'une boule de pâte homogène.",
+        "Sur la plan de travail fariné, former des petits pains et les placer ensuite sur une plaque de four couverte de papier cuisson.",
+        "Enfourner environ 15/20 min (jusqu'à que les petits pains aient bien gonflés et un peu dorés) à 210°C (th7)."
       ],
-      "url": "",
+      "url": "https://www.750g.com/petits-pains-au-yaourt-r63910.htm",
       "vid": ""
     },
     {
@@ -32521,29 +32576,24 @@
     },
     {
       "id": "pain:015",
-      "t": "Pain aux Graines",
+      "t": "Pain maison aux graines",
       "cat": "Boulangerie, Pain",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_09.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 130,
+      "serv": null,
+      "img": "https://static.750g.com/images/1200-675/44f243004bd1c4e0a32c24ff88b26171/pain-maison-aux-graines.jpg",
+      "desc": "Toujours du pain frais et original à la maison !\n\n📌 Recette 750g de lulo.",
       "ing": [
-        "450 g de farine T65",
-        "50 g de flocons d'avoine",
-        "100 g de graines (tournesol, courge, lin, sésame) trempées 30 min",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "320 ml d'eau tiède",
-        "10 g de sel"
+        "Grain de graines de lin",
+        "Pavot",
+        "½ l d'eau",
+        "4 c. à c. de levure de boulanger",
+        "4 c. à c. de sel",
+        "1 kg de farine"
       ],
       "steps": [
-        "Mélanger la farine et le sel d'un côté ; délayer la levure dans l'eau (ou le liquide) tiède.",
-        "Verser le liquide sur la farine et mélanger, puis ajouter les graines égouttées et pétrir 10 min.",
-        "Couvrir et laisser lever 1 h à 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
-        "Façonner et placer dans un moule à cake huilé ; parsemer de graines.",
-        "Couvrir et laisser lever encore 45 min.",
-        "Cuire 40 min à 210 °C."
+        "- Verser la farine dans un récipient assez grand. Y ajouter le sel et les graines et mélanger. - Délayer la levure dans l'eau tiède. - Ajouter progressivement l'eau à la farine et délayer. Attention : Ne pas mettre toute l'eau d'un coup, la quantité varie selon le type de farine utilisée. Ajouter jusqu'à obtenir une pâte lisse et élastique mais qui ne colle pas aux mains. - Pétrir en pliant et repliant la pâte sur elle-même pendant quelques minutes. - Laisser lever dans un endroit tiède pendant une heure. (Éventuellement couvrir d'un torchon humide) - Quand la pâte a bien gonflé, découper en 3 pâtons et leur donner la forme voulue (boule, ovale ou baguette) et déposer sur une plaque farinée. (Il est possible de les humidifier et de saupoudrer de graines pour la décoration) - Laisser lever encore 1/2 heure. - Pendant ce temps, préchauffer le four à 250°C. - Une fois les pains bien gonflés, faire des entailles peu profondes à l'aide d'un couteau et enfourner pour une demi heure environ selon le dorage voulu. - Tapez sur le dessous de vos pains, si ça sonne creux, alors vos pains sont cuits."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pain-maison-aux-graines-r17688.htm",
       "vid": ""
     },
     {
@@ -32800,29 +32850,25 @@
     },
     {
       "id": "pain:027",
-      "t": "Pain aux Oignons",
+      "t": "Pain aux oignons",
       "cat": "Boulangerie, Pain, Apéritif",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_22.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 260,
+      "serv": null,
+      "img": "https://static.750g.com/images/1200-675/e4aa46c66d5d98ca4eb4a296147dd047/pain-aux-oignons.png",
+      "desc": "Une belle recette de pain ! Recette transmise par les étudiants d'Adelyhs.\n\n📌 Recette 750g de Sébastien GEOFFROY Collège LAMARTINE.",
       "ing": [
-        "500 g de farine T55",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "300 ml d'eau tiède",
-        "10 g de sel",
-        "2 oignons émincés",
-        "2 c. à soupe d'huile d'olive"
+        "5 oignons jaunes, la valeur d'une tasse à thé une fois fondus",
+        "huile de maïs",
+        "¼ de petite cuillère de sel (1ml)",
+        "500 à 700 grammes voire plus si nécessaire",
+        "130 grammes de farine complète type 110",
+        "50 cl d'eau de source",
+        "1 paquet de levure de boulanger (25g)"
       ],
       "steps": [
-        "Faire dorer les oignons dans l'huile 10 min à feu moyen, laisser refroidir.",
-        "Mélanger la farine, le sel et la levure délayée dans l'eau tiède ; pétrir 10 min, puis incorporer les trois quarts des oignons.",
-        "Laisser lever 1 h 30.",
-        "Façonner en boule, parsemer du reste des oignons.",
-        "Laisser lever 45 min.",
-        "Cuire 30 min à 210 °C."
+        "Mettre la levure dans une terrine avec 130 grammes de farine complète type 110, ajoutez 50 cl d'eau de source tiède, mélanger intimement et laisser reposer une heure couvert d'un linge dans un endroit tempéré à l'abri des courants d'air. Ajouter progressivement la farine type 55 accompagnée du sel, jusqu'à l'obtention d'une pâte épaisse. La pétrir sur le plan de travail fariné pendant une bonne dizaine de minutes en l'oxygénant beaucoup. Lorsqu'elle est bien lisse, mettre la boule en pâte dans une terrine et laisser lever dans un endroit tempéré à l'abri des courants d'air recouverte d'un linge pendant au moins une heure. La pâte doit doubler de volume. Pendant ce temps, peler et émincer les oignons, puis les faire fondre dans une poêle avec un peu d'huile de maïs jusqu'à ce qu'ils soient dorés et ramollis. Les mettre à égoutter dans un chinois jusqu'à totalement refroidissement. Rompre la pâte, puis incorporer les oignons et la pétrir à nouveau jusqu'à ce qu'ils soient répartis uniformément. Façonner la pâte en miche : sur un marbre fariné, placer la pâte. Avec la paume de la main, étaler en appuyant sur le centre de celle-ci : on obtient une galette épaisse. Replier les bords vers le centre, sans ajout de farine afin que celle-ci se colle. Retourner la pâte qui forme maintenant une demi-boule, placez la dans un paneton rond pour que la soudure soit en-dessous et laisser de nouveau lever une bonne heure, couverte d'un torchon dans un endroit tempéré à l'abri des courants d'air. Fariner la tôle du four afin d'y poser la boule de pâte. Enfourner la pâte dans un four préchauffé à 220° C. Laisser cuire environ 45 minutes jusqu'à ce que la miche soit croustillante. Laisser refroidir sur une grille avant de couper le pain en tranches."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pain-aux-oignons-r24251.htm",
       "vid": ""
     },
     {
@@ -33901,28 +33947,33 @@
     },
     {
       "id": "chausson:001",
-      "t": "Chaussons Poulet & Fromage",
+      "t": "Pastels poulet / fromage",
       "cat": "Apéritif, Empanada, Chausson",
-      "min": 35,
-      "serv": 4,
-      "img": "img/new4/chau1.jpg",
-      "desc": "Chaussons feuilletés au poulet et fromage fondant.",
+      "min": 25,
+      "serv": "10 personnes",
+      "img": "https://static.750g.com/images/1200-675/3c9514b864591decd9dd16574ccc6d3f/pastels-poulet-fromage.png",
+      "desc": "Très bon original et pas trop compliqué appétissant au regard !\n\n📌 Recette 750g de Miliana, notée 4,1/5 sur 8 avis (décembre 2026).",
       "ing": [
-        "1 pâte feuilletée",
-        "150 g de poulet cuit",
-        "100 g de fromage râpé",
-        "2 c. à soupe de crème",
-        "Sel, poivre",
-        "1 jaune d'œuf pour dorer"
+        "Curry indien",
+        "Fromage salé (type turc, grec)",
+        "Gingembre",
+        "Coriandre",
+        "3 ails",
+        "500g escalopes de poulet",
+        "1 sachet de levure chimique",
+        "50g de beurre ramolli",
+        "3 œufs",
+        "Eau",
+        "Sel",
+        "500g farine"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Effilocher le poulet et le mélanger avec le fromage râpé et la crème. Saler, poivrer.",
-        "Découper la pâte feuilletée en 4 carrés ou disques.",
-        "Répartir la garniture sur une moitié de chaque morceau, replier et souder les bords en appuyant avec une fourchette.",
-        "Dorer au jaune d'œuf, faire 2 petites entailles sur le dessus et cuire 20 à 25 min jusqu'à ce que la pâte soit bien gonflée et dorée."
+        "Mélanger la farine, le sel,curcuma, la levure, les oeufs, le beurre ramolli, et l'eau pour obtenir une pâte pas trop molle (presque comme la pâte a modeler).",
+        "Farce : Faire revenir coriandre/ail hachés, ensuite ajouter les dés de poulet. Épicer avec gingembre, curry indien, sel, poivre.",
+        "Filtrer la sauce de cuisson pour faire un accompagnement vous y ajouterez du citron. Ajouter le fromage émietter dans la farce quantité de fromage selon les goûts.",
+        "Étaler la pâte au rouleau finement mais pas trop; puis former des cercles avec un bol ou un verre, et placez y la farce en formant des croissant de lune. Fermer en pinçant! sinon la farce sort. Faire frire dans un bain d'huile et voila."
       ],
-      "url": "",
+      "url": "https://www.750g.com/pastels-poulet-fromage-r56948.htm",
       "vid": ""
     },
     {
@@ -34120,28 +34171,24 @@
     },
     {
       "id": "chausson:009",
-      "t": "Chaussons Épinards & Ricotta",
-      "cat": "Apéritif, Empanada, Chausson, Végétarien",
-      "min": 35,
-      "serv": 4,
-      "img": "img/new4/chau9.jpg",
-      "desc": "Chaussons feuilletés aux épinards, ricotta et noix de muscade.",
+      "t": "Chausson ricotta",
+      "cat": "Apéritif, Empanada, Chausson",
+      "min": 30,
+      "serv": "3 personnes",
+      "img": "https://static.750g.com/images/1200-675/f15952c216fd826faaaab1861fddef26/chausson-ricotta.png",
+      "desc": "Chausson farci à la ricotta, à l'ail et au persil\n\n📌 Recette 750g de Communauté 750g.",
       "ing": [
-        "1 pâte feuilletée",
-        "150 g d'épinards",
-        "125 g de ricotta",
-        "1 pincée de noix de muscade",
-        "Sel, poivre",
-        "1 jaune d'œuf pour dorer"
+        "Sel",
+        "Persil",
+        "1 jaune d'oeuf",
+        "2 gousses d'ail",
+        "200 g de ricotta",
+        "1 pâte feuilletée"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Faire tomber les épinards 3 min à la poêle et bien les presser. Les mélanger avec la ricotta et la muscade. Saler, poivrer.",
-        "Découper la pâte feuilletée en 4 carrés ou disques.",
-        "Répartir la garniture sur une moitié de chaque morceau, replier et souder les bords en appuyant avec une fourchette.",
-        "Dorer au jaune d'œuf, faire 2 petites entailles sur le dessus et cuire 20 à 25 min jusqu'à ce que la pâte soit bien gonflée et dorée."
+        "Préchauffer le four th. 7 pendant 10 minutes. Mélanger dans un saladier la ricotta, les 2 gousses d'ail hachées, le persil haché et une pincée de sel. Découper des rectangles dans la pâte feuilletée et disposer dessus un peu de la préparation. Fermer les chaussons en cellant les bords avec un peu d'eau. Badigeonner le dessus de chaque chausson avec du jaune d'œuf . Mettre les chaussons sur une plaque huilée allant au four. Laisser cuire pendant 20 minutes et sortir du four quand c'est doré."
       ],
-      "url": "",
+      "url": "https://www.750g.com/chausson-ricotta-r12787.htm",
       "vid": ""
     },
     {
@@ -34172,33 +34219,32 @@
     },
     {
       "id": "maghreb:040",
-      "t": "Tajine de Bœuf, Carottes et Navets",
-      "cat": "Maghreb, Plat, Viande, Bœuf",
-      "min": 150,
-      "serv": 6,
-      "img": "img/new4/taj1.jpg",
-      "desc": "Tajine mijoté de bœuf fondant aux carottes et navets, parfumé au cumin et paprika.",
+      "t": "Tajine de bœuf et carottes",
+      "cat": "Maghreb, Plat",
+      "min": 110,
+      "serv": "3 personnes",
+      "img": "https://static.750g.com/images/1200-675/fea7b6cba41c2034085d2522819f95a1/tajine-de-boeuf-et-carottes.png",
+      "desc": "Un plat marocain à base de boeuf et de carotte, le tout cuit au four. Une découverte des saveurs épicées.\n\n📌 Recette 750g de Anne-Charlotte.",
       "ing": [
-        "1 kg de bœuf à braiser en morceaux",
-        "4 carottes coupées en tronçons",
-        "2 navets coupés en morceaux",
-        "2 oignons émincés",
-        "2 gousses d'ail",
-        "1 c. à café de cumin",
-        "1 c. à café de paprika",
-        "3 c. à soupe d'huile d'olive",
-        "50 cl de bouillon de bœuf",
-        "Sel, poivre"
+        "1 c. à c. de coriandre",
+        "Huile d'olive",
+        "Sel",
+        "Poivre",
+        "½ c. à c. de cumin",
+        "1 c. à c. de paprika",
+        "250 g de carottes",
+        "1 oignon",
+        "1 poivron rouge",
+        "500 g de boeuf tendre"
       ],
       "steps": [
-        "Dans le tajine (ou une cocotte), faire chauffer l'huile et dorer les morceaux de bœuf sur toutes les faces.",
-        "Ajouter les oignons et l'ail émincés, faire revenir 5 min.",
-        "Saupoudrer de cumin et de paprika, saler, poivrer et mélanger.",
-        "Verser le bouillon, couvrir et laisser mijoter 1 h 30 à feu doux.",
-        "Ajouter les carottes et les navets, couvrir et poursuivre la cuisson 40 min, jusqu'à ce que la viande soit fondante et les légumes tendres.",
-        "Servir chaud, avec de la semoule ou du pain."
+        "Préchauffez le four Th.7.",
+        "Dans une cocotte, faites revenir les morceaux de boeuf avec un filet d'huile d'olive. Laissez-les colorer. Puis couvrir pour 10/15 min de cuisson.",
+        "Ajoutez à la viande l'oignon émincé, les carottes en rondelles, les poivrons émincés et les épices. Remuez bien et mouillez la viande avec de l'eau jusqu'à recouvrir celle-ci.",
+        "Enfournez pour 60 min de cuisson à couvert.",
+        "Saupoudrez la cocotte de la coriandre ciselée et ré-enfournez pour environ 10 min de cuisson. Servez de suite !"
       ],
-      "url": "",
+      "url": "https://www.750g.com/tajine-de-boeuf-et-carottes-r40087.htm",
       "vid": ""
     },
     {
@@ -34362,29 +34408,26 @@
     },
     {
       "id": "sauce:026",
-      "t": "Sauce Bordelaise",
-      "cat": "Sauce, France",
-      "min": 40,
-      "serv": 4,
+      "t": "Sauce bordelaise au Thermomix",
+      "cat": "Sauce, France, Thermomix",
+      "min": 18,
+      "serv": null,
       "img": "img/new4/sau8.jpg",
-      "desc": "Sauce au vin rouge et à l'échalote, réduite et nappante, pour les viandes rouges.",
+      "desc": "La sauce bordelaise by thermomix !\n\n📌 Recette 750g de Luisant, notée 4,0/5 sur 31 avis (décembre 2026).",
       "ing": [
-        "3 échalotes",
-        "20 g de beurre (+ 20 g froid pour finir)",
-        "40 cl de vin rouge (bordeaux)",
-        "1 branche de thym",
-        "1 feuille de laurier",
-        "25 cl de fond de veau",
-        "Persil ciselé",
-        "Sel, poivre"
+        "300 gr de bouillon de viande (ou 300 gr d'eau avec 1 cube de jus de rôti)",
+        "200 gr vin rouge",
+        "1 os à mœlle de 8 cm de long",
+        "30 gr farine",
+        "20 gr beurre",
+        "20 gr échalotes",
+        "1/2 c.c sel",
+        "poivre"
       ],
       "steps": [
-        "Faire fondre les échalotes ciselées dans 20 g de beurre 3 min.",
-        "Verser le vin rouge, ajouter le thym et le laurier, et réduire des trois quarts à feu moyen.",
-        "Ajouter le fond de veau et laisser réduire encore jusqu'à ce que la sauce nappe la cuillère (10 à 15 min).",
-        "Filtrer si désiré, puis incorporer hors du feu le beurre froid en dés. Saler, poivrer, parsemer de persil."
+        "* Mettre l'échalote et le vin dans le bol et mixer 10 sec / vitesse 6 puis régler 8 mn / 100° / vitesse 2 * A l'arrêt de la minuterie, ajouter le beurre le bouillon, la farine, le sel et le poivre * Introduire le panier de cuisson dans le bol, y mettre l'os à moelle et régler 10 mn / VAROMA / vitesse 1 *Selon votre convenance, mixez la meolle quelques secondes"
       ],
-      "url": "",
+      "url": "https://www.750g.com/sauce-bordelaise-thermomix-r21812.htm",
       "vid": ""
     },
     {
@@ -34571,62 +34614,51 @@
     },
     {
       "id": "briouate:004",
-      "t": "Briouates Thon & Fromage",
+      "t": "Briouats au thon et à l'œuf",
       "cat": "Maghreb, Apéritif, Samoussa, Briouate",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri4.jpg",
-      "desc": "Briouates au thon et fromage, une farce express de placard.",
+      "min": 20,
+      "serv": "4 personnes",
+      "img": "https://static.750g.com/images/1200-675/a7946fbd1b25ad89546dd47f9b944c2b/briouats-au-thon-et-a-l-oeuf.png",
+      "desc": "La recette des briouats est simple et très facile à faire. Un petit repas équilibré et qui ne demande pas grand chose.\n\n📌 Recette 750g de Godefroy Cynthia, notée 4,0/5 sur 25 avis (décembre 2026).",
       "ing": [
-        "8 feuilles de brick",
-        "2 boîtes de thon (280 g)",
-        "80 g de fromage râpé",
-        "1 œuf",
-        "1 c. à soupe de persil ciselé",
-        "1 pincée de paprika",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "Persil",
+        "3 oeufs durs",
+        "Thon en boîte",
+        "10 feuilles de feuilles de brick ou à pastilla"
       ],
       "steps": [
-        "Émietter le thon égoutté et le mélanger avec le fromage, l'œuf battu, le persil et le paprika. Saler légèrement, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Il suffit de mixer à la fois le thon, les oeufs ( précèdemment cuits pour être des oeufs durs ) et le persil. La préparation est rapide et il suffit juste d'un mixeur. A la suite de la préparation, il faut couper en deux le lots de feuilles de brick. Avec la moitié d'une feuille, on la plie en deux dans le sens de la longueur, vous mettez un peu de la préparation a l'extrémité vous le plier pour former un triangle, vous continuez à enrouler le triangle en le faisant rouler de gauche à droite. A la fin, vous obtiendrez une pointe que vous glisserez dans le triangle pour le faire tenir. Après avoir fait tous les briouats necessaire pour utiliser toute la préparation, vous ferez cuire les briouats juste pour les dorer."
       ],
-      "url": "",
+      "url": "https://www.750g.com/briouats-au-thon-et-a-loeuf-r18572.htm",
       "vid": ""
     },
     {
       "id": "briouate:005",
-      "t": "Briouates Crevettes & Vermicelles",
+      "t": "Briouates aux crevettes et à la chermoula",
       "cat": "Maghreb, Apéritif, Samoussa, Briouate",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri5.jpg",
-      "desc": "Briouates aux crevettes et vermicelles de riz, à la marocaine.",
+      "min": 25,
+      "serv": "10 personnes",
+      "img": "https://static.750g.com/images/1200-675/57c74743a01d9bbc7eb6b6396360a749/image3.jpg",
+      "desc": "Une recette parfaite pour l'apéritif.\n\n📌 Recette 750g de Nadia Paprikas.",
       "ing": [
-        "8 feuilles de brick",
-        "250 g de crevettes décortiquées",
-        "50 g de vermicelles de riz",
-        "2 gousses d'ail",
-        "1 c. à soupe de coriandre ciselée",
-        "1 c. à café de paprika",
-        "1 c. à café de cumin",
-        "1 c. à soupe d'huile d'olive",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "30 feuilles de feuilles de brick ou à pastilla",
+        "500 g de crevettes décortiquées",
+        "3 bouquets de persil",
+        "3 bouquets de coriandre",
+        "8 gousses d'ail hachées",
+        "4 c. à s. de paprika",
+        "4 c. à s. de cumin",
+        "4 citrons jaunes",
+        "9 c. à s. d'huile d'olive",
+        "Sel",
+        "Poivre",
+        "Huile de friture"
       ],
       "steps": [
-        "Réhydrater les vermicelles 5 min dans l'eau chaude, les égoutter et les couper aux ciseaux.",
-        "Faire sauter les crevettes en morceaux avec l'ail, le paprika et le cumin 3 min dans l'huile.",
-        "Mélanger avec les vermicelles et la coriandre. Saler, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Hachez très finement le persil et la coriandre. Dans un saladier, mettez les herbes, le jus de citron, l'ail hachée, le cumin, le paprika, l'huile d'olive, le sel et le poivre. Mélangez. Ajoutez les crevettes et mélangez.",
+        "Façonnez les briouates : Prenez 1/2 feuille dans le sens de la longueur, rabattez les côtés vers le centre pour obtenir une bande rectangulaire, placez 1 crevettes ou 2 avec de la chermoula à l’une des extrémités, puis repliez pour former un triangle en veillant à bien enfermer la farce. Coller l’extrémité avec un jaune d'oeuf battu ou un mélange de colle naturelle qui consiste d'un mélange de farine et d'eau. Faites frire les briouates dans de l’huile bien chaude ou 15 minutes dans un four préchauffé à 180°C."
       ],
-      "url": "",
+      "url": "https://www.750g.com/briouates-aux-crevettes-et-a-la-chermoula-r205818.htm",
       "vid": ""
     },
     {
@@ -34660,31 +34692,26 @@
     },
     {
       "id": "briouate:007",
-      "t": "Briouates Champignons & Fromage",
-      "cat": "Maghreb, Apéritif, Samoussa, Briouate, Végétarien",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri7.jpg",
-      "desc": "Briouates aux champignons poêlés et fromage.",
+      "t": "Briouate de champignons et comté",
+      "cat": "Maghreb, Apéritif, Samoussa, Briouate",
+      "min": 38,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/59722ea91ac314310f8e316161c90a49/briouate-de-champignons-et-comte.png",
+      "desc": "Une entrée qui fait envie\n\n📌 Recette 750g de Tartex.",
       "ing": [
-        "8 feuilles de brick",
-        "300 g de champignons de Paris",
-        "1 échalote",
-        "80 g de fromage râpé",
-        "1 c. à soupe de persil ciselé",
-        "15 g de beurre",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "4 cl d'huile d'olive",
+        "2 pots de pâté champignons Tartex 125g",
+        "6 pincées de pistils de safran",
+        "100g de comté",
+        "¼ de botte de persil plat",
+        "6 feuilles de brick"
       ],
       "steps": [
-        "Faire revenir l'échalote et les champignons hachés dans le beurre jusqu'à évaporation de l'eau (8 min).",
-        "Hors du feu, ajouter le fromage et le persil. Saler, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Tailler le comté en petits dés réguliers. Ciseler finement le persil. Montage des briouates : Découper chaque feuille de brick en 3 bandes de 5 cm de largeur. Rogner une extrémité en carré et l'autre en biais. Étaler une bande de pâte, ajouter près du bord à angle droit une noix de pâté de champignons, le safran, un peu de persil et quelques dés de comté.",
+        "Replier ensuite la pâte et continuer dans un sens puis dans l'autre jusqu'à l'autre extrémité, de façon à former un triangle. Pour refermer les briouates, insérer l'extrémité pointue dans un repli de la pâte, comme pour fermer une enveloppe.",
+        "Dans une poêle chaude, colorer les briouates avec un filet d'huile d'olive pendant 2 min de chaque côté."
       ],
-      "url": "",
+      "url": "https://www.750g.com/briouate-de-champignons-et-comte-r41680.htm",
       "vid": ""
     },
     {
@@ -34858,30 +34885,29 @@
     },
     {
       "id": "briouate:014",
-      "t": "Briouates Œuf & Fromage",
-      "cat": "Maghreb, Apéritif, Samoussa, Briouate, Végétarien",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri14.jpg",
-      "desc": "Briouates moelleuses aux œufs brouillés et fromage.",
+      "t": "Briouates aux fromages et aux œufs",
+      "cat": "Maghreb, Apéritif, Samoussa, Briouate",
+      "min": 25,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/d835fa921a292f969010788e68067c69/briouates-aux-fromages-et-aux-oeufs.png",
+      "desc": "C'est une recette qui est très facile, très économique et très bonne !\n\n📌 Recette 750g de Communauté 750g.",
       "ing": [
-        "8 feuilles de brick",
-        "4 œufs",
-        "80 g de fromage râpé",
-        "1 c. à soupe de persil ciselé",
-        "15 g de beurre",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "2 c à s de persil haché",
+        "Un peu de sel",
+        "Poivre",
+        "Un peu de farine est d'eau pour la fermeture des briouates",
+        "Un peu de fromage rouge râpé",
+        "3 portions du fromage a pâte fondue",
+        "3 œufs",
+        "150g fromage blanc",
+        "Des feuilles de brique"
       ],
       "steps": [
-        "Brouiller les œufs dans le beurre à feu doux en les gardant moelleux. Saler, poivrer.",
-        "Hors du feu, ajouter le fromage et le persil.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Faire bouillir les oeufs jusqu'à cuissons puis les écraser avec une fourchette dans un saladier et y ajouter les fromages, le persil, le sel et poivre.",
+        "Découper les feuilles de brick en bandes puis y mettre une petite quantité du mélange précédemment préparé puis plier les feuilles sous forme de triangle (ou en cigare) puis souder l'extrémité des briouates avec le mélange de la farine et l'eau.",
+        "Mettre de l'huile chauffer dans une poêle (ou dans une friteuse) puis y disposer les briouates jusqu'à ce qu'elles prennent une couleur dorée."
       ],
-      "url": "",
+      "url": "https://www.750g.com/briouates-aux-fromages-et-aux-oeufs-r55990.htm",
       "vid": ""
     },
     {
@@ -35130,31 +35156,36 @@
     {
       "id": "potee:003",
       "t": "Potée Lorraine",
-      "cat": "Plat, France, Viande, Porc, Potée",
-      "min": 150,
-      "serv": 6,
+      "cat": "Plat, France, Potée",
+      "min": 120,
+      "serv": "4 personnes",
       "img": "img/new4/pot3.jpg",
-      "desc": "Potée de Lorraine au lard demi-sel et saucisses fumées.",
+      "desc": "Un plat lorrain traditionnel !\n\n📌 Recette 750g de Paul T.",
       "ing": [
-        "500 g de lard demi-sel",
-        "4 saucisses fumées",
-        "1 chou vert",
-        "6 pommes de terre",
-        "4 carottes",
-        "2 navets",
+        "1 branche de thym",
+        "1 branche de cèleri",
+        "1 feuille de poireau",
+        "1 feuille de laurier",
+        "Sel",
+        "Poivre",
+        "1 clou de girofle",
         "1 oignon",
-        "1 bouquet garni",
-        "Sel, poivre"
+        "5 navets",
+        "1 saucisse de Morteau",
+        "400 g de lard de poitrine fumée",
+        "1 saucisse de Montbéliard",
+        "6 pommes de terre",
+        "1 chou vert frisé",
+        "1 kg de palette de porc demisel"
       ],
       "steps": [
-        "Blanchir le lard 10 min départ eau froide, puis l'égoutter.",
-        "Le remettre dans un faitout avec l'oignon et le bouquet garni, couvrir d'eau froide, porter à frémissement et cuire 45 min.",
-        "Éplucher les carottes, les navets et les pommes de terre. Couper le chou en quartiers et le blanchir 5 min à l'eau bouillante, puis l'égoutter.",
-        "Ajouter le chou, les carottes et les navets, cuire 40 min.",
-        "Ajouter les pommes de terre et les saucisses fumées, cuire encore 30 min. Poivrer et rectifier le sel.",
-        "Servir le lard tranché avec les saucisses et les légumes."
+        "Faites dessaler la palette de porc dans une casserole d'eau froide pendant 1 h. Changez d'eau au bout d'1/2 h.",
+        "Épluchez l'oignon et plantez le clou de girofle dedans. Dans une cocotte en fonte, placez la palette de porc, l'oignon et le bouquet garni. Couvrez généreusement d'eau froide. Portez à ébullition et faites cuire 90 min à léger frémissement. Retirez la mousse qui se forme sir le dessus.",
+        "Pendant la cuisson de la viande, préparez les légumes. Épluchez les pommes de terre et les navets et coupez-les en 4. Lavez le chou et et coupez les feuilles en 4. Retirez la partie verte foncée du poireau. Conservez le blanc que vous coupez dans le sens de la longueur. Lavez-la et émincez en lamelles. Ajoutez-les à la palette.",
+        "Faites cuire les saucisses dans une casserole. Couvrez-les d'eau et laissez cuire à feu doux, pendant 1/2 h. Après la cuisson, laissez-les refroidir dans l'eau de cuisson.",
+        "Quand la palette est cuite (après 90 min), égouttez le contenu de la cocotte. Servez dans un plat de service. Disposez la viande au centre et entourez des légumes. Bon appétit !"
       ],
-      "url": "",
+      "url": "https://www.750g.com/potee-lorraine-r38895.htm",
       "vid": ""
     },
     {
@@ -37353,33 +37384,31 @@
     },
     {
       "id": "bucheglacee:008",
-      "t": "Bûche Glacée Citron Meringuée",
-      "cat": "Dessert, Noël, Glacé, Sans cuisson, Citron",
-      "min": 30,
-      "serv": "1 bûche (8 pers.)",
-      "img": "img/noel/buche8.jpg",
-      "desc": "Bûche glacée au citron avec un cœur de lemon curd, recouverte de meringue dorée au chalumeau.",
+      "t": "Bûche glacée meringuée",
+      "cat": "Dessert, Noël, Glacé",
+      "min": 210,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/e716fc35785f56fac587772582a62aa7/recette-buche-glacee-meringuee.png",
+      "desc": "Buche de Noël glacée avec meringue et 'Glaçage' chantilly ; Un délice !\n\n📌 Recette 750g de L.A, notée 4,0/5 sur 26 avis (décembre 2026).",
       "ing": [
-        "400 ml de crème liquide entière très froide",
-        "200 g de lait concentré sucré",
-        "2 citrons non traités (zeste et jus)",
-        "150 g de lemon curd",
-        "150 g de biscuits sablés",
-        "50 g de beurre fondu",
-        "Meringue : 2 blancs d'œufs + 100 g de sucre"
+        "½ l de glace",
+        "½ l de glace",
+        "50 cl de crème fraîche",
+        "30 g de sucre vanillé",
+        "2 blancs d’oeufs",
+        "Copeaux de chocolat"
       ],
       "steps": [
-        "Chemiser un moule à cake ou à bûche (environ 25 cm) de film alimentaire en le laissant dépasser.",
-        "Mélanger le lait concentré avec le zeste et le jus des citrons (le mélange épaissit).",
-        "Fouetter la crème liquide entière très froide en chantilly ferme (bol et fouets passés 10 min au congélateur).",
-        "Incorporer délicatement la chantilly à la crème citron.",
-        "Verser la moitié dans le moule, étaler le lemon curd au centre, puis couvrir du reste.",
-        "Mixer les biscuits avec le beurre fondu et tasser sur la crème.",
-        "Filmer et laisser prendre au congélateur 6 h minimum (idéalement une nuit).",
-        "Meringue italienne : chauffer le sucre avec 3 c. à soupe d'eau jusqu'à 118 °C, le verser en filet sur les blancs montés en neige et fouetter jusqu'à refroidissement.",
-        "Avant de servir, sortir la bûche du congélateur quelques minutes, la démouler sur le plat de service à l'aide du film et retirer le film. Pocher la meringue en pointes sur la bûche et la dorer au chalumeau. Resservir aussitôt ou remettre au congélateur."
+        "Tout d'abord, prendre un moule a cake et recouvrir l'interieur de film plastique puis prendre le premier gout de glace que vous avez choisis, le mixer jusqu'a obtenir quelque chose de lisse et bien onctueux, et enfin deposer celle ci dans le fond du moule de façon bien plate et reserver au congelateur environ 1h.",
+        "En attendent cette heure, prenez vos blanc d'oeuf et 120g de sucre glace et monter les blanc en neige en rajoutant le sucre des qu'ils commencent a monter au fur et a mesure. Deposer une feuille de papier sulfuriser sur un leche-frite et faire deux bandes de meringue de la largeur de votre moule les plus plates possible. Les enfourner dans un four prechauffer a 130° pendant 1h, voir plus si elles ne sont pas cuite a l'interieur.",
+        "Maintenant, prendre votre seconde glace et mixer la telle que la premiere, la reserver.",
+        "Sortir vos meringue du four apres 1h passé et les metre dehors pour quelles refroidissent plus rapidement.",
+        "Un fois vos meringue froide, ressorter votre glace qui est dans le moule et deposer une des deux meringues par dessu, et recouvrir ceci de la seconde glace puis recouvrir encore une fois de la derniere meringue. Reserver au congelateur une bonne heure encore une fois.",
+        "Demouler la glace dans un plat Et la laisser Quelques heures encore dans votre congelateur, mais ce n'est pas forcement nécessaire.",
+        "faire monter la creme en chantilly en rajoutant le sucre vanillé petit a petit . Une fois La chantilly prete , prendre une poche a douille Ou si vous n'en avez pas mettez directement la chantilly sur la glace et faites des traits avec une fourchette",
+        "Deposer des copeaux de chocolat sur la chatilly et les decoration aussi , puis metre Au congelateur jusqu'a que vous la serviez , Voilà deguster ! :)"
       ],
-      "url": "",
+      "url": "https://www.750g.com/buche-glacee-meringuee-r63674.htm",
       "vid": ""
     },
     {
@@ -37499,29 +37528,24 @@
     },
     {
       "id": "canapenoel:003",
-      "t": "Sapins Feuilletés au Pesto",
-      "cat": "Apéritif, Bouchée, Noël, Végétarien",
-      "min": 30,
-      "serv": "10 pièces",
-      "img": "img/noel/canape3.jpg",
-      "desc": "Petits sapins de pâte feuilletée torsadés, garnis de pesto et parmesan, croustillants à souhait.",
+      "t": "Sapin feuilleté au pesto",
+      "cat": "Apéritif, Bouchée, Noël",
+      "min": 25,
+      "serv": "4 personnes",
+      "img": "https://static.750g.com/images/1200-675/128becba80d675170acb6af6d73d6785/sapin-feuillete.jpg",
+      "desc": "Une idée toute simple pour les apéros de fin d'année.\n\n📌 Recette 750g de 750g.",
       "ing": [
-        "2 pâtes feuilletées rondes",
-        "4 c. à soupe de pesto",
-        "50 g de parmesan râpé",
-        "1 jaune d'œuf",
-        "1 c. à soupe de graines de sésame (facultatif)"
+        "1 pâte feuilleté",
+        "Pesto",
+        "Cure-dents ou petites brochettes en bois"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Étaler une pâte feuilletée sur une plaque couverte de papier cuisson, la tartiner de pesto et parsemer de parmesan.",
-        "Couvrir avec la seconde pâte et appuyer légèrement.",
-        "Découper un grand triangle (ou des petits triangles individuels), puis tailler des bandes horizontales de chaque côté en laissant un tronc central de 2 cm.",
-        "Torsader chaque bande sur elle-même pour former les branches du sapin.",
-        "Dorer au jaune d'œuf, parsemer de sésame et cuire 15 à 20 min jusqu'à ce que ce soit bien doré.",
-        "Servir tiède, en détachant les branches."
+        "Etaler la pâte feuilletée et la recouvrir de pesto.",
+        "Découper ensuite en bande de 1,5 cm environ.",
+        "Piquer un cure-dent en haut de la bande de pâte feuilletée, puis rabattre en 3 plis superposés, de façon à former le sapin.",
+        "Cuire 20 minutes 180 °C."
       ],
-      "url": "",
+      "url": "https://www.750g.com/sapin-feuillete-au-pesto-r201588.htm",
       "vid": ""
     },
     {
@@ -37654,61 +37678,52 @@
     },
     {
       "id": "canapenoel:009",
-      "t": "Mini Quiches Saumon Poireaux",
-      "cat": "Apéritif, Bouchée, Noël, Saumon",
-      "min": 40,
-      "serv": "24 pièces",
-      "img": "img/noel/canape9.jpg",
-      "desc": "Mini quiches à la fondue de poireaux et au saumon, parfaites à préparer à l'avance.",
+      "t": "Mini-quiches sans pâte saumon fumé & poireau",
+      "cat": "Apéritif, Bouchée, Noël",
+      "min": 35,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/cc42450ed420b486a61196531cb0eea3/mini-quiches-sans-pate-saumon-fume-and-poireau.jpg",
+      "desc": "Des petites quiches apéritives... Association terre & mer ...\n\n📌 Recette 750g de La cuillère aux mille délices.",
       "ing": [
-        "1 pâte brisée",
-        "2 poireaux (blancs)",
-        "15 g de beurre",
-        "120 g de saumon (fumé ou frais)",
-        "2 œufs",
-        "15 cl de crème liquide",
-        "50 g de gruyère râpé",
-        "Aneth, sel, poivre"
+        "Sel",
+        "Poivre",
+        "100 g de farine",
+        "½ l de lait",
+        "3 oeufs",
+        "Beurre",
+        "100 g de comté",
+        "1 blanc de poireau",
+        "50 g de saumon fumé"
       ],
       "steps": [
-        "Préchauffer le four à 180 °C.",
-        "Émincer les poireaux et les faire fondre 10 min dans le beurre à feu doux. Saler, poivrer.",
-        "Découper la pâte à l'emporte-pièce et foncer des moules à mini tartelettes (ou à mini muffins). Piquer le fond.",
-        "Couper le saumon en petits dés.",
-        "Battre les œufs avec la crème, le gruyère, l'aneth, sel et poivre.",
-        "Répartir les poireaux et le saumon dans les fonds de pâte, puis couvrir d'appareil.",
-        "Cuire 18 à 20 min jusqu'à ce que les quiches soient dorées. Servir tiède."
+        "Émincer finement le blanc de poireau et le faire suer 10 minutes à feux doux dans du beurre. Dans un saladier, mélanger les œufs, le lait et la farine .Saler et poivrer.",
+        "Ajouter le comté ,le saumon fumé coupé en lamelle et incorporer les poireaux. Bien mélanger. Verser la préparation dans des petits moules à tartelettes et enfourner 25 minutes à 200°C."
       ],
-      "url": "",
+      "url": "https://www.750g.com/mini-quiches-sans-pate-saumon-fume-poireau-r99012.htm",
       "vid": ""
     },
     {
       "id": "canapenoel:010",
-      "t": "Feuilletés Camembert & Pomme",
-      "cat": "Apéritif, Bouchée, Noël, Végétarien",
-      "min": 30,
-      "serv": "16 pièces",
-      "img": "img/noel/canape10.jpg",
-      "desc": "Petits feuilletés au camembert fondant et à la pomme, avec une noix et un filet de miel.",
+      "t": "Feuilleté de camembert aux pommes",
+      "cat": "Apéritif, Bouchée, Noël",
+      "min": 85,
+      "serv": "6 personnes",
+      "img": "https://static.750g.com/images/1200-675/fce143621f961826ca198158bb641cb8/feuillete-de-camembert-aux-pommes.png",
+      "desc": "Dans une pâte feuilletée, le meilleur de la Normandie...\n\n📌 Recette 750g de Chef Christophe.",
       "ing": [
-        "1 pâte feuilletée",
+        "Sel",
+        "Poivre",
+        "1 jaune d'oeuf",
         "1 camembert",
-        "1 pomme",
-        "1 c. à soupe de miel",
-        "8 cerneaux de noix",
-        "Quelques brins de thym ou de romarin",
-        "1 jaune d'œuf"
+        "2 pommes",
+        "2 pâte feuilletée"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Découper la pâte en 16 carrés ou ronds et les disposer sur une plaque couverte de papier cuisson.",
-        "Couper le camembert en 16 morceaux et la pomme en fines lamelles.",
-        "Déposer sur chaque morceau de pâte une lamelle de pomme puis un morceau de camembert.",
-        "Replier légèrement les bords, dorer la pâte au jaune d'œuf.",
-        "Cuire 12 à 15 min jusqu'à ce que la pâte soit dorée et le fromage fondant.",
-        "Ajouter un demi-cerneau de noix, un filet de miel et un brin de thym. Servir chaud."
+        "Assaisonnez légèrement les pommes d'un peu de sel, ce n'est pas utile pour le fromage. Détaillez le feuilletage en 12 cercles, 6 d'un diamètre 2 cm supérieur aux 6 autres. Réservez les cercles au froid. Taillez le fromage en quartiers également, vous pouvez l'écrouter si vous le désirez. Pelez et taillez les pommes en quartiers fins.",
+        "Sur le petit cercle, placez les quartiers pommes et fromage en alternance, comme pour une tarte. Salez légèrement les pommes, poivrez l'ensemble. Préchauffez le four à 200°C.",
+        "Collez le deuxième cercle sur le premier à l'eau, puis préparer une dorure. Dorez et rayez les tourtes. Reservez au froid 30 minutes. Dorez à nouveau. Enfournez à 200°C puis baissez le four à 160°C et laissez cuire les tourtes 30 à 40 minutes."
       ],
-      "url": "",
+      "url": "https://www.750g.com/feuillete-de-camembert-aux-pommes-r97943.htm",
       "vid": ""
     },
     {
@@ -38211,25 +38226,26 @@
     },
     {
       "id": "jujunoel:004",
-      "t": "Chocolat Viennois Maison",
-      "cat": "Boissons, Chocolat, Noël",
-      "min": 10,
-      "serv": "2 mugs",
-      "img": "img/noel/choco.jpg",
-      "desc": "Chocolat chaud onctueux au cacao et chocolat noir, surmonté de chantilly et de copeaux.",
+      "t": "Chocolat viennois",
+      "cat": "Boissons, Noël",
+      "min": 55,
+      "serv": "4 personnes",
+      "img": "https://static.750g.com/images/1200-675/5090363543a838a6f340d0fb001517e2/chocolat-viennois.jpeg",
+      "desc": "Parfait pour se réchauffer en hiver.\n\n📌 Recette 750g de lauralq, notée 4,0/5 sur 8 avis (décembre 2026).",
       "ing": [
-        "500 ml de lait entier",
-        "100 g de chocolat noir",
-        "2 c. à soupe de cacao en poudre",
-        "1 c. à soupe de sucre",
-        "Chantilly, copeaux de chocolat"
+        "1 c. à c. de cacao en poudre",
+        "2 c. à s. de sucre viennois",
+        "10 cl de crème liquide",
+        "120g de chocolat noir",
+        "60 cl de lait demi-écrémé"
       ],
       "steps": [
-        "Faire chauffer le lait avec le cacao et le sucre en fouettant.",
-        "Hors du feu, ajouter le chocolat en morceaux et mélanger jusqu'à ce qu'il soit fondu.",
-        "Servir bien chaud, surmonté de chantilly et de copeaux de chocolat."
+        "Montez la crème liquide avec le sucre en chantilly ferme.",
+        "Faites chauffer le lait, puis faites-y fondre le chocolat noir en remuant constamment.",
+        "Retirez du feu, puis versez dans des verres ou dans des tasses.",
+        "Ajoutez la chantilly et saupoudrez de cacao en poudre."
       ],
-      "url": "",
+      "url": "https://www.750g.com/chocolat-viennois-r74973.htm",
       "vid": ""
     },
     {
@@ -38364,27 +38380,29 @@
     },
     {
       "id": "jujunoel:010",
-      "t": "Salade de Lentilles aux Noix",
-      "cat": "Entrée, Salade, Végétarien, Noël",
-      "min": 15,
-      "serv": 4,
-      "img": "img/noel/lentille.jpg",
-      "desc": "Salade de lentilles vertes tièdes à l'échalote, aux noix et au persil, vinaigrette noix-balsamique.",
+      "t": "Salade de lentilles",
+      "cat": "Entrée, Salade, Noël",
+      "min": 30,
+      "serv": "12 personnes",
+      "img": "https://static.750g.com/images/1200-675/73351f0747dd2c9445716b91ab0e5ecb/salade-de-lentilles.jpeg",
+      "desc": "Vous avez envie d'une salade originale à servir à vos invités ? Vous allez adorer cette salade à base de lentilles. Elle est tellement facile à faire qu'elle devrait vous dépanner les jours où vous n'avez pas d'inspiration ou de temps pour cuisiner le repas du midi ou soir.\n\n📌 Recette 750g de Vincent - 750g, notée 4,9/5 sur 96 avis (décembre 2026).",
       "ing": [
-        "200 g de lentilles vertes cuites",
-        "60 g de noix",
-        "1 échalote",
-        "2 c. à soupe d'huile de noix",
-        "1 c. à soupe de vinaigre balsamique",
-        "Persil, sel, poivre"
+        "10 c. à s. d'huile",
+        "10 c. à s. de vinaigre",
+        "4 piments rouges",
+        "6 échalotes",
+        "6 tomates",
+        "800 g de lentilles"
       ],
       "steps": [
-        "Mélanger les lentilles tièdes avec l'échalote ciselée.",
-        "Ajouter les noix concassées et le persil.",
-        "Préparer la vinaigrette (huile de noix, vinaigre, sel, poivre) et la verser sur la salade.",
-        "Mélanger et réserver au frais avant de servir."
+        "Couper les tomates en 8 quartiers.",
+        "Cuire les lentilles dans de l'eau salée.",
+        "Laisser refroidir.",
+        "Pendant ce temps, émincer les tomates et les piments rouges.",
+        "Mélanger le tout.",
+        "Assaisonner avec l'huile, du vinaigre, du sel et du poivre."
       ],
-      "url": "",
+      "url": "https://www.750g.com/salade-de-lentilles-r12441.htm",
       "vid": ""
     },
     {
@@ -38501,31 +38519,32 @@
     },
     {
       "id": "sablenoel:005",
-      "t": "Sablés de Noël Fourrés à la Confiture",
+      "t": "Sablé de Noël à la confiture",
       "cat": "Dessert, Biscuit, Noël",
-      "min": 50,
-      "serv": "30 sablés",
-      "img": "img/noel/sable5.jpg",
-      "desc": "Sablés de Linz en étoile : deux biscuits fourrés de confiture de framboise, la fenêtre saupoudrée de sucre glace.",
+      "min": 85,
+      "serv": null,
+      "img": "https://static.750g.com/images/1200-675/a249cdf019e912b496705e606da3bbe6/sable-de-noel-a-la-confiture.png",
+      "desc": "📌 Recette 750g de Lisa.",
       "ing": [
-        "250 g de farine",
-        "125 g de beurre mou",
         "100 g de sucre",
-        "1 œuf",
+        "Confiture selon les goûts",
+        "Sucre glace pour le décor",
+        "100 g de beurre",
         "1 pincée de sel",
-        "50 g de poudre d'amande",
-        "200 g de confiture de framboises (ou groseilles)",
-        "Sucre glace"
+        "1 oeuf",
+        "1 sachet de sucre vanillé",
+        "250 g de farine"
       ],
       "steps": [
-        "Travailler le beurre et le sucre, ajouter l'œuf, puis la farine, la poudre d'amande et le sel.",
-        "Former une boule, l'aplatir, filmer et laisser reposer 1 h au frais.",
-        "Préchauffer le four à 180 °C. Étaler la pâte sur 4 à 5 mm entre deux feuilles de papier cuisson et découper des formes à l'emporte-pièce en étoiles. Dans la moitié des biscuits, découper une petite étoile au centre (fenêtre).",
-        "Cuire 10 à 12 min sur une plaque couverte de papier cuisson : les bords doivent juste blondir. Laisser refroidir sur une grille.",
-        "Saupoudrer de sucre glace les biscuits à fenêtre.",
-        "Étaler une cuillerée de confiture sur les biscuits pleins et recouvrir d'un biscuit à fenêtre."
+        "Dans un saladier, mélangez le sucre, le sucre vanillé et le beurre.",
+        "Ajouter un oeuf.",
+        "Tout en mélangeant, ajoutez le sel et la farine. (et le vin blanc éventuellement)",
+        "Laissez reposer durant 45 min au réfrigérateur et préchauffez le four à 180°C.",
+        "Une fois la pâte prête, étalez là, (assez fin, mais pas trop), et utilisez des emporte pièces (grands ou petits). Puis, avec 1 sur 2 sablés faire un trou au milieu (pour faire le dessus du sablé).",
+        "Pour faire 'briller' les sablés, les badigeonner de jaune d'œuf. Enfournez, le temps que les sablés dorent.",
+        "Une fois cuit, étalez la confiture sur la partie non trouée, et recouvrez d'un sablé avec un trou au milieu ! Saupoudrez de sucre glace !"
       ],
-      "url": "",
+      "url": "https://www.750g.com/sable-de-noel-a-la-confiture-r89020.htm",
       "vid": ""
     },
     {
@@ -39969,17 +39988,17 @@
         "briouate:001": "Briwate aux pommes de terres et fromage",
         "briouate:002": "Épinards & Feta",
         "briouate:003": "Chèvre & Miel",
-        "briouate:004": "Thon & Fromage",
-        "briouate:005": "Crevettes & Vermicelles",
+        "briouate:004": "Thon et œuf",
+        "briouate:005": "Crevettes et chermoula",
         "briouate:006": "Légumes & Mozzarella",
-        "briouate:007": "Champignons & Fromage",
+        "briouate:007": "Champignons et comté",
         "briouate:008": "Poireaux & Chèvre",
         "briouate:009": "Courgette & Feta",
         "briouate:010": "Pomme de Terre & Épinards",
         "briouate:011": "Fromage & Olives",
         "briouate:012": "Carotte & Fromage",
         "briouate:013": "Poivrons & Mozzarella",
-        "briouate:014": "Œuf & Fromage",
+        "briouate:014": "Fromages et œufs",
         "briouate:015": "Bricks au thon et à la pomme de terre",
         "briouate:016": "Crevettes & Fromage",
         "briouate:017": "Façon Pizza",
@@ -40194,7 +40213,7 @@
       ],
       "head": "Chaussons",
       "labels": {
-        "chausson:001": "Poulet & Fromage",
+        "chausson:001": "Pastels poulet-fromage",
         "chausson:002": "Thon & Tomate",
         "chausson:003": "Chèvre & Miel",
         "chausson:004": "Viandes hachées",
@@ -40202,7 +40221,7 @@
         "chausson:006": "Légumes Grillés & Mozzarella",
         "chausson:007": "Poulet Curry & Lait de Coco",
         "chausson:008": "Jambon & Fromage",
-        "chausson:009": "Épinards & Ricotta",
+        "chausson:009": "Ricotta",
         "chausson:010": "Chausson aux pommes à la cannelle"
       }
     },
@@ -40336,9 +40355,9 @@
       "head": "Flan",
       "labels": {
         "flan:001": "Aux œufs, caramel",
-        "flan:002": "Chocolat",
+        "flan:002": "Pâtissier au chocolat",
         "flan:003": "Chocolat-Vanille Marbré",
-        "flan:004": "Coco et Caramel",
+        "flan:004": "Coco",
         "flan:005": "Chocolat-Menthe",
         "flan:006": "Vanille",
         "flan:007": "Petits flans à la noix de coco",
@@ -40536,7 +40555,7 @@
         "cocotte:007": "Œufs cocotte aux lardons",
         "cocotte:008": "Chorizo",
         "cocotte:009": "Bacon, Chèvre & Épinards",
-        "cocotte:010": "Saucisse & Pommes de Terre",
+        "cocotte:010": "En pomme de terre",
         "cocotte:011": "Sur son nid de brioche au saumon",
         "cocotte:012": "Four",
         "cocotte:013": "Thon, Tomates & Fromage Blanc",
@@ -40856,8 +40875,8 @@
       "head": "Tatin",
       "labels": {
         "tatin:001": "Tomates cerise",
-        "tatin:002": "Chèvre Miel",
-        "tatin:003": "Oignons Caramélisés",
+        "tatin:002": "Chèvre, poires et miel",
+        "tatin:003": "Oignons caramélisés",
         "tatin:004": "Forestière",
         "tatin:005": "Provençale",
         "tatin:006": "Pomme de Terre Lardons",
@@ -40918,10 +40937,10 @@
       "head": "Tomates( Farcies)?",
       "labels": {
         "tomate:001": "Thon Classiques",
-        "tomate:002": "Thon & Avocat",
+        "tomate:002": "Thon et fromage crémeux",
         "tomate:003": "Thon & Feta",
         "tomate:004": "Thon & Œufs Durs",
-        "tomate:005": "Thon & Maïs",
+        "tomate:005": "Thon et moutarde",
         "tomate:006": "Méditerranéennes",
         "tomate:007": "Thon Citronnées",
         "tomate:008": "Thon & Fromage Frais",
