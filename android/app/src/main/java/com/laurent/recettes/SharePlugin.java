@@ -10,7 +10,11 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 
+import androidx.core.content.FileProvider;
+
 import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileOutputStream;
 import java.io.InputStream;
 
 /**
@@ -43,6 +47,45 @@ public class SharePlugin extends Plugin {
         JSObject out = pending != null ? pending : new JSObject();
         pending = null;
         call.resolve(out);
+    }
+
+    /** Partage d'une recette en texte (WhatsApp, SMS, e-mail…). */
+    @PluginMethod
+    public void shareText(PluginCall call) {
+        String text = call.getString("text", "");
+        Intent send = new Intent(Intent.ACTION_SEND);
+        send.setType("text/plain");
+        send.putExtra(Intent.EXTRA_TEXT, text);
+        String title = call.getString("title");
+        if (title != null) send.putExtra(Intent.EXTRA_SUBJECT, title);
+        getActivity().startActivity(Intent.createChooser(send, "Partager la recette"));
+        call.resolve();
+    }
+
+    /** Partage d'une fiche-image (JPEG en data URL) avec le texte complet. */
+    @PluginMethod
+    public void shareImage(PluginCall call) {
+        String data = call.getString("image", "");
+        int comma = data.indexOf(',');
+        if (comma < 0) { call.reject("Image manquante"); return; }
+        try {
+            byte[] bytes = Base64.decode(data.substring(comma + 1), Base64.DEFAULT);
+            File dir = new File(getContext().getCacheDir(), "share");
+            if (!dir.exists()) dir.mkdirs();
+            File f = new File(dir, "recette.jpg");
+            try (FileOutputStream out = new FileOutputStream(f)) { out.write(bytes); }
+            Uri uri = FileProvider.getUriForFile(getContext(), getContext().getPackageName() + ".fileprovider", f);
+            Intent send = new Intent(Intent.ACTION_SEND);
+            send.setType("image/jpeg");
+            send.putExtra(Intent.EXTRA_STREAM, uri);
+            String text = call.getString("text");
+            if (text != null) send.putExtra(Intent.EXTRA_TEXT, text);
+            send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            getActivity().startActivity(Intent.createChooser(send, "Partager la recette"));
+            call.resolve();
+        } catch (Exception e) {
+            call.reject("Partage impossible", e);
+        }
     }
 
     private JSObject readIntent(Intent intent) {

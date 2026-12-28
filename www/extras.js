@@ -153,12 +153,35 @@ function timerize(html, label){
     return `<button class="tmr-btn" data-sec="${sec}" data-lbl="${esc(label || '')}">⏱️ ${all}</button>`;
   })).join('');
 }
-let TIMERS = [];   // {id, lbl, end, total, done}
-let _tmrTick = null, _tmrAudio = null;
+// Minuteurs : gardés en mémoire (survivent à un redémarrage de l'app) et confiés à Android
+// (notification programmée) : ils sonnent même téléphone verrouillé ou app en arrière-plan.
+let TIMERS = JSON.parse(localStorage.getItem('kitchenTimers') || '[]').filter(t => Date.now() - t.end < 15 * 60000);   // {id, nid, lbl, end, total, done}
+let _tmrTick = null, _tmrAudio = null, _lnReady = null;
+function saveTimers(){ try { localStorage.setItem('kitchenTimers', JSON.stringify(TIMERS)); } catch(e){} }
+const LN = () => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.LocalNotifications;
+function lnSetup(){
+  if (_lnReady) return _lnReady;
+  const ln = LN(); if (!ln) return (_lnReady = Promise.resolve(false));
+  _lnReady = (async () => {
+    try {
+      let st = await ln.checkPermissions();
+      if (st.display !== 'granted') st = await ln.requestPermissions();
+      try { await ln.createChannel({ id: 'timers', name: 'Minuteurs de cuisine', importance: 5, visibility: 1, vibration: true }); } catch(e){}
+      return st.display === 'granted';
+    } catch(e){ return false; }
+  })();
+  return _lnReady;
+}
+async function lnSchedule(t){
+  const ln = LN(); if (!ln || !(await lnSetup())) return;
+  try { await ln.schedule({ notifications: [{ id: t.nid, title: '⏱️ ' + t.lbl, body: 'Le minuteur est terminé (' + fmtClock(t.total) + ')', channelId: 'timers', schedule: { at: new Date(t.end), allowWhileIdle: true } }] }); } catch(e){}
+}
+function lnCancel(t){ const ln = LN(); if (ln && t && t.nid) try { ln.cancel({ notifications: [{ id: t.nid }] }); } catch(e){} }
 function startTimer(sec, lbl){
   const id = Date.now() + Math.random();
-  TIMERS.push({ id, lbl: lbl || 'Minuteur', end: Date.now() + sec * 1000, total: sec, done: false });
-  try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch(e){}
+  const t = { id, nid: Math.floor(Date.now() / 1000) % 2000000000, lbl: lbl || 'Minuteur', end: Date.now() + sec * 1000, total: sec, done: false };
+  TIMERS.push(t); saveTimers(); lnSchedule(t);
+  try { if (!LN() && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch(e){}
   try { _tmrAudio = _tmrAudio || new (window.AudioContext || window.webkitAudioContext)(); _tmrAudio.resume(); } catch(e){}
   toast(`⏱️ Minuteur lancé : ${fmtClock(sec)}`);
   renderTimers();
@@ -181,15 +204,16 @@ function ringTimer(t){
       o.start(t0); o.stop(t0 + 0.5);
     }
   } catch(e){}
-  try { if ('Notification' in window && Notification.permission === 'granted') new Notification('⏱️ ' + t.lbl, { body: 'Le minuteur est terminé' }); } catch(e){}
+  try { if (!LN() && 'Notification' in window && Notification.permission === 'granted') new Notification('⏱️ ' + t.lbl, { body: 'Le minuteur est terminé' }); } catch(e){}
   toast(`🔔 ${t.lbl} : c'est prêt !`);
 }
 function renderTimers(){
   let bar = document.getElementById('timers-bar');
   if (!bar){ bar = document.createElement('div'); bar.id = 'timers-bar'; document.body.appendChild(bar); }
   const now = Date.now();
-  TIMERS.forEach(t => { if (!t.done && now >= t.end){ t.done = true; ringTimer(t); } });
+  TIMERS.forEach(t => { if (!t.done && now >= t.end){ t.done = true; saveTimers(); if (now - t.end < 60000) ringTimer(t); } });
   if (!TIMERS.length){ bar.hidden = true; clearInterval(_tmrTick); _tmrTick = null; return; }
+  if (!_tmrTick) _tmrTick = setInterval(renderTimers, 1000);
   bar.hidden = false;
   bar.innerHTML = TIMERS.map(t => {
     const left = (t.end - now) / 1000;
@@ -199,8 +223,8 @@ function renderTimers(){
       ${t.done ? '' : `<button class="tmr-add" data-id="${t.id}" aria-label="Ajouter une minute">+1</button>`}
       <button class="tmr-x" data-id="${t.id}" aria-label="Arrêter">✕</button></div>`;
   }).join('');
-  bar.querySelectorAll('.tmr-x').forEach(b => b.onclick = () => { TIMERS = TIMERS.filter(t => String(t.id) !== b.dataset.id); renderTimers(); });
-  bar.querySelectorAll('.tmr-add').forEach(b => b.onclick = () => { const t = TIMERS.find(t => String(t.id) === b.dataset.id); if (t){ t.end += 60000; renderTimers(); } });
+  bar.querySelectorAll('.tmr-x').forEach(b => b.onclick = () => { lnCancel(TIMERS.find(t => String(t.id) === b.dataset.id)); TIMERS = TIMERS.filter(t => String(t.id) !== b.dataset.id); saveTimers(); renderTimers(); });
+  bar.querySelectorAll('.tmr-add').forEach(b => b.onclick = () => { const t = TIMERS.find(t => String(t.id) === b.dataset.id); if (t){ lnCancel(t); t.end += 60000; t.total += 60; saveTimers(); lnSchedule(t); renderTimers(); } });
 }
 // Délégation : tout bouton ⏱️ de l'app lance un minuteur.
 document.addEventListener('click', (e) => {
@@ -264,6 +288,8 @@ function openCookedSheet(r, then){
     <div class="ck-sub">Ta note</div>
     <div class="ck-stars">${[1,2,3,4,5].map(i => `<button class="ck-star" data-s="${i}">☆</button>`).join('')}</div>
     <textarea class="ck-text" rows="3" placeholder="Un commentaire pour la prochaine fois ? (moins de sel, cuire 5 min de plus…)"></textarea>
+    <label class="ck-photo">📷 ${isRealPhoto(r) ? 'Remplacer la photo par la mienne' : 'Ajouter ma photo du plat'}<input type="file" accept="image/*" capture="environment" hidden></label>
+    <div class="ck-photo-prev"></div>
     <div class="ck-actions"><button class="ck-cancel">Annuler</button><button class="ck-save">Enregistrer</button></div>
   </div>`;
   el.hidden = false;
@@ -273,7 +299,13 @@ function openCookedSheet(r, then){
   const close = () => { el.hidden = true; };
   el.onclick = (e) => { if (e.target === el) close(); };
   el.querySelector('.ck-cancel').onclick = close;
+  let photo = null;
+  el.querySelector('.ck-photo input').onchange = async (e) => {
+    const f = e.target.files && e.target.files[0]; if (!f) return;
+    try { photo = await compressImage(f, 900, 0.74); el.querySelector('.ck-photo-prev').innerHTML = `<img src="${photo}">`; } catch(err){ toast('Photo illisible'); }
+  };
   el.querySelector('.ck-save').onclick = () => {
+    if (photo) setMyPhoto(r, photo);
     const note = el.querySelector('.ck-text').value.trim();
     const k = String(r.id);
     (cookedLog[k] = cookedLog[k] || []).push({ ts: Date.now(), stars, note });
@@ -405,4 +437,343 @@ function fillAntiGaspiWeek(){
   showUndoBar(`♻️ ${picks.length} dîner${picks.length > 1 ? 's' : ''} anti-gaspi ajouté${picks.length > 1 ? 's' : ''}`,
     picks.map(c => `${c.r.t} — utilise ${[...c.used.keys()].slice(0, 3).join(', ')}`),
     () => { mealPlan = JSON.parse(before); saveMealPlan(); renderPlanWeek(); toast('Planning restauré'); });
+}
+
+/* =====================================================================
+   v4.23
+   ===================================================================== */
+
+/* ---------- ma photo du plat ---------- */
+function setMyPhoto(r, dataUrl){
+  const id = String(r.id);
+  const prev = edits[id];
+  edits[id] = Object.assign({}, edits[id] || {}, { img: dataUrl });
+  try { saveEdits(); }
+  catch(e){ if (prev) edits[id] = prev; else delete edits[id]; toast('Mémoire pleine : photo non enregistrée'); return false; }
+  refreshAll();
+  toast('📷 Ta photo est maintenant celle de la recette');
+  return true;
+}
+function pickMyPhoto(r){
+  const inp = document.createElement('input');
+  inp.type = 'file'; inp.accept = 'image/*'; inp.setAttribute('capture', 'environment');
+  inp.onchange = async () => {
+    const f = inp.files && inp.files[0]; if (!f) return;
+    try { if (setMyPhoto(r, await compressImage(f, 900, 0.74))) openDetail(r.id); } catch(e){ toast('Photo illisible'); }
+  };
+  inp.click();
+}
+
+/* ---------- recherche tolérante ---------- */
+const SEARCH_STOP = new Set(['de','du','des','la','le','les','l','d','a','au','aux','et','en','un','une','avec','sans','pour','sur','recette','facon']);
+const _sw = (w) => w.length > 3 ? w.replace(/(s|x)$/, '') : w;
+function searchWords(s){ return norm(s).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(w => w && !SEARCH_STOP.has(w)).map(_sw); }
+function lev1(a, b, max){
+  if (Math.abs(a.length - b.length) > max) return false;
+  const m = a.length, n = b.length; let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++){
+    const cur = [i]; let best = i;
+    for (let j = 1; j <= n; j++){
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (cur[j] < best) best = cur[j];
+    }
+    if (best > max) return false;
+    prev = cur;
+  }
+  return prev[n] <= max;
+}
+function _wordHit(tok, words){
+  for (const w of words){
+    if (w === tok) return 3;
+    if (tok.length >= 3 && w.startsWith(tok)) return 2;
+  }
+  const max = tok.length >= 8 ? 2 : tok.length >= 5 ? 1 : 0;
+  if (max) for (const w of words) if (lev1(tok, w, max)) return 1.5;
+  return 0;
+}
+function searchIndex(r){
+  if (!r._sx) r._sx = { t: searchWords(r.t), c: searchWords(r.cat || '') , i: searchWords((r.ing || []).join(' ')) };
+  return r._sx;
+}
+// 0 = ne correspond pas ; sinon plus c'est grand, plus c'est pertinent (titre > catégorie > ingrédients).
+function searchScore(r, toks){
+  const x = searchIndex(r); let sc = 0;
+  for (const tok of toks){
+    const t = _wordHit(tok, x.t), c = t ? 0 : _wordHit(tok, x.c), i = t || c ? 0 : _wordHit(tok, x.i);
+    const best = t * 3 || c * 2 || i;
+    if (!best) return 0;
+    sc += best;
+  }
+  return sc;
+}
+
+/* ---------- liste de courses regroupée par rayon ---------- */
+const RAYONS = [
+  ['🥖 Boulangerie', ['pain','baguette','brioche','tortilla','wrap','pate feuilletee','pate brisee','pate sablee','pate a pizza','pate filo','feuille de brick','burger bun','pita']],
+  ['🧀 Crèmerie & œufs', ['lait','creme','beurre','fromage','yaourt','oeuf','mozzarella','parmesan','gruyere','emmental','feta','chevre','ricotta','mascarpone','comte','cheddar','raclette','reblochon','manchego','burrata','halloumi','skyr','petit suisse','mozza']],
+  ['🐟 Poissonnerie', () => Object.values(SEAFOOD).flat()],
+  ['🥩 Boucherie & charcuterie', () => [...Object.values(MEATS).flat(), 'lardon','jambon','chorizo','bacon','saucisse','merguez','viande','steak','escalope','poulet','dinde','canard','boeuf','veau','porc','agneau']],
+  ['🥬 Fruits & légumes', () => [...Object.values(VEGGIES).flat(), ...Object.values(FRUITS).flat(), 'persil','coriandre','basilic','menthe','ciboulette','aneth','estragon','salade','citron','gingembre','ail','oignon','echalote','avocat','pomme de terre','herbes fraiches','roquette','epinard','champignon']],
+  ['❄️ Surgelés', ['surgele','glace']],
+  ['🥤 Boissons', ['jus','sirop','limonade','eau gazeuse','soda','vin','biere','cidre','lait de coco']],
+];
+let _rayonRe = null;
+function rayonOf(name){
+  if (!_rayonRe) _rayonRe = RAYONS.map(([lbl, kws]) => [lbl, new RegExp('\\b(' + (typeof kws === 'function' ? kws() : kws).map(k => norm(k).replace(/[^a-z ]/g, '').trim()).filter(Boolean).sort((a, b) => b.length - a.length).join('|') + ')(s|x)?\\b')]);
+  const n = norm(name);
+  if (/\b(epice|poudre|moulu|seche|sechee|en boite|conserve|bouillon|sauce|vinaigre|huile|farine|sucre|sel|poivre|levure|chocolat|pates|riz|semoule)\b/.test(n) && !/\b(lait|creme|beurre)\b/.test(n.split(' ')[0])) return '🧂 Épicerie';
+  for (const [lbl, re] of _rayonRe) if (re.test(n)) return lbl;
+  return '🧂 Épicerie';
+}
+const SHOP_UNITS = [
+  [/^(kg|kilos?|kilogrammes?)$/, 'g', 1000], [/^(g|gr|grammes?)$/, 'g', 1], [/^(mg)$/, 'g', .001],
+  [/^(l|litres?)$/, 'ml', 1000], [/^(dl)$/, 'ml', 100], [/^(cl)$/, 'ml', 10], [/^(ml)$/, 'ml', 1],
+  [/^(cs|c\.?\s*s\.?|(c|cuil\w*|cuilleres?)\.?\s*a\s*(soupe|s\.?))$/, 'c. à s.', 1],
+  [/^(cc|c\.?\s*c\.?|(c|cuil\w*|cuilleres?)\.?\s*a\s*(cafe|c\.?))$/, 'c. à c.', 1],
+];
+const SHOP_COUNT_UNITS = /^(pincees?|gousses?|tranches?|boites?|sachets?|pots?|verres?|tasses?|bottes?|bouquets?|brins?|feuilles?|morceaux?|filets?|cubes?|paquets?|poignees?|branches?|zestes?|rouleaux?|pavés?|paves?|cuisses?|blancs?|escalopes?|barquettes?|briques?|bocaux|bocal|plaques?|carres?|tiges?)$/;
+const STAPLE_RE = /^(sel|poivre|sel et poivre|sel poivre|eau|eau chaude|eau froide|glacons?)\b/;
+function parseShopLine(raw){
+  let l = String(raw).replace(/^\s*[-–•*·]\s*/, '').trim();
+  if (!l || /:\s*$/.test(l)) return null;
+  const nl = norm(l);
+  const m = nl.match(/^((?:\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:[.,]\d+)?|[½¼¾⅓⅔])(?:\s*[½¼¾⅓⅔])?)(?:\s*(?:a|-|–)\s*(\d+(?:[.,]\d+)?))?\s*/);
+  let q = null, unit = '', rest = l;
+  if (m){
+    const n1 = _num(m[1].replace(/\s+/g, ' ')), n2 = m[2] ? _num(m[2]) : null;
+    q = n2 != null && isFinite(n2) ? n2 : n1;
+    rest = l.slice(m[0].length);
+    const um = norm(rest).match(/^((?:c|cuil\w*|cuilleres?)\.?\s*a\s*(?:soupe|cafe|s\.?|c\.?)|[a-z]+\.?)(?=\s|$)/);
+    if (um){
+      const u = um[1].replace(/\.$/, '');
+      const su = SHOP_UNITS.find(([re]) => re.test(u));
+      if (su){ unit = su[1]; q *= su[2]; rest = rest.slice(um[0].length); }
+      else if (SHOP_COUNT_UNITS.test(u)){ unit = u.replace(/(s|x)$/, ''); rest = rest.slice(um[0].length); }
+    }
+  }
+  rest = rest.replace(/^\s*(bomb[ée]es?|rases?|pleines?|g[ée]n[ée]reuses?|bien\s+pleines?|environ)\s+/i, '');
+  rest = rest.replace(/’/g, "'").replace(/^\s*(de\s+la\s+|de\s+l'|d'|de\s+|du\s+|des\s+)/i, '').trim();
+  const name = rest.split(/\s*[,(;]|\s+\b(?:pour|coupée?s?|hachée?s?|émincée?s?|en\s+dés|en\s+morceaux|à\s+température)\b/i)[0].trim() || rest;
+  const key = searchWords(name).filter(w => !PREP_WORDS.has(w)).slice(0, 3).join(' ');
+  if (!key) return null;
+  return { raw: l, name, key, q, unit: unit || (q != null ? 'pc' : '') };
+}
+function fmtShopQty(q, unit){
+  if (unit === 'g' && q >= 1000) return fmtNum(q / 1000, 'kg') + ' kg';
+  if (unit === 'ml' && q >= 1000) return fmtNum(q / 1000, 'l') + ' l';
+  const n = fmtNum(q, unit === 'pc' ? '' : unit === 'g' || unit === 'ml' ? unit : 'cs');
+  return unit === 'pc' ? n : n + ' ' + unit + (q > 1 && !/^(g|ml|c\. à [sc]\.)$/.test(unit) && !/[sx]$/.test(unit) ? 's' : '');
+}
+// assigned : [{ r, day, meal }] → rayons → articles cumulés.
+function aggregateShopping(assigned){
+  const items = new Map();
+  for (const { r, day, meal } of assigned){
+    for (const line of scaledIngs(r)){
+      const p = parseShopLine(line); if (!p) continue;
+      const it = items.get(p.key) || { key: p.key, name: p.name, qty: new Map(), noQty: false, from: [], raw: p.raw };
+      if (p.q != null && isFinite(p.q)) it.qty.set(p.unit, (it.qty.get(p.unit) || 0) + p.q); else it.noQty = true;
+      const tag = `${day}${meal === 'lunch' ? ' midi' : ' soir'} · ${r.t}`;
+      if (!it.from.includes(tag)) it.from.push(tag);
+      if (p.name.length < it.name.length) it.name = p.name;
+      items.set(p.key, it);
+    }
+  }
+  const groups = new Map();
+  for (const it of items.values()){
+    const staple = STAPLE_RE.test(norm(it.name));
+    const stock = staple ? [] : stockHitsForLine(it.raw);
+    const g = staple ? '🧂 Basiques à vérifier' : stock.length ? '✅ Déjà en stock' : rayonOf(it.name);
+    it.stock = stock;
+    it.qtyTxt = [...it.qty].map(([u, q]) => fmtShopQty(q, u)).join(' + ');
+    if (!groups.has(g)) groups.set(g, []);
+    groups.get(g).push(it);
+  }
+  const order = ['🥬 Fruits & légumes', '🥩 Boucherie & charcuterie', '🐟 Poissonnerie', '🧀 Crèmerie & œufs', '🥖 Boulangerie', '🧂 Épicerie', '❄️ Surgelés', '🥤 Boissons', '🧂 Basiques à vérifier', '✅ Déjà en stock'];
+  return [...groups].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0]))
+    .map(([g, list]) => [g, list.sort((a, b) => a.name.localeCompare(b.name, 'fr'))]);
+}
+function shoppingText(groups){
+  return groups.filter(([g]) => !/Déjà en stock/.test(g)).map(([g, list]) => g + '\n' + list.map(it => `  ☐ ${it.name}${it.qtyTxt ? ' — ' + it.qtyTxt : ''}`).join('\n')).join('\n\n');
+}
+
+/* ---------- doublons possibles ---------- */
+let userFams = JSON.parse(localStorage.getItem('userFams') || '[]');
+let dupIgnore = new Set(JSON.parse(localStorage.getItem('dupIgnore') || '[]'));
+function saveUserFams(){ try { localStorage.setItem('userFams', JSON.stringify(userFams)); } catch(e){} }
+function saveDupIgnore(){ try { localStorage.setItem('dupIgnore', JSON.stringify([...dupIgnore])); } catch(e){} }
+const pairKey = (a, b) => [String(a.id), String(b.id)].sort().join('|');
+function findDupPairs(){
+  const DROP = new Set(['maison','facile','rapide','classique','traditionnel','traditionnelle','simple','express','inratable','meilleur','vrai','vraie','recette','ultra','super','mamie','grand','mere']);
+  const toks = new Map(), inv = new Map();
+  for (const r of ALL){
+    if (/\b(guide|technique)\b/.test(norm(r.cat || ''))) continue;
+    const w = [...new Set(searchWords(tidyTitle(r.t).replace(/\(.*?\)/g, ' ')).filter(x => x.length > 2 && !DROP.has(x)))];
+    if (!w.length) continue;
+    toks.set(r, w);
+    w.forEach(x => { if (!inv.has(x)) inv.set(x, []); inv.get(x).push(r); });
+  }
+  const out = [], seen = new Set();
+  for (const [a, wa] of toks){
+    const cand = new Map();
+    for (const x of wa){ const l = inv.get(x); if (l.length > 80) continue; l.forEach(b => { if (b !== a) cand.set(b, (cand.get(b) || 0) + 1); }); }
+    for (const [b, common] of cand){
+      const wb = toks.get(b);
+      const jac = common / (wa.length + wb.length - common);
+      if (jac < 0.75 || (wa.length < 2 && wb.length < 2 && jac < 1)) continue;
+      const k = pairKey(a, b);
+      if (seen.has(k) || dupIgnore.has(k)) continue;
+      seen.add(k);
+      if (isVariant(a) !== isVariant(b)) continue;
+      const fa = FAMS.get(String(a.id)), fb = FAMS.get(String(b.id));
+      if (fa && fa === fb) continue;
+      out.push({ a, b, jac });
+    }
+  }
+  return out.sort((x, y) => y.jac - x.jac);
+}
+function dupMini(r){
+  const x = recipeRating(r);
+  const src = r.url ? (String(r.url).match(/^https?:\/\/(?:www\.)?([^/]+)/) || [])[1] || '' : (String(r.id).startsWith('imp-') ? 'importée' : 'perso');
+  return `<div class="dup-r" data-id="${esc(String(r.id))}">
+    ${r.img ? `<img src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=dup-ph>🍲</div>'">` : '<div class="dup-ph">🍲</div>'}
+    <div class="dup-t">${esc(r.t)}</div>
+    <div class="dup-m">${esc(src)}${x ? ` · ⭐ ${fmtRate(x.v)}` : ''} · ${(r.ing || []).length} ingr.${cookedInfo(r) ? ' · ✅ faite' : ''}</div></div>`;
+}
+function openDupPanel(){
+  let el = document.getElementById('dup-panel');
+  if (!el){ el = document.createElement('div'); el.id = 'dup-panel'; el.className = 'editview'; document.body.appendChild(el); }
+  el.hidden = false; document.body.style.overflow = 'hidden';
+  el.innerHTML = `<div class="edit-head"><button class="dup-close">← Fermer</button><h2>Doublons possibles</h2><span style="width:70px"></span></div><div class="dup-body"><div class="status">Recherche…</div></div>`;
+  el.querySelector('.dup-close').onclick = closeDupPanel;
+  setTimeout(() => renderDupPanel(), 30);
+}
+function closeDupPanel(){ const el = document.getElementById('dup-panel'); if (el) el.hidden = true; document.body.style.overflow = ''; }
+function renderDupPanel(){
+  const el = document.getElementById('dup-panel'); if (!el || el.hidden) return;
+  const pairs = findDupPairs().slice(0, 60);
+  const body = el.querySelector('.dup-body');
+  body.innerHTML = pairs.length ? `<div class="dup-help">${pairs.length >= 60 ? 'Les 60 plus probables' : pairs.length + ' paire' + (pairs.length > 1 ? 's' : '')} : regroupe-les en déclinaisons, masque l'une des deux, ou indique que ce n'est pas un doublon.</div>` +
+    pairs.map((p, i) => `<div class="dup-pair" data-i="${i}">
+      <div class="dup-two">${dupMini(p.a)}${dupMini(p.b)}</div>
+      <div class="dup-acts">
+        <button data-act="group">🔀 Regrouper</button>
+        <button data-act="hideA">🙈 Masquer la 1re</button>
+        <button data-act="hideB">🙈 Masquer la 2e</button>
+        <button data-act="no">✓ Pas un doublon</button>
+      </div></div>`).join('')
+    : '<div class="status">Aucun doublon probable 🎉</div>';
+  const hidden = [...BASE, ...imports].filter(r => deleted.has(String(r.id)));
+  if (hidden.length) body.insertAdjacentHTML('beforeend', `<div class="dup-hidden"><div class="feed-label">🙈 Recettes masquées <span class="feed-count">${hidden.length}</span></div>
+    ${hidden.map(r => `<div class="dup-hrow"><span>${esc(r.t)}</span><button data-id="${esc(String(r.id))}">↺ Rétablir</button></div>`).join('')}</div>`);
+  body.querySelectorAll('.dup-hrow button').forEach(b => b.onclick = () => { deleted.delete(b.dataset.id); saveDeleted(); refreshAll(); toast('↺ Recette rétablie'); renderDupPanel(); });
+  body.querySelectorAll('.dup-r').forEach(d => d.onclick = () => openDetail(d.dataset.id));
+  body.querySelectorAll('.dup-pair').forEach(pe => pe.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const { a, b: bb } = pairs[+pe.dataset.i];
+    const act = b.dataset.act;
+    if (act === 'no'){ dupIgnore.add(pairKey(a, bb)); saveDupIgnore(); }
+    else if (act === 'hideA' || act === 'hideB'){ const h = act === 'hideA' ? a : bb; deleted.add(String(h.id)); saveDeleted(); refreshAll(); toast('🙈 « ' + h.t + ' » masquée (rétablissable en bas de cette page)'); }
+    else if (act === 'group') groupRecipes(a, bb);
+    renderDupPanel();
+  }));
+}
+function groupRecipes(a, b){
+  const fa = FAMS.get(String(a.id)), fb = FAMS.get(String(b.id));
+  const base = fa || fb;
+  const ids = [...new Set([...(fa ? fa.ids : [String(a.id)]), ...(fb ? fb.ids : [String(b.id)])])];
+  const name = base ? base.name : [a.t, b.t].sort((x, y) => x.length - y.length)[0].replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  userFams = userFams.filter(f => !f.ids.some(id => ids.includes(id)));
+  userFams.push({ name, ids });
+  saveUserFams(); refreshAll();
+  toast('🔀 Regroupées dans « ' + name + ' »');
+}
+
+/* ---------- partager une recette ---------- */
+const SHP = () => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.SharePlugin;
+function recipeShareText(r){
+  const x = recipeRating(r);
+  const head = [r.t, [x ? `⭐ ${fmtRate(x.v)}/5` : '', totalMinutes(r) ? `⏱️ ${fmtMin(totalMinutes(r))}` : '', baseServ(r) ? `🍽️ ${servWanted(r)} pers.` : ''].filter(Boolean).join(' · ')].join('\n');
+  const ings = ingDisplayItems(r).map(it => it.head ? `\n${it.head.toUpperCase()}` : `• ${it.text}`).join('\n');
+  let n = 0;
+  const steps = stepItems(r.steps).map(it => it.head ? `\n${it.head}` : `${++n}. ${it.text}`).join('\n');
+  return `${head}\n\n🛒 INGRÉDIENTS\n${ings}\n\n👩‍🍳 PRÉPARATION\n${steps}${r.url ? `\n\n🔗 ${r.url}` : ''}`;
+}
+async function loadBitmap(src){
+  try {
+    const res = await fetch(src); if (!res.ok) return null;
+    return await createImageBitmap(await res.blob());
+  } catch(e){ return null; }
+}
+function wrapText(ctx, text, maxW){
+  const words = String(text).split(/\s+/), lines = []; let cur = '';
+  for (const w of words){ const t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > maxW && cur){ lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur);
+  return lines;
+}
+async function recipeCardImage(r){
+  const W = 1080, P = 64;
+  const bmp = r.img ? await loadBitmap(r.img) : null;
+  const c = document.createElement('canvas'); c.width = W; c.height = 3000;
+  const ctx = c.getContext('2d');
+  const F = '-apple-system,Roboto,"Segoe UI",sans-serif';
+  ctx.fillStyle = '#1a120b'; ctx.fillRect(0, 0, W, 3000);
+  let y = 0;
+  if (bmp){
+    const H = 640, s = Math.max(W / bmp.width, H / bmp.height);
+    ctx.drawImage(bmp, (W - bmp.width * s) / 2, (H - bmp.height * s) / 2, bmp.width * s, bmp.height * s);
+    const g = ctx.createLinearGradient(0, H - 200, 0, H); g.addColorStop(0, 'rgba(26,18,11,0)'); g.addColorStop(1, 'rgba(26,18,11,1)');
+    ctx.fillStyle = g; ctx.fillRect(0, H - 200, W, 200);
+    y = H - 40;
+  } else y = P + 20;
+  ctx.fillStyle = '#f3e9df'; ctx.font = `800 64px ${F}`;
+  for (const l of wrapText(ctx, r.t, W - 2 * P).slice(0, 3)){ y += 72; ctx.fillText(l, P, y); }
+  const x = recipeRating(r);
+  const meta = [x ? `⭐ ${fmtRate(x.v)}/5 (${x.n} avis)` : '', totalMinutes(r) ? `⏱️ ${fmtMin(totalMinutes(r))}` : '', baseServ(r) ? `🍽️ ${servWanted(r)} pers.` : '', difficulty(r).ico + ' ' + difficulty(r).lbl].filter(Boolean).join('   ');
+  ctx.font = `500 36px ${F}`; ctx.fillStyle = '#e0a070'; y += 64; ctx.fillText(meta, P, y);
+  y += 70; ctx.fillStyle = '#e07a3f'; ctx.font = `800 40px ${F}`; ctx.fillText('INGRÉDIENTS', P, y); y += 20;
+  ctx.font = `400 36px ${F}`;
+  const items = ingDisplayItems(r);
+  let shown = 0;
+  for (const it of items){
+    if (shown >= 22){ y += 50; ctx.fillStyle = '#b9a892'; ctx.fillText(`… et ${items.length - shown} autres`, P, y); break; }
+    if (it.head){ y += 58; ctx.fillStyle = '#e0a070'; ctx.font = `700 34px ${F}`; ctx.fillText(it.head, P, y); ctx.font = `400 36px ${F}`; continue; }
+    ctx.fillStyle = '#f3e9df';
+    const ls = wrapText(ctx, it.text, W - 2 * P - 40).slice(0, 2);
+    ls.forEach((l, k) => { y += 50; ctx.fillText((k ? '   ' : '•  ') + l, P, y); });
+    shown++;
+  }
+  y += 80; ctx.fillStyle = '#b9a892'; ctx.font = `400 30px ${F}`;
+  ctx.fillText('Recette complète dans le message · app Recettes', P, y);
+  y += P;
+  const out = document.createElement('canvas'); out.width = W; out.height = y;
+  out.getContext('2d').drawImage(c, 0, 0);
+  try { return out.toDataURL('image/jpeg', 0.88); } catch(e){ return null; }   // image distante « tainted » : pas d'image
+}
+async function shareRecipe(r, asImage){
+  const text = recipeShareText(r);
+  const sp = SHP();
+  if (asImage){
+    toast('Préparation de l\'image…');
+    const img = await recipeCardImage(r);
+    if (img && sp && sp.shareImage){ try { await sp.shareImage({ image: img, text, title: r.t }); return; } catch(e){} }
+    if (img && navigator.canShare){
+      try { const b = await (await fetch(img)).blob(); const f = new File([b], 'recette.jpg', { type: 'image/jpeg' });
+        if (navigator.canShare({ files: [f] })){ await navigator.share({ files: [f], text, title: r.t }); return; } } catch(e){ if (e && e.name === 'AbortError') return; }
+    }
+    if (img){ const a = document.createElement('a'); a.href = img; a.download = (r.t || 'recette').replace(/[^\w\- ]+/g, '') + '.jpg'; a.click(); toast('Image enregistrée'); return; }
+  }
+  if (sp && sp.shareText){ try { await sp.shareText({ text, title: r.t }); return; } catch(e){} }
+  if (navigator.share){ try { await navigator.share({ text, title: r.t }); return; } catch(e){ if (e && e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(text); toast('Recette copiée, prête à coller ✓'); } catch(e){ toast('Partage impossible'); }
+}
+function openShareSheet(r){
+  let el = document.getElementById('share-sheet');
+  if (!el){ el = document.createElement('div'); el.id = 'share-sheet'; el.className = 'ck-overlay'; document.body.appendChild(el); }
+  el.innerHTML = `<div class="ck-sheet"><div class="ck-t">📤 Partager « ${esc(r.t)} »</div>
+    <div class="sh-opts"><button data-m="img">🖼️ En image<small>photo + ingrédients, le texte complet en plus</small></button>
+    <button data-m="txt">📝 En texte<small>ingrédients et étapes, pour WhatsApp, SMS, e-mail</small></button></div>
+    <div class="ck-actions"><button class="ck-cancel">Annuler</button></div></div>`;
+  el.hidden = false;
+  el.onclick = (e) => { if (e.target === el) el.hidden = true; };
+  el.querySelector('.ck-cancel').onclick = () => { el.hidden = true; };
+  el.querySelectorAll('.sh-opts button').forEach(b => b.onclick = () => { el.hidden = true; shareRecipe(r, b.dataset.m === 'img'); });
 }

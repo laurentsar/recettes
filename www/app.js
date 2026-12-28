@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.22';
+const APP_VERSION = '4.23';
 
 let ALL = [];
 let BASE = [];
@@ -60,7 +60,11 @@ function tidyRecipe(r){
   }
   return out;
 }
-function refreshAll(){ ALL = mergeEdits(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderGrid(); }
+// Accès direct par identifiant (au lieu de parcourir les ~2 000 recettes à chaque fois).
+let BYID = new Map();
+function indexAll(){ BYID = new Map(ALL.map(r => [String(r.id), r])); }
+const recipeById = (id) => BYID.get(String(id));
+function refreshAll(){ ALL = mergeEdits(); indexAll(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderGrid(); }
 
 /* ---------- extra : suppressions + surcharges + recettes custom ---------- */
 function applyExtra(recipes, extra){
@@ -589,7 +593,11 @@ function checkDiet(r, diet){
 }
 
 let ingIndex = [];
-function buildIngredientIndex(){
+// Calculé à la première ouverture de « Recherche par ingrédient » (≈1,5 s sur un téléphone
+// modeste), et plus à chaque rafraîchissement de la liste.
+function buildIngredientIndex(){ ingIndex = null; }
+function getIngIndex(){ if (!ingIndex) _buildIngIndex(); return ingIndex; }
+function _buildIngIndex(){
   ingIndex = INGR.map(kw=>({kw, n: ALL.reduce((a,r)=> a + (matchKw(r,kw)?1:0), 0)}))
     .filter(x=>x.n>0)
     .sort((a,b)=> b.n - a.n || a.kw.localeCompare(b.kw));
@@ -598,16 +606,23 @@ function buildIngredientIndex(){
 /* ---------- filtres ---------- */
 function filtered(){
   const q = norm(state.q.trim());
-  return ALL.filter(r=>{
+  const toks = q ? searchWords(q) : [];
+  const scores = new Map();
+  const list = ALL.filter(r=>{
     if (state.fav && !favs.has(r.id)) return false;
     if (state.cats.length){ const cl = catList(r); if(!state.cats.some(c=> cl.includes(c))) return false; }
     if (state.ing && !matchKw(r, state.ing)) return false;
     if (!dietFilter(r)) return false;
     if (!q) return true;
-    if (norm(r.t).includes(q)) return true;
-    if (norm(r.cat).includes(q)) return true;
-    return r.ing.some(i=> norm(i).includes(q));
+    // Phrase exacte d'abord, puis tous les mots (dans le désordre, au pluriel, avec une faute de frappe).
+    const exact = norm(r.t).includes(q) ? 100 : 0;
+    const sc = toks.length ? searchScore(r, toks) : 0;
+    if (!exact && !sc && !norm(r.cat).includes(q) && !r.ing.some(i=> norm(i).includes(q))) return false;
+    scores.set(r, exact + sc + 0.1);
+    return true;
   });
+  if (!q) return list;
+  return list.map((r, i) => ({ r, i, s: scores.get(r) || 0 })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.r);
 }
 
 /* ---------- catégories ---------- */
@@ -790,7 +805,7 @@ function openIngPick(){
   const list = document.getElementById('ip-list');
   const draw = (q='')=>{
     const nq = norm(q);
-    const items = ingIndex.filter(x=> !nq || norm(x.kw).includes(nq));
+    const items = getIngIndex().filter(x=> !nq || norm(x.kw).includes(nq));
     list.innerHTML = items.length ? items.map(x=>
       `<button class="iprow" data-kw="${esc(x.kw)}"><span>${esc(cap(x.kw))}</span><span class="ipn">${x.n}</span></button>`).join('')
       : '<div class="status">Aucun ingrédient</div>';
@@ -807,7 +822,7 @@ function closeIngPick(){ document.getElementById('ingpick').hidden = true; docum
 
 /* ---------- ajustement rapide de catégorie ---------- */
 function openCatPick(id){
-  const r = ALL.find(x=>String(x.id)===String(id)); if(!r) return;
+  const r = recipeById(id); if(!r) return;
   const el = document.getElementById('catpick');
   const selected = new Set(catList(r));
   const expand = new Set(['Plat','Dessert','Ustensile']);
@@ -855,7 +870,7 @@ function collapseVariants(list){
   const hide = new Set();
   ALL.forEach(x => { if (!x.pair) return;
     [].concat(x.pair).forEach(p => {
-      const a = ALL.find(y => String(y.id) === String(p)); if (!a) return;
+      const a = recipeById(p); if (!a) return;
       [[x,a],[a,x]].forEach(([v,c]) => { if (isVariant(v) && !isVariant(c) && inList.has(String(c.id))) hide.add(String(v.id)); });
     });
   });
@@ -870,7 +885,7 @@ function buildFamilies(){
   FAMS = new Map();
   const have = new Set(ALL.map(r => String(r.id)));
   const byId = new Map(ALL.map(r => [String(r.id), r]));
-  for (const f0 of (EXTRA.families || [])){
+  for (const f0 of [...(EXTRA.families || []), ...userFams]){
     const ids = (f0.ids || []).map(String).filter(id => have.has(id));
     if (ids.length < 2) continue;
     const head = f0.head ? new RegExp('^\\s*(' + f0.head + ')\\s*', 'i') : null;
@@ -1073,7 +1088,7 @@ function pairGroup(r){
   ALL.forEach(x => { if (x.pair) [].concat(x.pair).forEach(p => link(x.id, p)); });
   const seen = new Set([String(r.id)]), todo = [String(r.id)];
   while (todo.length) { const id = todo.pop(); (adj.get(id)||[]).forEach(n => { if(!seen.has(n)){ seen.add(n); todo.push(n); } }); }
-  return [...seen].map(id => ALL.find(x => String(x.id) === id)).filter(Boolean);
+  return [...seen].map(id => recipeById(id)).filter(Boolean);
 }
 // Fiche résumée d'une version officielle (nom, note, temps) + lien vers le site du fabricant.
 // Étapes officielles Moulinex : récupérées sur l'appareil (CapacitorHttp) et gardées hors-ligne,
@@ -1123,7 +1138,7 @@ function officialHtml(url, isTmx){
   </div>`;
 }
 function openDetail(id){
-  const r = ALL.find(x=>String(x.id)===String(id)); if(!r) return;
+  const r = recipeById(id); if(!r) return;
   trackView(id);
   const isFav = favs.has(r.id);
   const hero = r.img
@@ -1194,6 +1209,8 @@ function openDetail(id){
     <button class="d-back" aria-label="Retour">←</button>
     <button class="d-edit" aria-label="Éditer">✏️</button>
     <button class="d-fav" aria-label="Favori">${isFav?'❤️':'🤍'}</button>
+    <button class="d-share" aria-label="Partager">📤</button>
+    <button class="d-photo" aria-label="Ma photo">📷</button>
     <div class="d-scroll">
       <div class="d-hero">${hero}</div>
       <div class="d-body">
@@ -1231,6 +1248,9 @@ function openDetail(id){
     saveFavs(); e.currentTarget.textContent = favs.has(r.id)?'❤️':'🤍';
   });
   elDetail.querySelector('.d-edit').addEventListener('click', ()=> openEdit(r.id));
+  elDetail.querySelector('.d-share').addEventListener('click', ()=> openShareSheet(r));
+  elDetail.querySelector('.d-photo').addEventListener('click', ()=> pickMyPhoto(r));
+  { const h = elDetail.querySelector('.d-hero'), pb = elDetail.querySelector('.d-photo'); if (h && pb) h.appendChild(pb); }
   elDetail.querySelectorAll('.d-main .ing li:not(.ing-head)').forEach(li=> li.addEventListener('click',()=> li.classList.toggle('done')));
   elDetail.querySelector('.tag-cat-btn').addEventListener('click', ()=> openCatPick(r.id));
   elDetail.querySelectorAll('.d-fam-chip').forEach(btn => btn.addEventListener('click', () => { if (!btn.classList.contains('active')) openDetail(btn.dataset.id); }));
@@ -1534,7 +1554,7 @@ function cookIngListHtml(r){
 }
 
 function openCook(id, initialTab='steps'){
-  const r = ALL.find(x=>String(x.id)===String(id)); if(!r) return;
+  const r = recipeById(id); if(!r) return;
   cookRecipe = r;
   const _it = stepItems(r.steps); let _sec = '';
   cookSteps = []; cookSecs = [];
@@ -1728,7 +1748,7 @@ let editCatSel = new Set();   // sélection de catégories de l'éditeur (persis
 const ev = (id)=>{ const e=document.getElementById(id); return e ? e.value : ''; };
 function field(label, inner){ return `<label class="ef"><span>${label}</span>${inner}</label>`; }
 function openEdit(id){
-  const r = ALL.find(x=>String(x.id)===String(id)); if(!r) return;
+  const r = recipeById(id); if(!r) return;
   const v = (s)=> esc(s==null ? '' : String(s));
   elEdit.innerHTML = `
     <div class="edit-head">
@@ -4115,7 +4135,7 @@ function renderPlanWeek(){
 
 function planSlotHtml(date, meal, rid, emoji){
   if (rid){
-    const r = ALL.find(x=> String(x.id) === rid);
+    const r = recipeById(rid);
     if (r){
       const imgHtml = r.img
         ? `<div class="plan-slot-img"><img src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy"></div>`
@@ -4145,7 +4165,7 @@ function renderPlanCourses(){
     const slots = mealPlan[dk] || {};
     for (const meal of ['lunch','dinner']){
       if (slots[meal]){
-        const r = ALL.find(x=> String(x.id) === slots[meal]);
+        const r = recipeById(slots[meal]);
         if (r) assigned.push({r, day: PLAN_SHORT[i], meal, dk});
       }
     }
@@ -4156,6 +4176,26 @@ function renderPlanCourses(){
   }
   const weekKey = `w${planWeekOffset}_${dateKey(mon)}`;
   const checked = planChecked[weekKey] || {};
+  const byAisle = localStorage.getItem('planCoursesMode') !== 'recipe';
+  const modeBar = `<div class="plan-mode"><button class="pm-btn${byAisle?' on':''}" data-m="aisle">🧺 Par rayon</button><button class="pm-btn${byAisle?'':' on'}" data-m="recipe">📖 Par recette</button></div>`;
+  if (byAisle){
+    const groups = aggregateShopping(assigned);
+    const n = groups.filter(([g]) => !/Déjà en stock/.test(g)).reduce((a, [, l]) => a + l.length, 0);
+    pane.innerHTML = `<div class="plan-courses-body">${modeBar}
+      <div class="plan-courses-actions">
+        <button class="plan-copy-btn" id="plan-copy-btn">📋 Copier</button>
+        <button class="plan-uncheck-btn" id="plan-uncheck-btn">↺ Tout décocher</button>
+      </div>
+      <div class="shop-sum">${n} article${n>1?'s':''} pour ${assigned.length} repas · quantités cumulées, portions choisies</div>
+      ${groups.map(([g, list]) => `<div class="plan-ing-section${/Déjà en stock/.test(g)?' shop-stock':''}">
+        <div class="plan-ing-title">${esc(g)} <span class="feed-count">${list.length}</span></div>
+        <ul class="plan-ing-list">${list.map(it => {
+          const ck = 'agg:' + it.key;
+          const st = it.stock && it.stock.length ? ` <span class="shop-st">${it.stock.map(h => FTAB_EMOJIS[h.tab] + ' ' + esc(h.name)).join(', ')}</span>` : '';
+          return `<li class="plan-ing-item${checked[ck]?' done':''}" data-ck="${esc(ck)}"><span class="plan-ing-check"></span><span><b>${esc(cap(it.name))}</b>${it.qtyTxt ? ` <span class="shop-q">${esc(it.qtyTxt)}</span>` : ''}${st}<small class="shop-from">${esc(it.from.join(' · '))}</small></span></li>`;
+        }).join('')}</ul></div>`).join('')}
+    </div>`;
+  } else {
   const byRecipe = assigned.map(({r, day, meal})=>{
     const icon = meal === 'lunch' ? '🍽️' : '🌙';
     const ings = scaledIngs(r).map((ing, i)=>{
@@ -4167,13 +4207,18 @@ function renderPlanCourses(){
       <ul class="plan-ing-list">${ings}</ul>
     </div>`;
   }).join('');
-  pane.innerHTML = `<div class="plan-courses-body">
+  pane.innerHTML = `<div class="plan-courses-body">${modeBar}
     <div class="plan-courses-actions">
       <button class="plan-copy-btn" id="plan-copy-btn">📋 Copier</button>
       <button class="plan-uncheck-btn" id="plan-uncheck-btn">↺ Tout décocher</button>
     </div>
     ${byRecipe}
   </div>`;
+  }
+  pane.querySelectorAll('.pm-btn').forEach(b => b.addEventListener('click', ()=>{
+    try { localStorage.setItem('planCoursesMode', b.dataset.m); } catch(e){}
+    renderPlanCourses();
+  }));
   pane.querySelectorAll('.plan-ing-item').forEach(li=>{
     li.addEventListener('click', ()=>{
       const ck = li.dataset.ck;
@@ -4185,6 +4230,10 @@ function renderPlanCourses(){
     });
   });
   document.getElementById('plan-copy-btn').addEventListener('click', ()=>{
+    if (byAisle){
+      navigator.clipboard.writeText('🛒 Courses de la semaine\n\n' + shoppingText(aggregateShopping(assigned))).then(()=> toast('Liste copiée ✓')).catch(()=> toast('Copie impossible'));
+      return;
+    }
     const text = assigned.map(({r, day, meal})=>{
       const label = meal === 'lunch' ? 'Midi' : 'Soir';
       const ings = scaledIngs(r).map(i=> `  - ${i}`).join('\n');
@@ -4318,7 +4367,7 @@ function renderBatchCourses(){
     pane.innerHTML = '<div class="batch-empty">Sélectionne des recettes dans l\'onglet 📋 Sélection pour voir la liste de courses.</div>';
     return;
   }
-  const selected = [...batchSel].map(id=> ALL.find(r=> String(r.id)===id)).filter(Boolean);
+  const selected = [...batchSel].map(id=> recipeById(id)).filter(Boolean);
   let totalIngs = 0;
   const byRecipeHtml = selected.map(r=>{
     const ings = r.ing || [];
@@ -4343,7 +4392,7 @@ function renderBatchCuisson(){
     pane.innerHTML = '<div class="batch-empty">Sélectionne des recettes dans l\'onglet 📋 Sélection pour organiser la cuisson.</div>';
     return;
   }
-  const selected = [...batchSel].map(id=> ALL.find(r=> String(r.id)===id)).filter(Boolean);
+  const selected = [...batchSel].map(id=> recipeById(id)).filter(Boolean);
   selected.sort((a,b)=> (a.min||0) - (b.min||0));
   const html = selected.map((r, i)=>{
     const steps = stepTexts(r.steps);
@@ -4378,7 +4427,7 @@ async function init(){
   BASE = applyExtra(dataObj.recipes || [], EXTRA);
   fixLocalSeafoodCats();
   fixLocalCourseCats();
-  ALL = mergeEdits();
+  ALL = mergeEdits(); indexAll();
   buildFamilies();
   buildIngredientIndex();
   elSub.textContent = `${ALL.length} recettes · v${APP_VERSION}`;
@@ -4410,6 +4459,7 @@ async function init(){
     const panel = document.getElementById('cat-panel'); if (panel){ panel.hidden = false; fillCatPanel(panel); panel.scrollIntoView({block:'nearest'}); } });
   document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
   document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
+  document.getElementById('dup-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openDupPanel(); });
   document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
   document.getElementById('wz-prev').addEventListener('click', wizardPrev);
@@ -4950,7 +5000,7 @@ function wzRenderResults(body){
   // Habitudes : top 5 most viewed
   const topHabits = Object.entries(habitScores)
     .sort((a,b)=>b[1]-a[1]).slice(0,5)
-    .map(([id])=>ALL.find(x=>String(x.id)===String(id))).filter(Boolean);
+    .map(([id])=>recipeById(id)).filter(Boolean);
 
   let html = '';
   if(topHabits.length){
@@ -5139,6 +5189,9 @@ function scRefreshFavs(){
 function setupAndroidBack(){
   // Du plus prioritaire (modale au-dessus) au moins prioritaire (fiche).
   const CLOSERS = [
+    ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
+    ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],
+    ['dup-panel',    closeDupPanel],
     ['catpick',      closeCatPick],
     ['ingpick',      closeIngPick],
     ['edit',         closeEdit],

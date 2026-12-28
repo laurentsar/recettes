@@ -36629,6 +36629,387 @@
       ],
       "url": "",
       "vid": ""
+    },
+    {
+      "id": "omelette:013",
+      "t": "Omelette nature (omelette simple)",
+      "cat": "Omelette, France, Plat, Petit-déjeuner",
+      "desc": "L’omelette française de base : des œufs battus avec un peu de lait, cuits 2 minutes et pliés en deux.\n\n📌 Recette 750g de Marie-Rose Dominguès, notée 4,9/5 sur 14 avis (décembre 2026).",
+      "min": 15,
+      "serv": "2 personnes",
+      "ing": [
+        "4 oeufs",
+        "3 c. à s. de lait",
+        "2 pincées de sel ou sel fin"
+      ],
+      "steps": [
+        "Casser les œufs dans un saladier. Ajouter le lait et le sel puis battre l'ensemble avec une fourchette ou un fouet.",
+        "Faire chauffer votre poêle, ajouter un peu de beurre ou d'huile de tournesol. Verser les œufs dans la poêle en faisant en sort de bien répartir la préparation sur toute la surface de la poêle. Laisser cuire 2 minutes sur feu moyen puis plier l'omelette en deux. Dresser dans une assiette. Déguster."
+      ],
+      "img": "https://static.750g.com/images/1200-675/0942f314f323561b08b8f33d00d6e42c/omelette-simple.jpg",
+      "url": "https://www.750g.com/omelette-simple-r96171.htm",
+      "vid": ""
+    },
+    {
+      "id": "omelette:014",
+      "t": "Frittata de cheveux d'ange (frittata di pasta)",
+      "cat": "Omelette, Italie, Plat",
+      "desc": "La frittata de pâtes italienne : vermicelles, œufs et trois fromages, saisis à la poêle puis dorés au four.\n\n📌 Recette 750g de Nounouk69, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 35,
+      "serv": "4 personnes",
+      "ing": [
+        "100 g de fromage blanc",
+        "6 oeufs",
+        "200 g de feta",
+        "20 g de parmesan",
+        "1 c. à s. d'huile d'olive",
+        "100 g de nid de vermicelles"
+      ],
+      "steps": [
+        "Cuire les pates al-dente puis les égoutter.",
+        "Dans un grand plat, mélanger les pâtes, les 3 fromages ainsi que les oeufs",
+        "Verser le mélange dans une grande poele puis laisser mijoter 10 minutes à feu doux.",
+        "Glisser le mélange dans un plat de préférence rond puis enfourner 5-10 minutes à 210°C"
+      ],
+      "img": "https://static.750g.com/images/1200-675/2bc6c2f715f46c1f5f96664d9f9627e9/frittata-de-cheveux-d-ange.png",
+      "url": "https://www.750g.com/frittata-de-cheveux-d-ange-r46385.htm",
+      "vid": ""
+    },
+    {
+      "id": "omelette:015",
+      "t": "Omelette à la paysanne, lardons et pommes de terre",
+      "cat": "Omelette, Allemagne, Plat",
+      "desc": "Omelette garnie de pommes de terre râpées, de lard fumé et d’oignon, dans l’esprit de la Bauernomelett allemande.\n\n📌 Recette 750g de raverdy perrine, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 32,
+      "serv": "4 personnes",
+      "ing": [
+        "30 g de beurre",
+        "Sel",
+        "Poivre",
+        "150 g de lard maigre fumé en fines tranches",
+        "1 bouquet de ciboulette",
+        "6 œufs",
+        "1 oignon frais",
+        "400 g de pommes de terre"
+      ],
+      "steps": [
+        "Faire blanchir le lard 2 min à l'eau bouillante. L'égoutter et l'éponger.",
+        "Peler et râper finement les pommes de terre. Les sécher dans un linge. Ciseler la ciboulette. Eplucher l'oignon et le couper en fines rondelles.",
+        "Dans une jatte, battre les oeufs à la fourchette. Y ajouter l'oignon, les pommes de terre, le sel et le poivre. Bien mélanger.",
+        "Dans une poêle, chauffer le beurre à feu moyen. Verser la préparation et disposer les tranches de lard au dessus.",
+        "Cuire à feu doux 10 min en couvrant la poêle. Retourner l'omelette et poursuivre la cuisson 5 min en couvrant de nouveau.",
+        "Saupoudrer de ciboulette et servir sans attendre."
+      ],
+      "img": "https://static.750g.com/images/1200-675/7f9e1d1ab63fbe89130b391c57a8e8d1/omelette-a-la-paysanne-avec-lardons-et-pommes-de-terre.png",
+      "url": "https://www.750g.com/omelette-a-la-paysanne-avec-lardons-et-pommes-de-terre-r8075.htm",
+      "vid": ""
+    },
+    {
+      "id": "omelette:016",
+      "t": "Omelette jambon, poivrons et pommes de terre",
+      "cat": "Omelette, Plat",
+      "desc": "Omelette rapide aux dés de jambon, poivrons vert et rouge et pommes de terre, dans l’esprit de la Denver omelet américaine.\n\n📌 Recette 750g de Lolie66, notée 4,5/5 sur 4 avis (décembre 2026).",
+      "min": 35,
+      "serv": "4 personnes",
+      "ing": [
+        "2 pommes de terre",
+        "Sel ou sel fin",
+        "Poivre",
+        "1 poivron vert",
+        "1 poivron rouge",
+        "100 g de dés de jambon",
+        "6 oeufs"
+      ],
+      "steps": [
+        "Dans un bol, casser les oeufs, salez et poivrez.",
+        "Couper les tranches de Jambon, les poivrons en petit dés.",
+        "Faire cuire les pommes de terres à l'eau, une fois cuites, les éplucher et les couper en dés.",
+        "Mettre tous les ingrédients dans le bol, mélanger et faire cuire à la poêle quelques minutes."
+      ],
+      "img": "https://static.750g.com/images/1200-675/6ecb8d0db3a8d10fee00651d1f85787c/adobestock-957818282-1-.jpeg",
+      "url": "https://www.750g.com/omelette-aux-poivrons-rapide-r82558.htm",
+      "vid": ""
+    },
+    {
+      "id": "omelette:017",
+      "t": "Egg foo young (omelette chinoise, sauce brune)",
+      "cat": "Omelette, Chine, Asie, Plat",
+      "desc": "L’omelette chinoise aux pousses de soja et ciboules, garnie de crevettes ou de porc, nappée d’une sauce soja-huître. 4 petites omelettes : un repas pour 2 avec du riz, ou 4 dans un repas à plusieurs plats.\n\n📌 Recette RecipeTin Eats (Nagi), notée 4,95/5 sur 107 avis, traduite de l’anglais (décembre 2026).",
+      "min": 25,
+      "serv": "4 omelettes",
+      "ing": [
+        "SAUCE",
+        "4 c. à c. de fécule de maïs (Maïzena)",
+        "1 ½ c. à s. de sauce soja claire",
+        "2 c. à c. de sauce d’huître",
+        "1 c. à s. de vin de cuisine chinois (shaoxing) ou de mirin",
+        "½ c. à c. d’huile de sésame",
+        "250 ml d’eau",
+        "1 pincée de poivre blanc",
+        "OMELETTES",
+        "6 œufs",
+        "2 tasses de pousses de soja (à l’œil)",
+        "4 ciboules (oignons verts), le blanc seulement, émincées",
+        "Sel et poivre blanc",
+        "2 c. à s. d’huile végétale",
+        "1 c. à c. d’huile de sésame",
+        "1 gousse d’ail finement hachée",
+        "GARNITURE AU CHOIX (crevettes OU porc)",
+        "100 à 120 g de petites crevettes crues décortiquées, hachées",
+        "ou 100 à 120 g de porc haché (ou poulet, dinde, bœuf, veau) assaisonné de : ½ c. à c. de sauce soja, ½ c. à c. de sauce d’huître, ¼ c. à c. de sucre, 1 trait d’huile de sésame",
+        "SERVICE",
+        "Graines de sésame et ciboule émincée"
+      ],
+      "steps": [
+        "SAUCE",
+        "Mélanger la fécule et la sauce soja, puis ajouter le reste des ingrédients de la sauce.",
+        "Verser dans une casserole à feu moyen et porter à frémissement en remuant sans arrêt. Laisser frémir 1 min, jusqu’à la consistance d’un sirop léger. Réserver hors du feu. (Au micro-ondes : 1 min 30 à puissance max, bien remuer, puis encore 1 min 30.)",
+        "GARNITURE AU PORC",
+        "Mettre le porc dans un bol avec la sauce soja, la sauce d’huître, le sucre et l’huile de sésame, et mélanger à la fourchette.",
+        "OMELETTES",
+        "Battre les œufs dans un saladier.",
+        "Ajouter les pousses de soja, les ciboules, le porc ou les crevettes, saler et poivrer. Si vous utilisez du porc, l’émietter cru avec les doigts. Mélanger.",
+        "Chauffer ½ c. à s. d’huile végétale et un filet d’huile de sésame dans une poêle antiadhésive à feu moyen. Faire revenir un peu d’ail 10 secondes, puis le pousser au centre de la poêle.",
+        "Verser ¼ de la préparation à la louche et ramener les bords vers l’intérieur avec une spatule pour former un rond.",
+        "Cuire jusqu’à ce que le dessous soit légèrement doré (environ 1 min 30), retourner et cuire l’autre face 1 min : la viande crue a le temps de cuire. Recommencer pour faire 4 omelettes (avec 2 poêles si possible).",
+        "Glisser l’omelette sur l’assiette, napper de sauce, parsemer de sésame et de ciboule. Servir avec du riz et des légumes vapeur (doubler la sauce pour en avoir aussi sur le riz)."
+      ],
+      "img": "https://www.recipetineats.com/tachyon/2019/02/Egg-Foo-Yung-5-SQ.jpg",
+      "url": "https://www.recipetineats.com/egg-foo-young/",
+      "vid": ""
+    },
+    {
+      "id": "omelette:018",
+      "t": "Kuku sabzi (omelette persane aux herbes)",
+      "cat": "Omelette, Iran, Végétarien, Plat, Entrée",
+      "desc": "Omelette épaisse très verte, aux herbes fraîches et épinards, servie avec un yaourt à l’ail. Appelée kuku sabzi en persan, goyerti küküsü en Azerbaïdjan.\n\n📌 Recette 196 flavors (Mike & Vanessa), notée 4,67/5 sur 3 avis, traduite de l’anglais (décembre 2026).",
+      "min": 45,
+      "serv": "4 personnes",
+      "ing": [
+        "2 bottes de coriandre fraîche finement hachée",
+        "1 botte d’aneth finement haché",
+        "½ botte de menthe finement hachée",
+        "1 ciboule (oignon vert) émincée",
+        "60 g d’épinards frais finement hachés",
+        "1 ail nouveau (la partie verte), finement haché",
+        "5 œufs battus",
+        "½ c. à c. de sel",
+        "Poivre noir moulu",
+        "4 c. à s. de beurre doux (ou beurre clarifié, ou huile d’olive)",
+        "SAUCE",
+        "120 ml de yaourt",
+        "2 gousses d’ail écrasées"
+      ],
+      "steps": [
+        "Dans un grand saladier, réunir les herbes, les épinards, la ciboule, l’ail nouveau et les œufs, et bien battre. Saler et poivrer.",
+        "Dans une poêle antiadhésive de 20 cm, faire fondre le beurre (ou l’huile) à feu moyen. Verser la préparation et cuire à feu moyen-doux environ 8 min.",
+        "Avec un couteau, couper délicatement le kuku en 4 parts. Retourner chaque part avec précaution pour dorer l’autre face, en ajoutant un peu de beurre ou d’huile si besoin.",
+        "Mélanger le yaourt et l’ail écrasé, et servir le kuku avec cette sauce."
+      ],
+      "img": "https://www.196flavors.com/wp-content/uploads/2016/05/Kuku-3-FP.jpg",
+      "url": "https://www.196flavors.com/kuku/",
+      "vid": ""
+    },
+    {
+      "id": "asie:032",
+      "t": "Nems maison au porc et crabe (ou crevettes)",
+      "cat": "Asie, Vietnam, Entrée, Apéritif",
+      "desc": "Nems frits à la poêle : farce de porc, champignons noirs, vermicelles et crabe ou crevettes, roulée dans des galettes de riz, avec leur sauce au nuoc-mâm.\n\n📌 Recette 750g de Aurel du blog Aurelcuisine's Weblog, notée 4/5 sur 15 avis (décembre 2026).",
+      "min": 45,
+      "serv": "4 personnes",
+      "ing": [
+        "300 g de filets de porc",
+        "1 oignon",
+        "1 poignée de champignon noir séché",
+        "1 boite de crabe ou 1 boîte de crevettes",
+        "½ paquet de vermicelles de soja",
+        "2 oeufs",
+        "Galette de riz",
+        "Sel ou sel fin",
+        "Poivre",
+        "1 gousse d'ail pilée",
+        "3 c. à s. de citrons",
+        "3 c. à s. de nuoc-mâm",
+        "12 c. à s. d'eau",
+        "1 c. à c. de sucre en poudre ou sucre semoule"
+      ],
+      "steps": [
+        "Mettre les champignons dans un bol d'eau tiède pour qu'ils gonflent. Mettre les vermicelles dans un saladier d'eau chaude dans le même but. Dans votre robot mixeur, mettre le porc et l'oignon. Hacher (ne pas faire de la bouillie !) Réserver dans un grand saladier.",
+        "Bien égoutter les champignons, le crabe et les vermicelles. Mettre le tout dans le mixeur (vous aviez retiré le porc auparavant). Mixer un peu pour qu'il reste des morceaux. Mettre le tout avec le porc dans votre grand saladier. Mélanger avec les mains. Ajouter deux œufs, saler et poivrer. Bien mélanger.",
+        "Sur un plan de travail, préparer une grande assiette creuse remplie d'eau tiède et un torchon propre. Mettre une galette dans l'eau. Attendre qu'elle ramollisse. L'égoutter sur le torchon. Mettre la farce sur la partie supérieure de la galette en boudin. Rabattre le dessus. Plier les côtés, et enfin, enrouler. Faire de même jusqu'à épuisement de la farce ou des galettes. Faire frire à la poêle. Égoutter sur du papier absorbant.",
+        "Pour la sauce, piler l'ail. Rajouter le citron, le nuoc mam, le sucre et l'eau. Bien remuer. C'est prêt !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/a92792c718d784523a02b6e4fae9cab5/les-nems-maison.png",
+      "url": "https://www.750g.com/les-nems-maison-r57672.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:001",
+      "t": "Rillettes de thon à la ciboulette",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Thon émietté, mayonnaise, ciboulette et un trait de citron : des rillettes prêtes en 10 minutes.\n\n📌 Recette 750g de la communauté, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 10,
+      "serv": "4 personnes",
+      "ing": [
+        "¼ jus de citron",
+        "10 brins de ciboulette",
+        "2 c. à s. de mayonnaise",
+        "1 boite de thon"
+      ],
+      "steps": [
+        "Égoutter et émietter le thon.",
+        "Ajouter la mayonnaise, mélanger.",
+        "Ciseler la ciboulette, l'ajouter à la préparation. Mélanger.",
+        "Ajouter le jus d'un quart de citron. Mélanger. Et voilà, c'est prêt! Bonne dégustation."
+      ],
+      "img": "https://static.750g.com/images/1200-675/78411dfc9ae1ecaa39d5b3152154e2a3/rillettes-de-thon-savoureuses.png",
+      "url": "https://www.750g.com/rillettes-de-thon-savoureuses-r64462.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:002",
+      "t": "Rillettes de sardines",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Sardines à l’huile écrasées avec du fromage frais, de l’échalote, du citron et de la ciboulette.\n\n📌 Recette 750g de Ma boîte à dîners, notée 4/5 sur 10 avis (décembre 2026).",
+      "min": 5,
+      "serv": "4 personnes",
+      "ing": [
+        "125 g de sardines à l'huile",
+        "100 g de fromage frais",
+        "½ échalote hachée finement",
+        "1 c. à s. de jus de citron",
+        "1 c. à c. de ciboulette ciselée",
+        "Poivre du moulin"
+      ],
+      "steps": [
+        "Ouvrez les sardines dans la longueur pour en extraire l'arrête principale (facultatif). Versez dans un bol puis écrasez les sardines avec le St Morêt, le jus de citron, l'échalote ciselée, la ciboulette et le poivre.",
+        "Lorsque le mélange est homogène, remettez-le dans la boite et placez au frais jusqu'au moment de servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e289d032556de62ce9dde3f149096f1c/rillettes-de-sardines.jpg",
+      "url": "https://www.750g.com/rillettes-de-sardines-r47365.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:003",
+      "t": "Rillettes de maquereaux à la moutarde",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Maquereaux au naturel, fromage frais et moutarde à l’ancienne, en 5 minutes.\n\n📌 Recette 750g de La cuillère aux mille délices, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 5,
+      "serv": "6 personnes",
+      "ing": [
+        "Sel",
+        "Poivre",
+        "1 c à s de moutarde à l'ancienne",
+        "100g de fromage frais (type Saint môret)",
+        "1 boîte de filets de maquereaux au naturel"
+      ],
+      "steps": [
+        "Egoutter la boîte de maquereaux et les écraser grossièrement avec une fourchette.",
+        "Incorporer le fromage frais, la moutarde, saler et poivrer. Bien mélanger. Réserver au réfrigérateur."
+      ],
+      "img": "https://static.750g.com/images/1200-675/d487e8cbe8366393589bad30cea160c4/rillettes-de-maquereaux.jpg",
+      "url": "https://www.750g.com/rillettes-de-maquereaux-au-fromage-frais-r96880.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:004",
+      "t": "Rillettes aux deux saumons",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Saumon frais cuit à la vapeur et saumon fumé, liés au fromage frais avec de la ciboulette.\n\n📌 Recette 750g de Francis du Blog La cuisine de Francis, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "Sel ou sel fin",
+        "Poivre",
+        "Pain de campagne",
+        "½ botte de ciboulette",
+        "80 g de philadelphia",
+        "70 g de saumon fumé",
+        "300 g de saumon frais"
+      ],
+      "steps": [
+        "Cuire le saumon à la vapeur. Pendant ce temps coupez finement la ciboulette et faire des dés avec le saumon fumé.",
+        "Le saumon cuit le laissez refroidir. L'émiettez à la fourchette, enlevez les petits morceaux de graisse qui reste.",
+        "Dans un récipient mélangez le philadelphia, la ciboulette, les 2 saumons, un peu de sel et du poivre.",
+        "Réservez au réfrigérateur 2 h00.",
+        "Coupez des tranches de pain de campagne et servir dans des petits récipients avec le pain."
+      ],
+      "img": "https://static.750g.com/images/1200-675/90911ee221133344e5e793cd96a14e6e/rillettes-aux-2-saumons-maison.png",
+      "url": "https://www.750g.com/rillettes-aux-2-saumons-maison-r54126.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:005",
+      "t": "Rillettes de poulet express",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Blancs de poulet rôtis mixés avec un fromage ail et fines herbes (type Boursin) : ultra rapide.\n\n📌 Recette 750g de Cuist'Audrey, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 5,
+      "serv": "6 personnes",
+      "ing": [
+        "3 brins de ciboulette",
+        "1 pot de boursin cuisine ciboulette échalotes ( je n en trouve pas toujours donc on peut le remplacer par un autre fromage à tartiner ciboulette échalotes détendu avec un peu de fromage blanc ou de crème légère)",
+        "2 blancs de poulet rôtis (maison ou pour une version ultra rapide il en existe sous vide en gms)"
+      ],
+      "steps": [
+        "Couper les blancs de poulet en morceaux et les mettre dans le bol du mixeur avec le fromage",
+        "Mixer quelques secondes si vous voulez une version avec petits morceaux ou un peu plus longtemps pour des rillettes plus lisses.",
+        "Servir sur du pain frais ou accompagnées de gressins."
+      ],
+      "img": "https://static.750g.com/images/1200-675/7a261fb13cf03f34b8983093e16428e8/rillettes-de-poulet-express.jpg",
+      "url": "https://www.750g.com/rillettes-de-poulet-express-r96176.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:006",
+      "t": "Rillettes de canard maison",
+      "cat": "Rillettes, Apéritif, Entrée",
+      "desc": "Les vraies rillettes de canard : morceaux salés une nuit puis confits 3 heures dans leur graisse, effilochés et montés à la graisse.\n\n📌 Recette 750g de Chef Damien, notée 3,8/5 sur 41 avis (décembre 2026).",
+      "min": 205,
+      "serv": "30 personnes",
+      "ing": [
+        "4 kg de canards gras en morceaux avec peau et os (manchons, ailerons, cous,...)",
+        "2 kg de graisse de canard",
+        "1 petite branche de thym",
+        "2 feuilles de laurier",
+        "1 tête d'ail",
+        "Piment d'Espelette (facultatif)",
+        "4 grosses poignées de gros sel de mer"
+      ],
+      "steps": [
+        "Mettez les morceaux de canard dans un saladier et ajoutez le gros sel. Remuez et conservez au réfrigérateur pendant 12 heures.",
+        "Sortez la viande du réfrigérateur et rincez la viande sous l'eau froide pour enlevez l'excèdent de sel. Chauffez la graisse de canard pour la faire fondre et ajoutez les morceaux de canard. Ajoutez les aromates et l'ail et faites cuire à feu très doux pendant 3 heures environ pour que les chairs se défassent facilement. Sortez la viande et laissez-la tiédir.",
+        "Récupérez la viande cuite avec la peau et émiettez-la avec les mains selon la consistance que vous aimez. Remettez la chair émiettée dans une cocotte et chauffez à feu moyen. Ajoutez la graisse de cuisson progressivement en remuant comme une mayonnaise avec une spatule solide.",
+        "Lorsque vous avez incorporer suffisamment de gras selon votre goût et votre régime, donnez une ébullition et mettre dans une terrine. Laissez refroidir à l'air libre puis mettre au réfrigérateur pendant 24 heures minimum."
+      ],
+      "img": "https://static.750g.com/images/1200-675/90d7423a914baf6ad239bddc2895c5e4/rillettes.jpg",
+      "url": "https://www.750g.com/mes-rillettes-de-canard-r14992.htm",
+      "vid": ""
+    },
+    {
+      "id": "rillettes:007",
+      "t": "Rillettes végétariennes aux champignons",
+      "cat": "Rillettes, Apéritif, Entrée, Végétarien",
+      "desc": "Champignons de Paris poêlés, tofu ferme et ciboulette : des rillettes sans viande à tartiner.\n\n📌 Recette 750g de Pascale Weeks, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "300 g de champignons de Paris",
+        "125 g de tofu ferme",
+        "1 botte de ciboulette",
+        "1 c. à c. de moutarde",
+        "½ oignon",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Posez le tofu sur une assiette, recouvrez d’une autre assiette et posez un poids. Pelez et ciselez le demi-oignon. Retirez le pied terreux des champignons puis essuyez-les avec du papier absorbant. Faites revenir l'oignon dans une cuillère à soupe d‘huile d‘olive sur feu doux pendant quelques minutes.",
+        "Mixez ou concassez les champignons, ajoutez-les dans la poêle, augmentez le feu sur feu moyen et faites-les revenir pendant 2 minutes. Les champignons ne doivent pas rendre d’eau. Mixez le tofu grossièrement, ajoutez les champignons, mélangez et prolongez la cuisson pendant 1 minute. Ajoutez la ciboulette ciselée, salez, poivrez et mélangez.",
+        "Goûtez et rectifiez l'assaisonnement. Versez dans un bocal."
+      ],
+      "img": "https://static.750g.com/images/1200-675/6fedec5148d2634c5fa0e84ab549658c/2018-10-29-2-.jpg",
+      "url": "https://www.750g.com/rillettes-vegetariennes-aux-champignons-r204716.htm",
+      "vid": ""
     }
   ],
   "official": {
@@ -38751,6 +39132,52 @@
       "labels": {
         "japon:006": "Brochettes",
         "japon:023": "Grillées"
+      }
+    },
+    {
+      "name": "Omelettes du monde",
+      "ids": [
+        "omelette:013",
+        "omelette:014",
+        "espagne:003",
+        "omelette:015",
+        "omelette:016",
+        "omelette:017",
+        "omelette:018"
+      ],
+      "labels": {
+        "omelette:013": "France · nature",
+        "omelette:014": "Italie · frittata de pâtes",
+        "espagne:003": "Espagne · tortilla de patatas",
+        "omelette:015": "Allemagne · paysanne",
+        "omelette:016": "USA · jambon-poivrons (façon Denver)",
+        "omelette:017": "Chine · egg foo young",
+        "omelette:018": "Iran · kuku sabzi"
+      }
+    },
+    {
+      "name": "Rillettes maison",
+      "ids": [
+        "rillettes:001",
+        "rillettes:002",
+        "rillettes:003",
+        "rillettes:004",
+        "rillettes:005",
+        "rillettes:006",
+        "rillettes:007",
+        "bouchee:004",
+        "tmx:069"
+      ],
+      "labels": {
+        "rillettes:001": "Thon & ciboulette",
+        "rillettes:002": "Sardines",
+        "rillettes:003": "Maquereaux & moutarde",
+        "rillettes:004": "Deux saumons",
+        "rillettes:005": "Poulet express",
+        "rillettes:006": "Canard",
+        "rillettes:007": "Champignons (végétariennes)",
+        "bouchee:004": "Thon apéritives",
+        "tmx:069": "Thon au Thermomix"
       }
     }
   ]
