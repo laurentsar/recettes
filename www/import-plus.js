@@ -229,6 +229,7 @@ async function importBatch(urls){
 /* ---------- partage Android → Recettes ---------- */
 function handleShared(p){
   if (!p) return;
+  if (p.action === 'quick'){ openQuickIdea(); return; }
   const text = [p.subject, p.text].filter(Boolean).join('\n').trim();
   if (p.image){
     openImport(); selectImportTab('file');

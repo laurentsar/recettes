@@ -89,7 +89,15 @@ public class SharePlugin extends Plugin {
     }
 
     private JSObject readIntent(Intent intent) {
-        if (intent == null || !Intent.ACTION_SEND.equals(intent.getAction())) return null;
+        if (intent == null) return null;
+        // Raccourci « Idée rapide » (appui long sur l'icône de l'app).
+        if ("com.laurent.recettes.QUICK".equals(intent.getAction())) {
+            JSObject q = new JSObject();
+            q.put("action", "quick");
+            intent.setAction(Intent.ACTION_MAIN);
+            return q;
+        }
+        if (!Intent.ACTION_SEND.equals(intent.getAction())) return null;
         JSObject data = new JSObject();
         String type = intent.getType() == null ? "" : intent.getType();
         String text = intent.getStringExtra(Intent.EXTRA_TEXT);

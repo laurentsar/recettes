@@ -349,7 +349,7 @@ function renderHomeFeeds(){
   // À découvrir : déclinaisons jamais faites des familles que j'ai aimées.
   const liked = new Set(ALL.filter(r => { const c = cookedInfo(r); return c && c.stars >= 4; }).map(r => FAMS.get(String(r.id))).filter(Boolean));
   const discover = [];
-  liked.forEach(f => f.ids.forEach(id => { const r = ALL.find(x => String(x.id) === id); if (r && !cookedInfo(r) && r.img) discover.push(r); }));
+  liked.forEach(f => f.ids.forEach(id => { const r = recipeById(id); if (r && !cookedInfo(r) && r.img) discover.push(r); }));
   const quick = dayShuffle(pool.filter(r => { const t = totalMinutes(r); return t && t <= 30; }), 7)
     .sort((a, b) => (recipeRating(b) ? 1 : 0) - (recipeRating(a) ? 1 : 0)).slice(0, 15);
   const best = pool.filter(r => { const x = recipeRating(r); return x && x.n >= 20 && x.v >= 4.3; })
@@ -776,4 +776,127 @@ function openShareSheet(r){
   el.onclick = (e) => { if (e.target === el) el.hidden = true; };
   el.querySelector('.ck-cancel').onclick = () => { el.hidden = true; };
   el.querySelectorAll('.sh-opts button').forEach(b => b.onclick = () => { el.hidden = true; shareRecipe(r, b.dataset.m === 'img'); });
+}
+
+/* =====================================================================
+   v4.25 — ⚡ Vite, une idée ! (une proposition à la fois)
+   ===================================================================== */
+let qiTime = +(localStorage.getItem('qiTime') || 20), qiMood = '';
+let qiRefused = JSON.parse(localStorage.getItem('qiRefused') || '{}');   // id → date du refus
+let qiDeck = [], qiPos = 0, qiShown = new Set();
+const QI_SKIP = /\b(guide|technique|sauce|marinade|boisson|cocktail|mocktail|milkshake|punch|smoothie|jus|confiture|pain|tartinade|epice|assaisonnement|pate a|base)\b/;
+const QI_MOODS = [['', '🍽️ Peu importe'], ['leger', '🥗 Léger'], ['reconfort', '🧀 Réconfortant'], ['vege', '🥦 Végétarien'], ['sucre', '🍰 Sucré']];
+function qiSaveRefused(){
+  const lim = Date.now() - 7 * 86400000;
+  for (const k in qiRefused) if (qiRefused[k] < lim) delete qiRefused[k];
+  try { localStorage.setItem('qiRefused', JSON.stringify(qiRefused)); } catch(e){}
+}
+// Selon l'heure : sucré au goûter et le matin, plats aux repas.
+function qiMoment(){
+  const h = new Date().getHours();
+  if (h < 10) return { lbl: 'petit-déjeuner', sweet: true };
+  if (h >= 15 && h < 18) return { lbl: 'goûter', sweet: true };
+  return { lbl: h < 15 ? 'déjeuner' : 'dîner', sweet: false };
+}
+function qiEligible(r){
+  const t = totalMinutes(r);
+  if (!t || t > qiTime) return false;
+  if (restMinutes(r) > 0) return false;                       // repos, marinade, nuit au frais…
+  if (/\b(\d+\s*h\b|\d+\s*heures?|une nuit|toute la nuit|la veille|frigo|refrigerateur|congelateur|prendre|figer)/.test(qkHay(r).steps)) return false;
+  if (/\b(aperitif|bouchee|canape|amuse|rillettes|dip|tartinade|verrine|sirop|remede|toux)/.test(norm(r.cat || '') + ' ' + qkHay(r).title)) return false;
+  if (!(r.ing || []).length || !stepTexts(r.steps).length) return false;
+  if (QI_SKIP.test(norm(r.cat || ''))) return false;
+  const c = cookedInfo(r); if (c && Date.now() - c.last < 5 * 86400000) return false;
+  if (qiRefused[String(r.id)]) return false;
+  const sweet = qkSweet(r) || /\b(dessert|gateau|patisserie|biscuit|cookie|gouter)\b/.test(norm(r.cat || ''));
+  if (qiMood === 'sucre') return sweet;
+  if (qiMood) return !sweet && (qiMood === 'vege' ? checkDiet(r, 'vegetarien') : qiMood === 'leger' ? (QK.leger.test(qkHay(r).all) || /salade|soupe|veloute|poisson|legume/.test(qkHay(r).title)) : QK.reconfort.test(qkHay(r).all + ' ' + qkHay(r).title));
+  return qiMoment().sweet ? true : !sweet;
+}
+function qiBuild(){
+  const have = stockHaveList();
+  const urg = new Map(have.map(p => [p.name, stockUrgency(p)]));
+  const sk = SEASON[monthNow()] || [];
+  const list = [];
+  for (const r of ALL){
+    if (!qiEligible(r)) continue;
+    let s = Math.max(ratingScore(r), 3.6) + (isRealPhoto(r) ? 0.8 : 0) + (favs.has(r.id) ? 0.4 : 0);
+    let cov = null;
+    if (have.length){
+      cov = recipeStockCoverage(r, have);
+      if (cov && cov.covered){
+        let u = 0; cov.used.forEach((_, n) => { u += urg.get(n) || 0; });
+        const miss = cov.total - cov.covered;
+        s += u * 0.35 + cov.pct * 2 + (miss <= 2 ? 1.2 : 0);
+      }
+    }
+    if (seasonHitsInText((r.ing || []).join(' '), sk).length) s += 0.4;
+    s += Math.random() * 1.4;                                 // varier d'une fois à l'autre
+    list.push({ r, s, cov });
+  }
+  qiDeck = list.sort((a, b) => b.s - a.s);
+  qiPos = 0; qiShown.clear();
+}
+function openQuickIdea(surprise){
+  let el = document.getElementById('qi-panel');
+  el.hidden = false; document.body.style.overflow = 'hidden';
+  if (surprise){ qiMood = ''; }
+  qiBuild();
+  if (surprise && qiDeck.length){                             // 🎲 : au hasard parmi les 30 meilleures
+    const i = Math.floor(Math.random() * Math.min(30, qiDeck.length));
+    [qiDeck[0], qiDeck[i]] = [qiDeck[i], qiDeck[0]];
+  }
+  renderQuickIdea();
+}
+function closeQuickIdea(){ const el = document.getElementById('qi-panel'); if (el) el.hidden = true; document.body.style.overflow = ''; }
+function renderQuickIdea(){
+  const el = document.getElementById('qi-panel');
+  const m = qiMoment();
+  const it = qiDeck[qiPos];
+  const chips = (arr, cur, cls) => arr.map(([v, l]) => `<button class="${cls}${String(v) === String(cur) ? ' on' : ''}" data-v="${v}">${l}</button>`).join('');
+  let card;
+  if (!it){
+    card = `<div class="qi-empty">😕 Plus d'idée avec ces critères.<br><small>Allonge le temps ou change d'envie.</small><button class="qi-reset">↺ Revoir les idées écartées</button></div>`;
+  } else {
+    const r = it.r, x = recipeRating(r), d = difficulty(r);
+    const cov = it.cov && it.cov.covered ? it.cov : null;
+    const miss = cov ? cov.missing.filter(l => !STAPLE_RE.test(norm(l))) : [];
+    card = `<div class="qi-card" data-id="${esc(String(r.id))}">
+      <div class="qi-img">${r.img ? `<img src="${esc(r.img)}" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=qi-ph>🍲</div>'">` : '<div class="qi-ph">🍲</div>'}
+        <div class="qi-time">⏱️ ${fmtMin(totalMinutes(r))}</div></div>
+      <div class="qi-body">
+        <div class="qi-t">${esc(r.t)}</div>
+        <div class="qi-meta">${x ? `⭐ ${fmtRate(x.v)} <small>(${x.n} avis)</small> · ` : ''}${d.ico} ${d.lbl} · ${(r.ing || []).length} ingr.${favs.has(r.id) ? ' · ❤️' : ''}</div>
+        ${cov ? `<div class="qi-have">🧺 Tu as : ${cov.matched.slice(0, 5).map(esc).join(', ')}</div>
+          <div class="qi-miss">${miss.length ? `🛒 Il te manque : ${miss.slice(0, 4).map(l => esc(l)).join(', ')}${miss.length > 4 ? '…' : ''}` : '✅ Tu as tout ce qu\'il faut'}</div>` : ''}
+        <div class="qi-hint">Touche la carte pour la recette · glisse ← pour une autre</div>
+      </div></div>`;
+  }
+  el.innerHTML = `<div class="qi-head"><button class="qi-close" aria-label="Fermer">←</button><div class="qi-title">⚡ Vite, une idée ! <small>${m.lbl}</small></div><button class="qi-dice" aria-label="Surprends-moi">🎲</button></div>
+    <div class="qi-chips">${chips([[15, '15 min'], [20, '20 min'], [30, '30 min'], [45, '45 min']], qiTime, 'qi-t-btn')}</div>
+    <div class="qi-chips">${chips(QI_MOODS, qiMood, 'qi-m-btn')}</div>
+    <div class="qi-count">${qiDeck.length ? `${qiPos + 1} / ${qiDeck.length} idées` : ''}</div>
+    ${card}
+    ${it ? `<div class="qi-acts"><button class="qi-no" aria-label="Une autre">✕</button><button class="qi-fav" aria-label="Favori">${favs.has(it.r.id) ? '❤️' : '🤍'}</button><button class="qi-go">👩‍🍳 Je cuisine</button></div>` : ''}`;
+  el.querySelector('.qi-close').onclick = closeQuickIdea;
+  el.querySelector('.qi-dice').onclick = () => openQuickIdea(true);
+  el.querySelectorAll('.qi-t-btn').forEach(b => b.onclick = () => { qiTime = +b.dataset.v; try { localStorage.setItem('qiTime', qiTime); } catch(e){} qiBuild(); renderQuickIdea(); });
+  el.querySelectorAll('.qi-m-btn').forEach(b => b.onclick = () => { qiMood = b.dataset.v; qiBuild(); renderQuickIdea(); });
+  const rs = el.querySelector('.qi-reset'); if (rs) rs.onclick = () => { qiRefused = {}; qiSaveRefused(); qiBuild(); renderQuickIdea(); };
+  if (!it) return;
+  const next = () => { qiRefused[String(it.r.id)] = Date.now(); qiSaveRefused(); qiPos++; renderQuickIdea(); };
+  el.querySelector('.qi-no').onclick = next;
+  el.querySelector('.qi-fav').onclick = () => { if (favs.has(it.r.id)) favs.delete(it.r.id); else { favs.add(it.r.id); toast('❤️ Ajoutée aux favoris'); } saveFavs(); renderQuickIdea(); };
+  el.querySelector('.qi-go').onclick = () => { closeQuickIdea(); openDetail(it.r.id); openCook(it.r.id); };
+  const cardEl = el.querySelector('.qi-card');
+  let x0 = null, y0 = 0, dx = 0;
+  cardEl.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; }, { passive: true });
+  cardEl.addEventListener('touchmove', e => { if (x0 == null) return; dx = e.touches[0].clientX - x0; if (Math.abs(dx) > Math.abs(e.touches[0].clientY - y0)) cardEl.style.transform = `translateX(${dx}px) rotate(${dx / 25}deg)`; }, { passive: true });
+  cardEl.addEventListener('touchend', () => {
+    if (x0 == null) return; x0 = null;
+    if (dx < -90){ cardEl.style.transform = 'translateX(-120%) rotate(-12deg)'; setTimeout(next, 160); }
+    else if (dx > 90){ if (!favs.has(it.r.id)){ favs.add(it.r.id); saveFavs(); toast('❤️ Ajoutée aux favoris'); } cardEl.style.transform = ''; renderQuickIdea(); }
+    else { cardEl.style.transform = ''; if (Math.abs(dx) < 8){ closeQuickIdea(); openDetail(it.r.id); } }
+  });
+  cardEl.addEventListener('click', e => { if (!('ontouchstart' in window)){ closeQuickIdea(); openDetail(it.r.id); } });
 }

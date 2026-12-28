@@ -4,4 +4,6 @@
     <string name="title_activity_main">Recettes</string>
     <string name="package_name">com.laurent.recettes</string>
     <string name="custom_url_scheme">com.laurent.recettes</string>
+    <string name="shortcut_quick_short">⚡ Idée rapide</string>
+    <string name="shortcut_quick_long">⚡ Vite, une idée de recette</string>
 </resources>

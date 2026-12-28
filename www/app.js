@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.24';
+const APP_VERSION = '4.25';
 
 let ALL = [];
 let BASE = [];
@@ -998,6 +998,7 @@ function updateGridFold(){
   const fold = gridFoldable();
   const sc = document.querySelector('#cats .shortcuts'); if (sc) sc.hidden = !fold;
   const hf = document.getElementById('home-feeds'); if (hf) hf.classList.toggle('off', !fold);
+  const qh = document.getElementById('qi-home'); if (qh) qh.classList.toggle('off', !fold);
   btn.hidden = !fold;
   elStatus.hidden = fold;
   elGrid.hidden = fold && !gridOpen;
@@ -2327,28 +2328,28 @@ function applyLeafMode(leaf){
     elSearch.hidden = true;
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
     loadCocktails();
   } else if (isDiet){
     state.cats = [];
     state.diet = leaf;
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
     elSearch.hidden = false;
     renderGrid();
   } else if (MODE_CAT[leaf]){
     state.cats = [MODE_CAT[leaf]];
     document.getElementById('cats').hidden = true;
     document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true;
+    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
     elSearch.hidden = false;
     renderGrid();
   } else if (leaf === 'recipes'){
     state.cats = [];
     document.getElementById('cats').hidden = false;
     document.getElementById('daily').hidden = false;
-    document.getElementById('cellar-home').hidden = false; document.getElementById('home-feeds').hidden = false;
+    document.getElementById('cellar-home').hidden = false; document.getElementById('home-feeds').hidden = false; document.getElementById('qi-home').hidden = false;
     elSearch.hidden = !(searchOpen || elSearch.value);   // accueil épuré : la recherche s'ouvre depuis le menu ⋯
     renderGrid();
   } else {
@@ -4461,6 +4462,8 @@ async function init(){
     const panel = document.getElementById('cat-panel'); if (panel){ panel.hidden = false; fillCatPanel(panel); panel.scrollIntoView({block:'nearest'}); } });
   document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
   document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
+  document.getElementById('qi-home-btn').addEventListener('click', ()=> openQuickIdea());
+  document.getElementById('qi-dice-btn').addEventListener('click', ()=> openQuickIdea(true));
   document.getElementById('dup-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openDupPanel(); });
   document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
@@ -5191,6 +5194,7 @@ function scRefreshFavs(){
 function setupAndroidBack(){
   // Du plus prioritaire (modale au-dessus) au moins prioritaire (fiche).
   const CLOSERS = [
+    ['qi-panel',     closeQuickIdea],
     ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
     ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],
     ['dup-panel',    closeDupPanel],
