@@ -27,8 +27,19 @@ function applyPatch(r, patch){
   }
   return Object.keys(delta).length ? Object.assign({}, r, delta) : r;
 }
+// Doublons fusionnés (recipes-extra.json, « merged » : recette masquée → recette gardée).
+// Jamais masquée si elle a été modifiée ou rétablie par l'utilisateur, ou si la recette gardée manque.
+const unmerged = new Set(JSON.parse(localStorage.getItem('recetteUnmerged') || '[]'));
+function saveUnmerged(){ localStorage.setItem('recetteUnmerged', JSON.stringify([...unmerged])); }
+let mergedInto = new Map();
+function computeMerged(){
+  const have = new Set(BASE.map(r => String(r.id)));
+  mergedInto = new Map(Object.entries((EXTRA && EXTRA.merged) || {})
+    .filter(([a, k]) => have.has(a) && have.has(k) && !deleted.has(a) && !deleted.has(k) && !unmerged.has(a) && !edits[a]));
+}
 function mergeEdits(){
-  const base = BASE.filter(r=> !deleted.has(String(r.id))).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
+  computeMerged(); moveMergedData();
+  const base = BASE.filter(r=> !deleted.has(String(r.id)) && !mergedInto.has(String(r.id))).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
   const imp  = imports.filter(r=> !deleted.has(String(r.id))).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
   return [...base, ...imp];
 }
@@ -62,7 +73,11 @@ function tidyRecipe(r){
 }
 // Accès direct par identifiant (au lieu de parcourir les ~2 000 recettes à chaque fois).
 let BYID = new Map();
-function indexAll(){ BYID = new Map(ALL.map(r => [String(r.id), r])); }
+function indexAll(){
+  BYID = new Map(ALL.map(r => [String(r.id), r]));
+  // Un doublon fusionné reste joignable (planning, récents…) : il mène à la recette gardée.
+  mergedInto.forEach((k, a) => { if (BYID.has(k)) BYID.set(a, BYID.get(k)); });
+}
 const recipeById = (id) => BYID.get(String(id));
 function refreshAll(){ ALL = mergeEdits(); indexAll(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderGrid(); }
 
@@ -420,7 +435,8 @@ function matchKw(r, kw){
 const _restCache = new WeakMap();
 function restMinutes(r){
   if (_restCache.has(r)) return _restCache.get(r);
-  const st = norm(Array.isArray(r.steps) ? r.steps.join(' ') : (r.steps || ''));
+  // « Riz de la veille » : un reste à utiliser, pas une nuit d'attente.
+  const st = norm(Array.isArray(r.steps) ? r.steps.join(' ') : (r.steps || '')).replace(/riz( cuit)?( de)? la veille/g, 'riz');
   const re = /(refrigerer|refrigerateur|au frais|au froid|frigo|reposer|repos|mariner|marinade|lever|pousser|doubler de volume|congelateur|egoutter|infuser|tremper|dessaler|prendre|figer|refroidi|tiedir|tiedi)[^.]{0,40}?(\d+(?:[.,]\d+)?)\s*(h\b|heures?|min)/g;
   let m, w = 0, coolDone = false; const seen = new Set();
   while ((m = re.exec(st))){

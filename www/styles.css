@@ -1004,3 +1004,4 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .qi-go{flex:1;height:60px;border:none;border-radius:30px;background:var(--accent);color:#fff;font-weight:800;font-size:1.1em}
 .qi-empty{text-align:center;padding:40px 20px;color:var(--muted);font-size:1.05em}
 .qi-empty button{display:block;margin:16px auto 0;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700}
+.dup-hrow small{display:block;color:var(--muted);font-size:.82em}

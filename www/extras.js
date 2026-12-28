@@ -662,10 +662,10 @@ function renderDupPanel(){
         <button data-act="no">✓ Pas un doublon</button>
       </div></div>`).join('')
     : '<div class="status">Aucun doublon probable 🎉</div>';
-  const hidden = [...BASE, ...imports].filter(r => deleted.has(String(r.id)));
+  const hidden = [...BASE, ...imports].filter(r => deleted.has(String(r.id)) || mergedInto.has(String(r.id)));
   if (hidden.length) body.insertAdjacentHTML('beforeend', `<div class="dup-hidden"><div class="feed-label">🙈 Recettes masquées <span class="feed-count">${hidden.length}</span></div>
-    ${hidden.map(r => `<div class="dup-hrow"><span>${esc(r.t)}</span><button data-id="${esc(String(r.id))}">↺ Rétablir</button></div>`).join('')}</div>`);
-  body.querySelectorAll('.dup-hrow button').forEach(b => b.onclick = () => { deleted.delete(b.dataset.id); saveDeleted(); refreshAll(); toast('↺ Recette rétablie'); renderDupPanel(); });
+    ${hidden.map(r => `<div class="dup-hrow"><span>${esc(r.t)}${mergedInto.has(String(r.id)) ? `<small>Fusionnée avec « ${esc((recipeById(r.id) || {}).t || '')} »</small>` : ''}</span><button data-id="${esc(String(r.id))}">↺ Rétablir</button></div>`).join('')}</div>`);
+  body.querySelectorAll('.dup-hrow button').forEach(b => b.onclick = () => { if (mergedInto.has(b.dataset.id)){ unmerged.add(b.dataset.id); saveUnmerged(); } deleted.delete(b.dataset.id); saveDeleted(); refreshAll(); toast('↺ Recette rétablie'); renderDupPanel(); });
   body.querySelectorAll('.dup-r').forEach(d => d.onclick = () => openDetail(d.dataset.id));
   body.querySelectorAll('.dup-pair').forEach(pe => pe.querySelectorAll('button').forEach(b => b.onclick = () => {
     const { a, b: bb } = pairs[+pe.dataset.i];
@@ -802,7 +802,7 @@ function qiEligible(r){
   const t = totalMinutes(r);
   if (!t || t > qiTime) return false;
   if (restMinutes(r) > 0) return false;                       // repos, marinade, nuit au frais…
-  if (/\b(\d+\s*h\b|\d+\s*heures?|une nuit|toute la nuit|la veille|frigo|refrigerateur|congelateur|prendre|figer)/.test(qkHay(r).steps)) return false;
+  if (/\b(\d+\s*h\b|\d+\s*heures?|une nuit|toute la nuit|la veille|frigo|refrigerateur|congelateur|prendre|figer)/.test(qkHay(r).steps.replace(/riz( cuit)?( de)? la veille/g, 'riz'))) return false;
   if (/\b(aperitif|bouchee|canape|amuse|rillettes|dip|tartinade|verrine|sirop|remede|toux)/.test(norm(r.cat || '') + ' ' + qkHay(r).title)) return false;
   if (!(r.ing || []).length || !stepTexts(r.steps).length) return false;
   if (QI_SKIP.test(norm(r.cat || ''))) return false;
@@ -899,4 +899,15 @@ function renderQuickIdea(){
     else { cardEl.style.transform = ''; if (Math.abs(dx) < 8){ closeQuickIdea(); openDetail(it.r.id); } }
   });
   cardEl.addEventListener('click', e => { if (!('ontouchstart' in window)){ closeQuickIdea(); openDetail(it.r.id); } });
+}
+
+/* ---------- doublons fusionnés : favori et historique passent sur la recette gardée ---------- */
+function moveMergedData(){
+  let fv = false, ck = false;
+  mergedInto.forEach((k, a) => {
+    if (favs.has(a)){ favs.delete(a); favs.add(k); fv = true; }
+    if (cookedLog[a]){ cookedLog[k] = [...(cookedLog[k] || []), ...cookedLog[a]].sort((x, y) => x.ts - y.ts); delete cookedLog[a]; ck = true; }
+  });
+  if (fv) saveFavs();
+  if (ck) try { localStorage.setItem('cookedLog', JSON.stringify(cookedLog)); } catch(e){}
 }

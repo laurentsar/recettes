@@ -26438,7 +26438,8 @@
         "Remettre les noix, arroser de beurre persillé, saler, poivrer, ajouter un filet de jus de citron. Servir aussitôt avec des quartiers de citron."
       ],
       "url": "",
-      "vid": ""
+      "vid": "",
+      "pair": "dropbox:35684ad0-ba92-4d97-b0bf-c35730a0e4e1"
     },
     {
       "id": "stjacques:002",
@@ -29516,7 +29517,7 @@
       "img": "https://www.cookomix.com/wp-content/uploads/2016/08/moules-marinieres-thermomix-800x600.jpg",
       "url": "https://www.cookomix.com/recettes/moules-marinieres-thermomix/",
       "vid": "",
-      "pair": "moule:013"
+      "pair": "moule:010"
     },
     {
       "id": "tmx:076",
@@ -34429,7 +34430,8 @@
         "🧑 Deux solutions pour la cuisson : les cuire à la poêle dans du beurre en les faisant dorer de chaque côté, ou, les cuire au four : beurrer légèrement un plat à gratin, y répartir les tranches, verser le reste du mélange (ajouter du sucre si envie), laisser cuire à 180°C (thermostat 6) jusqu'à que les tranches soient dorées."
       ],
       "url": "https://www.marmiton.org/recettes/recette_pain-perdu_10975.aspx",
-      "img": "https://assets.afcdn.com/recipe/20170112/30531_w1024h1024c1cx1500cy1000.jpg"
+      "img": "https://assets.afcdn.com/recipe/20170112/30531_w1024h1024c1cx1500cy1000.jpg",
+      "pair": "dropbox:7d168342-eebd-4c12-b912-5201dbac798f"
     },
     {
       "id": "junior:020",
@@ -34669,7 +34671,8 @@
         "🧑 Versez le tout dans un moule, et enfournez à 180°C (thermostat 6)pendant 15 min..."
       ],
       "url": "https://www.marmiton.org/recettes/recette_brownies_16951.aspx",
-      "img": "https://assets.afcdn.com/recipe/20161114/26634_w1024h1024c1cx2736cy1824.jpg"
+      "img": "https://assets.afcdn.com/recipe/20161114/26634_w1024h1024c1cx2736cy1824.jpg",
+      "pair": "dropbox:0c0ff256-14a3-48ae-ae05-3852d1b57cbb"
     },
     {
       "id": "junior:029",
@@ -34839,7 +34842,8 @@
         "Les frites roussissent gâce au paprika et sont tout aussi croustillantes."
       ],
       "url": "https://www.marmiton.org/recettes/recette_frites-light-au-four_26853.aspx",
-      "img": "https://assets.afcdn.com/recipe/20171218/76121_w1024h1024c1cx1872cy2808cxt0cyt0cxb3744cyb5616.jpg"
+      "img": "https://assets.afcdn.com/recipe/20171218/76121_w1024h1024c1cx1872cy2808cxt0cyt0cxb3744cyb5616.jpg",
+      "pair": "af:008"
     },
     {
       "id": "junior:035",
@@ -38491,9 +38495,13 @@
         "crepepate:002",
         "crepepate:003",
         "crepepate:004",
-        "crepepate:005"
+        "crepepate:005",
+        "junior:017"
       ],
-      "head": "Pâte à Crêpes"
+      "head": "Pâte à Crêpes",
+      "labels": {
+        "junior:017": "Des plus raffinées"
+      }
     },
     {
       "name": "Pâte à pizza",
@@ -38507,7 +38515,8 @@
         "pizza:007",
         "pizza:008",
         "pizza:009",
-        "pizza:010"
+        "pizza:010",
+        "junior:030"
       ],
       "head": "Pâte à Pizza",
       "labels": {
@@ -38520,7 +38529,8 @@
         "pizza:007": "KitchenAid",
         "pizza:008": "Machine à pain",
         "pizza:009": "Facile au robot",
-        "pizza:010": "Maison (pizza hut )"
+        "pizza:010": "Maison (pizza hut )",
+        "junior:030": "Épaisse et moelleuse"
       }
     },
     {
@@ -38610,9 +38620,13 @@
         "potaufeu:002",
         "potaufeu:003",
         "potaufeu:004",
-        "potaufeu:005"
+        "potaufeu:005",
+        "dropbox:-2129200168"
       ],
-      "head": "Pot-au-feu"
+      "head": "Pot-au-feu",
+      "labels": {
+        "dropbox:-2129200168": "Léger, façon grand-mère"
+      }
     },
     {
       "name": "Punchs",
@@ -38700,6 +38714,7 @@
       "ids": [
         "sm:001",
         "sm:002",
+        "junior:020",
         "sm:003",
         "sm:004",
         "sm:005",
@@ -38712,7 +38727,8 @@
         "sm:003": "Ananas & Coco",
         "sm:004": "Myrtille",
         "sm:005": "Fruits des Bois",
-        "sm:006": "Fruits et légumes équilibre et détox"
+        "sm:006": "Fruits et légumes équilibre et détox",
+        "junior:020": "Fraises et banane, sans lait"
       }
     },
     {
@@ -39138,6 +39154,7 @@
       "name": "Omelettes du monde",
       "ids": [
         "omelette:013",
+        "junior:007",
         "omelette:014",
         "espagne:003",
         "omelette:015",
@@ -39152,7 +39169,8 @@
         "omelette:015": "Allemagne · paysanne",
         "omelette:016": "USA · jambon-poivrons (façon Denver)",
         "omelette:017": "Chine · egg foo young",
-        "omelette:018": "Iran · kuku sabzi"
+        "omelette:018": "Iran · kuku sabzi",
+        "junior:007": "France · nature au beurre"
       }
     },
     {
@@ -39179,6 +39197,93 @@
         "bouchee:004": "Thon apéritives",
         "tmx:069": "Thon au Thermomix"
       }
+    },
+    {
+      "name": "Quiche lorraine",
+      "ids": [
+        "bouchee:019",
+        "france:032"
+      ],
+      "labels": {
+        "bouchee:019": "Pâte feuilletée, gruyère",
+        "france:032": "Pâte brisée"
+      }
+    },
+    {
+      "name": "Moules crevettes et safran",
+      "ids": [
+        "moule:011",
+        "moule:012"
+      ],
+      "labels": {
+        "moule:011": "Sans crème",
+        "moule:012": "À la crème"
+      }
+    },
+    {
+      "name": "Caponata",
+      "ids": [
+        "italie:048",
+        "dropbox:-856383941"
+      ],
+      "labels": {
+        "italie:048": "Sicilienne",
+        "dropbox:-856383941": "Pignons et raisins"
+      }
+    },
+    {
+      "name": "Nems",
+      "ids": [
+        "asie:021",
+        "asie:032"
+      ],
+      "labels": {
+        "asie:021": "Porc et crevettes",
+        "asie:032": "Porc et crabe"
+      }
+    },
+    {
+      "name": "Crevettes à l'Airfryer",
+      "ids": [
+        "dropbox:812b90db-e11e-4298-a0b5-6e4cafa9a1ab",
+        "dropbox:2cf45bbf-b465-493a-bef1-e1ef0b61fc19"
+      ],
+      "labels": {
+        "dropbox:812b90db-e11e-4298-a0b5-6e4cafa9a1ab": "À l'espagnole, ail et cumin",
+        "dropbox:2cf45bbf-b465-493a-bef1-e1ef0b61fc19": "Paprika et citron"
+      }
+    },
+    {
+      "name": "Pommes de terre au parmesan",
+      "ids": [
+        "dropbox:b62fede1-e34c-45a2-a8a4-2c47a9d7f7b5",
+        "af:012",
+        "dropbox:539540ff-da79-472d-af73-4d136971d6dc"
+      ],
+      "labels": {
+        "dropbox:b62fede1-e34c-45a2-a8a4-2c47a9d7f7b5": "Panées, Airfryer",
+        "af:012": "En cubes, Airfryer",
+        "dropbox:539540ff-da79-472d-af73-4d136971d6dc": "En frites, au four"
+      }
+    },
+    {
+      "name": "Tortillas de blé",
+      "ids": [
+        "tortilla:001",
+        "tortilla:002"
+      ],
+      "labels": {
+        "tortilla:001": "À l'huile",
+        "tortilla:002": "Au beurre"
+      }
     }
-  ]
+  ],
+  "merged": {
+    "dropbox:474c017c-8d7b-428b-a607-ddf29fb4095c": "dropbox:1c831ee7-4902-41f6-a56b-c03501aeffe6",
+    "dropbox:47705959-5e54-4987-ab68-050dcdfe3e39": "dropbox:7d168342-eebd-4c12-b912-5201dbac798f",
+    "asie:001": "asie:020",
+    "italie:009": "italie:032",
+    "moule:013": "moule:010",
+    "corse:019": "corse:076"
+  }
 }
