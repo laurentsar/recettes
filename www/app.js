@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.26';
+const APP_VERSION = '4.27';
 
 let ALL = [];
 let BASE = [];
@@ -481,7 +481,7 @@ const _ANTIINFL_STRONG = ['curcuma','gingembre','saumon','sardine','maquereau','
 const _ANTIINFL_SUPPORT = ['ail','oignon','tomate','citron','olive','thym','romarin','cumin','cannelle'];
 
 
-const _MEAT_KWS = ['poulet','dinde','boeuf','veau','porc','agneau','canard','lapin','jambon','lardons','saucisse','chorizo','merguez','steak','viande','foie','rognon','magret','pigeon','pintade','caille','perdreau','pepperoni','salami','bacon','pancetta','coppa','bresaola','prosciutto','saucisson','figatelli','lonzu','andouille','andouillette','boudin','chipolata','mortadelle','rillettes','confit','gesier','cerf','sanglier','chevreuil','oie'];
+const _MEAT_KWS = ['poulet','dinde','boeuf','veau','porc','agneau','canard','lapin','jambon','lardons','saucisse','chorizo','chouriço','chourico','morcela','farinheira','presunto','merguez','steak','viande','foie','rognon','magret','pigeon','pintade','caille','perdreau','pepperoni','salami','bacon','pancetta','coppa','bresaola','prosciutto','saucisson','figatelli','lonzu','andouille','andouillette','boudin','chipolata','mortadelle','rillettes','confit','gesier','cerf','sanglier','chevreuil','oie'];
 
 const _KETO_INCLUDE = ['avocat','oeuf','fromage','amande','noix','saumon','boeuf','poulet','agneau','porc','canard','lardons','beurre','creme','parmesan','gruyere'];
 const _KETO_EXCLUDE = ['pates','pain','riz','pomme de terre','pommes de terre','patate','farine','sucre','cereale','mais','haricot','lentille','pois chiche','biscuit','couscous','semoule','boulgour','miel','sirop','banane','dattes','brick','feuilletee','brisee','blinis','tortilla'];

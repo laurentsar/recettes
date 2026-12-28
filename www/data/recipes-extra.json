@@ -1566,7 +1566,41 @@
     {
       "id": "corse:008",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Aziminu_corse.jpg/500px-Aziminu_corse.jpg",
-      "cat": "Corse, Soupe, Poisson, Entrée"
+      "cat": "Corse, Soupe, Poisson, Entrée",
+      "t": "Soupe aux poissons de roche",
+      "serv": "4 à 6 personnes",
+      "desc": "La soupe corse de poissons de roche, au fenouil et au zeste d'orange, servie avec de la rouille.\n\n📌 Recette Corsicathèque (source citée : Isulan).",
+      "ing": [
+        "Poissons de roche variés : petites rascasses, vives, sarrans, girelles, perches",
+        "1 morceau de murène",
+        "1 morceau de congre",
+        "1 gros oignon",
+        "1 demi-verre d'huile d'olive + 1 c. à café pour servir",
+        "1 belle tomate",
+        "½ litre d'eau, puis à ajuster",
+        "Un peu de fenouil",
+        "1 zeste d'orange (frais ou sec)",
+        "Thym et laurier",
+        "2 gousses d'ail",
+        "1 c. à café de pastis",
+        "Sel et poivre",
+        "Pain grillé frotté d'ail",
+        "Rouille"
+      ],
+      "steps": [
+        "Ces poissons, videz-les, et écaillez-les, les gros et les moyens tout au moins.",
+        "Dans une cocotte, faites revenir (pour 4 à 6 personnes), un gros oignon émincé dans un demi-verre d’huile d’olive. Quand il commence à dorer, ajoutez les poissons, une belle tomate fraîche coupée en morceaux, sans prendre la peine de l’éplucher, et laissez cuire 3 ou 4 minutes à feu vif, en remuant bien.",
+        "Ajoutez ensuite un demi-litre d’eau, du sel, un peu de fenouil, un zeste d’orange (frais ou sec), thym et laurier, et laissez cuire, en remuant de temps en temps.",
+        "Les poissons se défont et constituent très vite une sorte de pâte, à laquelle vous ajoutez encore de l’eau pour en faire une pâte assez liquide.",
+        "Quand tout cela a cuit à feu vif un quart d’heure à vingt minutes, posez une moulinette sur un saladier et broyez cette pâte jusqu’à en extraire tout le liquide.",
+        "Jetez ou donnez à vos chats ce qui reste dans la moulinette.",
+        "Rincez la cocotte, assez soigneusement pour qu’il ne reste pas d’arêtes, rincez la moulinette de la même manière, posez-la sur la cocotte et passez le bouillon à travers la moulinette, en tournant, mais sans trop presser. Il restera encore un peu de pulpe au fond de la moulinette. Jetez-la.",
+        "Le bouillon que vous aurez recueilli dans la cocotte ne contiendra plus de débris d’arêtes. Si ce bouillon est trop épais, ajoutez-y de l’eau, 2 gousses d’ail hachées très fin, une cuillerée à café de pastis, poivrez et laissez cuire à feu moyen 6 à 7 minutes.",
+        "La soupe est terminée. Ajoutez dans la soupière une cuillerée à café d’huile d’olive crue, et servez sur des tranches de pain grillé frottées d’ail, avec un peu de rouille à part.",
+        "Ne vous compliquez pas trop la vie pour la rouille faites-la en mélangeant simplement de la mayonnaise avec un peu du contenu d’un tube de harissa."
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Soupe-aux-poissons-de-roche",
+      "min": null
     },
     {
       "id": "corse:009",
@@ -1606,18 +1640,105 @@
     },
     {
       "id": "corse:020",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Anguilla_anguilla.jpg",
-      "cat": "Corse, Poisson, Plat"
+      "img": "https://static.750g.com/images/1200-675/8984f41bf717e387a4f3b1e9033a44f8/anguille-a-la-persillade-r58693.png",
+      "cat": "Corse, Poisson, Plat",
+      "t": "Anguille à la persillade",
+      "serv": "4 personnes",
+      "min": 15,
+      "desc": "Cette recette très facile permet de sublimer l'anguille.\n\n📌 Recette 750g de Chef Damien, notée 4,1/5 sur 47 avis (décembre 2026).",
+      "ing": [
+        "800 g d'anguilles",
+        "50 g de beurre",
+        "4 c. à s. de persil plat haché",
+        "1 c. à s. d'ail haché",
+        "1 filet d'huile",
+        "Piment d'Espelette",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Découpez vos anguilles en morceaux de 3 centimètres environ.",
+        "Chauffez l'huile dans une poêle. Sautez les tronçons d'anguille et salez légèrement. Cuisez une dizaine de minutes à feu assez vif pour bien colorer les anguilles.",
+        "Stoppez la cuisson et ajoutez le beurre, le persil et l'ail haché. Mélangez bien et dégustez aussitôt."
+      ],
+      "url": "https://www.750g.com/anguille-a-la-persillade-r58693.htm"
     },
     {
       "id": "corse:021",
-      "img": "",
-      "cat": "Corse, Plat, Volaille"
+      "img": "https://www.visit-corsica.com/var/ezflow_site/storage/images/media/images/2023/masterchef-2022/a-nepita4/36134792-1-fre-FR/a-nepita_large2.jpg",
+      "cat": "Corse, Plat, Poisson",
+      "t": "Filet de chapon, ravioles au brocciu",
+      "serv": "4 personnes",
+      "min": 105,
+      "desc": "Filets de chapon de mer, raviole au brocciu et blettes à la nepita.\n\n📌 Recette de l'Agence du tourisme de la Corse (chef Simon Andrews, A Nepita).",
+      "ing": [
+        "2 chapons d’environ 800 g",
+        "Pour les ravioles : 100 g de farine",
+        "2 œufs",
+        "Sel, poivre",
+        "200 g de brocciu fermier",
+        "1 petite pincée de nepita séchée",
+        "Pour le jus de bouillabaisse : Tête et arrêtes de chapon",
+        "1 oignon",
+        "½ fenouil",
+        "1 carotte",
+        "3 étoiles de badiane",
+        "80 g de concentré de tomate",
+        "200 ml de vin blanc",
+        "0,5 g de safran d’Ucciani",
+        "2 l d’eau",
+        "Huile d’olive",
+        "Pour la purée de celeri : 200 g de céleri rave",
+        "100 g de lait",
+        "100 g de crème",
+        "Pour les blettes : 1 botte de blettes",
+        "1 oignon de Sisco",
+        "1 pincée de nepita séchée."
+      ],
+      "steps": [
+        "Pour les chapons : Écailler, vider puis lever les filets et enlever les arrêtes centrales avec une pince à désarrêter. Réserver au frais.",
+        "Pour les ravioles : Pour la pâte à ravioles : mélanger la farine, un œuf et le sel à la main jusqu’à obtention d’une pâte lisse et homogène. Emballer avec du film étirable et réserver au réfrigérateur au moins 30 min.",
+        "Pour la farce au brocciu : mélanger le brocciu, un œuf, une petite pincée de nepita, saler et poivrer. Mélanger avec une fourchette. Confectionner les ravioles : rouler la pâte à ravioles au plus fin avec l’aide d’une machine à pâte, déposer environ 50 g de brocciu sur la pâte et placer une autre feuille de pâte à ravioles dessus. Puis avec un emporte-pièce couper des ravioles de 6 cm de diamètre (1 raviole par personne).",
+        "Pour le jus de bouillabaisse : Couper les têtes et arrêtes en morceaux. Faire revenir dans un faitout avec de l’huile d’olive les légumes coupés en morceaux et la badiane. Faire bien dorer et ajouter le concentré de tomate puis le vin blanc et l’eau. Faire réduire pendant 45 min, passer au chinois tamis et ajouter le safran. Laisser infuser minimum 10 min.",
+        "Pour la purée de céleri : Éplucher le céleri et le couper en petits morceaux de 2 cm de diamètre. Le mettre dans une casserole avec la crème et le lait, porter à ébullition et cuire pendant 15 min à feu doux. Mixer avec un blender électrique pour obtenir une purée très lisse.",
+        "Pour les blettes : Séparer les côtes et les verts de blettes avec l’aide d’un couteau. Couper les côtes en carrés et les verts en chiffonnade. Cuire les côtes à l’eau bouillante pendant 6 min puis le vert 1 min. Émincer un oignon très fin, cuire dans de huile d’olive à feu doux sans coloration puis ajouter les blettes et la nepita.",
+        "Pour le dressage : Faire cuire les filets de chapon à feu doux côté peau pendant 8 min puis réserver sur une assiette au chaud. Cuire les ravioles à l’eau bouillante pendant 2 min. Poser le filet de chapon sur les blettes, disposer la purée de céleri sur le côté, puis la raviole et le jus de bouillabaisse."
+      ],
+      "url": "https://www.visit-corsica.com/fr/La-destination-Corse/Gastronomie-et-saveurs/Recettes-corses/Filet-de-chapon-de-nos-cotes",
+      "catManual": true
     },
     {
       "id": "corse:022",
-      "img": "",
-      "cat": "Corse, Poisson, Plat"
+      "img": "https://static.750g.com/images/1200-675/dd1a1e1a21d876d2dae55f772b607ed6/denti-au-four-facon-nono.jpg",
+      "cat": "Corse, Poisson, Plat",
+      "t": "Denti au four façon Nono",
+      "serv": "6 personnes",
+      "min": 90,
+      "desc": "Le denti au four, un vrai régal aux saveurs du sud.\n\n📌 Recette 750g de Nono, notée 3,8/5 sur 11 avis (décembre 2026).",
+      "ing": [
+        "1 poisson denti",
+        "Branche de persil",
+        "Huile d'olive",
+        "12 pommes de terre (moyenne)",
+        "½ l de vin blanc sec",
+        "Huile d'olive",
+        "1 c. à s. de sauce tomate fraîche",
+        "1 bouquet de marjolaine",
+        "1 petit bouquet de fenouil sauvage",
+        "2 oignons (gros)",
+        "6 tomates bien mûres",
+        "2 gousses d'ail",
+        "1 citron du citron confit au sel ou à l'huile"
+      ],
+      "steps": [
+        "Bien nettoyer le poisson. Le sécher avec un linge propre. Le saler et le poivrer.",
+        "Déposer dans le corps du poisson une branche de fenouil et une branche de marjolaine.",
+        "Verser deux cuillères à soupe d'huile d'olive dans le plat à four et une cuillère à soupe de sauce tomate fraîche et y déposer le poisson.",
+        "Eplucher les pommes de terre, les laver, les couper en tranches fines et les déposer autour du poisson en les faisant se chevaucher les unes sur les autres. couper les citrons, les oignons en rondelles et les insérer par endroit entre les pommes de terre.",
+        "Couper les tomates en deux, ôter les pépins, saler et poivrer Les déposer autour du poisson en y ajoutant un hachis d'ail et persil, marjolaine et fenouil. Garder un peu de hachis pour en saupoudrer le poisson et les pommes de terre. Arroser le tout d'huile d'olive. Mettre le poisson.",
+        "Dans le four préalablement chauffé à 200° et le laisser cuire pendant 20 minutes. Au bout de ce laps de temps arroser de vin blanc et continuer la cuisson pendant 40 minutes en ayant pris soin de couvrir le poisson de papier d'aluminium afin qu'il ne se dessèche. L'arroser de temps en temps avec le jus de cuisson.",
+        "Surveiller la cuisson des pommes de terre qui doivent être très tendres. Si les pommes de terre sont toujours un peu ferme vous pouvez continuer la cuisson en recouvrant également celle-ci d'un papier d'aluminium pendant encore 10 à 15 mn."
+      ],
+      "url": "https://www.750g.com/denti-au-four-facon-nono-r16178.htm"
     },
     {
       "id": "corse:023",
@@ -1626,8 +1747,27 @@
     },
     {
       "id": "corse:024",
-      "img": "",
-      "cat": "Corse, Poisson, Plat"
+      "img": "https://static.750g.com/images/1200-675/55984e021661bb5e5aa3a8bbcc18a086/murene-grillee.png",
+      "cat": "Corse, Poisson, Plat",
+      "t": "Murène grillée",
+      "serv": "8 personnes",
+      "min": 15,
+      "desc": "Une idée de recette et de marinade qui vous permettra de cuisiner au barbecue du poisson.\n\n📌 Recette 750g de Paul T, notée 4,6/5 sur 17 avis (décembre 2026).",
+      "ing": [
+        "Sel",
+        "Poivre",
+        "Huile",
+        "Vinaigre",
+        "ail",
+        "2 murènes"
+      ],
+      "steps": [
+        "Retirez la queue et la tête du poisson. Puis, découpez la murène en gros morceaux.",
+        "Faites une marinade avec l'huile, le vinaigre, l'ail, le sel et le poivre. Laissez mariner 24 h dans celle-ci. Pensez à les retourner plusieurs fois.",
+        "Le lendemain, préparez une barbecue ou sur la fonction grill de votre four et disposez les morceaux de poisson marinés. Laissez-les cuire, côté ventre, lentement. Retournez-les souvent et mouillez régulièrement avec la marinade pour éviter que le poisson soit sec. La cuisson dure environ 5 minutes.",
+        "Bon appétit !"
+      ],
+      "url": "https://www.750g.com/murene-grillee-r38770.htm"
     },
     {
       "id": "corse:027",
@@ -1648,11 +1788,62 @@
     {
       "id": "corse:030",
       "img": "img/photos/corse-030.jpg",
-      "desc": "Lapin braisé à la corse avec une tête d'ail entière confit au vin blanc.\n\n📷 Photo : Manfred&Barbara Aulbach — CC BY-SA 3.0, Wikimedia Commons"
+      "desc": "Lapin rissolé, nappé d'une sauce à l'ail, au persil, aux noix et au vin blanc.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.\n\n📷 Photo : Manfred&Barbara Aulbach — CC BY-SA 3.0, Wikimedia Commons",
+      "t": "Lapin à la corse",
+      "serv": "6 personnes",
+      "min": 90,
+      "ing": [
+        "1 beau lapin de 1,8 kg",
+        "50 grammes de graisse, saindoux de préférence",
+        "30 grammes de cerneaux de noix",
+        "2 gousses d'ail",
+        "8 brins de persil",
+        "1 feuille de laurier",
+        "1 verre de vin blanc sec",
+        "1 verre à liqueur de fine d'alcool corse",
+        "Sel fin de cuisine",
+        "Poivre noir en grains du moulin.",
+        "On peut aussi utiliser le whisky corse à la place de l'alcool corse pour flamber."
+      ],
+      "steps": [
+        "Couper le lapin en morceaux. Faire revenir ceux-ci dans la graisse mise dans un sautoir à fond épais. Faire rissoler sans attacher. Laisser cuire ensuite à feu modéré pendant une heure. Saler et poivrer.",
+        "D'autre part hacher le foie du lapin avec de l'ail du persil et un fragment de laurier. Ajouter les noix pilées ainsi que le vin blanc corse. Le saler et le poivrer.",
+        "Faire mijoter le tout dans une casserole à part pour former une sauce onctueuse. Quand le lapin est cuit, dresser les morceaux sur un plat de service. Déglacer le fond de cuisson avec la sauce préparée à part. Le faire bouillir.",
+        "Y verser l'alcool hors du feu. Le flamber. Bien remuer. Napper les morceaux de lapin avec cette sauce."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/lapin-a-la-corse-20356/"
     },
     {
       "id": "corse:031",
-      "img": ""
+      "img": "https://www.recettes-et-terroirs.com/wp-content/uploads/2018/10/1274.jpg",
+      "t": "Grives aux cèpes et aux raisins secs",
+      "serv": "4 personnes",
+      "min": 52,
+      "desc": "Grives au beurre d'ail, cèpes au persil et raisins secs.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.",
+      "ing": [
+        "4 grives",
+        "600 grammes de petits cèpes",
+        "4 échalotes grises",
+        "40 grammes de raisins secs",
+        "1 bouquet de persil plat",
+        "10 cl d'huile d'olive",
+        "1 gousse d'ail",
+        "100 grammes de beurre graisse d'oie ou de canard",
+        "1 pincée de noix de muscade moulue",
+        "Sel fin de cuisine",
+        "Poivre noir en grains du moulin."
+      ],
+      "steps": [
+        "La veille :",
+        "Prendre un bol. Le remplir d'eau tiède. Y mettre à gonfler les raisins secs pendant une nuit. Le lendemain :",
+        "Nettoyer les cèpes et séparer les têtes des pieds. Hacher grossièrement les pieds. Peler et hacher finement les échalotes. Laver le persil, hacher les feuilles finement.",
+        "Faire chauffer 4 cuillères à soupe d'huile d'olive dans une poêle. Y verser en même temps le hachis d'échalotes, les pieds et les têtes des cèpes. Poser celles-ci sur le coté creux.",
+        "Laisser cuire doucement pendant 8 minutes en remuant. Puis, retourner les têtes. Remuer le hachis pour terminer la cuisson 12 minutes de l'autre côté. Saler et poivrer. Ajouter le persil et mélanger délicatement les raisins secs.",
+        "Réserver au chaud. Pendant la cuisson des cèpes, peler la gousse d'ail. La hacher finement. Couper le beurre en 4 portions. Les rouler chacune dans un peu d'ail. Farcir chaque grive de ce beurre aillé.",
+        "Faire chauffer un peu de graisse dans une sauteuse. Y poser les grives. Les faire saisir en les retournant sur toutes les faces. La cuisson dure 12 minutes. Saler, poivrer. Ajouter une pincée de noix de muscade rapée.",
+        "Les égoutter. Servir avec les cèpes au persil et aux raisins."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/grives-aux-cepes-et-aux-raisins-secs-1274/"
     },
     {
       "id": "corse:032",
@@ -1666,17 +1857,96 @@
     },
     {
       "id": "corse:034",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Civet_de_sanglier_en_Alsace.jpg/500px-Civet_de_sanglier_en_Alsace.jpg"
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Civet_de_sanglier_en_Alsace.jpg/500px-Civet_de_sanglier_en_Alsace.jpg",
+      "t": "Marcassin mariné au vin blanc",
+      "serv": "6 personnes",
+      "min": 80,
+      "desc": "Marcassin mariné deux jours au vin blanc, puis mijoté.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.",
+      "ing": [
+        "1,5 kg de morceaux de marcassin",
+        "50 grammes de beurre",
+        "75 cl de vin blanc sec",
+        "15 cl d'huile de tournesol",
+        "1 cuillerée à café de concentré de tomate",
+        "1 cuillère à soupe de farine tamisée",
+        "3 tomates charnues",
+        "2 carottes moyennes",
+        "2 oignons jaunes",
+        "3 gousses d'ail",
+        "1 bouquet garni",
+        "Sel fin de cuisine",
+        "Poivre noir en grains du moulin."
+      ],
+      "steps": [
+        "Deux jours avant la dégustation :",
+        "Émincer les oignons et les carottes en fines rondelles. Hacher l'ail. Prendre un saladier. Y faire macérer pendant 2 jours les morceaux de marcassin avec le vin blanc, l'huile, la carotte, l'oignon, l'ail et le bouquet garni.",
+        "Bien l'assaisonner. Le surlendemain :",
+        "Égoutter les morceaux de marcassin. Les faire revenir dans une cocotte avec le beurre fondu dans 10 cl d'huile de tournesol. Incorporer la farine tamisée en pluie. Bien remuer à la spatule de bois. Laisser dorer la viande.",
+        "Peler les tomates :",
+        "Inciser la peau et les mettre dans l'eau bouillante durant 30 secondes. Les égoutter et les passer sous l'eau glacée. La peau se décolle facilement. La cuisson :",
+        "Retirer les pépins et détailler les tomates en dés. Ajouter la marinade passée au tamis, le concentré de tomate, les tomates, du sel et du poivre. Porter le tout à ébullition. Ajouter 40 cl d'eau chaude.",
+        "Faire cuire à couvert pendant 30 minutes. Servir avec des pâtes fraîches, tagliatelles ou pâtes alsaciennes. Mettre la viande sur le plat de service. Filtrer la sauce à la passoire fine. Napper le plat de service. Servir aussitôt.",
+        "Les Conseils de Pierre :",
+        "Choisir le même vin en accompagnement du plat que celui qui a servi pour la cuisson du marcassin."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/marcassin-marine-au-vin-blanc-4923/"
     },
     {
       "id": "corse:036",
-      "img": "img/photos/corse-036.jpg",
+      "img": "https://static.750g.com/images/1200-675/37f10c4bd0025b5e5ec77b4564877727/poulet-a-la-sauge.png",
       "cat": "Corse, Poulet, Viande, Plat",
-      "desc": "Poulet rôti parfumé à la sauge fraîche du maquis, arrosé de vin blanc.\n\n📷 Photo : Father.Jack from Coventry, UK — CC BY 2.0, Wikimedia Commons"
+      "desc": "Des morceaux de poulet au sauge.\n\n📌 Recette 750g de Anne-Charlotte.",
+      "t": "Poulet à la sauge",
+      "serv": "5 personnes",
+      "min": 90,
+      "ing": [
+        "1 citron",
+        "1 c. à s. de farine",
+        "2 c. à s. d'huile d'olive",
+        "Sel ou sel fin",
+        "Poivre",
+        "7 cl de vermouth blanc sec",
+        "2 brins de thym",
+        "3 courgettes",
+        "2 gousses d'ail",
+        "10 feuilles de sauge",
+        "2 kg de poulets"
+      ],
+      "steps": [
+        "Découpez le poulet en morceaux. Assaisonnez-les et passez-les dans la farine.",
+        "Coupez les courgettes en rondelles et hachez l'ail.",
+        "Faites dorer les morceaux de poulet dans une sauteuse avec un peu d'huile. Réservez-les et placez les courgettes pour 5 min de cuisson. Saupoudrez de thym pour donner du goût. Mouillez avec du Vermouth.",
+        "Ajoutez les feuilles sauge. Laissez mijoter 1 bonne heure en remuant de temps à autre. Arrosez du jus de citron avant de servir."
+      ],
+      "url": "https://www.750g.com/poulet-a-la-sauge-r39862.htm"
     },
     {
       "id": "corse:037",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Plato_de_Alb%C3%B3ndigas.jpg/500px-Plato_de_Alb%C3%B3ndigas.jpg"
+      "img": "https://static.750g.com/images/1200-675/810fca441bd847c1bbd7f54d2df48d83/boulettes-img-6901.jpg",
+      "t": "Boulettes de viande moelleuses à la sauce tomate",
+      "serv": "20 pièces",
+      "min": 45,
+      "desc": "J'adore cette recette inspirée des boulettes italiennes. Elles sont très faciles à faire et c'est tellement réconfortant.\n\n📌 Recette 750g de Pascale Weeks, notée 4,7/5 sur 13 avis (décembre 2026).",
+      "ing": [
+        "600 g de tomates pelées concassées",
+        "350 g de boeuf haché",
+        "200 g de veau haché",
+        "50 g de pain rassis",
+        "30 g de parmesan râpé",
+        "1 oeuf",
+        "4 c. à s. de farine",
+        "3 feuilles de basilic",
+        "2 c. à s. d'huile d'olive",
+        "Sel ou sel fin",
+        "Poivre",
+        "300 g de riz"
+      ],
+      "steps": [
+        "Emiettez le pain dans un bol et recouvrez d’eau ou de lait. Laissez reposer 10 minutes puis pressez bien le pain entre vos mains pour retirer le liquide. Mettez la boule de pain dans un bol en la séparant du bout des doigts afin que le pain s’amalgame bien à la viande. Ajoutez les viandes hachées et mélangez à la main. Ajoutez l’œuf, le parmesan, salez et poivrez. Mélangez bien, formez des boulettes de la taille d’une grosse noix puis roulez-les entre vos mains. Réservez au frais pendant 15 minutes.",
+        "Passez les boulettes dans la farine, secouez-les puis déposez-les sur une assiette plate. Faites chauffer une sauteuse avec l’huile sur feu vif. Ajoutez les boulettes puis faites-les saisir pendant 3 minutes. Elles doivent être bien dorées. Ajoutez la Polpa, un peu de sel, les feuilles de basilic, 15 cl d’eau et mélangez délicatement. Baissez le feu, couvrez et laissez frémir. Faites cuire le riz selon les indications du paquet.",
+        "La viande va cuire à cœur sans se dessécher grâce à la Polpa qui elle va épaissir durant la cuisson. Vérifiez de temps en temps que le sauce n’accroche pas et rajouter éventuellement plus d’eau. Si en fin de cuisson la sauce est trop liquide, retirez le couvercle et prolongez la cuisson à découvert. Servez avec le riz."
+      ],
+      "url": "https://www.750g.com/boulettes-de-viande-moelleuses-a-la-sauce-tomate-r202675.htm"
     },
     {
       "id": "corse:038",
@@ -1695,12 +1965,65 @@
     {
       "id": "corse:042",
       "img": "img/photos/corse-042.jpg",
-      "desc": "Gigot d'agneau de lait corse rôti aux herbes du maquis et à l'ail.\n\n📷 Photo : CNEcija12345 — CC BY-SA 4.0, Wikimedia Commons"
+      "desc": "Gigot rôti, pesto de noisettes et tomme corse, carottes glacées au miel.\n\n📌 Recette de Michèle Grimigni, Corsicathèque.\n\n📷 Photo : CNEcija12345 — CC BY-SA 4.0, Wikimedia Commons",
+      "t": "Gigot d'agneau rôti, pesto aux saveurs corses et carottes au miel",
+      "ing": [
+        "1 gigot d'agneau d'environ 3 kg",
+        "12 grosses pommes de terre",
+        "12 carottes",
+        "miel de corse",
+        "50 gr de noisettes",
+        "1 demi botte de persil",
+        "2 gousses d'ail",
+        "100 gr de tomme corse râpée",
+        "huile d'olive",
+        "sel",
+        "poivre"
+      ],
+      "steps": [
+        "Préchauffer le four à 180°. Concasser les noisettes. Dans un mixer, mettre les noisettes, l'ail dégermé, le persil et la tomme corse râpée. Mixer pendant quelques minutes, saler et poivrer. Ajouter l'huile d'olive en filet.",
+        "Mixer et continuer à verser l'huile d'olive jusqu'à obtenir la consistance que vous préférez (plus ou moins liquide). Conserver à température ambiante. Avec le couteau, retirer le tampon sur la peau du gigot",
+        "Déposer dans un plat allant au four, huiler légèrement le gigot, saler et poivrer. Enfourner tout d'abord pour 30 min.",
+        "Préparer une casserole d'eau, une froide et une que vous portez à ébullition le temps d'éplucher les légumes. Eplucher les pommes de terre et les mettre dans la casserole d'eau froide. Porter à ébullition. Après 2 min d'ébullition retirer les pommes de terre de l'eau.",
+        "Eplucher les carottes et les tailler en bâtonnets d'1 cm d'épaisseur. Les plonger dans la casserole d'eau que vous aviez mis à bouillir pendant 15 min. Les retirer de l'eau.",
+        "Couper les pommes de terre en gros morceaux et chauffer une poêle avec un peu d'huile de tournesol. Colorer les morceaux de pommes de terre de chaque coté. Les déposer dans un plat allant au four.",
+        "Retourner l'agneau et remettre à cuire pour 20 min en enfournant aussi le plat de pommes de terre qui va finir de cuire en 20 min aussi. Chauffer un poêle avec 2 grosses noix de beurre et 2 cuillères à soupe de miel de Corse.",
+        "Dès que le mélange devient mousseux, déposer les carottes et remuer sans arreter la poêle pour qu'elles soient bien enrobées et aient une couleur glacée. Vérifier la cuisson du gigot.",
+        "Servir avec les pommes de terre, le pesto et les carottes !"
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Gigot-d-agneau-roti-Pesto-saveurs-corses-carottes-au-miel-les-recettes-de-Michele-Grimigni",
+      "min": null,
+      "serv": null
     },
     {
       "id": "corse:043",
       "img": "img/photos/corse-043.jpg",
-      "desc": "Agneau en morceaux mijoté longuement avec des pommes de terre et du vin blanc.\n\n📷 Photo : Zackgallagher — CC BY-SA 4.0, Wikimedia Commons"
+      "desc": "Épaule d'agneau mijotée au vin rouge et à la panzetta, à servir avec des pommes de terre.\n\n📌 Recette de Michèle Grimigni, Corsicathèque.\n\n📷 Photo : Zackgallagher — CC BY-SA 4.0, Wikimedia Commons",
+      "t": "Agneau à la corse",
+      "serv": "4 personnes",
+      "min": 45,
+      "ing": [
+        "1kg d’épaule d’agneau désossée",
+        "1 oignon",
+        "150gr de panzetta",
+        "2 gousses d’ail",
+        "vin rouge",
+        "thym",
+        "laurier",
+        "concentré de tomate",
+        "farine",
+        "sel poivre",
+        "huile d’olive"
+      ],
+      "steps": [
+        "Couper l’agneau en morceaux. Couper la panzetta en lardons. Ciseler l’oignon. Couper les gousses d’ail en 2 et enlever le germe.",
+        "Dans une cocotte, faire chauffer un filet d’huile d’olive et faire revenir l’oignon avec la panzetta. Puis les retirer de la cocotte.",
+        "Remettre à chauffer de l’huile d’olive et assaisonner la viande. Faire revenir les morceaux d’agneau jusqu’à ce qu’ils soient bien colorés. Ajouter une cuillère à café de concentré de tomate.",
+        "Et une cuillère à soupe de farine et bien mélanger. Ajouter les oignons et la panzetta. Verser le vin à mi hauteur et le laisser un peu s’évaporer. Ajouter l’ail, une demie feuille de laurier, du thym, sel et poivre.",
+        "Ajouter de l’eau pour couvrir à hauteur. Porter à ébullition et laisser mijoter au moins 40 min. Retirer les morceaux de viande. Mixer la sauce avec un mixeur plongeant.",
+        "Verser la sauce sur la viande et remettre a mijoter quelques minutes. Vous pouvez servir ce plat avec des pommes de terre à l’eau ou au four, ou bien avec des pâtes."
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Agneau-a-la-corse-les-recettes-de-Michele-Grimigni"
     },
     {
       "id": "corse:045",
@@ -1724,62 +2047,311 @@
       "id": "corse:052",
       "img": "img/photos/corse-052.jpg",
       "cat": "Corse, Légumes, Accompagnement",
-      "desc": "Courgettes rondes farcies au brocciu, ail et herbes fraîches, gratinées au four.\n\n📷 Photo : EgorovaSvetlana — CC BY-SA 4.0, Wikimedia Commons"
+      "desc": "Courgettes farcies au brocciu et à la menthe, cuites au four.\n\n📌 Recette de Michèle Grimigni, Corsicathèque.\n\n📷 Photo : EgorovaSvetlana — CC BY-SA 4.0, Wikimedia Commons",
+      "t": "Courgettes farcies au brocciu",
+      "serv": "4 personnes",
+      "min": 40,
+      "ing": [
+        "4 courgettes",
+        "500 gr de Brocciu",
+        "1 œuf",
+        "menthe",
+        "sel",
+        "poivre",
+        "chapelure",
+        "huile d’olive"
+      ],
+      "steps": [
+        "Préchauffer le four à 180°. Couper les courgettes en 2 dans le sens de la longueur. Retirer la chair au centre de chaque morceau. Blanchir les courgettes dans l’eau bouillante pendant 3 à 4 min.",
+        "Les retirer de l’eau et les laisser refroidir. Couper finement la moitié de la chair des courgettes. Hacher finement de la menthe fraiche. Dans un saladier, réunir la chair des courgettes et le brocciu.",
+        "Ajouter la menthe. Saler et poivrer. Ajouter un œuf et bien mélanger. Remplir les courgettes avec la farce. Saupoudrer de chapelure. Verser filet d’huile d’olive. Cuire environ 35 min."
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Courgettes-farcies-au-Brocciu-les-recettes-de-Michele-Grimigni"
     },
     {
       "id": "corse:053",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Alberg%C3%ADnies_farcides_estil_%22papoutsaki%22.jpg/500px-Alberg%C3%ADnies_farcides_estil_%22papoutsaki%22.jpg",
-      "cat": "Corse, Légumes, Accompagnement"
+      "cat": "Corse, Légumes, Accompagnement",
+      "t": "Aubergines à la bonifacienne",
+      "serv": "4 personnes",
+      "desc": "Aubergines farcies aux fromages corses et au pain, poêlées et servies avec une sauce tomate.\n\n📌 Recette de Michèle Grimigni, Corsicathèque.",
+      "ing": [
+        "2 grosses aubergines",
+        "200 gr de tomates",
+        "2 gousses d'ail",
+        "fromage de brebis frais",
+        "tomme corse",
+        "1 oignon",
+        "150gr de pain de mie",
+        "2 œufs",
+        "huile d'olive",
+        "huile de tournesol",
+        "sel",
+        "poivre",
+        "1 verre d'eau"
+      ],
+      "steps": [
+        "Plonger les tomates 10 secondes dans de l'eau bouillante puis dans de l'eau très froide. Couper les aubergines en 2. Les plonger dans l'eau bouillante et les laisser cuire 15 min. Hacher l'ail. Ciseler l'oignon.",
+        "Couper le fromage en 2. Hacher grossièrement la moitié du fromage. Couper la tomme en tranches. Hacher grossièrement. Retirer les aubergines de l'eau et les laisser égoutter. Hacher le pain de mie.",
+        "Peler, épépiner et couper en petits cubes les tomates. Retirer la chair des aubergines délicatement avec une cuillère. Hacher la chair des aubergines.",
+        "Dans un saladier, verser la chair des aubergines, les deux fromages, un peu d'ail, le pain de mie, du sel , du poivre et les œufs. Bien mélanger. Faire chauffer d'huile dans une poêle. Y faire suer l'oignon. Ajouter les tomates.",
+        "Ajouter du sel et du poivre. Ajouter le concentré de tomate. Ajouter un verre d'eau. Laisser cuire 20 min. Faire chauffer un de l'huile de tournesol dans une autre poêle. Farcir les aubergines.",
+        "Les déposer délicatement coté farce dans la poêle. Laisser cuire 5 à 6 min, les retourner et cuire encore 5 min. Servir avec la sauce!"
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Aubergines-a-la-Bonifacienne-les-recettes-de-Michele-Grimigni",
+      "min": null
     },
     {
       "id": "corse:056",
       "img": "img/photos/corse-056.jpg",
       "cat": "Corse, Légumes, Accompagnement",
-      "desc": "Fèves fraîches de printemps mijotées avec des lardons fumés et de l'oignon.\n\n📷 Photo : Kgbo — CC BY-SA 4.0, Wikimedia Commons"
+      "desc": "Fèves fraîches mijotées avec de la poitrine de porc et des oignons.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.\n\n📷 Photo : Kgbo — CC BY-SA 4.0, Wikimedia Commons",
+      "t": "Fèves au lard",
+      "serv": "4 personnes",
+      "min": 60,
+      "ing": [
+        "1kg 200 de fèves fraîches.",
+        "150 grammes de poitrine de porc demi sel.",
+        "2 oignons.",
+        "3 cuillères à soupe d'huile d'olive.",
+        "Sel fin de cuisine.",
+        "Poivre noir en grains du moulin."
+      ],
+      "steps": [
+        "Écosser les fèves. Les couvrir d'eau froide dans une casserole. Porter à frémissement. Les égoutter. Enlever la peau des graines. Mettre la poitrine dans une casserole d'eau froide. Porter à ébullition. Égoutter.",
+        "La couper en lardons. Éplucher, hacher les oignons. Faire chauffer l'huile dans une sauteuse. Faire revenir les lardons 5 minutes. Ajouter les oignons. Laisser blondir 3 minutes. Verser 20 cl d'eau. Couvrir.",
+        "Laisser cuire 20 minutes. Mélanger de temps en temps. Ajouter les fèves . Saler, poivrer. Laisser cuire 3 minutes seulement."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/feves-au-lard-5109/"
     },
     {
       "id": "corse:057",
       "img": "img/photos/corse-057.jpg",
       "cat": "Corse, Légumes, Accompagnement",
-      "desc": "Haricots rouges mijotés avec couenne de porc, tomates et herbes du maquis.\n\n📷 Photo : Horacio Cambeiro — CC BY-SA 3.0, Wikimedia Commons"
+      "desc": "Haricots secs mijotés avec prisuttu, figatellu et côte plate (la source ne donne pas de quantités).\n\n📌 Recette Corsicathèque.\n\n📷 Photo : Horacio Cambeiro — CC BY-SA 3.0, Wikimedia Commons",
+      "t": "Haricots soissons à la corse",
+      "min": 120,
+      "ing": [
+        "Haricots secs « Soissons »",
+        "un blanc de poireau",
+        "talon de prisutu un peu sec",
+        "figatellu",
+        "côte plate",
+        "concentre de tomate",
+        "sel, poivre",
+        "thym",
+        "laurier"
+      ],
+      "steps": [
+        "Faire tremper les haricots la veille. Le lendemain les mettre dans une marmite les couvrir d’eau froide ; porter à ébullition, puis égoutter.",
+        "Dans une cocotte, faire revenir le blanc de poireau coupé finement dans un peu d’huile d’olive. Ajouter le talon de prisutu coupé en dé, le figatellu coupé en morceaux, la côte plate. Faire revenir le tout puis ajouter deux cuillères à soupe de concentré de tomate.",
+        "Rajouter les haricots, sel, poivre, thym, laurier remuer le tout puis couvrir d’eau. Arriver à ébullition, baisser le feu, couvrir la cocotte et laisser cuire à feu doux jusqu’à ce que les haricots soient cuits."
+      ],
+      "url": "https://www.corsicatheque.com/Savoir-faire/Recettes/Haricots-soissons-a-la-Corse",
+      "serv": null
     },
     {
       "id": "corse:062",
       "img": "img/photos/corse-062.jpg",
       "cat": "Corse, Dessert, Tarte sucrée",
-      "desc": "Tarte au brocciu à la fleur d'oranger, proche du fiadone mais en version feuilletée.\n\n📷 Photo : Popo le Chien — CC0, Wikimedia Commons"
+      "desc": "Tarte corse à la brousse et à la fleur d'oranger, dans l'esprit de l'imbrucciata.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.\n\n📷 Photo : Popo le Chien — CC0, Wikimedia Commons",
+      "t": "Fiadone avec pâte (tarte à la brousse)",
+      "serv": "4 personnes",
+      "min": 55,
+      "ing": [
+        "1 pot de brousse de 400g",
+        "3 oeufs",
+        "100 g de sucre",
+        "1 c. à café de fleur d’oranger",
+        "1 pâte feuilletée"
+      ],
+      "steps": [
+        "Etaler la pâte dans un plat antiadhésif. Mélanger à la fourchette la brousse, le sucre, la fleur d’oranger, les jaunes d’oeufs. Ajouter les blancs battus en neige. Verser sur la pâte cuire environ 35-40 minutes à 200°C."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/fiadone-avec-pate-28049/"
     },
     {
       "id": "corse:064",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/500px-Crepes_dsc07085.jpg",
-      "cat": "Corse, Dessert, Crêpe sucrée"
+      "img": "https://www.visit-corsica.com/var/ezflow_site/storage/images/corsica/decouvrir-la-corse/terroir-et-gastronomie/50-recettes/i-migliacci/321524-7-fre-FR/I-migliacci_large2.jpg",
+      "cat": "Corse, Plat",
+      "t": "Migliacci",
+      "serv": "10 personnes",
+      "desc": "Galettes corses au fromage frais, cuites au four sur des feuilles de châtaignier.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.\n\n📷 Photo : Agence du tourisme de la Corse",
+      "ing": [
+        "400 g de farine",
+        "10 g de sel fin (2 pincées)",
+        "10 g de levure de boulanger",
+        "6 dl de petit-lait ou d'eau",
+        "800 g de fromage de chèvre ou de brebis (1 pièce), par exemple du brocciu",
+        "1 œuf",
+        "5 cl de lait",
+        "18 belles feuilles sèches de châtaignier"
+      ],
+      "steps": [
+        "Faites tremper les feuilles de châtaignier pendant 2 à 3 heures dans de l'eau.",
+        "Confectionnez la pâte : réunissez la farine et une pincée de sel dans une terrine. Délayez la levure avec le petit-lait ou l'eau tiède et versez progressivement sur la farine en travaillant énergiquement à l'aide d'une spatule en bois jusqu'à l'obtention d'une pâte molle. Coupez le fromage en petits dés et incorporez-les à la pâte.",
+        "Laissez pousser la pâte 2 heures environ à température ambiante.",
+        "Préchauffez votre four une vingtaine de minutes à 250 °C (thermostat 8).",
+        "Égouttez et épongez les feuilles de châtaignier. Disposez-les par 3 sur une plaque à pâtisserie de façon à former 6 cercles. Placez une boule de pâte sur chacun de ces cercles.",
+        "Préparez la dorure : dans un petit bol, fouettez l'œuf, le lait et une pincée de sel. Aplatissez chaque boule avec le dos de la main, puis dorez.",
+        "Laissez pousser 30 minutes environ, puis faites cuire les migliacci à four chaud (250 °C, th. 8) pendant 8 à 10 minutes environ."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/migliacci-corse-48743/",
+      "min": 32
     },
     {
       "id": "corse:065",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Foto.Linzertorte.JPG/500px-Foto.Linzertorte.JPG",
-      "cat": "Corse, Dessert, Tarte sucrée"
+      "cat": "Corse, Dessert, Tarte sucrée",
+      "t": "Tarte aux noisettes",
+      "min": 90,
+      "desc": "Tarte aux noisettes, à la crème et au café.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.",
+      "ing": [
+        "250 g de noisettes",
+        "50 g de beurre + 10 g pour le moule",
+        "70 g de sucre en poudre",
+        "2 gros oeufs",
+        "12 cl de crème fraîche",
+        "10 cl de café très fort",
+        "70 g de sucre brun",
+        "farine",
+        "250 g de pâte brisée",
+        "sucre glace"
+      ],
+      "steps": [
+        "Broyez grossièrement les noisettes au mixeur pour leur donner l'aspect du poivre mignonnette. Faites fondre le beurre à feu doux.",
+        "Mélangez le sucre en poudre, les oeufs et la crème fraîche dans un saladier. Quand l'ensemble est bien homogène, versez le café et le beurre fondu sans cesser de remuer, puis ajoutez le sucre brun et les noisettes hachées. Mélangez bien.",
+        "Préchauffez le four à 180°C (thermostat 6). Beurrez et farinez un moule à tarte de 28 cm de diamètre.",
+        "Sur le plan de travail légèrement fariné, étalez la pâte en un disque de 2 mm d'épaisseur, un peu plus grand que le moule. Garnissez le moule de pâte et découpez régulièrement le tour. Versez la crème aux noisettes dans le fond de tarte et étalez uniformement à l'aide d'une spatule.",
+        "Enfournez et faites cuire pendant environ 50 minutes, en couvrant de papier d'aluminium en cours de cuisson si la surface colore trop rapidement. Laissez refroidir et saupoudrez la surface de sucre glace. Bon appétit !"
+      ],
+      "url": "https://www.recettes-et-terroirs.com/tarte-aux-noisettes-de-thomas-48632/",
+      "serv": null
     },
     {
       "id": "corse:066",
-      "img": "img/photos/corse-066.jpg",
+      "img": "https://static.750g.com/images/1200-675/333539bdd66382f151cc385db87318dc/beignets-aux-pommes.jpeg",
       "cat": "Corse, Dessert, Viennoiserie",
-      "desc": "Beignets moelleux aux pommes parfumés au cédrat corse confit, frits à l'huile.\n\n📷 Photo : Man vyi — domaine public, Wikimedia Commons"
+      "desc": "Amateurs de fruits, vous avez envie de beignets avec des véritables morceaux de pommes dedans et pas de la confiture ou de la compote du commerce ? Ne cherchez plus, vous avez trouvé la recette idéale. En effet, elle est vraiment facile à faire et délicieuse. D'ailleurs, malgré une cuisson dans une casserole ou une friteuse remplie d'huile, les beignets ne seront pas trop gras. Ensuite, pour une fois, vous n'allez pas avoir besoin de laisser reposer la pâte à beignets pendant plusieurs heures à température ambiante. Après avoir mélangé les ingrédients, vous n'avez plus qu'à façonner vos beignets et à entamer la cuisson. Une fois que vos beignets sont chauds, égouttez les surplus d'huile avec un morceau d'essuie-tout et saupoudrez-les avec un peu de sucre en poudre ou de sucre glace. Vos invités vont se régaler !\n\n📌 Recette 750g de Mamzelle Eva du blog Pour ceux qui aiment cuisiner, notée 4,2/5 sur 269 avis (décembre 2026).",
+      "t": "Beignets aux pommes",
+      "serv": "4 personnes",
+      "min": 15,
+      "ing": [
+        "2 pommes Golden",
+        "125 g de farine",
+        "Sucre",
+        "1 oeuf",
+        "15 g de sucre en poudre ou sucre semoule",
+        "10 cl de lait",
+        "Huile de friture",
+        "½ sachet de levure chimique",
+        "Cannelle",
+        "1 pincée de sel ou sel fin"
+      ],
+      "steps": [
+        "Dans un saladier, versez la farine, le sucre et la levure.",
+        "Creusez un puits et déposez le jaune d'oeuf et la pincée de sel.",
+        "Remuez, et versez le lait progressivement, en trois fois.",
+        "Quand la pâte est bien homogène, ajoutez le blanc d'oeuf monté en neige.",
+        "Épluchez les pommes, enlevez le trognon et coupez des lamelles.",
+        "Faites chauffer de l'huile.",
+        "Trempez les rondelles de pommes dans la pâte.",
+        "Faites-les frire 2-3 min par côté.",
+        "Posez-les sur du papier absorbant.",
+        "Saupoudrez les beignets de sucre et de cannelle quand ils sont encore chauds."
+      ],
+      "url": "https://www.750g.com/beignets-aux-pommes-r47789.htm"
     },
     {
       "id": "corse:068",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Brousse.JPG/500px-Brousse.JPG",
-      "cat": "Corse, Dessert, Biscuit"
+      "img": "https://www.recettes-corses.fr/wp-content/uploads/2016/03/beignets_au_brocciu.jpg",
+      "cat": "Corse, Dessert, Biscuit",
+      "t": "Beignets au brocciu",
+      "serv": "50 beignets",
+      "desc": "Beignets corses au brocciu et à la liqueur de myrte, saupoudrés de sucre glace.\n\n📌 Recette recettes-corses.fr.",
+      "ing": [
+        "500 gr de brocciu",
+        "500 gr de farine",
+        "2 oeufs",
+        "25 cl d’eau",
+        "1 sachet de levure",
+        "1 C à S de liqueur de myrte (ou autre)",
+        "1 pincée de sel",
+        "Du sucre glace"
+      ],
+      "steps": [
+        "Pour préparer ces beignets au brocciu, la recette est simple et rapide :",
+        "Mélangez dans un premier temps la farine, le sachet de levure, les 2 œufs, la liqueur et la pincée de sel dans un récipient. Il faut bien remuer vigoureusement pour obtenir une pâte lisse sans grumeaux.",
+        "Petite astuce : mélangez les œufs et le sucre puis ajoutez y la farine au fur et à mesure.",
+        "Ajoutez y l’eau petit à petit.",
+        "Ensuite, il faut laisser la pâte reposer 1 à 2 heures",
+        "Dans un bol ou autre petit saladier, écrasez le brocciu à la fourchette grossièrement. Incorporez le brocciu écrasé dans la préparation précédente et mélangez grossièrement.",
+        "Concevez des boules de pâte de petites tailles entre deux cuillères par exemple.",
+        "Déposez les dans le panier de la friteuse pendant 4 minutes.",
+        "N’en mettez pas trop dans la friteuse afin qu’il ne restent pas collés entre eux : des séries de 10 petits beignets suffisent amplement.",
+        "Les beignets au brocciu vont commencer à se colorer et se décoller les uns des autres. Au bout de 4 min environ, les beignets sont cuits et prêts à être égouttés et enrobés de sucre !",
+        "Déposez les brièvement sur une feuille de papier absorbant.",
+        "Une fois tous les beignets cuits, saupoudrez de sucre glace.",
+        "Voilà, vos beignets au brocciu sont terminés, il reste maintenant à les déguster."
+      ],
+      "url": "https://www.recettes-corses.fr/beignets-au-brocciu/",
+      "min": null
     },
     {
       "id": "corse:069",
-      "img": "img/photos/corse-069.jpg",
+      "img": "https://www.visit-corsica.com/var/ezflow_site/storage/images/corsica/decouvrir-la-corse/terroir-et-gastronomie/50-recettes/i-panzarotti/416909-6-fre-FR/I-Panzarotti_large2.jpg",
       "cat": "Corse, Dessert, Biscuit",
-      "desc": "Chaussons frits fourrés au brocciu et aux raisins secs, légèrement sucrés.\n\n📷 Photo : 8w9d — CC0, Wikimedia Commons"
+      "desc": "Petits beignets ronds à la farine de pois chiche, spécialité de Bastia pour la Saint-Joseph.\n\n📌 Recette de l'Agence du tourisme de la Corse (ferme-auberge Campu di Monte, Murato).",
+      "t": "Panzarotti",
+      "serv": "6 personnes",
+      "ing": [
+        "500g de farine de pois chiche",
+        "600g de farine de blé",
+        "4 oeufs",
+        "1.5 litre d'eau",
+        "1 sachet de levure",
+        "500g de sucre",
+        "1 zeste de citron",
+        "1 petit verre de rhum"
+      ],
+      "steps": [
+        "La veille,la farine de pois chiche est cuite à l'eau froide pendant environ 1/2 heure en la remuant régulièrement.",
+        "Le lendemain, l'appareil ainsi obtenu est mouliné. On y incorpore les oeufs, la farine, la levure délayée dans le rhum et le zeste de citron râpé.",
+        "Le tout est travaillé avec soin jusqu'à devenir une pâte de texture élastique.",
+        "Une fois reposée, cette pâte est découpée en boulettes que l'on plonge dans l'huile chaude.",
+        "Après quelques minutes, les beignets sont retirés, déposés sur du papier absorbant et saupoudrés de sucre."
+      ],
+      "url": "https://www.visit-corsica.com/fr/La-destination-Corse/Gastronomie-et-saveurs/Recettes-corses/I-Panzarotti",
+      "min": null
     },
     {
       "id": "corse:070",
-      "img": "",
-      "cat": "Corse, Dessert, Viennoiserie"
+      "img": "https://www.recettes-et-terroirs.com/wp-content/uploads/2018/10/719.jpg",
+      "cat": "Corse, Dessert, Viennoiserie",
+      "t": "Chaussons au bruccio",
+      "serv": "4 personnes",
+      "min": 55,
+      "desc": "Chaussons frits au bruccio, aux zestes d'orange et de citron.\n\n📌 Recette du site Recettes & Terroirs, de Pierre Marchesseau.",
+      "ing": [
+        "250 grammes de farine tamisée",
+        "215 grammes de sucre semoule",
+        "1 oeuf extra frais",
+        "125 grammes de beurre ramolli",
+        "2 oranges non traitées",
+        "2 citrons non traités",
+        "1 kg de bruccio",
+        "2 cuillerées à soupe d'eau de vie",
+        "25 cl d'huile d'arachide",
+        "Sel fin de cuisine."
+      ],
+      "steps": [
+        "Préparer tout d'abord une pâte brisée. Tamiser la farine dans une terrine. Ajouter 15 grammes de sucre et 1 pincée de sel, incorporer l'oeuf entier et le beurre en parcelles, en fraisant la pâte.",
+        "Puis, amalgamer le tout avec 15 cl d'eau froide. Ramasser la pâte en boule. La laisser reposer dans le réfrigérateur pendant 1 heure. La mettre dans un linge humide. Laver les fruits et les essuyer. Puis, râper les zestes.",
+        "Émietter le bruccio dans une terrine. Ajouter le sucre en poudre, l'eau de vie et les zestes des agrumes. Malaxer jusqu'à consistance homogène. Sortir la pâte du réfrigérateur. L'abaisser sur le plan de travail.",
+        "Découper des ronds de pâte avec un emporte-pièce ou un verre renversé. Déposer sur chaque rond 2 cuillerées à soupe bien pleines de farce. Puis, les refermer en demi lune.",
+        "Faire chauffer l'huile d'arachide dans une grande poêle. Y faire frire 5 beignets, pas plus. Les égoutter lorsqu'ils sont dorés, avant que l'intérieur ne soit cuit. Les servir tièdes, une fois qu'ils sont tous cuits."
+      ],
+      "url": "https://www.recettes-et-terroirs.com/chaussons-au-bruccio-719/"
     },
     {
       "id": "espagne:012",
@@ -1827,58 +2399,339 @@
     },
     {
       "id": "portugal:002",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Acorda09_%28cropped%29.jpg/500px-Acorda09_%28cropped%29.jpg",
-      "cat": "Portugal, Soupe, Entrée"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2015/04/crqunbrwseya-1.jpg",
+      "cat": "Portugal, Soupe, Entrée",
+      "t": "Açorda alentejana à la morue",
+      "serv": "4 personnes",
+      "min": 40,
+      "desc": "Soupe de pain de l'Alentejo à l'ail et à la coriandre, avec morue effeuillée et œuf poché.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "ing": [
+        "1 pavé de morue dessalée (environ 300 g)",
+        "4 tranches de pain de l'Alentejo (pain de campagne)",
+        "4 œufs",
+        "6 gousses d'ail",
+        "10 cl d'huile d'olive",
+        "10 cl de vinaigre",
+        "1 bouquet de coriandre",
+        "2 l d'eau",
+        "Sel"
+      ],
+      "steps": [
+        "Éplucher les gousses d'ail et les couper en lamelles. Verser l'huile d'olive dans une casserole, ajouter l'ail et faire revenir 2 minutes sans cesser de remuer.",
+        "Ajouter l'eau, laisser bouillir à feu doux, assaisonner d'une pincée de sel, ajouter la morue et laisser cuire. Retirer du feu, laisser refroidir, ôter la peau et les arêtes et effeuiller la morue. Réserver le bouillon.",
+        "Mettre une casserole d'eau sur le feu, ajouter le vinaigre et porter à ébullition. Baisser le feu au minimum, ajouter les œufs un par un et les pocher environ 4 minutes. Les retirer et réserver.",
+        "Disposer les tranches de pain dans les assiettes, ajouter la coriandre, arroser du bouillon de morue, puis ajouter la morue effeuillée et un œuf. Servir aussitôt."
+      ],
+      "url": "https://teleculinaria.pt/receitas/acorda-alentejana-com-bacalhau/"
     },
     {
       "id": "portugal:003",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bouillabaisse_04.jpg/500px-Bouillabaisse_04.jpg",
-      "cat": "Portugal, Soupe, Entrée"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2022/02/dxu3ozfx7enn.jpg",
+      "cat": "Portugal, Soupe, Entrée",
+      "t": "Sopa de peixe à moda da terra (soupe de poisson)",
+      "serv": "4 personnes",
+      "min": 90,
+      "desc": "Soupe de poisson portugaise au merlu, aux moules et à la tomate.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "ing": [
+        "500 g de merlu ou autre poisson",
+        "500 g de moules",
+        "1 boîte de tomates en morceaux (390 g)",
+        "1 oignon",
+        "2 gousses d'ail",
+        "1 sachet de soupe instantanée aux fruits de mer (environ 75 g)",
+        "1,5 l d'eau",
+        "10 cl d'huile d'olive",
+        "Coriandre hachée",
+        "Sel et piri-piri"
+      ],
+      "steps": [
+        "Mettre l'eau à chauffer dans une casserole, saler et ajouter le poisson. Laisser cuire, égoutter en gardant le bouillon. Laisser refroidir le poisson, retirer la peau et les arêtes et l'effeuiller.",
+        "Éplucher et hacher l'oignon et l'ail. Chauffer l'huile d'olive dans une casserole et les faire revenir sans coloration. Ajouter la tomate en morceaux et laisser un peu réduire.",
+        "Ajouter le bouillon de poisson filtré et, à ébullition, les moules. Délayer à part la soupe instantanée dans un peu d'eau et l'ajouter au bouillon.",
+        "Ajouter enfin le poisson effeuillé, le piri-piri et la coriandre. Porter à ébullition, rectifier l'assaisonnement et servir.",
+        "Conseil de la source : pour enrichir la soupe, ajouter 100 g de macaronis."
+      ],
+      "url": "https://teleculinaria.pt/receitas/sopa-de-peixe-a-moda-da-terra/"
     },
     {
       "id": "portugal:005",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Bacalhau_com_natas.jpg/500px-Bacalhau_com_natas.jpg",
-      "cat": "Portugal, Poisson, Plat"
+      "img": "https://www.portugueserecipes.ca/uploads/261222173655.webp",
+      "cat": "Portugal, Poisson, Plat",
+      "t": "Bacalhau com natas (morue à la crème)",
+      "serv": "6 personnes",
+      "min": 70,
+      "desc": "Gratin portugais de morue, pommes de terre frites et crème.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 71 avis (décembre 2026).",
+      "ing": [
+        "3 gros filets de morue dessalés (environ 680 g)",
+        "2 c. à s. de farine (environ 16 g)",
+        "1,5 l de lait",
+        "35 cl de crème entière",
+        "2 gros oignons (environ 300 g)",
+        "Huile d'olive",
+        "Fromage râpé",
+        "Pommes de terre (environ 900 g conseillés)",
+        "Beurre pour le plat",
+        "Huile de friture",
+        "Persil haché pour servir"
+      ],
+      "steps": [
+        "Cuire la morue dans le lait jusqu'à ce qu'elle soit tendre.",
+        "Éplucher les pommes de terre, les couper en cubes moyens et les frire jusqu'à ce qu'elles soient dorées.",
+        "Retirer la morue du lait et réserver le lait pour la sauce.",
+        "Ôter la peau et les arêtes de la morue et l'effeuiller à la main.",
+        "Faire revenir les oignons émincés dans l'huile d'olive, dans une grande casserole, jusqu'à ce qu'ils soient fondants et translucides.",
+        "Ajouter la morue effeuillée et mélanger.",
+        "Incorporer la farine en remuant sans cesse, en versant peu à peu assez de lait de cuisson pour couvrir le poisson.",
+        "Laisser frémir un court instant puis retirer du feu.",
+        "Préchauffer le four à 180 °C.",
+        "Ajouter les pommes de terre frites, la moitié de la crème et une poignée de fromage râpé.",
+        "Verser dans un plat à four beurré et répartir le reste de crème sur le dessus.",
+        "Remuer légèrement à la fourchette et couvrir généreusement de fromage râpé.",
+        "Enfourner 20 minutes à 180 °C, jusqu'à ce que le dessus soit doré et bouillonnant.",
+        "Parsemer de persil et servir avec une salade verte."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/925/14/bacalhau-com-natas-recipe-portuguese-cod-with-cream"
     },
     {
       "id": "portugal:006",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bacalhau_%C3%A0_Gomes_de_S%C3%A1.jpg/500px-Bacalhau_%C3%A0_Gomes_de_S%C3%A1.jpg",
-      "cat": "Portugal, Poisson, Plat"
+      "img": "https://www.portugueserecipes.ca/uploads/261215194416.webp",
+      "cat": "Portugal, Poisson, Plat",
+      "t": "Bacalhau à Gomes de Sá",
+      "serv": "4 personnes",
+      "min": 355,
+      "desc": "Le gratin de morue de Porto : pommes de terre, oignons, œufs durs et olives noires.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 5/5 sur 23 avis (décembre 2026).",
+      "ing": [
+        "450 g de morue salée",
+        "5 pommes de terre moyennes",
+        "2 oignons en fines rondelles",
+        "2 gousses d'ail hachées",
+        "1 feuille de laurier",
+        "3 œufs durs en tranches",
+        "Huile d'olive",
+        "Persil",
+        "Lait",
+        "Olives noires",
+        "Sel, poivre"
+      ],
+      "steps": [
+        "Faire tremper la morue 4 heures dans 4 litres d'eau. (Note ajoutée, hors recette d’origine : selon son épaisseur et sa salinité, une morue salée séchée peut demander 24 à 48 heures de trempage au réfrigérateur, en changeant l'eau plusieurs fois.)",
+        "Faire bouillir la morue avec assez de lait pour la couvrir, la laisser infuser environ 1 heure, puis l'égoutter et l'effeuiller à la main en retirant la peau et les arêtes.",
+        "Cuire les pommes de terre et les œufs dans de l'eau salée.",
+        "Pendant ce temps, faire revenir les oignons, l'ail et le laurier dans une bonne quantité d'huile d'olive.",
+        "Ajouter la morue effeuillée aux oignons et cuire quelques minutes en remuant.",
+        "Quand les pommes de terre sont cuites, les peler et les couper en rondelles.",
+        "Ajouter les pommes de terre et le persil haché à la morue, cuire environ 5 minutes, saler et poivrer.",
+        "Préchauffer le four à 200 °C. Verser le tout dans un plat à four, disposer les olives et les œufs dessus et enfourner environ 10 minutes."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/1255/14/bacalhau-a-gomes-de-sa-portuguese-salt-cod-casserole"
     },
     {
       "id": "portugal:007",
-      "img": "img/photos/portugal-007.jpg",
+      "img": "https://teleculinaria.pt/wp-content/uploads/2020/04/plrbtytoosnu.jpg",
       "cat": "Portugal, Poisson, Plat",
-      "desc": "Morue rôtie au four sur lit de légumes, simple et savoureux.\n\n📷 Photo : Xemenendura — CC BY-SA 3.0, Wikimedia Commons"
+      "desc": "Pavés de morue panés aux herbes, rôtis sur un lit de pain, de poivrons et d'épinards.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "t": "Bacalhau assado no forno (morue rôtie au four)",
+      "serv": "4 personnes",
+      "min": 120,
+      "ing": [
+        "4 pavés de morue dessalés",
+        "6 grandes tranches de pain bis",
+        "1 poivron vert",
+        "1 poivron rouge",
+        "1 poivron jaune",
+        "1 gros oignon",
+        "7 gousses d'ail",
+        "300 g de feuilles d'épinards",
+        "250 g de chapelure",
+        "10 cl d'huile d'olive",
+        "1 petit bouquet de persil",
+        "1 petit bouquet de coriandre",
+        "1 feuille de laurier",
+        "Lait",
+        "Sel et poivre noir"
+      ],
+      "steps": [
+        "Nettoyer les poivrons et les couper en lanières dans la longueur ; éplucher l'oignon et le couper en lanières ; éplucher et hacher l'ail ; laver, sécher et hacher le persil et la coriandre.",
+        "Chauffer l'huile d'olive dans une casserole. Ajouter l'oignon, la moitié de l'ail et le laurier et laisser légèrement dorer. Ajouter les poivrons et les épinards, saler et poivrer. Mélanger, retirer le laurier et ôter du feu.",
+        "Verser un peu de lait dans une assiette creuse et y passer les tranches de pain. Les disposer en deux couches dans un plat à four et répartir les légumes dessus.",
+        "Mélanger la chapelure avec le reste d'ail, le persil, la coriandre et une pincée de poivre. Passer les pavés de morue dans ce mélange et les poser sur les légumes. Enfourner à 185 °C (four préchauffé) jusqu'à ce que ce soit doré. Servir aussitôt."
+      ],
+      "url": "https://teleculinaria.pt/receitas/bacalhau-assado-no-forno/"
     },
     {
       "id": "portugal:008",
-      "img": "img/photos/portugal-008.jpg",
+      "img": "https://teleculinaria.pt/wp-content/uploads/2023/09/5s7yunjgturn.jpg",
       "cat": "Portugal, Poisson, Plat",
-      "desc": "Beignets de morue à la portugaise, croustillants et savoureux.\n\n📷 Photo : Pataniscas de Bacalhau — CC BY 4.0, Wikimedia Commons"
+      "desc": "Beignets plats portugais à la morue effeuillée, à l'oignon et au persil.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "t": "Pataniscas de bacalhau (beignets de morue)",
+      "serv": "4 personnes",
+      "min": 80,
+      "ing": [
+        "600 g de morue",
+        "4 œufs",
+        "4 c. à s. de farine",
+        "1 oignon",
+        "1 petit bouquet de persil",
+        "Sel et poivre",
+        "Huile de friture"
+      ],
+      "steps": [
+        "Dessaler la morue à l'avance. Le jour même, l'égoutter, retirer la peau et les arêtes et l'effeuiller finement.",
+        "Dans un saladier, bien mélanger les œufs et la farine jusqu'à obtenir une pâte homogène et légèrement liquide. Si besoin, ajouter un peu d'eau.",
+        "Éplucher l'oignon, le hacher très finement et l'ajouter, avec le persil haché et la morue ; saler, poivrer et mélanger.",
+        "Frire des cuillerées de pâte dans un bain d'huile jusqu'à ce qu'elles soient bien dorées des deux côtés. Égoutter sur du papier absorbant et servir."
+      ],
+      "url": "https://teleculinaria.pt/receitas/pataniscas-de-bacalhau/"
     },
     {
       "id": "portugal:009",
-      "img": "img/photos/portugal-009.jpg",
-      "desc": "Pot-au-feu portugais avec viandes, charcuteries et légumes, plat du dimanche.\n\n📷 Photo : Uxbona — CC BY-SA 3.0, Wikimedia Commons"
+      "img": "https://www.portugueserecipes.ca/uploads/261122112823.webp",
+      "desc": "Le pot-au-feu portugais : viandes, saucisses et légumes cuits au bouillon.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 5/5 sur 75 avis (décembre 2026).",
+      "t": "Cozido à portuguesa",
+      "serv": "6 personnes",
+      "min": 80,
+      "ing": [
+        "225 g de paleron de bœuf",
+        "225 g de travers de porc",
+        "225 g de viande de porc",
+        "225 g d'oreille de porc",
+        "½ poulet (environ 700 g)",
+        "225 g de lard (toucinho)",
+        "1 chouriço",
+        "1 boudin noir (morcela)",
+        "1 saucisse farinheira",
+        "6 pommes de terre moyennes",
+        "3 navets",
+        "1 chou portugais",
+        "3 carottes",
+        "Sel",
+        "400 g de riz cuit (facultatif)"
+      ],
+      "steps": [
+        "Cuire le bœuf et le poulet dans une grande casserole avec beaucoup d'eau salée.",
+        "Dans une autre casserole, cuire les viandes de porc, également dans de l'eau salée.",
+        "Quand les viandes sont cuites, les garder au chaud et utiliser la moitié du bouillon de bœuf pour cuire les saucisses et les légumes : mettre d'abord les saucisses, les pommes de terre, les navets et les carottes.",
+        "Ajouter le chou juste avant que les autres légumes soient prêts, pour qu'il ne cuise pas trop.",
+        "Piquer les saucisses à la fourchette avant de les mettre dans la casserole, pour qu'elles n'éclatent pas.",
+        "Couper les viandes en morceaux et les saucisses en rondelles.",
+        "Servir les viandes et les légumes ensemble, avec du riz si on le souhaite."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/120/30/traditional-portuguese-cozido-recipe-easy-one-pot-meal"
     },
     {
       "id": "portugal:010",
-      "img": "img/photos/portugal-010.jpg",
-      "desc": "Poulet grillé à la sauce piri-piri, héritage des découvertes africaines.\n\n📷 Photo : 2018-02-03 Chicken Piri-Piri, Albufeira (1) — licence libre, Wikimedia Commons"
+      "img": "https://www.portugueserecipes.ca/uploads/180404072830.webp",
+      "desc": "Poulet mariné au piment et à l'ail, grillé au barbecue.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 9 avis (décembre 2026).",
+      "t": "Frango piri-piri (poulet grillé)",
+      "serv": "4 personnes",
+      "min": 60,
+      "ing": [
+        "680 g de poulet coupé en 6 à 8 morceaux",
+        "3 cl d'huile d'olive",
+        "6 cl de pâte de piment",
+        "3 cl de vin blanc",
+        "½ c. à c. de sel",
+        "¼ de c. à c. de poivre noir",
+        "1 c. à c. de paprika doux",
+        "4 gousses d'ail hachées",
+        "2 feuilles de laurier",
+        "3 c. à s. de sauce piri-piri"
+      ],
+      "steps": [
+        "Dans un grand saladier, mélanger tous les ingrédients avec 1 cuillère à soupe de sauce piri-piri (les 2 autres serviront à tremper).",
+        "Ajouter le poulet et bien l'enrober.",
+        "Couvrir et réfrigérer 3 à 4 heures en retournant de temps en temps (jusqu'à 24 heures si on le prépare à l'avance).",
+        "Garder la marinade et poser le poulet, côté peau vers le bas, sur une grille huilée à feu moyen. Fermer le couvercle et cuire environ 10 minutes.",
+        "Retourner, badigeonner de marinade et cuire 30 à 40 minutes, jusqu'à ce qu'il soit bien doré.",
+        "Servir avec les 2 cuillères à soupe de sauce piri-piri restantes dans un petit bol."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/804/23/delicious-grilled-piri-piri-chicken-recipe"
     },
     {
       "id": "portugal:011",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Suckling_pig2.jpg/500px-Suckling_pig2.jpg"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2017/10/lbnrppaoq2pd.jpg",
+      "t": "Leitão assado à moda de Negrais (cochon de lait rôti)",
+      "serv": "6 personnes",
+      "min": 60,
+      "desc": "Cochon de lait mariné une nuit à l'ail, au saindoux et au vin blanc, puis rôti.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "ing": [
+        "1,5 kg de cochon de lait",
+        "5 gousses d'ail",
+        "100 g de saindoux",
+        "2 c. à s. d'huile d'olive",
+        "30 cl de vin blanc",
+        "Jus d'orange",
+        "Jus de citron",
+        "Laurier en poudre",
+        "Sel et poivre"
+      ],
+      "steps": [
+        "Préparer le cochon de lait et le mettre dans un plat. Éplucher l'ail, le mettre dans un mortier avec un peu de laurier en poudre, l'huile d'olive, du sel et du poivre et bien écraser le tout.",
+        "Ajouter le saindoux et mélanger jusqu'à obtenir une pâte, puis le vin blanc et un peu de jus de citron et d'orange. En enduire généreusement le cochon de lait et laisser mariner au frais jusqu'au lendemain.",
+        "Le jour même, égoutter le cochon de lait, le mettre dans un plat et enfourner à 180 °C (four préchauffé) environ 50 minutes, en l'arrosant peu à peu de marinade, jusqu'à ce qu'il soit bien rôti et doré.",
+        "Sortir du four, couper en morceaux et servir, par exemple avec des rondelles d'orange et des olives. Accompagner de pommes de terre frites en rondelles."
+      ],
+      "url": "https://teleculinaria.pt/receitas/leitao-assado-a-moda-de-negrais/"
     },
     {
       "id": "portugal:012",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Shashlik.jpg/500px-Shashlik.jpg"
+      "img": "https://www.portugueserecipes.ca/uploads/260625232353.webp",
+      "t": "Espetada madeirense (brochettes de bœuf de Madère)",
+      "serv": "4 personnes",
+      "min": 390,
+      "desc": "Brochettes de bœuf de Madère à l'ail et au laurier.\n\n📌 Recette Portuguese Recipes, traduite en français.",
+      "ing": [
+        "680 g de filet ou de faux-filet de bœuf",
+        "6 cl d'huile d'olive",
+        "6 cl de vinaigre de vin rouge",
+        "1 oignon finement haché",
+        "15 g de persil haché",
+        "4 gousses d'ail finement hachées",
+        "1 c. à c. de sel",
+        "1 c. à c. de poivre noir fraîchement moulu",
+        "12 feuilles de laurier",
+        "Pain portugais pour servir"
+      ],
+      "steps": [
+        "Retirer les nerfs et l'excès de gras du bœuf et le couper en cubes de 5 cm.",
+        "Mélanger l'huile, le vinaigre, l'oignon, le persil, l'ail, le sel, le laurier et le poivre dans un grand plat.",
+        "Ajouter le bœuf et bien l'enrober.",
+        "Couvrir et laisser mariner au réfrigérateur 4 à 6 heures.",
+        "Préchauffer le gril à feu vif.",
+        "Sortir le bœuf et le laurier de la marinade et les enfiler sur les brochettes en répartissant les feuilles de laurier.",
+        "Au moment de cuire, huiler la grille.",
+        "Griller les brochettes en les retournant à la pince, 2 à 3 minutes par face (8 à 12 minutes en tout) pour une cuisson à point-saignant.",
+        "Arroser avec le reste de marinade, mais pas pendant les 3 dernières minutes.",
+        "Servir sur des morceaux de pain portugais, qui absorberont le jus."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/535/4/madeira-beef-espetadas-recipe-best-garlic-bay-leaf-kebabs"
     },
     {
       "id": "portugal:013",
-      "img": "img/photos/portugal-013.jpg",
-      "desc": "Riz au canard confit, plat festif du nord du Portugal.\n\n📷 Photo : ricardo from London — CC BY 2.0, Wikimedia Commons"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2016/01/mkpryhoqn2kz-1.jpg",
+      "desc": "Riz au canard gratiné au four avec chouriço et bacon.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "t": "Arroz de pato com enchidos (riz au canard)",
+      "serv": "6 personnes",
+      "min": 95,
+      "ing": [
+        "1 canard moyen",
+        "350 g de riz long",
+        "100 g de chouriço",
+        "70 g de bacon",
+        "1 oignon",
+        "2 gousses d'ail",
+        "10 cl de vin blanc",
+        "2 c. à s. d'huile d'olive",
+        "1 c. à café de poivre en grains",
+        "1 feuille de laurier",
+        "Sel"
+      ],
+      "steps": [
+        "Mettre le canard dans une casserole avec le laurier, le poivre en grains, la moitié de l'oignon, le chouriço et le bacon. Bien couvrir d'eau et cuire jusqu'à ce que le canard soit tendre. Retirer le canard, réserver la charcuterie et le bouillon.",
+        "Effilocher le canard. Mettre les os et la peau sur une plaque et enfourner à 200 °C (four préchauffé) jusqu'à ce qu'ils soient dorés. Ajouter les os au bouillon et laisser bouillir jusqu'à ce qu'il fonce.",
+        "Faire revenir le reste d'oignon et l'ail hachés dans l'huile d'olive. Ajouter le vin blanc, le bouillon et le riz, bien mélanger, cuire à feu doux et rectifier le sel. Étaler la moitié du riz dans un plat, ajouter le canard, couvrir du reste de riz et disposer dessus le chouriço en rondelles et le bacon en petits morceaux. Enfourner à 180 °C environ 10 minutes, jusqu'à ce que ce soit doré. Servir chaud."
+      ],
+      "url": "https://teleculinaria.pt/receitas/arroz-de-pato-com-enchidos/"
     },
     {
       "id": "portugal:014",
@@ -1909,67 +2762,391 @@
     },
     {
       "id": "portugal:015",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chorizo1-edited.jpg/500px-Chorizo1-edited.jpg"
+      "img": "https://www.portugueserecipes.ca/uploads/160610165117.webp",
+      "t": "Chouriço assado (chouriço flambé)",
+      "serv": "2 personnes",
+      "min": 15,
+      "desc": "Saucisse portugaise flambée à l'eau-de-vie dans son plat en terre cuite.\n\n📌 Recette Portuguese Recipes, traduite en français.",
+      "ing": [
+        "2 chouriços",
+        "24 cl d'aguardente (eau-de-vie) à fort degré d'alcool",
+        "1 plat en terre cuite (ou tout récipient résistant au feu où le chouriço tient au-dessus de l'alcool)"
+      ],
+      "steps": [
+        "Poser les chouriços sur une planche.",
+        "Faire de petites entailles sur toute la longueur pour que l'intérieur cuise aussi.",
+        "Disposer les chouriços sur le plat en terre cuite (assador de barro).",
+        "Verser l'alcool sur les chouriços et dans le plat.",
+        "Veiller à ce que l'alcool ne coule pas hors du plat, pour ne rien brûler d'autre que le chouriço.",
+        "Allumer le liquide avec un allume-feu à long manche.",
+        "Laisser flamber jusqu'à ce qu'il n'y ait plus d'alcool : l'extérieur doit être bien grillé et croustillant.",
+        "Servir aussitôt, bien chaud."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/317/30/tasty-flame-grilled-chourico-recipe"
     },
     {
       "id": "portugal:016",
-      "img": "img/photos/portugal-016.jpg",
+      "img": "https://www.portugueserecipes.ca/uploads/260620170922.webp",
       "cat": "Portugal, Poisson, Plat",
-      "desc": "Sardines grillées au sel, plat de la fête de la Saint-Antoine à Lisbonne.\n\n📷 Photo : Yusuke Kawasaki from Tokyo, Japan — CC BY 2.0, Wikimedia Commons"
+      "desc": "Sardines grillées, salade de tomates et olives.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 28 avis (décembre 2026).",
+      "t": "Sardinhas assadas (sardines grillées)",
+      "serv": "4 personnes",
+      "min": 25,
+      "ing": [
+        "900 g de sardines fraîches écaillées et rincées",
+        "400 g de tomates pelées, épépinées et en dés",
+        "18 cl d'huile d'olive vierge extra",
+        "50 g d'olives kalamata dénoyautées et grossièrement hachées",
+        "20 g de persil frais haché",
+        "2 c. à s. de basilic frais haché",
+        "2 c. à s. d'oignon rouge haché",
+        "1 c. à s. d'ail haché",
+        "6 cl de jus de citron frais",
+        "1 c. à c. de sel de mer",
+        "½ c. à c. de poivre noir"
+      ],
+      "steps": [
+        "Poser les sardines sur un torchon propre et bien les sécher.",
+        "Les garder au réfrigérateur jusqu'au moment de les griller.",
+        "Préchauffer le gril à feu moyen-vif, avec des grilles très propres pour que le poisson n'attache pas.",
+        "Mélanger les tomates, 6 cl d'huile d'olive, les olives, le persil, le basilic, l'oignon, l'ail, le jus de citron, du sel et du poivre. Réserver à température ambiante.",
+        "Disposer les sardines sur une plaque, les arroser de 6 cl d'huile d'olive, les retourner pour les enrober et assaisonner avec le reste de sel et de poivre.",
+        "Bien huiler la grille et y poser les sardines.",
+        "Cuire 2 à 3 minutes sans y toucher, jusqu'à ce que la peau soit croustillante et se détache facilement.",
+        "Retourner et cuire encore 2 à 3 minutes.",
+        "Dresser sur un plat et arroser d'huile d'olive et de jus de citron.",
+        "Servir aussitôt avec la salade et des pommes de terre à l'eau nappées d'une cebolada (sauce à l'oignon)."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/78/14/delicious-grilled-sardines-recipe"
     },
     {
       "id": "portugal:018",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Palourde.jpg/500px-Palourde.jpg",
-      "cat": "Portugal, Fruits de mer, Plat"
+      "img": "https://www.portugueserecipes.ca/uploads/260803142054.webp",
+      "cat": "Portugal, Fruits de mer, Plat",
+      "t": "Amêijoas à Bulhão Pato (palourdes)",
+      "serv": "8 personnes",
+      "min": 25,
+      "desc": "Palourdes à l'ail, à la coriandre et au citron.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 20 avis (décembre 2026).",
+      "ing": [
+        "1 kg de palourdes",
+        "6 gousses d'ail",
+        "5 c. à s. d'huile d'olive",
+        "5 c. à s. de vin blanc",
+        "Poivre moulu",
+        "1 bouquet de coriandre",
+        "Sel",
+        "1 citron"
+      ],
+      "steps": [
+        "Laver les palourdes à l'eau courante.",
+        "Dans une poêle, chauffer l'huile d'olive avec l'ail épluché, écrasé ou haché.",
+        "Ajouter les palourdes, le jus de citron, le vin et la coriandre hachée.",
+        "Saler et poivrer.",
+        "Couvrir et secouer la poêle de temps en temps, jusqu'à ce que toutes les palourdes soient ouvertes.",
+        "Dresser sur un plat et décorer de tranches de citron."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/312/14/portuguese-bulhao-pato-with-littleneck-clams-recipe"
     },
     {
       "id": "portugal:019",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Loligo_forbesii.jpg/500px-Loligo_forbesii.jpg",
-      "cat": "Portugal, Fruits de mer, Plat"
+      "img": "https://www.portugueserecipes.ca/uploads/151217164030.webp",
+      "cat": "Portugal, Fruits de mer, Plat",
+      "t": "Lulas recheadas (calamars farcis au chouriço)",
+      "serv": "2 personnes",
+      "min": 50,
+      "desc": "Calamars farcis au chouriço, cuits au four dans une sauce tomate.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 48 avis (décembre 2026).",
+      "ing": [
+        "450 g de calamars",
+        "1 chouriço",
+        "2 oignons",
+        "2 gousses d'ail",
+        "4 tomates hachées",
+        "1 œuf",
+        "1 feuille de laurier",
+        "1 c. à s. de persil haché",
+        "1 c. à s. d'huile d'olive",
+        "Sel et poivre"
+      ],
+      "steps": [
+        "Nettoyer et laver les calamars.",
+        "Pour la farce, hacher un oignon, une gousse d'ail, le chouriço et les tentacules des calamars, et mélanger.",
+        "Ajouter l'œuf et bien mélanger. Farcir les calamars et les fermer avec un cure-dent.",
+        "Faire revenir l'autre oignon et l'autre gousse d'ail hachés dans l'huile d'olive quelques minutes à feu moyen. Ajouter les tomates, le laurier, un peu de persil, du sel et du poivre. Laisser mijoter 10 minutes à feu doux.",
+        "Mettre les calamars farcis dans un plat à four et les couvrir de sauce.",
+        "Enfourner à 180 °C pendant 25 à 30 minutes.",
+        "Parsemer de persil haché et servir."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/148/14/stuffed-squid-lulas-recheadas-recipe"
     },
     {
       "id": "portugal:020",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ghanaian_Jollof_Rice.jpg/500px-Ghanaian_Jollof_Rice.jpg"
+      "img": "https://www.portugueserecipes.ca/uploads/151113151943.webp",
+      "t": "Arroz de tomate (riz à la tomate)",
+      "serv": "6 personnes",
+      "min": 40,
+      "desc": "Riz à la tomate, l'accompagnement portugais classique.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 40 avis (décembre 2026).",
+      "ing": [
+        "6 cl d'huile de colza",
+        "1 oignon jaune finement haché",
+        "3 gousses d'ail hachées",
+        "600 g de riz long blanc lavé et égoutté",
+        "1 l d'eau bouillante (4 tasses, soit 96 cl)",
+        "1 feuille de laurier",
+        "2 tomates moyennes hachées",
+        "½ c. à c. de sel"
+      ],
+      "steps": [
+        "Chauffer l'huile à feu moyen-vif dans une casserole de 4 litres.",
+        "Ajouter l'oignon et l'ail et les faire dorer en remuant.",
+        "Ajouter le riz et cuire 2 à 3 minutes sans cesser de remuer, jusqu'à ce qu'il soit légèrement grillé et parfumé.",
+        "Ajouter l'eau, le laurier, les tomates et le sel et porter à ébullition.",
+        "Couvrir et baisser le feu pour que le riz frémisse à peine.",
+        "Cuire environ 20 minutes sans remuer, jusqu'à ce qu'il soit tendre.",
+        "Retirer du feu et laisser reposer 10 minutes à couvert, sans remuer.",
+        "Égrener à la fourchette, retirer le laurier et servir."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/98/26/traditional-and-tasty-tomato-rice-recipe"
     },
     {
       "id": "portugal:021",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Migas.PNG/500px-Migas.PNG"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2025/10/swmnfp97lify.jpg",
+      "t": "Migas à alentejana, travers de porc frits",
+      "serv": "4 personnes",
+      "min": 90,
+      "desc": "Pain de l'Alentejo poêlé dans la graisse du porc et du chouriço, avec travers de porc marinés.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "ing": [
+        "900 g de travers de porc",
+        "1 chouriço",
+        "600 g de pain de l'Alentejo rassis (pain de campagne)",
+        "6 gousses d'ail",
+        "100 g de saindoux",
+        "2 c. à s. de pâte de poivron (massa de pimentão)",
+        "Sel"
+      ],
+      "steps": [
+        "Dans un saladier, mélanger la pâte de poivron avec un peu de sel et l'ail écrasé. En enduire les travers de porc et laisser mariner environ 4 heures, ou jusqu'au lendemain.",
+        "Chauffer le saindoux dans une casserole et y faire frire le chouriço coupé en rondelles. Retirer et réserver.",
+        "Dans la même casserole, mettre les travers coupés en morceaux avec la marinade et laisser frire jusqu'à ce que la viande soit bien cuite. Retirer et réserver.",
+        "Verser la graisse de cuisson dans une poêle antiadhésive. Ajouter le pain en tranches et un peu d'eau et bien remuer, jusqu'à ce que le pain se défasse et épaississe. Laisser frire les migas des deux côtés pour former une croûte dorée et les verser sur un plat. Disposer les travers et le chouriço dessus et servir aussitôt."
+      ],
+      "url": "https://teleculinaria.pt/receitas/entrecosto-frito-com-migas-a-alentejana/"
     },
     {
       "id": "portugal:023",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/ArrozDoce.jpg/500px-ArrozDoce.jpg",
-      "cat": "Portugal, Dessert, Crème dessert"
+      "img": "https://www.portugueserecipes.ca/uploads/261121155751.webp",
+      "cat": "Portugal, Dessert, Crème dessert",
+      "t": "Arroz doce (riz au lait portugais)",
+      "serv": "8 personnes",
+      "min": 50,
+      "desc": "Le riz au lait portugais au citron, décoré de cannelle.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 5/5 sur 441 avis (décembre 2026).",
+      "ing": [
+        "47 cl d'eau",
+        "200 g de riz à grains courts (arborio)",
+        "47 cl de lait chaud (entier de préférence)",
+        "200 g de sucre",
+        "1 zeste de citron en larges morceaux (à l'économe, plus faciles à retirer)",
+        "Cannelle",
+        "2 jaunes d'œufs (facultatif)"
+      ],
+      "steps": [
+        "Porter l'eau à ébullition dans une casserole moyenne.",
+        "Ajouter le riz, couvrir et laisser frémir 20 minutes.",
+        "Ajouter le lait et le zeste de citron et remuer sans arrêt 15 à 20 minutes, jusqu'à la consistance d'un porridge.",
+        "Le riz épaissira encore un peu en refroidissant.",
+        "Ajouter le sucre et bien mélanger.",
+        "Facultatif : détendre les 2 jaunes d'œufs avec un peu de riz chaud, puis les incorporer lentement en remuant. Continuer à feu doux jusqu'à ce que le mélange atteigne 71 °C.",
+        "Verser dans un grand plat de service et retirer le zeste de citron.",
+        "Étaler et laisser refroidir sur une grille.",
+        "Décorer de cannelle en la pinçant entre les doigts, tout près du riz (les croisillons sont traditionnels), ou en saupoudrer toute la surface.",
+        "Servir à température ambiante et garder le reste au réfrigérateur."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/167/11/portuguese-rice-pudding-arroz-doce-recipe"
     },
     {
       "id": "portugal:024",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tocinillo_de_cielo_-_luisvilla.jpg/500px-Tocinillo_de_cielo_-_luisvilla.jpg",
-      "cat": "Portugal, Dessert, Crème dessert"
+      "img": "https://teleculinaria.pt/wp-content/uploads/2015/07/degryyr0yhnk.jpg",
+      "cat": "Portugal, Dessert, Crème dessert",
+      "t": "Toucinho do céu, recette traditionnelle",
+      "serv": "7 personnes",
+      "min": 140,
+      "desc": "Gâteau conventuel portugais aux amandes, à la courge confite et aux jaunes d'œufs.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "ing": [
+        "500 g de sucre",
+        "200 g d'amandes en poudre",
+        "200 g de confiture de courge « gila » (cheveux d'ange)",
+        "18 jaunes d'œufs + 2 œufs",
+        "1 c. à c. de cannelle en poudre",
+        "25 cl d'eau",
+        "Margarine pour le moule",
+        "Sucre glace",
+        "Papier cuisson"
+      ],
+      "steps": [
+        "Graisser un moule bas avec de la margarine, le tapisser de papier cuisson et graisser à nouveau. Allumer le four à 180 °C.",
+        "Mettre le sucre et l'eau dans une casserole, mélanger et laisser bouillir 10 minutes (sirop léger). Ajouter la confiture de courge et les amandes, bien mélanger et cuire 3 minutes sans cesser de remuer. Battre les jaunes avec les œufs et la cannelle, y ajouter peu à peu le mélange précédent en remuant, remettre dans la casserole et cuire en remuant sans arrêt jusqu'à épaississement.",
+        "Retirer du feu, verser dans le moule et enfourner environ 40 minutes, jusqu'à ce que ce soit doré mais pas trop cuit à l'intérieur. Sortir du four, laisser tiédir, démouler, retirer le papier et laisser refroidir sur une assiette. Au moment de servir, saupoudrer généreusement de sucre glace et décorer d'amandes entières."
+      ],
+      "url": "https://teleculinaria.pt/receitas/toucinho-do-ceu-receita-tradicional/"
     },
     {
       "id": "portugal:025",
-      "img": "img/photos/portugal-025.jpg",
+      "img": "https://teleculinaria.pt/wp-content/uploads/2017/12/mimeffbm739p-1.jpg",
       "cat": "Portugal, Dessert, Crème dessert",
-      "desc": "Flan au bacon et au porto, dessert baroque de l'abbé de Priscos.\n\n📷 Photo : Rvilaverde — CC BY-SA 4.0, Wikimedia Commons"
+      "desc": "Le flan aux jaunes d'œufs, au jambon et au porto de l'abbé de Priscos.\n\n📌 Recette Teleculinária (magazine de cuisine portugais), traduite en français.",
+      "t": "Pudim Abade de Priscos, recette traditionnelle",
+      "serv": "6 personnes",
+      "min": 100,
+      "ing": [
+        "250 g de sucre",
+        "15 jaunes d'œufs",
+        "2 tranches de jambon cru (presunto)",
+        "10 cl de porto",
+        "70 cl d'eau",
+        "1 bâton de cannelle",
+        "1 zeste de citron",
+        "Caramel liquide"
+      ],
+      "steps": [
+        "Mettre l'eau dans une casserole avec le sucre, la cannelle, le zeste de citron et le jambon. Porter à ébullition et laisser bouillir 7 minutes. Retirer du feu, laisser refroidir et ôter le citron, le jambon et la cannelle.",
+        "Dans un saladier, mélanger les jaunes et le porto. Ajouter le sirop en filet, en remuant, jusqu'à ce que ce soit homogène.",
+        "Napper de caramel un moule à flan ou rectangulaire. Y verser la préparation et cuire au bain-marie à 170 °C (four préchauffé) environ 25 minutes, jusqu'à ce que ce soit bien pris. Laisser refroidir dans le bain-marie, démouler, couper en tranches ou en cubes et servir."
+      ],
+      "url": "https://teleculinaria.pt/receitas/pudim-abade-de-priscos-receita-tradicional/"
     },
     {
       "id": "portugal:026",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/FrenchToast.JPG/500px-FrenchToast.JPG",
-      "cat": "Portugal, Dessert, Viennoiserie"
+      "img": "https://www.portugueserecipes.ca/uploads/261227001401.webp",
+      "cat": "Portugal, Dessert, Viennoiserie",
+      "t": "Rabanadas (pain perdu portugais)",
+      "serv": "8 personnes",
+      "min": 30,
+      "desc": "Le pain perdu portugais de Noël, au sucre et à la cannelle.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 5/5 sur 25 avis (décembre 2026).",
+      "ing": [
+        "1 pain croustillant de la veille (environ 400 g)",
+        "48 cl de lait",
+        "3 gros œufs",
+        "1 c. à s. de sucre (12,5 g)",
+        "½ c. à c. de cannelle en poudre",
+        "2 c. à s. de margarine pour la cuisson (30 g)",
+        "50 g de sucre et 2 c. à c. de cannelle pour la finition"
+      ],
+      "steps": [
+        "Couper le pain en tranches de 2,5 cm et les disposer dans un plat creux.",
+        "Fouetter le lait, les œufs, 1 cuillère à soupe de sucre et ½ cuillère à café de cannelle.",
+        "Verser ce mélange sur le pain.",
+        "Laisser le pain s'imbiber environ 30 secondes, puis retourner les tranches.",
+        "Continuer à les retourner jusqu'à ce que tout le mélange soit absorbé.",
+        "Pendant ce temps, faire fondre la margarine à feu moyen-vif dans une grande poêle.",
+        "Quand la poêle est chaude, passer à feu moyen et y déposer délicatement les tranches, en regraissant si besoin.",
+        "Cuire des deux côtés jusqu'à ce que le pain soit doré et ferme au toucher.",
+        "S'il est encore détrempé, prolonger la cuisson à feu doux.",
+        "Saupoudrer de sucre et de cannelle pendant que c'est chaud."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/305/6/portuguese-french-toast-easy-rabanadas-recipe"
     },
     {
       "id": "portugal:027",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Queijadas_aus_Vila_Franca_do_Campo%2C_Azoren_2016_03.JPG/500px-Queijadas_aus_Vila_Franca_do_Campo%2C_Azoren_2016_03.JPG",
-      "cat": "Portugal, Dessert, Biscuit"
+      "img": "https://www.portugueserecipes.ca/uploads/160927002205.webp",
+      "cat": "Portugal, Dessert, Biscuit",
+      "t": "Queijadas de Sintra",
+      "serv": "8 personnes",
+      "min": 30,
+      "desc": "Tartelettes de Sintra au fromage frais et à la cannelle.\n\n📌 Recette Portuguese Recipes, traduite en français.",
+      "ing": [
+        "680 g de queijo fresco (fromage frais)",
+        "450 g de sucre",
+        "10 jaunes d'œufs",
+        "½ c. à s. de cannelle",
+        "120 g de farine",
+        "18 cl d'eau",
+        "½ c. à c. de sel"
+      ],
+      "steps": [
+        "Préchauffer le four à 180 °C.",
+        "Pétrir la farine avec l'eau et le sel jusqu'à obtenir une pâte homogène.",
+        "Étaler la pâte très finement au rouleau et la découper en cercles.",
+        "Dans un saladier, bien mélanger le fromage frais, le sucre, la cannelle et les jaunes d'œufs.",
+        "Répartir ce mélange dans les fonds de pâte.",
+        "Cuire au four sur une plaque graissée 5 à 10 minutes, jusqu'à ce que le centre soit cuit mais encore moelleux.",
+        "Sortir du four, saupoudrer de cannelle et servir."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/421/27/traditionally-yum-sintra-tarts-recipe"
     },
     {
       "id": "portugal:028",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/KakkuMadeiralta.jpg/500px-KakkuMadeiralta.jpg",
-      "cat": "Portugal, Dessert, Gâteaux"
+      "img": "https://www.portugueserecipes.ca/uploads/210315121217.webp",
+      "cat": "Portugal, Dessert, Gâteaux",
+      "t": "Bolo de mel da Madeira",
+      "serv": "10 personnes",
+      "min": 330,
+      "desc": "Le gâteau de Noël de Madère, à la mélasse, aux épices et aux fruits secs.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 11 avis (décembre 2026).",
+      "ing": [
+        "100 g de raisins secs, dattes ou pruneaux finement hachés",
+        "100 g de noix finement hachées",
+        "100 g d'amandes mondées finement hachées",
+        "540 g de farine tamisée",
+        "2 c. à c. de bicarbonate de soude (10 g)",
+        "½ c. à c. de clous de girofle moulus",
+        "½ c. à c. de cannelle moulue",
+        "½ c. à c. d'anis moulu",
+        "225 g de beurre doux à température ambiante",
+        "120 g de graisse végétale",
+        "200 g de sucre",
+        "3 gros œufs",
+        "2 sachets de levure sèche active délayés dans 12 cl d'eau tiède",
+        "300 g de mélasse, de préférence claire et non soufrée",
+        "Demi-amandes mondées pour décorer"
+      ],
+      "steps": [
+        "Mélanger les fruits secs avec 60 g de la farine et réserver.",
+        "Tamiser le reste de farine avec le bicarbonate, le girofle, la cannelle et l'anis.",
+        "Battre le beurre, la graisse végétale et le sucre jusqu'à ce que ce soit léger, puis incorporer les œufs un par un.",
+        "Incorporer la levure délayée, puis alterner les ingrédients secs et la mélasse, en commençant et en finissant par les secs.",
+        "Ajouter les fruits secs avec leur farine.",
+        "Verser dans un grand saladier bien graissé, couvrir d'un torchon propre et laisser lever 2 heures dans un endroit chaud, sans courant d'air. (La pâte lève peu, mais devient légère et spongieuse.)",
+        "Remuer la pâte pour la faire retomber et la répartir dans deux moules bien graissés et farinés.",
+        "Dessiner une marguerite sur chaque gâteau avec les demi-amandes.",
+        "Couvrir d'un torchon et laisser lever 1 h 30.",
+        "Vers la fin de la levée, préchauffer le four à 190 °C.",
+        "Cuire 50 à 60 minutes, jusqu'à ce que les gâteaux se détachent des bords et soient souples au toucher.",
+        "Laisser refroidir 10 minutes, décoller les bords au couteau et démouler.",
+        "Laisser refroidir avant de couper.",
+        "Ces gâteaux se gardent environ six mois au congélateur, bien emballés. On peut les arroser de madère avant congélation et après décongélation."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/1249/9/yum-madeiran-honey-cake-bolo-de-mel-recipe"
     },
     {
       "id": "portugal:029",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Homemade_meringues_%2816961016019%29.jpg/500px-Homemade_meringues_%2816961016019%29.jpg",
-      "cat": "Portugal, Dessert, Biscuit"
+      "img": "https://www.portugueserecipes.ca/uploads/261016122616.webp",
+      "cat": "Portugal, Dessert, Biscuit",
+      "t": "Suspiros (meringues portugaises)",
+      "serv": "20 pièces",
+      "min": 200,
+      "desc": "Petites meringues portugaises croquantes.\n\n📌 Recette Portuguese Recipes, traduite en français, notée 4/5 sur 22 avis (décembre 2026).",
+      "ing": [
+        "4 gros blancs d'œufs (12 cl)",
+        "¼ de c. à c. de crème de tartre",
+        "200 g de sucre en poudre",
+        "60 g de sucre glace",
+        "1 pincée de sel (⅛ de c. à c.)",
+        "½ c. à c. d'extrait de vanille"
+      ],
+      "steps": [
+        "Mettre les blancs et la crème de tartre dans le bol du robot.",
+        "Battre à vitesse moyenne jusqu'à ce que les blancs forment des pics souples.",
+        "Ajouter peu à peu le sucre en poudre sans cesser de battre.",
+        "Continuer à battre jusqu'à ce que les blancs aient gonflé et forment des pics fermes.",
+        "Tamiser le sucre glace avec le sel, l'ajouter peu à peu en battant et bien mélanger.",
+        "Ajouter délicatement la vanille.",
+        "Préchauffer le four à 93 °C.",
+        "Tapisser deux plaques de papier cuisson.",
+        "Remplir une poche à grosse douille étoilée.",
+        "Former de petites spirales sur les plaques, espacées d'environ 1 cm.",
+        "Enfourner environ 1 heure, en surveillant toutes les 15 minutes.",
+        "Quand les meringues sont croquantes, éteindre le four et les y laisser refroidir environ 2 heures.",
+        "Servir aussitôt ou garder dans une boîte hermétique."
+      ],
+      "url": "https://www.portugueserecipes.ca/recipe/175/10/authentic-portuguese-suspiros-crispy-meringue-cookies-recipe"
     },
     {
       "id": "italie:010",

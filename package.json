@@ -12,5 +12,8 @@
     "@capacitor/cli": "^8.0.0",
     "@capacitor/core": "^8.0.0",
     "@capacitor/local-notifications": "^8.3.2"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
   }
 }

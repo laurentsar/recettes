@@ -40,7 +40,7 @@ const MAIN_MEAT = {
   'Veau': _w('veau|(?<!facon )osso.?buc?co|vitello'),
   'Bœuf': _w('boeuf|entrecotes?|bavettes?|rumsteaks?|rumsteck|paleron|tournedos|picanha|brisket|pastrami|bresaola|beef|bourguignon|bistecca|rosbif'),
   'Porc': _w('porc|porcelet|cochon|echine|rouelle|travers|cerdo|pork|porco|jambonneau'),
-  'Charcuterie': _w('lardons?|jambons?|jamon|bacons?|saucisses?|saucissons?|chorizos?|merguez|boudins?|chipolatas?|pancetta|speck|prosciutto|coppa|guanciale|salami|pepperoni|mortadelle|andouilles?|andouillettes?|figatelli|figatellu|lonzu|soubressade|sobrasada|linguica|diots?|ventreche|sobrassada|figatelle'),
+  'Charcuterie': _w('lardons?|jambons?|jamon|bacons?|saucisses?|saucissons?|chorizos?|merguez|boudins?|chipolatas?|pancetta|speck|prosciutto|coppa|guanciale|salami|pepperoni|mortadelle|andouilles?|andouillettes?|figatelli|figatellu|lonzu|soubressade|sobrasada|linguica|chouricos?|morcela|farinheira|alheira|presunto|diots?|ventreche|sobrassada|figatelle'),
 };
 const MAIN_SEA = {
   'Saumon': _w('saumons?|salmon|gravlax'), 'Thon': _w('thons?|atun'), 'Cabillaud': _w('cabillauds?|morue|bacalhau|bacalao|brandade'),
@@ -79,7 +79,7 @@ const _SWEET_TITLE = _w('gateaux?|tiramisu|cookies?|brownies?|muffins?|crumble|c
 const VEG_NO = new RegExp('\\b(?:' + [
   // viandes et charcuteries
   'poulet|poularde|chapon|coq\\b|volaille|dinde|dindonneau|boeuf|veau|porc|cochon|agneau|mouton|canard|magret|lapin|gibier|cerf|sanglier|chevreuil|pigeon|pintade|cailles?\\b|oie\\b',
-  'jambon|jamon|lard\\b|lardon|bacon|saucisse|saucisson|chorizo|merguez|steak|viande|foie|rognon|gesier|tripes|boudin|andouill|chipolata|mortadell|rillette|pancetta|coppa\\b|bresaola|prosciutto|speck|guanciale|salami|pepperoni|figatell|lonzu|soubressade|sobrasada|linguica|knack|cervelas|cordon bleu|kebab|pate de campagne|escargots?|cargolade|marcassin|cabri|chevreau|cuissot|bistecca|diots?\\b|ventreche|sobrassada|charcuterie|figatelle|chicken|beef\\b|rosbif|roti de (?:porc|boeuf|veau)|chair a|grenouille|autruche|bison',
+  'jambon|jamon|lard\\b|lardon|bacon|saucisse|saucisson|chorizo|merguez|steak|viande|foie|rognon|gesier|tripes|boudin|andouill|chipolata|mortadell|rillette|pancetta|coppa\\b|bresaola|prosciutto|speck|guanciale|salami|pepperoni|figatell|lonzu|soubressade|sobrasada|linguica|chourico|morcela|farinheira|alheira|presunto|knack|cervelas|cordon bleu|kebab|pate de campagne|escargots?|cargolade|marcassin|cabri|chevreau|cuissot|bistecca|diots?\\b|ventreche|sobrassada|charcuterie|figatelle|chicken|beef\\b|rosbif|roti de (?:porc|boeuf|veau)|chair a|grenouille|autruche|bison',
   'entrecote|bavette|rumste|paleron|tournedos|gigot|echine|rouelle|filet mignon|jarret|joue de|escalope|nuggets|osso|moelle|carpaccio|picanha|pastrami',
   // poissons et fruits de mer
   'poisson|saumon|thon\\b|cabillaud|morue|bacalhau|bacalao|sardine|maquereau|anchois|anchoiade|crevette|gambas|moules\\b(?! a )|palourde|coques\\b|praire|homard|langouste|langoustine|crabe|tourteau|lotte|seiche|poulpe|calamar|calmar|encornet|chipiron|merlu|merlan|daurade|dorade|colin|lieu noir|lieu jaune|truite|limande|soles?\\b|haddock|eglefin|espadon|fletan|turbot|sandre|brochet|panga|tilapia|hareng|surimi|saint.jacques|st.jacques|petoncle|huitre|oursin|bulot|anguille|rouget|raie\\b|filets? de bar\\b|ecrevisse|fruits de mer|tarama|oeufs? de (?:lompe|saumon|truite)|caviar(?! d)|bonite|loups?\\b(?! \\w* ?garou)|denti\\b|mur[e]nes?|barramundi|branzino|pieuvre|polbo|pulpo|peixe|bouillabaisse|perche\\b|omble|roussette|eperlan|katsuobushi|dashi',
