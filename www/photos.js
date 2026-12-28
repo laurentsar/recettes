@@ -133,7 +133,7 @@ async function lookupServ(r){
 // À l'ouverture d'une fiche sans portions : on regarde une fois sur la page d'origine (puis au plus une fois par mois).
 async function autoServ(r){
   const id = String(r.id);
-  if (!needServ(r) || !r.url || navigator.onLine === false || Date.now() - (servTried[id] || 0) < 30 * 86400000) return;
+  if (!needServ(r) || !r.url || r.gone || navigator.onLine === false || Date.now() - (servTried[id] || 0) < 30 * 86400000) return;
   const s = await lookupServ(r);
   if (s && needServ(r)){ setServ(r, s); refreshServ(r); toast('🍽️ Portions lues sur la page d\'origine : ' + s); }
   else if (!s){ servTried[id] = Date.now(); try { localStorage.setItem('servTried', JSON.stringify(servTried)); } catch(e){} }

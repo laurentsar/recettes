@@ -2,6 +2,7 @@
 """Contrôle les photos et les liens sources des recettes et écrit un rapport Markdown.
 
 Un lien n'est dit « mort » que si le site répond 404 ou 410, ou si son nom de domaine n'existe plus.
+Un lien qui mène à un autre site, ou à l'accueil, est signalé à part : la page a souvent disparu.
 Un refus (403, 429…) ou une panne passagère est compté à part : beaucoup de sites bloquent les robots.
 Usage : python3 scripts/check_links.py rapport.md
 """
@@ -25,6 +26,13 @@ def load():
     return [r for i, r in rec.items() if i not in gone]
 
 
+def moved(a, b):
+    """Vrai si on arrive sur un autre site, ou sur l'accueil alors qu'on demandait une page."""
+    def site(host):
+        return '.'.join((host or '').split('.')[-2:])
+    return site(a.hostname) != site(b.hostname) or (len(a.path) > 1 and b.path in ('', '/') and not b.query)
+
+
 def probe(url):
     parts = urllib.parse.urlsplit(url)
     safe = urllib.parse.urlunsplit(parts._replace(path=urllib.parse.quote(parts.path, safe="/%:@!$&'()*+,;=~"),
@@ -39,7 +47,7 @@ def probe(url):
         req = urllib.request.Request(safe, headers={'User-Agent': UA, 'Accept': '*/*', 'Range': 'bytes=0-1023'})
         with urllib.request.urlopen(req, timeout=15) as res:
             res.read(1024)
-            return 'ok'
+            return 'redirigé' if moved(parts, urllib.parse.urlsplit(res.geturl())) else 'ok'
     except urllib.error.HTTPError as e:
         return 'mort' if e.code in (404, 410) else 'ok' if e.code == 416 else 'incertain'
     except Exception:
@@ -60,6 +68,8 @@ def main(dest):
     uses = collections.defaultdict(list)
     for r in recs:
         for kind, key in (('photo', 'img'), ('source', 'url')):
+            if kind == 'source' and r.get('gone'):  # disparition déjà connue de l'app
+                continue
             u = str(r.get(key) or '').strip()
             if u.startswith('http'):
                 uses[u].append((kind, r.get('t', ''), str(r['id'])))
@@ -70,16 +80,18 @@ def main(dest):
     with ThreadPoolExecutor(24) as ex:
         for d in ex.map(check_host, sorted(hosts.values(), key=len, reverse=True)):
             res.update(d)
-    dead = [u for u in uses if res[u] == 'mort']
     count = collections.Counter(res.values())
     lines = [f"{len(uses)} adresses contrôlées : {count['ok']} bonnes, {count['mort']} mortes, "
+             f"{count['redirigé']} redirigées ailleurs, "
              f"{count['incertain']} sans réponse claire (site qui bloque les robots ou panne passagère).", '']
-    for kind, title in (('photo', 'Photos disparues'), ('source', 'Pages sources disparues')):
-        rows = [(t, i, u) for u in dead for k, t, i in uses[u] if k == kind]
+    for state, kind, title in (('mort', 'photo', 'Photos disparues'), ('mort', 'source', 'Pages sources disparues'),
+                               ('redirigé', 'photo', 'Photos redirigées ailleurs'),
+                               ('redirigé', 'source', 'Pages sources redirigées ailleurs')):
+        rows = [(t, i, u) for u in uses if res[u] == state for k, t, i in uses[u] if k == kind]
         lines += [f'## {title} ({len(rows)})', '']
-        lines += [f"- {t.replace('|', ' ').strip()} (`{i}`) : <{u}>" for t, i, u in sorted(rows)[:150]] or ['Aucune.']
-        if len(rows) > 150:
-            lines.append(f'- … et {len(rows) - 150} autres')
+        lines += [f"- {t.replace('|', ' ').strip()} (`{i}`) : <{u}>" for t, i, u in sorted(rows)[:100]] or ['Aucune.']
+        if len(rows) > 100:
+            lines.append(f'- … et {len(rows) - 100} autres')
         lines.append('')
     pathlib.Path(dest).write_text('\n'.join(lines), encoding='utf-8')
     print(lines[0])

@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.28';
+const APP_VERSION = '4.29';
 
 let ALL = [];
 let BASE = [];
@@ -995,7 +995,7 @@ function openDetail(id){
     ${steps.length ? `<button class="d-cook-btn">🍳 Réaliser</button>` : ''}
   </div>${hasIng ? `<button class="d-done-btn">✅ Je l'ai faite</button>` : ''}` : '';
   const links = [
-    r.url?`<a class="src" href="${esc(r.url)}" target="_blank" rel="noopener">🔗 Source</a>`:'',
+    r.url?(r.gone?`<a class="src" href="${esc(archiveUrl(r.url))}" target="_blank" rel="noopener">🗄️ Page d'origine disparue · chercher une copie archivée</a>`:`<a class="src" href="${esc(r.url)}" target="_blank" rel="noopener">🔗 Source</a>`):'',
     r.vid?`<a href="${esc(r.vid)}" target="_blank" rel="noopener">▶️ Vidéo</a>`:'',
   ].filter(Boolean).join('');
   // Onglets de variantes : recettes de l'app liées (pair, dans les deux sens)

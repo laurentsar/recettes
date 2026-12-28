@@ -1097,7 +1097,8 @@
         "Ajouter le fromage à la crème, le sucre et la crème épaisse. Mélanger 30 s / vitesse 5, racler, puis 1 min / vitesse 5.",
         "Verser sur la base biscuitée, décorer avec les 100 g de Toblerone râpés.",
         "Réfrigérer au moins 8 h (idéalement une nuit)."
-      ]
+      ],
+      "gone": true
     },
     {
       "id": "dropbox:1445166428",
@@ -1200,7 +1201,8 @@
     },
     {
       "id": "dropbox:-400268265",
-      "t": "Pommes de terre à l’espagnole au Thermomix"
+      "t": "Pommes de terre à l’espagnole au Thermomix",
+      "gone": true
     },
     {
       "id": "dropbox:1865427671",
@@ -1232,7 +1234,8 @@
     },
     {
       "id": "dropbox:-1677082054",
-      "t": "Risotto aux Poireaux et au Jambon WW"
+      "t": "Risotto aux Poireaux et au Jambon WW",
+      "gone": true
     },
     {
       "id": "dropbox:-1693180694",
@@ -1294,7 +1297,8 @@
     {
       "id": "dropbox:1779252120",
       "t": "Truffes au chocolat de Noël au Thermomix",
-      "cat": "Dessert, Thermomix, Biscuit"
+      "cat": "Dessert, Thermomix, Biscuit",
+      "gone": true
     },
     {
       "id": "dropbox:c85f2f0a-1457-4791-8ca8-1babb944047e",
@@ -1399,7 +1403,8 @@
     {
       "id": "dropbox:2072371711",
       "img": "img/illus/dropbox-2072371711.jpg",
-      "cat": "Thermomix, Plat"
+      "cat": "Thermomix, Plat",
+      "gone": true
     },
     {
       "id": "dropbox:77937872",
@@ -1495,7 +1500,8 @@
     {
       "id": "dropbox:-622542989",
       "img": "img/illus/dropbox-622542989.jpg",
-      "t": "Butter chicken"
+      "t": "Butter chicken",
+      "url": "https://www.mesinspirationsculinaires.com/article-le-butter-chicken-recette-indienne.html"
     },
     {
       "id": "dropbox:178669351",
@@ -1637,7 +1643,8 @@
     {
       "id": "dropbox:115259676",
       "img": "img/illus/dropbox-115259676.jpg",
-      "t": "Pommes de terre à la portugaise"
+      "t": "Pommes de terre à la portugaise",
+      "gone": true
     },
     {
       "id": "corse:006",
@@ -1747,7 +1754,7 @@
       "id": "corse:021",
       "img": "https://www.visit-corsica.com/var/ezflow_site/storage/images/media/images/2023/masterchef-2022/a-nepita4/36134792-1-fre-FR/a-nepita_large2.jpg",
       "cat": "Corse, Plat, Poisson",
-      "t": "Filet de chapon, ravioles au brocciu",
+      "t": "Filet de chapon de mer (poisson), ravioles au brocciu",
       "serv": "4 personnes",
       "min": 105,
       "desc": "Filets de chapon de mer, raviole au brocciu et blettes à la nepita.\n\n📌 Recette de l'Agence du tourisme de la Corse (chef Simon Andrews, A Nepita).",
@@ -3354,7 +3361,8 @@
     },
     {
       "id": "dropbox:a028ead7-ea27-451c-8c21-7a6dec6b4ea9",
-      "img": "img/illus/dropbox-a028ead7-ea27-451c-8c21-7a6dec6b4ea9.jpg"
+      "img": "img/illus/dropbox-a028ead7-ea27-451c-8c21-7a6dec6b4ea9.jpg",
+      "gone": true
     },
     {
       "id": "dropbox:6f6db256-eeea-41e8-ac3c-1f9ba304d9e8",
@@ -3523,11 +3531,15 @@
         "Commencez par lavez puis coupez les citrons en morceaux, ensuite mettez-les dans le bol avec le gingembre et l’eau puis programmez 7 minutes à 80° à la vitesse cuillère.",
         "Ajoutez le miel au contenu du bol puis mixez encore 2 minutes à la vitesse cuillère.",
         "A la fin du programme, filtrez la préparation puis versez dans une bouteille en verre et gardez pendant 2 à 3 semaines."
-      ]
+      ],
+      "gone": true
     },
     {
       "id": "dropbox:-833970387",
-      "cat": "Thermomix, Sauce"
+      "cat": "Thermomix, Sauce",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/5880ea9f57e6e825dcc779a85af7a91d/adobestock-298255383.jpeg",
+      "desc": "📷 Photo d'illustration : « Sauce tomate maison », 750g."
     },
     {
       "id": "dropbox:db9eb074-2834-4b36-955c-b0605cb4d5ed",
@@ -3556,7 +3568,10 @@
     },
     {
       "id": "dropbox:-1067890089",
-      "t": "Tarte au chou-fleur et jambon en 20 min"
+      "t": "Tarte au chou-fleur et jambon en 20 min",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/a9f170fb7463e450ff2d7578d455b0e0/tarte-choux-fleur-roquefort-et-jambon.png",
+      "desc": "Que faire à manger rapidement pour le repas du soir????\nUn gratin avec le chou que j’ai dans le frigo,et tout le monde aime ca\n\n📷 Photo d'illustration : « Tarte choux-fleur, roquefort et jambon », 750g."
     },
     {
       "id": "dropbox:-136261200",
@@ -3579,7 +3594,8 @@
         "Retirer la viande de la cocotte et réserver. Filtrer le bouillon de cuisson et le remettre à chauffer quelques minutes pour le faire réduire légèrement.",
         "Dans un saladier, mélanger les jaunes d'oeufs avec la crème et incorporer le jus de citron. Assaisonner et vider cette préparation dans le bouillon en fouettant sans arrêt, le tout sur feu doux.",
         "Remettre la viande dans la cocotte et réchauffer quelques instants."
-      ]
+      ],
+      "gone": true
     },
     {
       "id": "dropbox:2a4aefc7-3f43-44bb-984b-85e8a3cca052",
@@ -3664,7 +3680,10 @@
         "Sortir la pâte du bol et la dégazer, mettre la fêve, la façonner et la laisser faire sa 2ème pousse pendant encore 1 heure (toujours sous un torchon).",
         "Badigeonner la brioche d'un mélange de lait et d'un jaune d'oeuf et la recouvrir de sucre perlé",
         "Préchauffer le four à 180 °C.Faire cuire la brioche pendant 20 minutes puis baisser la température à 160°C et prolonger la cuisson pendant encore 15 minutes"
-      ]
+      ],
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/cde553a757b630327bc0d015fb2da590/la-galette-des-rois-briochee.jpeg",
+      "desc": "📷 Photo d'illustration : « La galette des rois briochée », 750g."
     },
     {
       "id": "dropbox:8a41edc3-7f25-4914-ba40-2ec47d781ed7",
@@ -3750,7 +3769,8 @@
     },
     {
       "id": "dropbox:1284418300",
-      "cat": "Dessert, Thermomix, Biscuit"
+      "cat": "Dessert, Thermomix, Biscuit",
+      "gone": true
     },
     {
       "id": "dropbox:0c0ff256-14a3-48ae-ae05-3852d1b57cbb",
@@ -4043,7 +4063,8 @@
     },
     {
       "id": "dropbox:51065440-5120-43a2-92ef-0d53e34e215c",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/crevettes-panees-sauce-aigre-douce/2765831"
+      "af": "https://www.moulinex.fr/recette/detail/PRO/crevettes-panees-sauce-aigre-douce/2765831",
+      "gone": true
     },
     {
       "id": "dropbox:589bd902-65dd-4f74-9b05-05171c1e8f56",
@@ -4469,7 +4490,10 @@
     },
     {
       "id": "dropbox:5d8ad666-2667-4ae7-ac65-0979d3d96783",
-      "serv": "10 portions"
+      "serv": "10 portions",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/f3aa5fb6bb6f1059c4119c5b4cb0d720/bretzel.jpeg",
+      "desc": "📷 Photo d'illustration : « Bretzel », 750g."
     },
     {
       "id": "dropbox:72d7154b-8623-4e7c-88ab-48c0ff92d1a0",
@@ -4478,6 +4502,68 @@
     {
       "id": "dropbox:11d16d81-8c80-4718-81fa-359ee7b07a1c",
       "serv": "6 parts"
+    },
+    {
+      "id": "dropbox:1610656890",
+      "gone": true
+    },
+    {
+      "id": "dropbox:743f2214-b849-46ef-9fe0-f941bbb4cc41",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/a62d24140e7bbc7d9ac35a5bc6598543/v2.jpg",
+      "desc": "📷 Photo d'illustration : « Bulgogi ou bbq de boeuf coréen », 750g."
+    },
+    {
+      "id": "dropbox:962737565",
+      "gone": true
+    },
+    {
+      "id": "dropbox:41dd3626-c059-4a54-9600-ada44d76d5e1",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/c356f8e995a981759a67709038ee27cd/porc-caramelise-au-miel-et-gingembre.png",
+      "desc": "Découvrez le délicieux porc caramélisé à la sauce soja et au gingembre, un plat savoureux et simple à réaliser.\n\n📷 Photo d'illustration : « Porc caramélisé au miel et gingembre », 750g."
+    },
+    {
+      "id": "dropbox:1868144075",
+      "gone": true
+    },
+    {
+      "id": "dropbox:4190578d-6c03-4ba1-a82e-8c04b70c8758",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/54af779588d8077b0251a7647aebcc24/supremes-de-poulet-a-l-orange.jpeg",
+      "desc": "Poulet à la carotte et orange, une recette de la catégorie Plat principal - divers. Plus de recette Thermomix® www.espace-recettes.fr\n\n📷 Photo d'illustration : « Suprêmes de poulet à l'orange », 750g."
+    },
+    {
+      "id": "dropbox:1652323344",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/348b517fea15b886f94dc1871b691551/puree-de-pommes-de-terre-et-de-carottes.jpg",
+      "desc": "📷 Photo d'illustration : « Purée de pommes de terre et de carottes », 750g."
+    },
+    {
+      "id": "dropbox:-323253762",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/b040cf2315997aa3158c4e396b635fda/basmati.jpg",
+      "desc": "📷 Photo d'illustration : « Riz basmati parfumé aux épices », 750g."
+    },
+    {
+      "id": "dropbox:-1804892366",
+      "gone": true,
+      "img": "https://static.750g.com/images/1200-675/a44783cccfe45120a622b598129adde6/adobestock-238933222.jpeg",
+      "desc": "📷 Photo d'illustration : « Saucisses aux lentilles », 750g."
+    },
+    {
+      "id": "dropbox:-2098604657",
+      "img": "https://static.750g.com/images/1200-675/23f30d853d695e4bd3b2a9a363d98cfc/ballotines-de-poulet.png",
+      "desc": "📷 Photo d'illustration : « Ballotines de poulet », 750g."
+    },
+    {
+      "id": "dropbox:55bcc001-f695-42c0-8f5d-c131f9bc8fca",
+      "img": "https://static.750g.com/images/1200-675/f85ee46ba0f311b0195e50a3c58353d9/adobestock-318984598.jpeg",
+      "desc": "Riz pilaf au curcuma est plein de saveurs. C'est un délicieux plat d'accompagnement pour viandes et poissons. Facile à faire et prêt en 25 minutes! C'est bon aussi accompagné d'une sauce raita indienne (sauce au yaourt).\n\n📷 Photo d'illustration : « Riz pilaf traditionnel », 750g."
+    },
+    {
+      "id": "dropbox:-1082993759",
+      "img": ""
     }
   ],
   "recipes": [
@@ -5363,7 +5449,7 @@
     {
       "id": "italie:041",
       "t": "Tortellini in Brodo",
-      "cat": "Italie, Plat",
+      "cat": "Italie, Plat, Bœuf, Poulet, Viande",
       "area": "Bologne, Emilie-Romagne",
       "min": 90,
       "serv": 6,
@@ -5598,7 +5684,7 @@
       "desc": "Verser un liquide dans un récipient chaud après saisie pour dissoudre les sucs caramélisés collés au fond. Ces sucs (fond brun) sont la base des meilleures sauces.",
       "ing": [],
       "steps": "🔬 LE PRINCIPE\nQuand on saisit une viande, les protéines et sucres se collent au fond de la poêle (réaction de Maillard). Ces dépôts bruns = fond = concentré de saveurs. Le déglacage les dissout dans un liquide pour créer une sauce instantanément parfumée.\n\n🍷 LIQUIDES DE DÉGLACAGE\n\nVIN\nRouge → sauces pour viandes rouges (bœuf, gibier)\nBlanc → poissons, volaille, champignons\nBlanc moelleux ou Madère → sauces riches et sucrées\n\nAUTRES LIQUIDES\nFond de veau ou de volaille → le meilleur pour une sauce professionnelle\nBière brune → bœuf, porc, carbonnades\nCognac, Armagnac → flamber avant de réduire\nVinaigre balsamique → réduction caramélisée\nEau → le minimum, mais ça marche\n\n📋 LA SÉQUENCE\n1. Retirer la viande saisie, réserver\n2. Vider l'excès de graisse si nécessaire (garder les sucs)\n3. Déglacer à feu vif avec le liquide choisi (attention aux vapeurs)\n4. Racler le fond avec une spatule en bois — tout se décolle\n5. Laisser réduire de moitié\n6. Ajouter fond, crème, beurre selon la sauce voulue\n7. Assaisonner, monter au beurre facultatif en fin de course\n\n🌡️ RÉDUCTIONS UTILES\nDéglacer au vin → réduire des 2/3 (éliminer l'alcool et concentrer)\nAjouter fond → réduire jusqu'à napper la cuillère\nFinir au beurre froid → lustre et richesse\n\n❌ ERREURS CLASSIQUES\n— Déglacer avec un fond vide ou brûlé → sauce amère\n— Ne pas racler → on perd la moitié des saveurs\n— Ne pas réduire le vin → sauce avec goût d'alcool cru\n— Verser de l'eau froide dans une poêle très chaude (surtout inox) → choc thermique\n\n💡 ASTUCES DE PRO\n— Les poêles en inox ou fonte donnent les meilleurs fonds — les antiadhésifs peu\n— Flamber le cognac en penchant la poêle légèrement (manche de côté, pas vers soi)\n— Conserver les jus de cuisson du four (viande rôtie) pour un déglacer ultra savoureux",
-      "url": "https://www.750g.com/realiser-une-sauce-par-deglacage-a9576.htm"
+      "url": ""
     },
     {
       "id": "tech:008",
@@ -5634,7 +5720,7 @@
       "desc": "Cuire le beurre jusqu'à évaporation complète de l'eau et légère coloration des protéines du lait. Arôme de noisette, de caramel et de pain grillé : le beurre noisette transforme les plats simples.",
       "ing": [],
       "steps": "🔬 LE PRINCIPE\nLe beurre = eau (16-18%) + matières grasses + protéines du lait. En chauffant :\n→ l'eau s'évapore (à 100°C, beurre qui crépite)\n→ les protéines brunissent par réaction de Maillard (140-160°C)\n→ résultat : beurre noisette (brun doré, arôme noisette)\n→ si trop chaud → beurre noir (amère, mauvais goût)\n\n🧈 LES 3 STADES\n\nBEURRE CLARIFIÉ (Ghee)\nStade : eau évaporée, protéines non-colorées (écume retirée)\nCouleur : jaune or transparent\nUsage : cuisson à haute température (point de fumée > 250°C), sauce hollandaise\nAvantage : se conserve des mois, cuit sans bruler\n\nBEURRE NOISETTE\nStade : eau évaporée + protéines légèrement brunes\nCouleur : brun doré ambré, mousse brune dorée\nArôme : noisette, caramel, pain grillé\nUsage : madeleine, financier, poêler poisson, sauce meunière, ravioli\n\nBEURRE NOIR\nStade : protéines fortement brunes (limite brûlé)\nUsage : raie au beurre noir, skate classique (câpres + persil + vinaigre)\n\n📋 FAIRE LE BEURRE NOISETTE\n1. Poêle claire (pas noire) pour voir la couleur\n2. Beurre à feu moyen\n3. Il mousse (eau s'évapore) → attendre\n4. La mousse baisse → surveiller la couleur\n5. Dès la couleur dorée-ambre et l'arôme noisette : arrêter\n6. Transférer immédiatement dans un bol froid (stoppera la cuisson)\n\n❌ ERREURS CLASSIQUES\n— Poêle trop noire → impossible de voir la couleur\n— S'éloigner → passe de noisette à brûlé en 30 secondes\n— Ne pas transférer immédiatement → la chaleur de la poêle continue\n\n💡 ASTUCES DE PRO\n— Filtrer le beurre clarifié à travers une mousseline → ghee ultra pur\n— Beurre noisette + filet de citron + câpres = sauce meunière (sole, truite)\n— Faire du ghee en grande quantité et conserver en bocal au frigo — toujours utile",
-      "url": "https://www.750g.com/beurre-noisette-a11394.htm"
+      "url": ""
     },
     {
       "id": "tech:011",
@@ -5646,7 +5732,7 @@
       "desc": "Faire macérer un aliment dans un liquide aromatique pour le parfumer, l'attendrir ou le transformer (ceviche). Trois grandes familles : marinades acides, grasses et lacto-fermentées.",
       "ing": [],
       "steps": "🔬 LE PRINCIPE\nLa marinade agit par osmose et diffusion : l'acide ou le sel modifie les protéines en surface. L'aromatisation pénètre les premières couches de l'aliment. Une marinade ne pénètre pas à cœur (quelques mm max) — l'attendrissement en surface suffit pour la cuisson.\n\n🍋 LES 3 FAMILLES DE MARINADES\n\nMARINADE ACIDE (vinaigre, citron, vin, yaourt)\nRôle : attendrir les fibres musculaires\nUsage : viandes dures (bœuf, agneau), brochettes, poulet tikka\nDurée : 2h à 24h max (au-delà = texture cotonneuse \"cuite\" par l'acide)\n\nMARINADE GRASSE (huile + herbes + épices)\nRôle : aromatiser, protéger de la dessiccation à la cuisson\nUsage : légumes grillés, poissons, viandes tendres\nDurée : 30 min à 4h\n\nMARINADE SÈCHE (sel + épices — dry rub)\nRôle : assaisonner en profondeur + rôle osmotique du sel\nUsage : porc, côtes levées, poulet entier\nDurée : 4h à 24h au frais\n\nCAS PARTICULIER : CEVICHE\nMarinade acide (citron vert) qui \"cuit\" le poisson cru par dénaturation des protéines\nDurée : 15-30 min pour poisson tendre\nDanger : acide seul ne tue pas les parasites → utiliser poisson de qualité sashimi\n\n📋 BASE DE MARINADE POLYVALENTE\nAcide : 1/4 de litre (vin, vinaigre, jus citron)\nGras : huile d'olive\nAromats : ail, thym, laurier, herbes\nSel : 1 c. à café par litre\nSucre optionnel : aide la caramélisation au grill\n\n❌ ERREURS CLASSIQUES\n— Trop longtemps dans l'acide → texture farineuse et cotonneuse\n— Mariner à température ambiante > 1h → risque bactériologique\n— Mettre du sel dans une marinade pour viande rouge longue durée → déshydrate trop\n\n💡 ASTUCES DE PRO\n— Marinade en sac congélation : meilleur contact avec moins de liquide\n— Récupérer la marinade = base de sauce si portée à ébullition\n— Yaourt pour poulet (style indien) : acide doux + protéines du yaourt → dorure parfaite au four",
-      "url": "https://www.750g.com/10-marinades-pour-cuisiner-le-poulet-comme-jamais-a14376.htm"
+      "url": ""
     },
     {
       "id": "tech:012",
@@ -5962,7 +6048,7 @@
       "desc": "16 combinaisons de tartines testées et approuvées, de la plus simple à la plus gourmande. Toutes rapides à préparer.",
       "ing": [],
       "steps": "🥑 AVOCAT & ŒUFS\nSaumon - St Môret - Avocat : tartiner de St Môret, avocat en tranches, saumon fumé\nSaumon - St Môret - Concombre : St Môret + saumon + rondelles de concombre\nAvocat - Œuf : guacamole + œuf poché ou mollet\nŒuf - Avocat - Thon - Olives : écrasé d'avocat + thon + olives + œuf dur\n\n🥩 JAMBON & CHARCUTERIE\nJambon C. - Olives - Carré frais : Carré frais + jambon + olives noires\nPoivron - Jambon - Champignon : poivrons rôtis + jambon + champignons sautés\nJambon C. - Salade - Tomates C. - Carré frais : Carré frais + salade + tomates cerises + jambon\nJambon - Parmesan - Vinaigre B. : jambon cru + copeaux de parmesan + trait de balsamique\n\n🧀 FROMAGES\nAvocat - Tomate - Mozza - Vinaigre B. : avocat + tomate + mozzarella + balsamique\nCarré frais - Noix - Champignons : Carré frais + champignons sautés + noix concassées\nF. de chèvre - Pesto - Noix : fromage de chèvre + pesto + noix\nSaumon Fumé - Carré frais : Carré frais + saumon fumé + aneth\n\n🌶️ COPIEUX\nHoumous - Poivron - Poulet grillé : houmous + poivron + poulet grillé émincé\nS. Tomate - Mozza - Olives - Champignons : sauce tomate + mozzarella + olives + champignons (griller au four)\nPoulet - Tzatziki - Huile d'olive : tzatziki + poulet grillé + filet d'huile d'olive\nŒuf - Avocat - Emmental râpé : avocat écrasé + œuf + emmental (passer au grill)\n\n💡 BASE COMMUNE\nPain de campagne, pain complet ou baguette légèrement grillé(e).\nAssaisonner avec sel, poivre et un filet d'huile d'olive sur chaque tartine.",
-      "url": "https://www.750g.com/20-idees-de-tartines-a-tester-absolument-a15001.htm",
+      "url": "",
       "img": "img/illus/tart-009.jpg"
     },
     {
@@ -7018,7 +7104,7 @@
         "Eau froide pour souder"
       ],
       "steps": "LES 4 TYPES DE DUMPLINGS\n\n🍤 WONTONS FRITS\nREMPLISSAGE : Humidifier légèrement les bords de la feuille avant de plier pour maintenir la soudure pendant la friture.\nPLIAGE : Replier 1 coin en diagonale vers le coin opposé pour former un triangle. Appuyer fermement sur les bords.\nCUISSON : Friture à 175°C jusqu'à dorure. Les bords croustillants sont leur signature.\n\n🥟 POT STICKERS (Gyoza)\nREMPLISSAGE : Mélanger les ingrédients à la main plutôt qu'à la cuillère pour obtenir une farce bien liée qui ne se défait pas.\nPLIAGE : Même principe que le wonton frit — triangle pressé. Puis se tenir à plat et plisser les bords soudés de 1 extrémité vers l'autre.\nCUISSON : Saisir à plat dans une poêle huilée bien chaude 2 min (fond doré). Ajouter 50 ml d'eau, couvrir 5 min (vapeur). Retirer couvercle, sécher 1 min.\n✔ La base caramélisée est leur signature — plat + croustillant dessous, fondant dessus.\n\n🟢 STEAMED DUMPLINGS (Vapeur)\nREMPLISSAGE : Ne pas trop remplir — 2 c. à café bombées maximum pour que la soudure tienne sans s'ouvrir à la vapeur.\nPLIAGE : Former une \"bourse\" en pinçant chaque coin de la feuille sur la farce en faisant des plis tout autour.\nCUISSON : Cuire-vapeur 8-10 min (bambou ou inox). Utiliser du papier sulfurisé percé pour éviter que ça colle.\n✔ Utiliser les doigts pour pincer fermement les plis au centre.\n\n🥣 SOUP DUMPLINGS (Xiao Long Bao)\nREMPLISSAGE : Farce maison incluant une gelée gélifiée (bouillon + gélatine) — celle-ci fond pendant la cuisson et devient le bouillon intérieur.\nPLIAGE : Poser 1 c. à café de farce au centre. Former une bourse en plissant tout autour. Laisser une petite ouverture au sommet pour que la vapeur s'échappe pendant la cuisson.\nCUISSON : Vapeur 8-10 min. Très délicats — ne pas empiler.\n✔ Déguster en mordant d'abord légèrement pour aspirer le bouillon — sinon brûlure garantie !\n\n💡 FARCE CLASSIQUE (pour tous types)\n300 g de porc haché + 100 g de crevettes hachées + 2 oignons verts + 1 c. café sauce soja + 1 c. café huile de sésame + gingembre râpé + sel\nMélanger énergiquement jusqu'à texture collante.\n\n💡 VARIANTES VÉGÉTARIENNES\nChou chinois + tofu émietté + champignons shiitake + gingembre + sauce soja",
-      "url": "https://www.750g.com/comment-faire-des-gyozas-raviolis-japonais-a15605.htm",
+      "url": "",
       "img": "https://static.750g.com/images/1200-630/6970f46f54d8be067e8ffa38e6783651/comment-faire-des-gyozas-raviolis-japonais.jpg"
     },
     {
@@ -7180,21 +7266,27 @@
     },
     {
       "id": "tart:034",
-      "t": "Tartinade de Haricots Blancs à l'Huile d'Olive",
+      "t": "Tartinade de haricots blancs",
       "cat": "Tartinade",
-      "min": 8,
-      "serv": 6,
-      "desc": "Haricots blancs mixés à l'huile d'olive et ail — la tartinade rustique italienne, vegan et rassasiante.",
+      "min": 10,
+      "serv": 4,
+      "desc": "Une tartinade express parue dans le New York Times, d’après son auteur.\n\n📌 Recette Food.com, notée 4,5/5 sur 12 avis (décembre 2026), traduite en français.",
       "ing": [
-        "200 g de haricots blancs cuits (boîte égouttée)",
-        "60 g d'huile d'olive extra vierge",
-        "1 gousse d'ail",
-        "1 c. à soupe de jus de citron",
-        "Sel"
+        "1½ tasse (environ 270 g) de haricots blancs cuits, égouttés mais encore humides",
+        "1 gousse d’ail pelée",
+        "Gros sel et poivre du moulin",
+        "2 c. à soupe d’huile d’olive vierge extra",
+        "1 c. à café d’huile d’olive pour servir",
+        "1 c. à café de thym ou 2 c. à café de cumin moulu",
+        "1 brin de romarin ou de thym frais"
       ],
-      "steps": "Mixer haricots blancs, ail, jus de citron avec la moitié de l'huile.\nIncorporer le reste de l'huile en filet pour une texture onctueuse.\nAssaisonner de sel.\n\n💡 Servir saupoudré de romarin haché et arrosé d'huile d'olive sur des bruschette.\nVersion épicée : ajouter ½ c. à café de piment.",
-      "url": "https://www.750g.com/une-boite-de-haricots-blancs-pour-5-recettes-economiques-a26633.htm",
-      "img": "img/illus/tart-034.jpg"
+      "steps": [
+        "Mixer les haricots, l’ail et un peu de sel. Verser 2 c. à soupe d’huile en filet, moteur en marche, jusqu’à une texture lisse.",
+        "Rectifier en sel et en poivre. Couvrir et garder au réfrigérateur jusqu’à 2 jours. Sortir environ 1 h avant de servir.",
+        "Au moment de servir, ajouter les herbes, le reste d’huile et le brin de romarin. Accompagner de pain, de chips de pita ou de crudités."
+      ],
+      "url": "https://www.food.com/recipe/white-bean-dip-77963",
+      "img": "https://img.sndimg.com/food/image/upload/q_92,fl_progressive,w_1200,c_scale/v1/img/recipes/77/96/3/picwtjuyU.jpg"
     },
     {
       "id": "tart:035",
@@ -7253,23 +7345,33 @@
     },
     {
       "id": "mar:009",
-      "t": "Marinade Poulet Buffalo Épicée",
+      "t": "Marinade Buffalo au bourbon (poulet grillé)",
       "cat": "Marinade",
-      "min": 35,
+      "min": 30,
       "serv": 4,
-      "desc": "Sauce piquante, beurre fondu et vinaigre — le goût Buffalo américain sur du poulet maison.",
+      "desc": "Du poulet grillé, mariné à la sauce piquante, sur une grande salade.\n\n📌 Recette Food.com, notée 5,0/5 sur 11 avis (décembre 2026), traduite en français.",
       "ing": [
-        "4 morceaux de poulet",
-        "4 c. à soupe de sauce piquante (type Frank's ou Tabasco)",
-        "2 c. à soupe de beurre fondu",
-        "1 c. à soupe de vinaigre de cidre",
-        "1 c. à café d'ail en poudre",
-        "1 c. à café de paprika",
-        "Sel, poivre"
+        "570 g de blancs de poulet sans peau ni os",
+        "4 c. à soupe de sauce piquante (type Frank’s RedHot)",
+        "1 c. à soupe de bourbon, de whisky ou de jus de citron",
+        "½ c. à café de sel assaisonné",
+        "6 tasses de laitue romaine",
+        "1 tasse de concombre en fines rondelles",
+        "1 tasse de céleri émincé",
+        "1 tasse de poivron en dés",
+        "1 tasse de carotte râpée",
+        "2 tasses de tomates cerises",
+        "4 c. à soupe de ciboule émincée (facultatif)",
+        "2 tasses de croûtons (facultatif)"
       ],
-      "steps": "Mélanger sauce piquante, beurre fondu, vinaigre, ail en poudre et paprika.\nEnrober le poulet et mariner 30 min minimum.\n\n🔥 CUISSON\nFour 220°C ou airfryer 200°C : 20-25 min pour des blancs.\nLa sauce caramélise et donne une surface légèrement collante — c'est voulu.\nServir avec une sauce ranch ou blue cheese et des bâtonnets de céleri.\n\n❄️ CONGÉLATEUR : Convient parfaitement. Décongeler une nuit au frigo.",
-      "url": "https://www.750g.com/des-idees-de-marinades-pour-poulet-au-barbecue-a30148.htm",
-      "img": "https://static.750g.com/images/1200-675/1dae3e89694724052e6681205e66a1f2/adobestock-265972748.jpeg"
+      "steps": [
+        "Mélanger la sauce piquante, le bourbon et le sel dans un sac de congélation. Ajouter le poulet bien séché et laisser au réfrigérateur de 20 min à 24 h.",
+        "Préchauffer le gril au maximum. Sortir le poulet de la marinade, le huiler légèrement et le griller 8 à 12 min en le retournant à mi-cuisson.",
+        "Répartir la salade et les légumes dans les assiettes.",
+        "Laisser reposer le poulet 2 à 3 min, le trancher et le poser au centre. Ajouter ciboule et croûtons, et la vinaigrette de ton choix (ranch ou bleu)."
+      ],
+      "url": "https://www.food.com/recipe/grilled-bourbon-buffalo-chicken-222005",
+      "img": "https://img.sndimg.com/food/image/upload/q_92,fl_progressive,w_1200,c_scale/v1/img/recipes/22/20/05/OVW3dgWaRselYfMQrk2w_kabobs0116.jpg"
     },
     {
       "id": "mar:010",
@@ -7293,23 +7395,28 @@
     },
     {
       "id": "mar:011",
-      "t": "Marinade Poulet Ranch Crémeuse",
+      "t": "Marinade ranch au babeurre (poulet grillé)",
       "cat": "Marinade",
-      "min": 35,
+      "min": 45,
       "serv": 4,
-      "desc": "Yaourt, assaisonnement ranch et aneth — une marinade crémeuse à l'américaine, douce et parfumée.",
+      "desc": "Une marinade crémeuse au ranch et au citron.\n\n📌 Recette Food.com, notée 5,0/5 sur 14 avis (décembre 2026), traduite en français.",
       "ing": [
-        "4 morceaux de poulet",
-        "150 g de yaourt nature",
-        "1 sachet d'assaisonnement ranch (ou 1 c. à café mélange : ail en poudre, oignon, aneth, persil)",
-        "1 c. à café d'ail en poudre",
-        "1 c. à soupe d'aneth ciselé",
-        "Jus d'½ citron",
-        "Sel, poivre"
+        "4 blancs de poulet avec la peau et l’os",
+        "340 g de sauce ranch au babeurre",
+        "1 citron, jus et zeste",
+        "2 gousses d’ail hachées",
+        "60 ml d’huile d’olive",
+        "½ c. à café de poivre du moulin",
+        "2 c. à soupe de sarriette fraîche hachée (ou autre herbe)"
       ],
-      "steps": "Mélanger yaourt, assaisonnement ranch, ail en poudre, aneth et citron.\nEnrober le poulet de marinade crémeuse.\nMariner 30 min à 2h.\n\n🔥 CUISSON\nFour 200°C : 25-30 min. Le yaourt attendrit la viande.\nLa surface sera légèrement dorée, la chair très tendre.\nExcellent pour des wraps, des sandwichs ou avec une salade César.\n\n❄️ CONGÉLATEUR : Idéale pour le batch cooking — la texture est parfaite après décongélation.",
-      "url": "https://www.750g.com/des-idees-de-marinades-pour-poulet-au-barbecue-a30148.htm",
-      "img": "https://static.750g.com/images/1200-675/1dae3e89694724052e6681205e66a1f2/adobestock-265972748.jpeg"
+      "steps": [
+        "Mixer la sauce ranch, le zeste et le jus de citron, l’ail, l’huile et le poivre. Ajouter les herbes.",
+        "Mettre le poulet dans un grand sac, verser la marinade, fermer et laisser au réfrigérateur au moins 4 h ou une nuit.",
+        "Bien chauffer le gril, puis le régler au plus bas.",
+        "Griller le poulet à couvert, doucement, 25 à 30 min en le retournant une fois. Surveiller pour qu’il ne brûle pas."
+      ],
+      "url": "https://www.food.com/recipe/grilled-buttermilk-ranch-marinated-chicken-breast-189389",
+      "img": "https://img.sndimg.com/food/image/upload/q_92,fl_progressive,w_1200,c_scale/v1/img/recipes/18/93/89/tNPQzs43T6q6hEcieidd_buttermilk-ranch-grilled-chicken-breasts-7874.jpg"
     },
     {
       "id": "mar:012",
@@ -10721,20 +10828,27 @@
     },
     {
       "id": "france:031",
-      "t": "Steak Frites Brasserie",
+      "t": "Entrecôte grillée et frites maison",
       "cat": "France, Plat, Bœuf, Viande",
-      "min": 25,
-      "serv": 2,
-      "desc": "Le plat national officieux de la France : entrecôte ou faux-filet saignant, frites dorées croustillantes et beurre maître d'hôtel. La grande tradition des brasseries parisiennes.",
+      "min": 45,
+      "serv": 4,
+      "desc": "Le grand classique de la brasserie : une entrecôte et des frites maison.\n\n📌 Recette 750g de Mathilde, notée 4,2/5 sur 23 avis (décembre 2026).",
       "ing": [
-        "2 entrecôtes (250 g chacune) ou faux-filets",
-        "800 g de pommes de terre à frites (Bintje)",
+        "1 kg de pommes de terre Bintje",
+        "4 entrecôtes",
         "Huile de friture",
-        "BEURRE MAÎTRE D'HÔTEL : 80 g beurre mou, persil plat, ail, jus de citron, sel, poivre"
+        "Beurre",
+        "Sel"
       ],
-      "steps": "BEURRE MAÎTRE D'HÔTEL : Mélanger beurre mou, persil haché, ail, citron. Former un boudin dans film plastique. Réfrigérer.\n\nFRITES : Couper en bâtonnets réguliers. Première friture à 160°C pendant 6 min. Égoutter. Reposer 10 min. Deuxième friture à 180°C jusqu'à dorure croustillante. Saler.\n\nSTEAK : Sortir la viande 30 min avant. Saler juste avant cuisson. Poêle très chaude avec huile.\nSaisir 2 min chaque face pour saignant. Reposer 3 min sous papier alu.\nDisposer une tranche de beurre maître d'hôtel sur le steak chaud.\n\n💡 Le repos est essentiel — ne jamais couper immédiatement.",
-      "img": "https://static.750g.com/images/1200-675/e91a63d9a4fb630dedd3d0143ed36287/2233.png",
-      "url": "https://www.750g.com/plat-du-jour-le-steak-frites-comme-au-restaurant-a29531.htm"
+      "steps": [
+        "Pelez les pommes de terre, lavez-les et les détailler en frites. Lavez-les de nouveau, puis séchez-les.",
+        "Placez-les dans votre huile de cuisson une première fois. Réservez pendant que vous préparez la viande.",
+        "Poêlez 5 minutes vos entrecôtes dans une poêle beurrée pour une viande saignante et 10 min pour une bien cuite.",
+        "Passez les frites une seconde fois dans l'huile de cuisson bien chaude, jusqu'à coloration.",
+        "Disposez vos entrecôtes directement dans les assiettes, ajoutez un peu de sel. Servez les frites dans un grand plat en ayant pris soin de les saler légèrement."
+      ],
+      "img": "https://static.750g.com/images/1200-675/62981abcd38a437bafd35883e8aeff4d/entrecote-grillee-et-frites-maison.jpg",
+      "url": "https://www.750g.com/entrecote-grillee-et-frites-maison-r98805.htm"
     },
     {
       "id": "france:032",
@@ -11760,21 +11874,49 @@
     },
     {
       "id": "bresil:009",
-      "t": "Acarajé",
+      "t": "Acarajé com camarão",
       "cat": "Brésil, Streetfood, Apéritif",
-      "min": 90,
-      "serv": 16,
-      "desc": "Les beignets de niébé bahianais : haricots à œil noir mixés avec crevettes séchées, frits dans l'huile de dendê, garnis de vatapá et camarão seco. Cuisine afro-brésilienne ancestrale.",
+      "min": 135,
+      "serv": "24 pièces",
+      "desc": "Les beignets de haricots de Bahia, garnis de vatapá aux cacahuètes et de crevettes.\n\n📌 Recette Saveur (cheffe Emme Ribeiro Collins), traduite en français.",
       "ing": [
-        "500 g de haricots niébé (œil noir) trempés 12 h",
-        "1 oignon",
-        "Sel",
-        "Huile de dendê pour friture",
-        "GARNITURE : vatapá préparé, crevettes séchées, salade, purée de piment"
+        "Vinagrete :",
+        "½ tasse de coriandre finement hachée",
+        "60 ml d’huile d’olive vierge extra",
+        "60 ml de vinaigre blanc",
+        "4 tomates olivettes finement hachées",
+        "1 petit poivron vert finement haché",
+        "1 petit oignon jaune finement haché",
+        "Vatapá :",
+        "1 boîte (400 ml) de lait de coco non sucré",
+        "1 tasse (environ 150 g) de cacahuètes grillées salées",
+        "5 cm de gingembre frais pelé",
+        "½ petit oignon jaune",
+        "3 c. à soupe d’huile de dendê (huile de palme rouge)",
+        "1 c. à soupe de farine",
+        "Crevettes :",
+        "1 c. à soupe de beurre doux",
+        "1 c. à soupe d’huile de dendê",
+        "450 g de grosses crevettes décortiquées et déveinées",
+        "2 gousses d’ail finement hachées",
+        "2,5 cm de gingembre frais finement haché",
+        "Acarajé :",
+        "450 g de haricots cornilles (niébé) secs",
+        "1 petit oignon finement haché",
+        "Huile de dendê pour la friture",
+        "Sel"
       ],
-      "steps": "Frotter les haricots trempés entre les mains pour retirer les peaux. Rincer.\nMixer les haricots avec l'oignon jusqu'à pâte lisse. Assaisonner de sel.\nChauffer l'huile de dendê à 180°C dans une poêle profonde.\nFormer des cuillerées ovales de pâte. Frire 5-7 min en retournant jusqu'à dorure orange.\nÉgoutter sur papier. Couper en deux.\nFarcir de vatapá, camarão seco et piment selon goût.\n\n💡 L'acarajé est une offrande à Iansã dans la religion candomblé. Les bahianas en tablier blanc en vendent dans les rues de Salvador.",
-      "img": "img/illus/bresil-009.jpg",
-      "url": "https://www.easyanddelish.com/acaraje/"
+      "steps": [
+        "Vinagrete : mélanger la coriandre, l’huile, le vinaigre, les tomates, le poivron et l’oignon. Saler, couvrir et laisser au moins 30 min au réfrigérateur.",
+        "Vatapá : mixer le lait de coco, les cacahuètes, le gingembre et l’oignon. Chauffer l’huile et la farine à feu moyen environ 30 s, ajouter le mélange mixé et laisser épaissir environ 5 min à feu doux. Saler.",
+        "Crevettes : chauffer le beurre et l’huile à feu moyen-vif. Cuire les crevettes avec l’ail et le gingembre 3 à 5 min, jusqu’à ce qu’elles soient roses et cuites à cœur. Saler.",
+        "Acarajé : couvrir les haricots d’eau froide et laisser tremper 1 h. Les frotter entre les mains pour enlever les peaux, égoutter et jeter les peaux.",
+        "Mixer les haricots avec l’oignon 3 à 4 min, jusqu’à une pâte lisse et légère. Saler, puis battre 1 à 2 min à la cuillère en bois pour l’aérer.",
+        "Chauffer 4 cm d’huile à 165 °C. Y déposer des portions de 2 à 3 c. à soupe, en plusieurs fois, et frire environ 6 min en les retournant une fois. Égoutter.",
+        "Ouvrir chaque beignet et le garnir de vatapá, de crevettes et de vinagrete. Servir aussitôt."
+      ],
+      "img": "https://www.saveur.com/uploads/2025/02/Photo-Murray-Hall-Food-Styling-Pearl-Jones_240628-murrayhall-saveur-04-acaraje-008-scaled.jpg",
+      "url": "https://www.saveur.com/recipes/acaraje-brazilian-black-eyed-pea-fritters/"
     },
     {
       "id": "bresil:010",
@@ -11850,115 +11992,205 @@
     },
     {
       "id": "bresil:014",
-      "t": "Bolo de Fubá (Gâteau de Maïs)",
+      "t": "Bolo de fubá (gâteau brésilien au maïs)",
       "cat": "Brésil, Dessert, Gâteaux",
-      "min": 60,
+      "min": 50,
       "serv": 8,
-      "desc": "Le gâteau de farine de maïs brésilien : moelleux, parfumé, légèrement sucré avec une texture entre le cake et le pudding de maïs. Le gâteau des familles brésiliennes du Minas Gerais.",
+      "desc": "Le gâteau brésilien du goûter, à la semoule de maïs.\n\n📌 Recette Goya, traduite en français.",
       "ing": [
-        "200 g de fubá (semoule de maïs fine) ou polenta fine",
-        "150 g de farine de blé",
+        "1 c. à café de beurre",
+        "125 g de farine, plus un peu pour le moule",
+        "1 tasse (environ 160 g) de semoule de maïs jaune fine",
+        "1 c. à soupe de levure chimique",
+        "¼ c. à café de sel",
         "200 g de sucre",
-        "3 œufs",
-        "200 ml de lait",
-        "100 ml d'huile",
-        "1 sachet de levure chimique",
-        "Parmesan râpé (optionnel — tradition du Minas)",
-        "Sel"
+        "2 œufs",
+        "120 ml d’huile végétale",
+        "240 ml de lait entier"
       ],
-      "steps": "Préchauffer le four à 180°C. Beurrer un moule à cake ou à savarin.\nMixer ou fouetter : œufs, sucre, huile et lait jusqu'à bien mélangés.\nIncorporer fubá, farine, levure et sel. Mélanger jusqu'à pâte lisse.\nAjouter le parmesan si utilisé.\nVerser dans le moule. Cuire 40-45 min.\nTester avec un couteau. Laisser refroidir avant de démouler.\n\n💡 Le parmesan ajoute une saveur umami qui amplifie le goût du maïs sans que ça soit salé.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bolo_de_fub%C3%A1.jpg/500px-Bolo_de_fub%C3%A1.jpg",
-      "url": "https://braziliankitchenabroad.com/bolo-de-fuba/"
+      "steps": [
+        "Chauffer le four à 175 °C. Beurrer et fariner un moule à bundt (à cheminée), le garder au réfrigérateur.",
+        "Mélanger la farine, la semoule de maïs, la levure et le sel. Dans un autre saladier, fouetter le sucre et les œufs jusqu’à ce qu’ils blanchissent. Ajouter l’huile puis le lait, et enfin les poudres, en fouettant jusqu’à une pâte lisse.",
+        "Verser dans le moule et cuire environ 30 min : le gâteau se détache des bords et une lame ressort propre. Laisser tiédir 10 min dans le moule, démouler et laisser refroidir."
+      ],
+      "img": "https://www.goya.com/wp-content/uploads/2023/10/bolo-de-fuba-brazilian-cornmeal-cake.jpg",
+      "url": "https://www.goya.com/en/recipes/brazilian-cornmeal-cake"
     },
     {
       "id": "bresil:015",
-      "t": "Pastel Brésilien",
+      "t": "Pastéis de carne (chaussons frits à la viande)",
       "cat": "Brésil, Streetfood, Apéritif",
-      "min": 60,
-      "serv": 16,
-      "desc": "Le chausson frit brésilien : pâte croustillante et feuilletée remplie de bœuf haché ou de fromage, frits dans l'huile bouillante jusqu'à dorure soufflée. La collation des marchés.",
+      "min": 175,
+      "serv": "24 pièces",
+      "desc": "Des chaussons frits garnis de bœuf, d’œuf, de fromage et d’olives.\n\n📌 Recette Food.com, tirée du livre « Latin American Cooking » de Susan Bensusan, traduite en français.",
       "ing": [
-        "PÂTE : 500 g farine, 1 c. sel, 1 c. sucre, 50 ml huile, 200 ml eau chaude, 1 c. cachaça (rend croustillant)",
-        "FARCE BŒUF : 400 g bœuf haché, oignon, ail, tomate, sel, poivre",
+        "Pâte :",
+        "375 g de farine",
+        "1 c. à café de sel",
+        "10 c. à soupe (environ 120 g) de matière grasse végétale, fondue et tiédie",
+        "120 ml de lait",
+        "120 ml d’eau chaude",
+        "Farce :",
+        "2 c. à soupe d’huile",
+        "1 oignon haché",
+        "1 gousse d’ail écrasée",
+        "2 tomates pelées, épépinées et hachées",
+        "450 g de bœuf haché",
+        "½ c. à café de sel",
+        "2 c. à soupe de persil finement haché",
+        "1 œuf dur haché",
+        "½ tasse (environ 60 g) de mozzarella hachée",
+        "8 olives vertes hachées",
         "Huile de friture"
       ],
-      "steps": "PÂTE : Mélanger farine, sel, sucre. Incorporer huile, eau chaude et cachaça. Pétrir 10 min. Couvrir 30 min.\nFARCE : Faire revenir bœuf haché avec oignon, ail et tomate. Assaisonner. Laisser refroidir.\nÉtaler la pâte finement (1-2 mm). Couper en cercles ou carrés de 12 cm.\nDéposer 2 c. de farce au centre. Refermer. Sceller les bords à la fourchette.\nFrire à 180°C 3-4 min jusqu'à soufflé et doré.\nÉgoutter. Servir avec sauce tomate épicée.\n\n💡 La cachaça dans la pâte crée la texture croustillante feuilletée — secret des marchands de rua.",
-      "img": "img/illus/bresil-015.jpg",
-      "url": "https://braziliankitchenabroad.com/pastel/"
+      "steps": [
+        "Pâte : tamiser la farine et le sel. Ajouter la matière grasse fondue, le lait et l’eau tièdes. Mélanger jusqu’à une pâte lisse et la couper en 2.",
+        "Farce : faire revenir l’oignon et l’ail dans l’huile 5 min. Ajouter les tomates, le bœuf et le sel, et laisser mijoter 20 min, presque à sec.",
+        "Hors du feu, ajouter le persil, l’œuf, la mozzarella et les olives.",
+        "Étaler la pâte à 3 mm et découper 24 cercles de 10 cm. Poser 1 c. à soupe de farce sur chacun, mouiller le bord, replier et bien souder.",
+        "Frire 4 à 5 min dans l’huile à 190 °C, jusqu’à ce qu’ils soient dorés et croustillants. Égoutter. Ils sont aussi bons froids."
+      ],
+      "img": "https://img.sndimg.com/food/image/upload/q_92,fl_progressive,w_1200,c_scale/v1/img/recipes/96/76/9/picCbUAuO.jpg",
+      "url": "https://www.food.com/recipe/pasteis-de-carne-fried-pastries-with-meat-filling-96769"
     },
     {
       "id": "bresil:016",
-      "t": "Empadão de Frango",
-      "cat": "Brésil, Plat, Poulet, Viande",
-      "min": 90,
+      "t": "Empadão de frango (tourte au poulet brésilienne)",
+      "cat": "Brésil, Plat, Tarte salée & quiche",
+      "min": 150,
       "serv": 8,
-      "desc": "La grande tourte de poulet brésilienne : pâte brisée feuilletée fourrée d'un ragoût de poulet crémeux avec olives, cœurs de palmier et coriandre. Le plat de fête de la famille.",
+      "desc": "La grande tourte brésilienne au poulet crémeux.\n\n📌 Recette Camila Made, traduite en français.",
       "ing": [
-        "PÂTE : 400 g farine, 200 g beurre froid, 2 jaunes d'œufs, 100 ml eau froide, 1 c. sel",
-        "FARCE : 600 g poulet cuit effiloché, 100 g cœurs de palmier tranchés, 50 g olives vertes, 200 ml crème, 1 oignon, ail, tomate, coriandre, fécule"
+        "Pâte :",
+        "400 g de farine",
+        "200 g de beurre salé à température ambiante",
+        "50 ml d’eau à température ambiante",
+        "Farce :",
+        "650 g de blanc de poulet sans peau ni os",
+        "1 litre d’eau (garder 330 ml du bouillon)",
+        "¼ tasse (60 ml) d’huile d’olive ou végétale",
+        "1 gros oignon jaune râpé ou haché",
+        "2 grosses gousses d’ail râpées",
+        "3 c. à café de bouillon de volaille en poudre ou de gros sel",
+        "1 c. à café de chimichurri",
+        "2 c. à café de paprika",
+        "½ c. à soupe d’origan",
+        "½ c. à café de poivre noir",
+        "50 g d’olives vertes hachées",
+        "170 g de maïs en boîte égoutté",
+        "30 g de farine",
+        "2 c. à soupe de ciboule hachée",
+        "1 c. à soupe de coriandre ou de persil haché",
+        "526 g de fromage frais type cream cheese, ramolli (226 g + 300 g)",
+        "2 œufs"
       ],
-      "steps": "PÂTE : Sabler farine et beurre. Ajouter jaunes et eau froide. Pétrir brièvement. Reposer 30 min au frigo.\nFARCE : Faire revenir oignon, ail, tomates. Ajouter le poulet. Incorporer crème épaissie à la fécule. Ajouter olives et cœurs de palmier. Laisser refroidir.\nFoncer un moule à tarte (24 cm) avec 2/3 de la pâte.\nRemplir de farce froide. Couvrir avec le reste de pâte. Souder les bords. Dorer au jaune d'œuf.\nPercer quelques trous. Cuire 180°C, 40-45 min jusqu'à dorure.\n\n💡 La farce doit être froide avant de garnir pour ne pas faire fondre la pâte.",
-      "img": "img/illus/bresil-016.jpg",
-      "url": "https://www.oliviascuisine.com/empadao-de-frango/"
+      "steps": [
+        "Pâte : mélanger la farine et le beurre jusqu’à obtenir de grosses miettes. Ajouter l’eau et rassembler sans trop travailler. Filmer et mettre 20 à 30 min au réfrigérateur.",
+        "Farce : cuire le poulet dans 1 litre d’eau 30 à 35 min, jusqu’à 74 °C à cœur. L’effilocher et garder 330 ml de bouillon.",
+        "Faire revenir l’oignon 5 min dans l’huile, puis l’ail 1 min. Ajouter le poulet, le bouillon en poudre, le paprika, l’origan, le chimichurri et le poivre, puis les olives et le maïs. Cuire quelques minutes.",
+        "Délayer 30 g de farine dans 110 ml de bouillon. Verser et cuire 3 min en remuant. Ajouter les 220 ml restants, 226 g de fromage frais, la ciboule et le persil. Cuire 5 min pour épaissir, puis laisser refroidir.",
+        "Préchauffer le four à 180 °C, grille dans le tiers inférieur. Sortir la pâte 10 min avant. En étaler la moitié aux dimensions du plat et la garder filmée. Tapisser un plat de 30 × 20 cm avec le reste.",
+        "Badigeonner les bords de blanc d’œuf. Étaler la farce froide, répartir 300 g de fromage frais par touches. Couvrir de la pâte étalée, souder les bords et couper l’excédent.",
+        "Dorer avec l’œuf battu, une pincée de sucre et une pincée de sel. Cuire 55 à 60 min."
+      ],
+      "img": "https://camilamade.com/wp-content/uploads/2026/05/Empadao-de-frango-is-a-Brazilian-chicken-pot-pie-side-view.jpg",
+      "url": "https://camilamade.com/empadao-de-frango/"
     },
     {
       "id": "bresil:017",
-      "t": "Vatapá",
-      "cat": "Brésil, Sauce, Plat",
-      "min": 60,
-      "serv": 6,
-      "desc": "La sauce crémeuse aux crevettes séchées de Bahia : pain rassis, lait de coco, huile de dendê, arachides et noix de cajou broyés avec des crevettes séchées. Garniture de l'acarajé.",
+      "t": "Vatapá (ragoût de crevettes de Bahia)",
+      "cat": "Brésil, Plat",
+      "min": 150,
+      "serv": "6-8 personnes",
+      "desc": "Un ragoût crémeux au lait de coco, aux fruits à coque et à l’huile de palme rouge.\n\n📌 Recette Saveur, traduite en français.",
       "ing": [
-        "200 g de pain rassis",
-        "400 ml de lait de coco",
-        "2 c. d'huile de dendê",
-        "100 g de crevettes séchées",
-        "100 g d'arachides grillées sans peau",
-        "100 g de noix de cajou grillées",
-        "2 oignons",
-        "3 gousses d'ail",
-        "Gingembre frais",
-        "Coriandre, sel, poivre"
+        "170 g de morue salée séchée",
+        "½ tasse de petites crevettes séchées",
+        "¼ tasse (environ 35 g) de noix de cajou",
+        "¼ tasse (environ 35 g) de cacahuètes nature non salées",
+        "3 ciboules émincées",
+        "2 piments árbol séchés, équeutés",
+        "2 gousses d’ail",
+        "2,5 cm de gingembre pelé et tranché",
+        "140 g de pain de campagne blanc en tranches fines",
+        "1 boîte (400 ml) de lait de coco",
+        "120 ml d’huile de dendê (huile de palme rouge)",
+        "1 petit oignon finement haché",
+        "3 tomates pelées en boîte, écrasées",
+        "720 ml de fumet de poisson",
+        "225 g de crevettes crues moyennes, décortiquées et déveinées",
+        "Sel et poivre noir du moulin",
+        "Riz cuit pour servir"
       ],
-      "steps": "Tremper le pain dans le lait de coco. Égoutter, presser.\nFaire revenir oignons et ail dans l'huile de dendê. Ajouter le gingembre.\nMixer ensemble : pain trempé, crevettes séchées, arachides, noix de cajou avec un peu de lait de coco.\nAjouter cette pâte dans la poêle. Cuire à feu moyen en remuant constamment 20-25 min jusqu'à texture de pâte épaisse.\nAssaisonner. Parsemer de coriandre.\nServir dans l'acarajé ou comme accompagnement.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vatap%C3%A1.jpg/500px-Vatap%C3%A1.jpg",
-      "url": "https://www.oliviascuisine.com/vatapa/"
+      "steps": [
+        "Couvrir la morue d’eau froide, faire bouillir 20 min et égoutter. Recommencer deux fois avec de l’eau neuve, puis l’effilocher finement.",
+        "Mixer les crevettes séchées, les noix de cajou, les cacahuètes, les ciboules, les piments, l’ail et le gingembre. Réserver cette pâte.",
+        "Laisser tremper le pain dans le lait de coco 20 min, puis mixer.",
+        "Chauffer l’huile à feu moyen-vif et cuire l’oignon environ 13 min. Ajouter la pâte de crevettes, cuire 2 min, puis les tomates, environ 6 min.",
+        "Ajouter la morue, la purée de pain et le fumet. Porter à ébullition, baisser à feu moyen et laisser réduire d’un quart, environ 30 min.",
+        "Ajouter les crevettes crues et cuire environ 3 min, jusqu’à ce qu’elles soient roses et cuites à cœur. Saler, poivrer et servir avec du riz."
+      ],
+      "img": "https://www.saveur.com/uploads/2019/03/18/HRKQUESEGDFBK2RO7TCIM6PFTI.jpg",
+      "url": "https://www.saveur.com/article/Recipes/Classic-Brazilian-Shrimp-Stew"
     },
     {
       "id": "bresil:018",
-      "t": "Caldo Verde Brésilien",
+      "t": "Caldo verde",
       "cat": "Brésil, Soupe, Entrée",
-      "min": 40,
-      "serv": 6,
-      "desc": "La version brésilienne du caldo verde portugais : soupe de pommes de terre crémeuse avec chou noir finement ciselé et rondelles de saucisse calabraise.",
+      "min": null,
+      "serv": 4,
+      "desc": "La soupe de chou et pommes de terre venue du Portugal, adoptée au Brésil.\n\n📌 Recette 750g, notée 3,8/5 sur 39 avis (décembre 2026).",
       "ing": [
-        "1 kg de pommes de terre",
-        "300 g de chou noir ou couve-frisée",
-        "200 g de saucisse calabraise (linguiça) en rondelles",
+        "1,5 l d’eau",
+        "500 g de choux frisés ou de kale",
+        "500 g de pommes de terre",
         "1 oignon",
-        "3 gousses d'ail",
-        "1 L de bouillon",
-        "4 c. d'huile d'olive",
-        "Sel, poivre"
+        "2 gousses d’ail",
+        "Gros sel",
+        "Huile d’olive",
+        "Chorizo"
       ],
-      "steps": "Faire revenir oignon et ail dans l'huile. Ajouter pommes de terre coupées et bouillon.\nCuire jusqu'à tendres. Mixer grossièrement pour une consistance crémeuse avec quelques morceaux.\nÉmincer très finement le chou (chiffonnade). Ajouter dans la soupe chaude. Cuire 5 min.\nFaire dorer les rondelles de saucisse. Ajouter dans la soupe.\nAssaisonner. Filet d'huile d'olive pour servir.\n\n💡 La coupe du chou en chiffonnade ultra-fine est essentielle pour la texture.",
-      "img": "img/illus/bresil-018.jpg",
-      "url": "https://www.bbcgoodfood.com/recipes/caldo-verde"
+      "steps": [
+        "Peler et couper les pommes de terre.",
+        "Les cuire dans l’eau avec du sel, l’oignon et les gousses d’ail.",
+        "Mixer.",
+        "Ajouter un filet d’huile d’olive, le chou et des rondelles de chorizo.",
+        "Faire cuire environ 20 minutes et servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e37e778db44a056205c37d1aa8bdf8f0/caldo-verde.jpg",
+      "url": "https://www.750g.com/caldo-verde-r14311.htm"
     },
     {
       "id": "bresil:019",
-      "t": "Arroz com Feijão",
+      "t": "Haricots et riz à la brésilienne",
       "cat": "Brésil, Accompagnement",
-      "min": 60,
-      "serv": 4,
-      "desc": "Le plat quotidien de chaque Brésilien : riz blanc parfumé à l'ail et haricots rouges ou noirs en sauce légèrement dorée. La combinaison protéinée complète de la cuisine brésilienne.",
+      "min": 870,
+      "serv": 12,
+      "desc": "Haricots mijotés au lard et riz à l’oignon. Le temps total comprend le trempage d’une nuit.\n\n📌 Recette Food.com, traduite en français.",
       "ing": [
-        "RIZ : 2 tasses riz blanc, 4 tasses eau, 2 gousses ail, 2 c. huile, sel",
-        "FEIJÃO : 400 g haricots rouges ou noirs (cuits en conserve ou trempés et cuits), 2 gousses ail, 1 oignon, huile, sel, laurier"
+        "450 g de haricots secs (rouges, noirs, pinto…)",
+        "1 c. à café d’origan",
+        "½ c. à café de poivre",
+        "1 c. à café de sel",
+        "60 ml de vinaigre blanc",
+        "1 gros oignon haché",
+        "3 gousses d’ail hachées",
+        "2 c. à café d’huile végétale",
+        "3 tranches de lard cru hachées",
+        "115 g de bœuf en cubes de 2,5 cm",
+        "1½ tasse (environ 280 g) de riz blanc",
+        "720 ml d’eau",
+        "1½ c. à café de sel (riz)"
       ],
-      "steps": "RIZ : Faire revenir l'ail dans l'huile jusqu'à doré. Ajouter le riz rincé. Faire revenir 2 min. Ajouter eau bouillante et sel. Couvrir. Cuire à feu doux 18 min. Laisser reposer 5 min couvert.\n\nFEIJÃO : Faire revenir ail et oignon. Ajouter 2-3 louches de haricots cuits et les écraser dans la poêle (crée la sauce). Ajouter le reste des haricots avec leur jus. Mijoter 15 min. Assaisonner.\n\nServir ensemble avec viande et farofa.\n\n💡 La technique d'écraser quelques haricots dans la poêle crée la sauce épaisse caractéristique.",
+      "steps": [
+        "Rincer et trier les haricots. Les faire tremper une nuit, puis les cuire 30 à 40 min dans l’eau en autocuiseur (ou plusieurs heures en mijoteuse).",
+        "Mélanger l’origan, le poivre, le sel et le vinaigre. Y mariner la viande 1 à 2 h.",
+        "Faire revenir l’oignon, l’ail et la viande dans l’huile. Garder un quart de ce mélange pour le riz, en laissant les gros morceaux de viande pour les haricots.",
+        "Ajouter le lard au reste, puis, une fois cuit, les haricots et un peu d’eau. Laisser épaissir.",
+        "Porter 720 ml d’eau à ébullition. Ajouter le riz, le sel et le mélange réservé. Cuire 20 min à feu doux."
+      ],
       "img": "img/illus/bresil-019.jpg",
-      "url": "https://braziliankitchenabroad.com/arroz-com-feijao/"
+      "url": "https://www.food.com/recipe/brazilian-beans-and-rice-342746"
     },
     {
       "id": "bresil:020",
@@ -12003,21 +12235,30 @@
       "id": "argentine:002",
       "t": "Milanesa a la Napolitana",
       "cat": "Argentine, Plat, Bœuf, Viande",
-      "min": 30,
+      "min": 45,
       "serv": 4,
-      "desc": "L'escalope panée argentinisée à l'italienne : milanesa de bœuf couverte de sauce tomate, jambon et mozzarella fondante gratinée. La pizzeria dans une assiette.",
+      "desc": "L’escalope panée couverte de sauce tomate, de jambon et de mozzarella, comme au restaurant El Obrero de Buenos Aires.\n\n📌 Recette Saveur, traduite en français.",
       "ing": [
-        "4 fines tranches de bœuf (rump ou tapa de nalga)",
-        "2 œufs battus",
-        "150 g de chapelure fine",
-        "Farine",
-        "GARNITURE : 200 ml sauce tomate, 4 tranches jambon, 200 g mozzarella",
-        "Huile de friture",
-        "Sel, poivre, ail"
+        "2 œufs",
+        "12 brins de persil frais, feuilles hachées",
+        "2 gousses d'ail hachées",
+        "Sel",
+        "110 g de chapelure fine et sèche",
+        "120 ml d'huile de maïs",
+        "4 escalopes de bœuf (rumsteck) de 170 g, 6 mm d’épaisseur",
+        "480 ml de sauce tomate chaude",
+        "4 tranches de jambon cuit (55 g chacune)",
+        "225 g de mozzarella en 4 tranches",
+        "1 poivron rouge rôti en lanières épaisses (facultatif)"
       ],
-      "steps": "Aplatir les tranches. Saler, poivrer. Paner : fariner, tremper dans l'œuf, enrober de chapelure (mélangée à ail et persil).\nFaire dorer dans l'huile 3 min chaque face. Égoutter.\nDisposer dans un plat à four. Couvrir de sauce tomate, puis jambon, puis mozzarella.\nGratiner au four 200°C, 8-10 min jusqu'à fondu et légèrement coloré.\nServir avec frites (papas fritas) et salade de tomate.\n\n💡 La vraie milanesa se mange fine et croustillante. Épaisse = bresaola panée, pas milanesa.",
+      "steps": [
+        "Préchauffer le four à 230 °C. Dans un plat creux, battre les œufs avec le persil, l’ail et du sel. Mettre la chapelure dans un second plat.",
+        "Chauffer l’huile dans une grande poêle à feu moyen, sans la faire fumer. Passer chaque escalope dans l’œuf puis dans la chapelure. Les cuire en plusieurs fois, 3 à 4 min par face, jusqu’à ce qu’elles soient dorées. Égoutter sur du papier absorbant.",
+        "Prélever 60 ml de la sauce tomate la plus liquide, en surface, et la réserver. Poser les escalopes côte à côte sur une plaque. Napper chacune d’un quart du reste de sauce, couvrir de jambon, de mozzarella puis de poivron. Finir avec la sauce réservée.",
+        "Enfourner 10 à 15 min, jusqu’à ce que le fromage fonde et bouillonne sur les bords."
+      ],
       "img": "img/illus/argentine-002.jpg",
-      "url": "https://www.laylita.com/recipes/milanesa-napolitana/"
+      "url": "https://www.saveur.com/article/Recipes/Panfried-Breaded-Beef-Cutlet-with-Tomato-Sauce-Ham-and-Mozzarella/"
     },
     {
       "id": "argentine:003",
@@ -12118,19 +12359,37 @@
     },
     {
       "id": "argentine:008",
-      "t": "Medialunas (Croissants Argentins)",
+      "t": "Medialunas de manteca (croissants argentins)",
       "cat": "Argentine, Boulangerie, Petit-déjeuner",
-      "min": 240,
-      "serv": 12,
-      "desc": "Les croissants argentins de La Boca : feuilletage plus sucré et collant que le croissant français, laqué de sirop et servi dans les cafés avec le café con leche du matin.",
+      "min": 480,
+      "serv": "16 pièces",
+      "desc": "Le croissant argentin au beurre, moelleux et brillant de sirop. La source ne précise pas la répartition du sucre entre la pâte et le sirop.\n\n📌 Recette Directo al Paladar, notée 4,2/5 sur 18 avis (décembre 2026), traduite en français.",
       "ing": [
-        "PÂTE : 400 g farine, 7 g levure, 200 ml lait tiède, 50 g sucre, 1 c. sel, 2 œufs",
-        "BEURRAGE : 200 g beurre froid",
-        "LAQUAGE : 150 g sucre, 100 ml eau (sirop dense)"
+        "500 g de farine à pâtisserie",
+        "10 g de sel",
+        "2 œufs (1 pour la pâte, 1 pour dorer)",
+        "200 ml de lait",
+        "30 g de miel",
+        "10 g de levure fraîche de boulanger",
+        "5 ml d’extrait de vanille",
+        "Zeste de citron",
+        "200 g de beurre",
+        "150 g de sucre (pour la pâte et le sirop)",
+        "120 ml d’eau (sirop)"
       ],
-      "steps": "DÉTREMPE : Pétrir farine, levure, lait, sucre, sel, œufs. Lever 1 h.\nFEUILLETAGE : Envelopper le beurre froid en carré. Étaler la pâte. Poser le beurre. Plier et donner 4 tours doubles au frigo (30 min entre chaque tour).\nFormer des triangles. Rouler en croissants. Laisser pousser 1h30.\nCuire 200°C, 15-18 min jusqu'à dorure.\nLaquage : Bouillir sirop 5 min. Badigeonner immédiatement à la sortie du four DEUX FOIS.\n\n💡 La différence avec le croissant français : plus de sucre dans la pâte, le laquage collant et la forme plus serrée.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Medialunas.jpg/500px-Medialunas.jpg",
-      "url": "https://www.kingarthurbaking.com/recipes/medialunas-recipe"
+      "steps": [
+        "Mélanger la farine, le sel, le sucre, l’œuf, le miel, la vanille, le zeste, le lait et la levure. Pétrir environ 15 min, jusqu’à une pâte souple, lisse et élastique. Couvrir et laisser reposer 1 h à température ambiante.",
+        "Aplatir le beurre au rouleau entre deux feuilles de papier cuisson, en un rectangle de 2 mm d’épaisseur aux bords droits. Remettre au réfrigérateur pour qu’il durcisse.",
+        "Étaler la pâte en croix. Poser le beurre au centre et refermer comme un paquet. Étaler délicatement en long rectangle et plier en trois : c’est le premier tour. Filmer et mettre 1 h au réfrigérateur.",
+        "Étaler de nouveau, pli face à soi, et replier en trois : deuxième tour. Remettre 1 h au réfrigérateur.",
+        "Faire un troisième tour identique, puis laisser au moins 1 h au réfrigérateur ; l’idéal est toute une nuit (environ 8 h).",
+        "Étaler en rectangle de 4 mm d’épaisseur. Couper deux longues bandes, puis des triangles de 10 cm de base. Allonger un peu chaque triangle, rouler de la base vers la pointe sans serrer et courber les extrémités.",
+        "Poser sur une plaque graissée en les espaçant d’au moins 1 cm. Couvrir et laisser lever 2 à 3 h dans un endroit chaud, jusqu’à ce qu’elles doublent de volume.",
+        "Préchauffer le four à 180 °C. Dorer à l’œuf battu et cuire 15 à 20 min.",
+        "Pendant la cuisson, faire bouillir l’eau et le sucre 3 min. Badigeonner les medialunas de tout ce sirop dès la sortie du four."
+      ],
+      "img": "https://i.blogs.es/ca1db5/mediaslunas-manteca-argentinas/650_1200.jpg",
+      "url": "https://www.directoalpaladar.com/postres/medialunas-manteca-clasica-receta-argentina-todos-trucos-salgan-perfectas"
     },
     {
       "id": "argentine:009",
@@ -12167,101 +12426,150 @@
     },
     {
       "id": "argentine:011",
-      "t": "Matambre a la Pizza",
+      "t": "Matambre a la Pizza (bavette façon pizza)",
       "cat": "Argentine, Plat, Bœuf, Viande",
-      "min": 90,
-      "serv": 6,
-      "desc": "Le flanc de bœuf argentin en version pizzaiola : matambre cuit, puis nappé de sauce tomate, mozzarella et olives et passé sous le grill. Deux classiques argentins fusionnés.",
+      "min": 180,
+      "serv": "4-6 personnes",
+      "desc": "Bavette attendrie dans le lait, sauce tomate relevée et mozzarella fondue.\n\n📌 Recette Saveur, traduite en français.",
       "ing": [
-        "1,5 kg de matambre (flanc de bœuf aplati)",
-        "MARINADE : ail, persil, origan, piment",
-        "GARNITURE PIZZA : 300 ml sauce tomate, 300 g mozzarella, olives vertes, origan",
-        "Sel, poivre"
+        "700 g de bavette de flanchet (flank steak), ouverte en deux dans l’épaisseur et aplatie en 2 steaks de 6 mm",
+        "Sel et poivre noir du moulin",
+        "1,2 l de lait",
+        "60 ml d’huile d’olive, plus un peu pour la plaque et la finition",
+        "1 gousse d’ail finement hachée",
+        "1 petit oignon jaune finement haché",
+        "1 boîte (800 g) de tomates pelées au jus, écrasées",
+        "1½ c. à café de piment rouge en flocons",
+        "1½ c. à café d’origan finement haché",
+        "1 c. à café de sucre",
+        "3 c. à soupe de persil finement haché, plus un peu pour servir",
+        "225 g de mozzarella râpée"
       ],
-      "steps": "Étaler le matambre. Frotter avec ail, persil, origan et piment. Assaisonner.\nRouler serré. Ficeler. Cuire dans de l'eau salée 1h30 (ou au four à 180°C avec bouillon).\nLaisser refroidir. Couper en tranches de 2 cm.\nDisposer dans un plat à four. Napper de sauce tomate.\nCouvrir de mozzarella et olives.\nGratiner sous le grill jusqu'à fondu et gratiné.\n\n💡 Le matambre se sert aussi roulé froid avec farce de légumes — le matambre arrollado.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Matambre_a_la_pizza.jpg/500px-Matambre_a_la_pizza.jpg",
-      "url": "https://vintagekitchennotes.com/matambre-a-la-pizza/"
+      "steps": [
+        "Mettre les steaks dans un plat, saler, poivrer et couvrir de lait. Filmer et mettre 2 h au réfrigérateur en les retournant à mi-temps. Égoutter, jeter le lait, rincer et bien sécher.",
+        "Chauffer l’huile dans une casserole à feu moyen-vif. Faire dorer l’ail et l’oignon 8 à 10 min. Ajouter les tomates, le piment, l’origan, le sucre, sel et poivre. Porter à ébullition et cuire 20 à 25 min, jusqu’à ce que la sauce épaississe. Ajouter le persil et garder au chaud.",
+        "Chauffer le four à 220 °C. Saler et poivrer les steaks, les poser sur une plaque huilée. Étaler environ 240 ml de sauce sur chacun, couvrir de fromage et arroser d’un filet d’huile.",
+        "Cuire 5 à 6 min pour une viande saignante à point, jusqu’à ce que le fromage fonde. Laisser reposer 10 min, trancher perpendiculairement aux fibres et parsemer de persil."
+      ],
+      "img": "https://www.saveur.com/uploads/2019/03/18/XYLTPAZXSZI6P3IDYUTQJSLCCE.jpg",
+      "url": "https://www.saveur.com/article/recipes/pizza-style-flank-steak"
     },
     {
       "id": "argentine:012",
       "t": "Revuelto Gramajo",
       "cat": "Argentine, Plat, Entrée",
-      "min": 20,
+      "min": 55,
       "serv": 2,
-      "desc": "L'omelette-frites argentine : œufs brouillés avec pommes de terre frites en allumettes et jambon. La recette créée à la fin du XIXe siècle dans les bistrots de Buenos Aires.",
+      "desc": "Œufs brouillés au jambon et pommes paille, un classique des bistrots de Buenos Aires.\n\n📌 Recette Directo al Paladar, notée 3,8/5 sur 34 avis (décembre 2026), traduite en français.",
       "ing": [
-        "4 œufs",
-        "200 g de pommes de terre en julienne fine",
-        "100 g de jambon en julienne",
-        "2 c. d'huile",
-        "Sel, poivre",
-        "Persil haché"
+        "3 pommes de terre",
+        "130 g de jambon cuit en tranches",
+        "3 œufs",
+        "Huile d’olive",
+        "Sel",
+        "Persil frais"
       ],
-      "steps": "Frire les pommes de terre en allumettes dans l'huile jusqu'à croustillantes et dorées. Égoutter.\nDans la même poêle, faire revenir le jambon en julienne 2 min.\nAjouter les pommes de terre frites.\nBattre les œufs avec sel et poivre. Verser sur les pommes de terre et jambon.\nRemuer doucement avec une spatule pour avoir des œufs brouillés crémeux (pas secs).\nServir immédiatement parsemé de persil.\n\n💡 Les œufs doivent rester légèrement coulants — retirer du feu avant la cuisson complète.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Revuelto_gramajo.jpg/500px-Revuelto_gramajo.jpg",
-      "url": "https://www.laylita.com/recipes/revuelto-gramajo/"
+      "steps": [
+        "Peler les pommes de terre, les trancher finement (à la mandoline si possible) puis les couper en bâtonnets très fins. Les couvrir d’eau et les laisser tremper au moins 30 min au réfrigérateur : elles perdent leur amidon et seront croustillantes.",
+        "Égoutter, rincer, bien sécher et saler. Les frire en plusieurs fois dans beaucoup d’huile à feu moyen-vif. Égoutter sur du papier.",
+        "Couper le jambon en petits carrés. Battre légèrement les œufs avec un peu de sel.",
+        "Cuire les œufs dans une poêle avec un peu d’huile, à feu doux à moyen, en remuant sans arrêt. Ajouter le jambon quand ils commencent à prendre. Arrêter le feu dès qu’ils sont crémeux.",
+        "Étaler la moitié des pommes paille dans les assiettes, couvrir d’œufs, puis du reste de pommes paille. Parsemer de persil et servir aussitôt ; chacun mélange dans son assiette."
+      ],
+      "img": "https://i.blogs.es/1e81ab/revuelto_gramajo/650_1200.jpeg",
+      "url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/revuelto-gramajo-receta-clasica-argentina-facil-sencilla-deliciosa"
     },
     {
       "id": "argentine:013",
-      "t": "Dulce de Leche Pancakes",
-      "cat": "Argentine, Dessert, Petit-déjeuner, Crêpe sucrée",
-      "min": 25,
-      "serv": 4,
-      "desc": "Les pancakes du matin argentin : crêpes épaisses style américain garnies de dulce de leche chaud et crème fraîche. Le petit-déjeuner des dimanches de Buenos Aires.",
+      "t": "Panqueques con dulce de leche",
+      "cat": "Argentine, Dessert, Crêpe sucrée",
+      "min": 55,
+      "serv": "6 crêpes",
+      "desc": "De fines crêpes roulées au dulce de leche, le dessert argentin par excellence.\n\n📌 Recette Directo al Paladar, notée 3,5/5 sur 19 avis (décembre 2026), traduite en français.",
       "ing": [
-        "PÂTE : 200 g farine, 1 c. levure, 2 œufs, 250 ml lait, 50 g beurre fondu, 1 c. sucre, 1 c. sel",
-        "Dulce de leche pour garnir",
-        "Crème fraîche ou chantilly",
-        "Banane ou fraises fraîches"
+        "1 œuf",
+        "125 g de farine de blé",
+        "60 g de lait",
+        "7 g de beurre",
+        "60 g de dulce de leche (confiture de lait)",
+        "Sucre glace"
       ],
-      "steps": "Mélanger farine, levure, sucre, sel. Ajouter œufs battus, lait et beurre fondu. Fouetter jusqu'à pâte lisse.\nLaisser reposer 15 min.\nCuire dans une poêle beurrée à feu moyen : verser 1 louche, cuire jusqu'aux bulles en surface, retourner, 1 min de plus.\nEmpiler les pancakes chauds. Napper généreusement de dulce de leche réchauffé.\nAjouter crème fraîche et fruits frais.\n\n💡 Réchauffer le dulce de leche 30 sec au micro-ondes avec une c. d'eau pour le rendre coulant.",
-      "img": "img/illus/argentine-013.jpg",
-      "url": "https://www.laylita.com/recipes/panqueques-con-dulce-de-leche/"
+      "steps": [
+        "Battre l’œuf et la farine dans un grand saladier. Ajouter le lait peu à peu en remuant, puis le beurre fondu, jusqu’à une pâte fine et sans grumeaux. Laisser reposer 30 min au réfrigérateur.",
+        "Chauffer une crêpière antiadhésive à feu moyen-vif. Verser juste assez de pâte pour couvrir le fond d’une couche très fine en inclinant la poêle. Cuire jusqu’à ce que les bords se décollent.",
+        "Retourner et cuire l’autre face. Garder les crêpes sous un linge propre et recommencer jusqu’à la fin de la pâte.",
+        "Étaler le dulce de leche sur chaque crêpe, puis rouler ou plier deux fois en triangle. Servir aussitôt avec un filet de dulce de leche, des fruits frais ou du sucre glace."
+      ],
+      "img": "https://i.blogs.es/2ca8bd/panqueques_dulce_leche/650_1200.jpg",
+      "url": "https://www.directoalpaladar.com/postres/panqueques-dulce-leche-receta-postre-nacional-argentina"
     },
     {
       "id": "argentine:014",
-      "t": "Locro de Papas",
+      "t": "Locro argentin",
       "cat": "Argentine, Soupe, Plat",
-      "min": 60,
-      "serv": 6,
-      "desc": "Le locro léger de pommes de terre et chorizos : version rapide du grand locro national sans maïs ni haricots — idéal pour un repas d'hiver en semaine.",
+      "min": 150,
+      "serv": "12 personnes",
+      "desc": "Le grand ragoût argentin de maïs, courge et viandes, servi avec une sauce au paprika.\n\n📌 Recette Saveur, traduite en français.",
       "ing": [
-        "1 kg de pommes de terre en dés",
-        "300 g de chorizo colorado tranché",
-        "1 oignon",
-        "3 gousses ail",
-        "1 c. de pimentón fumé",
-        "Cumin, origan",
-        "1 L de bouillon",
-        "Ciboulette, sel, poivre"
+        "2 tasses (environ 350 g) de maïs blanc sec concassé (hominy)",
+        "1 tasse (environ 180 g) de haricots de Lima secs",
+        "1 tasse (environ 180 g) de pois chiches secs",
+        "180 ml d’huile d’olive",
+        "1½ c. à café de paprika doux",
+        "½ c. à café de piment rouge en flocons",
+        "8 gousses d’ail hachées",
+        "450 g d’épaule de veau en cubes de 2,5 cm",
+        "450 g d’épaule de porc en cubes de 2,5 cm",
+        "Sel et poivre noir du moulin",
+        "280 g de chorizo sec en rondelles de 1 cm",
+        "1 gros oignon jaune haché",
+        "1 c. à soupe de concentré de tomate",
+        "1 c. à café d’origan séché",
+        "½ c. à café de cumin moulu",
+        "1 feuille de laurier",
+        "1 petite courge poivrée (acorn), pelée, épépinée et finement hachée",
+        "Le jus d’1 citron",
+        "1 tasse (environ 100 g) de ciboules finement hachées"
       ],
-      "steps": "Faire revenir oignon et ail. Ajouter le chorizo. Cuire 5 min.\nAjouter pimentón, cumin et origan. Incorporer les pommes de terre.\nCouvrir de bouillon. Cuire 25-30 min.\nÉcraser légèrement quelques pommes de terre pour épaissir.\nRectifier. Parsemer de ciboulette.\nServir avec un sofrito de pimentón à part.\n\n💡 Version express du locro qui n'exige pas les 5 heures de cuisson du grand locro traditionnel.",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Locro_de_Argentina.jpg",
-      "url": "https://www.therealargentina.com/recipe-for-locro-de-papas"
+      "steps": [
+        "La veille : rincer le maïs jusqu’à ce que l’eau soit claire. Le couvrir d’eau avec les haricots et les pois chiches et laisser tremper au moins 8 h. Égoutter.",
+        "Mélanger 120 ml d’huile, le paprika, le piment et un quart de l’ail. Réserver cette sauce.",
+        "Chauffer le reste d’huile dans une grande marmite à feu moyen-vif. Saler et poivrer le veau et le porc, les dorer en plusieurs fois, environ 5 min, et les réserver.",
+        "Faire revenir le chorizo 2 min, puis le reste d’ail et l’oignon 3 min. Ajouter le concentré de tomate, l’origan, le cumin et le laurier, cuire 2 min.",
+        "Remettre la viande avec le maïs, les haricots, les pois chiches, la courge et 2,4 l d’eau. Porter à ébullition, baisser le feu et cuire environ 2 h, jusqu’à ce que le maïs et les légumes secs soient tendres.",
+        "Ajouter le jus de citron, saler et poivrer. Servir avec un filet de sauce au paprika et des ciboules."
+      ],
+      "img": "https://www.saveur.com/uploads/2019/03/18/5ULVPREXT74KL5Z3T4CTLFOEN4.jpg",
+      "url": "https://www.saveur.com/article/Recipes/Classic-Locro-Hominy-Stew"
     },
     {
       "id": "argentine:015",
-      "t": "Puchero Argentin",
+      "t": "Puchero",
       "cat": "Argentine, Plat, Soupe",
-      "min": 180,
-      "serv": 8,
-      "desc": "Le pot-au-feu argentin : jarret de bœuf, chorizo, poulet et légumes de racine mijotés des heures dans un bouillon riche. La tradition du dimanche en famille.\n\n📷 Photo : Dani Nofal — CC BY 2.0, Wikimedia Commons",
+      "min": 200,
+      "serv": 4,
+      "desc": "Le pot-au-feu hispanique, cuisiné en Argentine comme en Espagne.\n\n📷 Photo : Dani Nofal — CC BY 2.0, Wikimedia Commons\n\n📌 Recette Food.com, traduite en français.",
       "ing": [
-        "600 g de jarret de bœuf",
-        "2 cuisses de poulet",
-        "2 chorizos",
-        "200 g de lard fumé",
-        "4 carottes",
-        "4 pommes de terre",
-        "2 patates douces",
-        "2 épis de maïs coupés",
-        "1 chou vert",
-        "2 oignons, ail, laurier",
-        "Sel, poivre"
+        "450 g de bœuf en morceaux",
+        "1 poule à bouillir, découpée",
+        "4 épis de maïs épluchés",
+        "4 carottes pelées, en gros morceaux",
+        "1 poireau nettoyé et émincé",
+        "1 boîte (425 g) de pois chiches",
+        "4 saucisses de type espagnol",
+        "1 morceau de lard à bouillir",
+        "4 pommes de terre en quartiers",
+        "1 petit chou",
+        "Sel et poivre"
       ],
-      "steps": "Déposer bœuf et poulet dans une grande casserole. Couvrir de 3 L d'eau froide. Porter à ébullition. Écumer.\nAjouter oignons, ail, laurier, sel. Mijoter 1h30.\nAjouter carottes, patates douces et pommes de terre. Cuire 30 min.\nAjouter maïs, chou et chorizos. Cuire 20 min de plus.\nServir le bouillon en premier, puis les légumes et viandes.\n\n💡 Le bouillon de puchero est la base de toutes les soupes argentines de la semaine.",
+      "steps": [
+        "Faire bouillir de l’eau dans une grande marmite. Y mettre le bœuf, la poule, les épis de maïs, les carottes, le poireau, les pois chiches, les saucisses et le lard.",
+        "Assaisonner selon le sel déjà apporté par le lard.",
+        "Cuire au moins 3 h à feu doux.",
+        "Environ 20 min avant de servir, ajouter les pommes de terre et le chou en quartiers, et cuire jusqu’à ce qu’ils soient tendres."
+      ],
       "img": "img/photos/argentine-015.jpg",
-      "url": "https://www.laylita.com/recipes/puchero/"
+      "url": "https://www.food.com/recipe/beef-stew-puchero-456001"
     },
     {
       "id": "argentine:016",
@@ -12282,19 +12590,32 @@
     },
     {
       "id": "argentine:017",
-      "t": "Torta Rogel",
+      "t": "Tarta Rogel",
       "cat": "Argentine, Dessert, Gâteaux",
-      "min": 120,
-      "serv": 10,
-      "desc": "L'imposant millefeuille argentin : 8-10 disques de pâte brisée empilés avec du dulce de leche entre chaque couche, couverts de meringue italienne grillée. Un monument de la pâtisserie.",
+      "min": 210,
+      "serv": "10 personnes",
+      "desc": "De fines couches croustillantes au dulce de leche, sous une meringue italienne. Le nombre de parts est celui de l’ancienne fiche : la source indique seulement un gâteau.\n\n📌 Recette Directo al Paladar, traduite en français.",
       "ing": [
-        "PÂTE : 400 g farine, 200 g beurre, 2 jaunes, 100 ml eau froide, sel",
-        "GARNITURE : 600 g dulce de leche épais",
-        "MERINGUE ITALIENNE : 4 blancs, 300 g sucre, 100 ml eau"
+        "300 g de farine à pâtisserie",
+        "60 g de beurre à température ambiante",
+        "3 jaunes d’œufs",
+        "80 ml d’eau froide",
+        "3 g de sel",
+        "1 c. à soupe de rhum ou de vodka (facultatif)",
+        "500 g de dulce de leche",
+        "3 blancs d’œufs",
+        "180 g de sucre",
+        "60 ml d’eau (sirop)"
       ],
-      "steps": "PÂTE : Sabler farine et beurre. Ajouter jaunes et eau. Pétrir brièvement. Reposer 30 min.\nÉtaler en disques très fins de 22 cm. Cuire 180°C, 10 min chacun. Laisser refroidir.\nEmpiler en tartinant du dulce de leche entre chaque disque (8-10 disques).\nMERINGUE : Cuire sucre+eau à 118°C. Verser sur blancs montés en filet. Battre jusqu'à refroidissement.\nCouvrir le gâteau de meringue. Dorer au chalumeau ou grill.\nRéfrigérer 4 h.\n\n💡 La torta rogel est servie aux anniversaires argentins et se prépare obligatoirement la veille.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Torta_Rogel.jpg/500px-Torta_Rogel.jpg",
-      "url": "https://vintagekitchennotes.com/torta-rogel/"
+      "steps": [
+        "Mélanger la farine et le sel. Incorporer le beurre à la main jusqu’à ce qu’il ne soit plus visible, puis les jaunes et l’eau froide, avec l’alcool pour une pâte plus croustillante. Mélanger juste assez, sans pétrir. Former un cylindre, filmer et laisser 1 h au réfrigérateur.",
+        "Préchauffer le four à 190 °C. Couper 10 à 12 portions égales et les étaler en disques très fins : 2 mm d’épaisseur, 15 cm de large. Piquer à la fourchette et cuire environ 8 min par fournée. Laisser refroidir complètement.",
+        "Mélanger le dulce de leche pour le rendre lisse. En mettre un peu sur le plat pour fixer le gâteau, puis alterner disques et dulce de leche. Garder le plus beau disque pour le dessus.",
+        "Meringue : chauffer le sucre et l’eau jusqu’à 118 °C. Quand le sirop s’en approche, commencer à battre les blancs. Verser le sirop en filet et battre jusqu’à ce que la meringue soit ferme, brillante et froide.",
+        "Couvrir le gâteau de meringue et la dorer au chalumeau si possible. Laisser reposer au moins 1 h avant de servir."
+      ],
+      "img": "https://i.blogs.es/cb4563/tarta-rogel/650_1200.jpg",
+      "url": "https://www.directoalpaladar.com/postres/como-hacer-tarta-rogel-receta-argentina-golosa"
     },
     {
       "id": "argentine:018",
@@ -12318,48 +12639,64 @@
     },
     {
       "id": "argentine:019",
-      "t": "Salsa Criolla Argentina",
+      "t": "Salsa criolla argentine",
       "cat": "Argentine, Sauce",
-      "min": 10,
+      "min": 25,
       "serv": 6,
-      "desc": "La sauce fraîche universelle du churrasco argentin : tomates, oignon, poivron et herbes en vinaigrette. Simple, fraîche, indispensable à côté du chimichurri sur toute table.",
+      "desc": "La sauce fraîche des grillades argentines.\n\n📌 Recette Directo al Paladar, traduite en français.",
       "ing": [
-        "3 tomates fermes en petits dés",
-        "1 oignon rouge en petits dés",
-        "1 poivron vert en petits dés",
-        "1 poivron rouge en petits dés",
-        "3 c. d'huile d'olive",
-        "3 c. de vinaigre de vin rouge",
-        "1 c. d'origan séché",
-        "Coriandre ou persil frais",
-        "Sel, poivre"
+        "1 poivron vert long",
+        "½ poivron rouge",
+        "1 tomate",
+        "1 oignon rouge",
+        "100 ml d’huile d’olive vierge extra",
+        "75 ml de vinaigre de cidre",
+        "Origan séché",
+        "Origan frais",
+        "Poivre blanc en grains",
+        "Sel"
       ],
-      "steps": "Couper tous les légumes en petits dés uniformes de 5 mm.\nMélanger dans un bol. Assaisonner avec huile, vinaigre, origan, sel et poivre.\nAjouter les herbes fraîches.\nLaisser mariner 1 h avant de servir.\n\n💡 La salsa criolla se sert toujours à température ambiante — jamais chaude ni trop froide du frigo.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Salsa_criolla.jpg/500px-Salsa_criolla.jpg",
-      "url": "https://vintagekitchennotes.com/salsa-criolla/"
+      "steps": [
+        "Couper les poivrons, l’oignon et la tomate en très petits dés. Les mélanger dans un saladier avec une pincée de sel.",
+        "Mélanger l’huile, l’origan séché, les grains de poivre blanc et le vinaigre. Battre légèrement à la fourchette et verser sur les légumes. Bien mélanger.",
+        "Laisser reposer 20 min au réfrigérateur, puis ajouter des feuilles d’origan frais. Servir avec des viandes grillées, du poulet rôti ou du poisson."
+      ],
+      "img": "https://i.blogs.es/396af0/criolla-salsa-pakus/650_1200.jpg",
+      "url": "https://www.directoalpaladar.com/recetas-de-salsas-y-guarniciones/receta-salsa-criolla-mejor-acompanamiento-tus-asados-barbacoas-carne-pescado"
     },
     {
       "id": "argentine:020",
-      "t": "Carbonada Criolla",
+      "t": "Carbonada criolla (ragoût de bœuf en potiron)",
       "cat": "Argentine, Plat",
-      "min": 90,
-      "serv": 6,
-      "desc": "Le ragoût de bœuf aux fruits argentins : viande mijotée avec pommes, poires, pêches, patates douces et maïs. La fusion entre cuisine coloniale et ingrédients autochtones.",
+      "min": 150,
+      "serv": "4-6 personnes",
+      "desc": "Un ragoût de bœuf aux pêches et au maïs, servi dans son potiron.\n\n📌 Recette Saveur, traduite en français.",
       "ing": [
-        "800 g de bœuf en cubes (paleron)",
-        "2 pommes épluchées en dés",
-        "2 poires épluchées en dés",
-        "2 pêches en dés (fraîches ou en conserve)",
-        "2 patates douces",
-        "2 épis de maïs en rondelles",
-        "2 tomates",
-        "2 oignons, ail",
-        "Pimentón, cumin, origan",
-        "500 ml de bouillon"
+        "1 potiron de 4,5 kg",
+        "1 c. à soupe d’huile d’olive",
+        "450 g de paleron de bœuf en cubes de 2,5 cm",
+        "1 petit oignon jaune haché",
+        "1 poivron vert épépiné et haché",
+        "1 gousse d’ail hachée",
+        "2 tomates olivettes pelées, épépinées et hachées",
+        "¼ c. à café d’origan séché",
+        "1 feuille de laurier",
+        "480 ml de bouillon de bœuf",
+        "Sel et poivre noir du moulin",
+        "2 patates douces pelées, en cubes",
+        "2 pommes de terre pelées, en cubes",
+        "1 tasse (environ 150 g) de grains de maïs frais ou surgelés",
+        "2 pêches fraîches pelées en cubes, ou 4 oreillons au sirop égouttés"
       ],
-      "steps": "Saisir le bœuf en dés. Réserver.\nFaire revenir oignons et ail. Ajouter pimentón, cumin et origan hors du feu.\nAjouter bœuf, tomates et bouillon. Mijoter 1 h à couvert.\nAjouter patates douces et maïs. Cuire 20 min.\nIncorporer les fruits (pommes, poires, pêches) les 10 dernières minutes — juste réchauffer, pas compoter.\nRectifier. Servir dans une citrouille évidée (optionnel — présentation traditionnelle).\n\n💡 Les fruits donnent une douceur qui équilibre le pimentón — ne pas trop cuire pour qu'ils restent en morceaux.",
+      "steps": [
+        "Préchauffer le four à 190 °C. Découper un couvercle de 15 cm sur le potiron, retirer graines et filaments. Remettre le couvercle et cuire sur une plaque solide environ 45 min, jusqu’à ce qu’il soit juste tendre.",
+        "Pendant ce temps, dorer le bœuf dans l’huile chaude à feu moyen-vif, puis le réserver. Baisser à feu moyen et cuire l’oignon, le poivron et l’ail environ 10 min en grattant les sucs.",
+        "Remettre le bœuf et son jus avec les tomates, l’origan, le laurier et le bouillon. Saler, poivrer, porter à ébullition, puis couvrir et laisser mijoter 40 min.",
+        "Ajouter les patates douces et les pommes de terre, couvrir et cuire 20 min. Ajouter le maïs et les pêches, couvrir et cuire encore 10 min. Rectifier l’assaisonnement.",
+        "Verser le ragoût dans le potiron, remettre le couvercle et enfourner 30 min. Servir à table avec un peu de chair du potiron."
+      ],
       "img": "img/illus/argentine-020.jpg",
-      "url": "https://www.therealargentina.com/recipe-for-carbonada-criolla"
+      "url": "https://www.saveur.com/article/Recipes/Argentinian-Beef-Stew-in-a-Pumpkin"
     },
     {
       "id": "asie:026",
@@ -40093,9 +40430,9 @@
         "mar:006": "BBQ",
         "mar:007": "Lime & Chili",
         "mar:008": "Ail & Parmesan",
-        "mar:009": "Buffalo Épicée",
+        "mar:009": "Buffalo au bourbon (poulet grillé)",
         "mar:010": "Curry Coco",
-        "mar:011": "Ranch Crémeuse",
+        "mar:011": "ranch au babeurre (poulet grillé)",
         "mar:012": "Mexicaine",
         "mar:013": "Asiatique",
         "mar:014": "Cajun",

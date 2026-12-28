@@ -359,10 +359,12 @@ const _SRC_NAMES = { '750g.com':'750g', 'marmiton.org':'Marmiton', 'cuisine.jour
 function sourceInfo(r){
   let host = '';
   try { host = r.url ? new URL(r.url).hostname.replace(/^www\./, '') : ''; } catch(e){}
-  return { host, name: _SRC_NAMES[host] || host, ok: !!host && /📌\s*Recette/.test(r.desc || '') };
+  return { host, name: _SRC_NAMES[host] || host, ok: !!host && !r.gone && /📌\s*Recette/.test(r.desc || '') };
 }
+// gone : la page d'origine n'existe plus ; on renvoie vers les copies de web.archive.org.
+const archiveUrl = (u)=> 'https://web.archive.org/web/2024/' + u;
 function sourceTag(r){
   const s = sourceInfo(r);
   if (s.ok) return `<span class="tag tag-src">✅ Source vérifiée · ${esc(s.name)}</span>`;
-  return s.host ? `<span class="tag">🔗 ${esc(s.name)}</span>` : '';
+  return s.host ? `<span class="tag">${r.gone ? '🗄️' : '🔗'} ${esc(s.name)}</span>` : '';
 }
