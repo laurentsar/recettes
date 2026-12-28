@@ -1043,6 +1043,8 @@ const STEP_JUNK_RE = /^(post[ée] dans|merci|cat[ée]gories?|mots?[- ]cl[ée]s|p
 function stepItems(txt){
   const out = []; let last = '';
   const head = h => { h = cap(lowerIfCaps(h.replace(/\s*:\s*$/, '').trim())); if (h && h !== last) out.push({ head: h }); last = h; };
+  // « …feuille de cuisson., Coller… » : la virgule saute et la suite passe à la ligne.
+  txt = String(txt || '').replace(/\.[ \t]*,[ \t]*/g, '.\n');
   for (const p of splitSteps(txt)){
     const letters = p.replace(/[^A-Za-zÀ-ÿ]/g, '');
     if (/^(étape|etape|step)\s*\d+\s*:?$/i.test(p)) continue;
