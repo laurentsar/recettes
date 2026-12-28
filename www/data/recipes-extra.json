@@ -22762,6 +22762,40 @@
       "vid": ""
     },
     {
+      "id": "sousvide:030",
+      "t": "Blanc de poulet sous vide, sauce à l'italienne et champignons",
+      "cat": "Sous vide, Plat, Viande, Poulet",
+      "area": "",
+      "min": 100,
+      "serv": "4 personnes",
+      "desc": "Blancs de poulet cuits sous vide avec des champignons dans une marinade maison à l'italienne (huile d'olive, vinaigre, orange, herbes), puis saisis côté peau. Tendres et juteux.\n\n📌 Recette Taste of Artisan (trouvée sur Pinterest), traduite.",
+      "ing": [
+        "4 blancs de poulet désossés, avec la peau (ou sans peau)",
+        "6 c. à soupe d'huile d'olive",
+        "2 c. à soupe de vinaigre de vin blanc",
+        "2 c. à soupe de jus d'orange pressé (ou de mandarine)",
+        "1 c. à café de gros sel (et plus selon le goût)",
+        "½ c. à café de poivre noir",
+        "½ c. à café de basilic séché",
+        "½ c. à café de persil séché",
+        "½ c. à café d'herbes de Provence",
+        "6 gros champignons de Paris bruns, émincés",
+        "Huile pour la poêle"
+      ],
+      "steps": [
+        "Préchauffer le bain sous vide à 64 °C.",
+        "Mélanger tous les ingrédients de l'assaisonnement (tout sauf le poulet et les champignons) dans un petit bol et fouetter jusqu'à ce que ce soit bien homogène.",
+        "Mettre le poulet et les champignons émincés dans un sachet sous vide (ou un sac zippé), ajouter la sauce et secouer ou masser le sachet pour bien tout enrober. Fermer à la machine sous vide ou chasser l'air par immersion dans l'eau. Veiller à ce que le poulet et les champignons soient répartis en une seule couche.",
+        "Plonger le sachet dans le bain préchauffé en veillant à ce que tout le poulet soit sous l'eau. Cuire 90 minutes à 64 °C.",
+        "Sortir le sachet du bain. L'ouvrir et, à l'aide d'une pince, déposer délicatement le poulet sur un plat. Laisser reposer 5 minutes. Éponger doucement le dessus avec du papier absorbant.",
+        "Chauffer assez d'huile pour couvrir le fond d'une grande poêle antiadhésive à feu moyen-vif. Saisir les blancs côté peau 30 à 45 secondes, jusqu'à ce qu'ils soient bien dorés, puis les remettre sur le plat.",
+        "Servir aussitôt avec une salade verte et les champignons, arrosé du jus de cuisson resté dans le sachet."
+      ],
+      "img": "https://tasteofartisan.com/wp-content/uploads/2019/03/Sous-Vide-Chicken-Breast-Boneless-1.jpg",
+      "url": "https://tasteofartisan.com/sous-vide-chicken-breast/",
+      "vid": ""
+    },
+    {
       "id": "potaufeu:001",
       "t": "Pot-au-feu Classique",
       "cat": "France, Plat, Viande, Bœuf, Pot-au-feu",
