@@ -1,6 +1,6 @@
-const CACHE = 'recettes-app-v4.25';
+const CACHE = 'recettes-app-v4.26';
 const SHELL = [
-  './', './index.html', './styles.css', './extras.js', './import-plus.js', './app.js', './update-check.js', './autobackup.js',
+  './', './index.html', './styles.css', './categories.js', './extras.js', './import-plus.js', './app.js', './update-check.js', './autobackup.js',
   './data/recipes.json', './data/recipes-extra.json', './manifest.webmanifest',
   './img/icon-192.png', './img/icon-512.png',
 ];

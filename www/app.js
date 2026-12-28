@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.25';
+const APP_VERSION = '4.26';
 
 let ALL = [];
 let BASE = [];
@@ -69,6 +69,8 @@ function tidyRecipe(r){
     const est = estimateMin(out);
     if (est) out = Object.assign({}, out, { min: est, minEst: true });
   }
+  const cat = classify(out);
+  if (cat !== out.cat) out = Object.assign({}, out, { cat });
   return out;
 }
 // Accès direct par identifiant (au lieu de parcourir les ~2 000 recettes à chaque fois).
@@ -166,7 +168,7 @@ function hasWord(hay, kw){
   const k = norm(kw).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   return new RegExp('(^|[^a-z0-9])'+k+'s?([^a-z0-9]|$)').test(hay);
 }
-// Légumes DÉTAILLÉS : catégorie affichée -> variantes/orthographes (cherchées dans les ingrédients).
+// Légumes DÉTAILLÉS : rayons des courses (le classement des recettes est dans categories.js).
 // NB : aromates/condiments (ail, oignon, échalote, herbes, épices) EXCLUS volontairement
 // (présents dans presque toutes les recettes -> ne sont pas des "légumes" structurants).
 const VEGGIES = {
@@ -201,35 +203,11 @@ const SEAFOOD = {
   'Crevette':['crevette','gambas'], 'Huître':['huitre'], 'Crabe':['crabe'],
   'Saint-Jacques':['saint-jacques','saint jacques','noix de saint'], 'Calamar':['calamar','encornet','seiche'],
 };
-// Sous-catégories DESSERT.
-const CHOCO_KW = ['chocolat','cacao','choco','ganache','praline','nutella'];
 const FRUITS = {
   'Pomme':['pomme'], 'Poire':['poire'], 'Banane':['banane'], 'Fraise':['fraise'], 'Framboise':['framboise'],
   'Pêche':['peche'], 'Abricot':['abricot'], 'Citron':['citron'], 'Orange':['orange'], 'Mangue':['mangue'],
   'Ananas':['ananas'], 'Cerise':['cerise'], 'Myrtille':['myrtille'], 'Kiwi':['kiwi'], 'Melon':['melon'],
   'Rhubarbe':['rhubarbe'], 'Coco':['coco','noix de coco'], 'Prune':['prune','mirabelle'], 'Figue':['figue'],
-};
-const DESSERT_KW = ['chocolat','sucre','gateau','patisserie','biscuit','gaufre','mousse','flan','glace','caramel',
-  'vanille','meringue','tiramisu','fondant','brownie','cookie','madeleine','clafoutis','compote','confiture',
-  'miel','chantilly','beignet','panna cotta','crumble','sucre glace','tarte sucree','entremet'];
-const ENTREE_KW = ['salade','soupe','veloute','potage','verrine','tartare','terrine','gaspacho','bruschetta','carpaccio','tapas','houmous','guacamole'];
-// Ustensiles (détectés dans titre/préparation/catégorie).
-const USTENSILES = {
-  'Airfryer':['airfryer','air fryer','friteuse a air','ninja foodi'],
-  'Thermomix':['thermomix','varoma'],
-  'Sous vide':['sous vide','roner'],
-};
-
-// Arbre d'affichage du menu catégories (les feuilles = noms produits par autoCategorize).
-const TAXONOMY = {
-  'Entrée': null,
-  'Plat': {
-    'Viande': Object.keys(MEATS),
-    'Poisson': Object.keys(SEAFOOD),
-    'Légumes': Object.keys(VEGGIES),
-  },
-  'Dessert': { 'Chocolat': null, 'Fruits': Object.keys(FRUITS) },
-  'Ustensile': Object.keys(USTENSILES),
 };
 
 // Nettoyage des catégories « Poisson » ajoutées à tort par l'ancien classement automatique
@@ -244,7 +222,7 @@ function fixLocalCourseCats(){
   const byId = new Map(BASE.concat(imports).map(r => [String(r.id), r]));
   let n = 0;
   for (const [id, ed] of Object.entries(edits)){
-    if (!ed || typeof ed.cat !== 'string') continue;
+    if (!ed || typeof ed.cat !== 'string' || ed.catManual) continue;
     const r = byId.get(String(id)); if (!r) continue;
     const base = String(r.cat || '').split(',').map(c => c.trim()).filter(Boolean);
     const cats = ed.cat.split(',').map(c => c.trim()).filter(Boolean);
@@ -263,7 +241,7 @@ function fixLocalSeafoodCats(){
   const byId = new Map(BASE.concat(imports).map(r => [String(r.id), r]));
   let n = 0;
   for (const [id, ed] of Object.entries(edits)){
-    if (!ed || typeof ed.cat !== 'string') continue;
+    if (!ed || typeof ed.cat !== 'string' || ed.catManual) continue;
     const r = byId.get(String(id)); if (!r) continue;
     const cats = ed.cat.split(',').map(c => c.trim()).filter(Boolean);
     if (!cats.some(c => seaCats.has(c.toLowerCase()))) continue;
@@ -276,63 +254,6 @@ function fixLocalSeafoodCats(){
   if (n) saveEdits();
   return n;
 }
-function autoCategorize(){
-  let added=0, touched=0;
-  ALL.forEach(r=>{
-    const ingHay  = norm((r.ing||[]).join('  '));
-    const fruitHay = stripPdt(norm([r.t||'', (r.ing||[]).join('  ')].join('  ')));                            // légumes : ingrédients seulement (précis)
-    const fullHay = norm([r.t||'', (r.ing||[]).join('  '), r.steps||''].join('  '));
-    const have = new Set(catList(r).map(c=>c.toLowerCase()));
-    const toAdd = [];
-    const push = c => { if(!have.has(c.toLowerCase())){ toAdd.push(c); have.add(c.toLowerCase()); } };
-    // Légumes : feuille précise (Carotte…) + parent « Légumes »
-    let anyVeg=false;
-    const ingHayChou = ingHay.replace(/chou(\s|-)?fleur/g,' '); // « chou » ne doit pas matcher « chou-fleur »
-    for (const [veg, kws] of Object.entries(VEGGIES)){
-      const hay = veg==='Chou' ? ingHayChou : ingHay;
-      if (kws.some(k=> hasWord(hay,k))){ push(veg); anyVeg=true; }
-    }
-    if (anyVeg) push('Légumes');
-    // Viande : feuille (Poulet…) + parent « Viande »
-    let anyMeat=false;
-    for (const [m, kws] of Object.entries(MEATS)) if (kws.some(k=> hasWord(fullHay,k))){ push(m); anyMeat=true; }
-    if (anyMeat) push('Viande');
-    // Poisson : feuille (Saumon…) + parent « Poisson » (repli si espèce non précisée)
-    // (titre + ingrédients seulement : « mode poisson » d'un airfryer dans les étapes ne compte pas)
-    const seaHay = norm([r.t||'', (r.ing||[]).join('  ')].join('  '));
-    let anySea=false;
-    for (const [f, kws] of Object.entries(SEAFOOD)) if (kws.some(k=> hasWord(seaHay,k))){ push(f); anySea=true; }
-    if (anySea || hasWord(seaHay,'poisson') || hasWord(seaHay,'fruits de mer')) push('Poisson');
-    // Ustensiles (Airfryer / Thermomix / Four)
-    for (const [u, kws] of Object.entries(USTENSILES)) if (kws.some(k=> hasWord(fullHay,k))) push(u);
-    // Type de plat (un seul : Dessert > Entrée > Plat par défaut)
-    let course = null;
-    if (!['dessert','entrée','entree','plat'].some(c=> have.has(c))){
-      course = 'Plat';
-      if (DESSERT_KW.some(k=> hasWord(fullHay,k))) course='Dessert';
-      else if (ENTREE_KW.some(k=> hasWord(fullHay,k))) course='Entrée';
-      push(course);
-    }
-    // Sous-catégories Dessert : Chocolat + Fruits (feuille + parent)
-    const isDessert = course==='Dessert' || have.has('dessert');
-    if (isDessert){
-      if (CHOCO_KW.some(k=> hasWord(fullHay,k))) push('Chocolat');
-      let anyFruit=false;
-      for (const [fr, kws] of Object.entries(FRUITS)) if (kws.some(k=> hasWord(fruitHay,k))){ push(fr); anyFruit=true; }
-      if (anyFruit) push('Fruits');
-    }
-    if (toAdd.length){
-      const merged = catList(r).concat(toAdd);
-      const seen=new Set(); const out=[];
-      merged.forEach(c=>{ const k=c.toLowerCase(); if(!seen.has(k)){ seen.add(k); out.push(c); } });
-      edits[r.id] = Object.assign({}, edits[r.id]||{}, { cat: out.join(', ') });
-      added += toAdd.length; touched++;
-    }
-  });
-  saveEdits(); refreshAll();
-  toast(touched ? `🏷️ ${added} catégorie(s) ajoutée(s) · ${touched} recette(s)` : 'Aucune nouvelle catégorie');
-}
-
 const $ = (s)=>document.querySelector(s);
 const elGrid=$('#grid'), elCats=$('#cats'), elStatus=$('#status'), elSearch=$('#search'),
       elDetail=$('#detail'), elSub=$('#hero-sub'), elCook=$('#cook'), elImport=$('#import');
@@ -553,15 +474,14 @@ function fmtMin(m){ if (m >= 2880){ let d = Math.floor(m / 1440), h = Math.round
 const SANTE_SUBS = new Set(['sansgluten','proteines','antiinflamm','vegetarien','vegan','keto','rapide']);
 
 const _GLUTEN_KWS = ['pates','spaghetti','tagliatelle','linguine','penne','fusilli','macaroni','lasagne','semoule','boulgour','couscous','chapelure','biscottes','biscuit','epeautre','seigle','pain','ble','orge','avoine','brick','feuilletee','brisee','sablee','blinis','tortilla','brioche','croissant'];
-const _GLUTEN_SAFE_FARINE = ['riz','mais','sarrasin','coco','pois','chataigne','manioc','quinoa','teff','sorgho','lupin','lentille','feve','potiron'];
 
 const _PROTEIN_KWS = ['poulet','dinde','boeuf','veau','porc','agneau','canard','lapin','jambon','oeuf','saumon','thon','cabillaud','dorade','sardine','crevette','moule','langoustine','tofu','lentille','pois chiche','fromage','fromage blanc','quinoa','edamame','tempeh','seitan'];
 
 const _ANTIINFL_STRONG = ['curcuma','gingembre','saumon','sardine','maquereau','noix','amande','avocat','epinard','brocoli','myrtille','cerise','framboise','baie'];
 const _ANTIINFL_SUPPORT = ['ail','oignon','tomate','citron','olive','thym','romarin','cumin','cannelle'];
 
+
 const _MEAT_KWS = ['poulet','dinde','boeuf','veau','porc','agneau','canard','lapin','jambon','lardons','saucisse','chorizo','merguez','steak','viande','foie','rognon','magret','pigeon','pintade','caille','perdreau','pepperoni','salami','bacon','pancetta','coppa','bresaola','prosciutto','saucisson','figatelli','lonzu','andouille','andouillette','boudin','chipolata','mortadelle','rillettes','confit','gesier','cerf','sanglier','chevreuil','oie'];
-const _FISH_KWS = ['thon','saumon','cabillaud','sardine','maquereau','anchois','crevette','moule','palourde','homard','crabe','poisson','lotte','langoustine','seiche','poulpe','calamar','merlu','daurade','dorade','colin','truite','bar','sole','surimi','morue','bacalao','hareng','saint-jacques','huitre','encornet','gambas','langouste','oursin','bulot','anguille'];
 
 const _KETO_INCLUDE = ['avocat','oeuf','fromage','amande','noix','saumon','boeuf','poulet','agneau','porc','canard','lardons','beurre','creme','parmesan','gruyere'];
 const _KETO_EXCLUDE = ['pates','pain','riz','pomme de terre','pommes de terre','patate','farine','sucre','cereale','mais','haricot','lentille','pois chiche','biscuit','couscous','semoule','boulgour','miel','sirop','banane','dattes','brick','feuilletee','brisee','blinis','tortilla'];
@@ -569,40 +489,30 @@ const _KETO_EXCLUDE = ['pates','pain','riz','pomme de terre','pommes de terre','
 // Portions : un nombre → « N pers. », un texte (« 16 pièces », « 1 bûche ») tel quel.
 function servTxt(s){ return /^\d+(\s*[-–à]\s*\d+)?$/.test(String(s).trim()) ? s+' pers.' : s; }
 
-function dietFilter(r){
-  if (!state.diet) return true;
-  const hasKw = kw => matchKw(r, kw);
-  if (state.diet === 'sansgluten'){
-    if (_GLUTEN_KWS.some(hasKw)) return false;
-    const ings = (r.ing||[]).map(i => flat(i));
-    if (ings.some(i => i.includes('farine') && !_GLUTEN_SAFE_FARINE.some(sf => i.includes(sf)))) return false;
-    return true;
-  }
-  if (state.diet === 'proteines') return _PROTEIN_KWS.some(hasKw);
-  if (state.diet === 'antiinflamm') return _ANTIINFL_STRONG.some(hasKw) || _ANTIINFL_SUPPORT.filter(hasKw).length >= 3;
-  if (state.diet === 'vegetarien') return !_MEAT_KWS.some(hasKw) && !_FISH_KWS.some(hasKw);
-  if (state.diet === 'vegan'){
-    const animal = [..._MEAT_KWS, ..._FISH_KWS, 'oeuf','lait','creme','beurre','fromage','yaourt','miel','parmesan','emmental','gruyere','ricotta','mozzarella','mascarpone'];
-    return !animal.some(hasKw);
-  }
-  if (state.diet === 'keto') return _KETO_INCLUDE.some(hasKw) && !_KETO_EXCLUDE.some(hasKw);
-  if (state.diet === 'rapide') return !!(r.min && totalMinutes(r) <= 30);
-  return true;
-}
+function dietFilter(r){ return !state.diet || dietOf(r, state.diet); }
 
+// Gluten que les mots simples ne voient pas : sauce soja (blé), bière, nouilles, pâte à…, panure.
+function _glutenHidden(r){
+  const h = [flat(r.t)].concat((r.ing || []).map(flat)).join(' | ').replace(/sans gluten/g, ' ');
+  return (/\bsoja\b/.test(h) && /\bsauces? (de )?soja\b(?! sans)/.test(h) && !/\btamari\b/.test(h))
+    || /\b(bieres?|panko|panure|seitan|malt|naans?|pitas?|wraps?|buns?|baguettes?|gnocchis?|raviolis?|ramen|udon|soba|filo|phyllo|genoise|speculoos|cookies?|oreos?|granola|cornflakes|surimi|teriyaki|hoisin|worcester\w*|boudoirs?|croutons?|cordon bleu|pizzas?|levain|filo|galettes? de ble|crepes?|cannellonis?|orecchiettes?|nuggets)\b/.test(h)
+    || /\bc (a (s|soupe|c|cafe) )?(de )?soja\b|\bpains?\b|\bfarines?\b(?! (de |d )?(riz|mais|sarrasin|coco|pois|chataignes?|manioc|quinoa|teff|sorgho|lupin|lentilles?|feves?|potiron|amandes?|tapioca|ble noir))/.test(h)
+    || /\bnouilles?\b(?! de riz)|\bvermicelles?\b(?! de (riz|soja))/.test(h)
+    || /\bpates?\b(?! (de|d) (curry|amandes?|piments?|miso|sesame|pistaches?|cacahuetes?|tomates?|crevettes?|fruits?|haricots?|dattes?)| a tartiner)/.test(h);
+}
 function checkDiet(r, diet){
   // Sans liste d'ingrédients (guides, fiches techniques…), on ne peut rien affirmer.
   if (diet !== 'rapide' && !(r.ing || []).length) return false;
   const hasKw = kw => matchKw(r, kw);
   if (diet === 'sansgluten'){
+    if (_glutenHidden(r)) return false;
     if (_GLUTEN_KWS.some(hasKw)) return false;
-    const ings = (r.ing||[]).map(i => flat(i));
-    return !ings.some(i => i.includes('farine') && !_GLUTEN_SAFE_FARINE.some(sf => i.includes(sf)));
+    return true;
   }
   if (diet === 'proteines') return _PROTEIN_KWS.some(hasKw);
   if (diet === 'antiinflamm') return _ANTIINFL_STRONG.some(hasKw) || _ANTIINFL_SUPPORT.filter(hasKw).length >= 3;
-  if (diet === 'vegetarien') return !_MEAT_KWS.some(hasKw) && !_FISH_KWS.some(hasKw);
-  if (diet === 'vegan') return ![..._MEAT_KWS,..._FISH_KWS,'oeuf','lait','creme','beurre','fromage','yaourt','miel','parmesan','emmental','gruyere','ricotta','mozzarella','mascarpone'].some(hasKw);
+  if (diet === 'vegetarien') return isVegetarian(r);
+  if (diet === 'vegan') return isVegan(r);
   if (diet === 'keto') return _KETO_INCLUDE.some(hasKw) && !_KETO_EXCLUDE.some(hasKw);
   if (diet === 'rapide') return !!(r.min && totalMinutes(r) <= 30);
   return false;
@@ -624,9 +534,10 @@ function filtered(){
   const q = norm(state.q.trim());
   const toks = q ? searchWords(q) : [];
   const scores = new Map();
+  const groups = catGroups(state.cats);
   const list = ALL.filter(r=>{
     if (state.fav && !favs.has(r.id)) return false;
-    if (state.cats.length){ const cl = catList(r); if(!state.cats.some(c=> cl.includes(c))) return false; }
+    if (groups.length && !matchCats(r, groups)) return false;
     if (state.ing && !matchKw(r, state.ing)) return false;
     if (!dietFilter(r)) return false;
     if (!q) return true;
@@ -643,7 +554,7 @@ function filtered(){
 
 /* ---------- catégories ---------- */
 // Catégories masquées partout (filtre, fiches, comptage) — comparées via norm().
-const EXCLUDED_CATS = new Set(['poivron','gateau','wok','gateau au chocolat','tajine','sandwich','moule','four']);
+const EXCLUDED_CATS = new Set(['gateau','wok','gateau au chocolat','tajine','sandwich','moule','four']);
 // Une recette peut avoir plusieurs catégories, stockées dans r.cat séparées par des virgules.
 function catList(r){
   return String((r && r.cat) || '').split(',').map(s=>s.trim()).filter(Boolean)
@@ -655,25 +566,22 @@ function buildCats(){
   cats = Object.keys(catCount).sort((a,b)=> catCount[b]-catCount[a] || a.localeCompare(b));
   renderChips();
 }
-let catExpanded = new Set();
 function renderChips(){
   const ingLabel = state.ing ? `🥕 ${cap(state.ing)} ✕` : '🥕 Ingrédient';
-  const nSel = state.cats.length + (state.fav ? 1 : 0);
-  const catLabel = nSel ? `🏷️ ${nSel} sélection${nSel>1?'s':''}` : '🏷️ Catégories';
+  const nSel = state.cats.length;
   elCats.innerHTML = `
     <button class="chip quick-chip" id="quick-btn">🔎 Express</button>
     <button class="chip quick-chip" id="scroll-btn">📱 Scroll</button>
     ${state.ing ? `<button class="chip ing-chip active" id="ing-filter-btn">${esc(ingLabel)}</button>` : ''}
     ${stockSort ? `<button class="chip active" id="stock-sort-btn" title="Arrêter le tri par stocks">🧺 Mes stocks ✕</button>` : ''}
     ${rateSort ? `<button class="chip active" id="rate-sort-btn" title="Arrêter le tri par note">⭐ Mieux notées ✕</button>` : ''}
-    <div class="cat-multi">
-      <button class="chip ${nSel?'active':''}" id="cat-btn"${nSel ? '' : ' hidden'}>${esc(catLabel)} ▾</button>
-      <div class="cat-panel" id="cat-panel" hidden></div>
-    </div>
+    <button class="chip quick-chip" id="cat-btn">🏷️ Filtres${nSel ? ` (${nSel})` : ''}</button>
+    ${state.fav ? `<button class="chip active" id="fav-chip" title="Retirer ce filtre">❤️ Favoris ✕</button>` : ''}
+    ${state.cats.map(c => `<button class="chip active cat-on" data-c="${esc(c)}" title="Retirer ce filtre">${esc(catShown(c))} ✕</button>`).join('')}
     ${gridFoldable() ? `<div class="shortcuts">${QK_SHORTCUTS.map((x, i) => `<button class="chip shortcut" data-i="${i}">${x.label}</button>`).join('')}</div>` : ''}`;
-  const panel = document.getElementById('cat-panel');
-  document.getElementById('cat-btn').addEventListener('click', (e)=>{ e.stopPropagation(); panel.hidden = !panel.hidden; if(!panel.hidden) fillCatPanel(panel); });
-  panel.addEventListener('click', e=> e.stopPropagation());
+  const cb = document.getElementById('cat-btn'); if (cb) cb.addEventListener('click', openFilters);
+  const fc = document.getElementById('fav-chip'); if (fc) fc.addEventListener('click', () => { state.fav = false; renderChips(); renderGrid(); });
+  elCats.querySelectorAll('.cat-on').forEach(b => b.addEventListener('click', () => { state.cats = state.cats.filter(c => c !== b.dataset.c); renderChips(); renderGrid(); }));
   // Ingrédient et tri par stocks sont dans le menu ⋯ ; ici seulement quand ils sont actifs (✕ pour retirer).
   const ib = document.getElementById('ing-filter-btn');
   if (ib) ib.addEventListener('click', ()=>{ state.ing=null; renderChips(); renderGrid(); });
@@ -699,117 +607,6 @@ function toggleStockSort(){
   try { localStorage.setItem('stockSort', stockSort ? '1' : '0'); } catch(e){}
   renderChips(); renderGrid();
 }
-// compte total d'un nœud (lui + descendants) — sert juste à masquer les nœuds vides.
-function catTotal(name, val){
-  let t = catCount[name]||0;
-  if (Array.isArray(val)) val.forEach(l=> t+=catCount[l]||0);
-  else if (val && typeof val==='object') Object.entries(val).forEach(([k,v])=> t+=catTotal(k,v));
-  return t;
-}
-// Liste à plat des sous-catégories (descendants) d'un nœud de la TAXONOMY.
-function catDescendants(name){
-  const collect = (v)=>{
-    if (Array.isArray(v)) return v.slice();
-    if (v && typeof v==='object') return Object.entries(v).flatMap(([k,cv])=> [k, ...collect(cv)]);
-    return [];
-  };
-  const find = (v)=>{
-    if (v && typeof v==='object' && !Array.isArray(v)){
-      for (const [k,cv] of Object.entries(v)){ if(k===name) return cv; const r=find(cv); if(r!==undefined) return r; }
-    }
-    return undefined;
-  };
-  const sub = find(TAXONOMY);
-  return sub===undefined ? [] : collect(sub);
-}
-function catNodeHtml(name, val, depth){
-  if (catTotal(name,val) === 0) return '';
-  let children = [];
-  if (Array.isArray(val)) children = val.map(l=>[l,null]);
-  else if (val && typeof val==='object') children = Object.entries(val);
-  const hasKids = children.length>0;
-  const open = catExpanded.has(name);
-  const own = catCount[name]||0;
-  const tog = hasKids ? `<button class="cattog" data-node="${esc(name)}">${open?'▾':'▸'}</button>` : `<span class="cattog sp"></span>`;
-  // Nœud sans tag propre mais avec enfants = en-tête de groupe (non cochable).
-  const label = own>0 || !hasKids
-    ? `<label class="catopt"><input type="checkbox" class="catopt-c" value="${esc(name)}"${state.cats.includes(name)?' checked':''}><span>${esc(name)}</span><span class="catn">(${own})</span></label>`
-    : `<span class="catopt cathead">${esc(name)}</span>`;
-  let html = `<div class="catrow" style="padding-left:${depth*14}px">${tog}${label}</div>`;
-  if (hasKids && open) for (const [cn,cv] of children) html += catNodeHtml(cn,cv,depth+1);
-  return html;
-}
-function fillCatPanel(panel){
-  let html = `<button class="cat-clear" id="cat-clear">Tout afficher</button>`;
-  if (favs.size) html += `<div class="catrow"><span class="cattog sp"></span><label class="catopt"><input type="checkbox" id="catopt-fav"${state.fav?' checked':''}><span>❤️ Favoris</span><span class="catn">(${favs.size})</span></label></div>`;
-  for (const [top, val] of Object.entries(TAXONOMY)) html += catNodeHtml(top, val, 0);
-  panel.innerHTML = html;
-  panel.querySelectorAll('.cattog[data-node]').forEach(b=> b.addEventListener('click', ()=>{
-    const n=b.dataset.node; catExpanded.has(n) ? catExpanded.delete(n) : catExpanded.add(n); fillCatPanel(panel);
-  }));
-  const favBox = panel.querySelector('#catopt-fav');
-  if (favBox) favBox.addEventListener('change', e=>{ state.fav=e.target.checked; renderGrid(); refreshCatLabel(); });
-  // bascule individuelle (préserve les sélections des nœuds repliés)
-  panel.querySelectorAll('.catopt-c').forEach(box=> box.addEventListener('change', ()=>{
-    const v=box.value;
-    if (box.checked){
-      if(!state.cats.includes(v)) state.cats.push(v);
-      // cocher un parent -> décocher ses sous-catégories (redondantes)
-      const desc = catDescendants(v);
-      if (desc.length) state.cats = state.cats.filter(x=> !desc.includes(x));
-    } else state.cats = state.cats.filter(x=>x!==v);
-    fillCatPanel(panel); renderGrid(); refreshCatLabel();
-  }));
-  const clr = panel.querySelector('#cat-clear');
-  if (clr) clr.addEventListener('click', ()=>{ state.cats=[]; state.fav=false; fillCatPanel(panel); renderGrid(); refreshCatLabel(); });
-}
-// Met juste à jour le libellé du bouton catégories (sans reconstruire le panneau ouvert).
-function refreshCatLabel(){
-  const btn = document.getElementById('cat-btn'); if(!btn) return;
-  const nSel = state.cats.length + (state.fav ? 1 : 0);
-  btn.textContent = (nSel ? `🏷️ ${nSel} sélection${nSel>1?'s':''}` : '🏷️ Catégories') + ' ▾';
-  btn.classList.toggle('active', !!nSel);
-}
-// Ferme le panneau catégories si on clique ailleurs.
-document.addEventListener('click', ()=>{ const p=document.getElementById('cat-panel'); if(p && !p.hidden) p.hidden = true; });
-
-// Arbre de catégories réutilisable pour ATTRIBUER (fiche + édition) — même logique que le filtre.
-// selected/expand = Set mutés ; showAll=true affiche tout l'arbre (même catégories à 0). Renvoie la fn render.
-function mountCatTree(container, selected, expand, showAll){
-  function nodeHtml(name, val, depth){
-    if (!showAll && catTotal(name,val)===0) return '';
-    let children=[];
-    if (Array.isArray(val)) children=val.map(l=>[l,null]);
-    else if (val && typeof val==='object') children=Object.entries(val);
-    const hasKids=children.length>0, open=expand.has(name), own=catCount[name]||0;
-    const tog = hasKids ? `<button class="cattog" data-node="${esc(name)}">${open?'▾':'▸'}</button>` : `<span class="cattog sp"></span>`;
-    const selectable = showAll || own>0 || !hasKids;
-    const cnt = showAll ? '' : `<span class="catn">(${own})</span>`;
-    const label = selectable
-      ? `<label class="catopt"><input type="checkbox" class="catopt-c" value="${esc(name)}"${selected.has(name)?' checked':''}><span>${esc(name)}</span>${cnt}</label>`
-      : `<span class="catopt cathead">${esc(name)}</span>`;
-    let html = `<div class="catrow" style="padding-left:${depth*14}px">${tog}${label}</div>`;
-    if (hasKids && open) for (const [cn,cv] of children) html += nodeHtml(cn,cv,depth+1);
-    return html;
-  }
-  function render(){
-    let html=''; for (const [t,v] of Object.entries(TAXONOMY)) html += nodeHtml(t,v,0);
-    container.innerHTML = html;
-    container.querySelectorAll('.cattog[data-node]').forEach(b=> b.addEventListener('click', ()=>{
-      const n=b.dataset.node; expand.has(n)?expand.delete(n):expand.add(n); render();
-    }));
-    container.querySelectorAll('.catopt-c').forEach(box=> box.addEventListener('change', ()=>{
-      if (box.checked){
-        selected.add(box.value);
-        catDescendants(box.value).forEach(d=> selected.delete(d)); // parent coché -> sous-catégories décochées
-      } else selected.delete(box.value);
-      render();
-    }));
-  }
-  render();
-  return render;
-}
-
 /* ---------- sélecteur d'ingrédient ---------- */
 function openIngPick(){
   const el = document.getElementById('ingpick');
@@ -826,7 +623,7 @@ function openIngPick(){
       `<button class="iprow" data-kw="${esc(x.kw)}"><span>${esc(cap(x.kw))}</span><span class="ipn">${x.n}</span></button>`).join('')
       : '<div class="status">Aucun ingrédient</div>';
     list.querySelectorAll('.iprow').forEach(b=> b.addEventListener('click', ()=>{
-      state.ing = b.dataset.kw; state.cats = []; state.fav = false;
+      state.ing = b.dataset.kw;
       closeIngPick(); renderChips(); renderGrid();
     }));
   };
@@ -841,7 +638,6 @@ function openCatPick(id){
   const r = recipeById(id); if(!r) return;
   const el = document.getElementById('catpick');
   const selected = new Set(catList(r));
-  const expand = new Set(['Plat','Dessert','Ustensile']);
   el.innerHTML = `
     <div class="cpm-backdrop"></div>
     <div class="cpm-box">
@@ -854,14 +650,14 @@ function openCatPick(id){
       </div>
     </div>`;
   el.hidden = false;
-  mountCatTree(document.getElementById('cpm-tree'), selected, expand, true);
+  mountCatTree(document.getElementById('cpm-tree'), selected);
   el.querySelector('.cpm-cancel').addEventListener('click', closeCatPick);
   el.querySelector('.cpm-backdrop').addEventListener('click', closeCatPick);
   el.querySelector('.cpm-save').addEventListener('click', ()=>{
     const typed = (document.getElementById('cpm-new').value||'').split(',').map(s=>s.trim()).filter(Boolean);
     const seen = new Set(); const out = [];
     [...selected, ...typed].forEach(c=>{ const k=c.toLowerCase(); if(!seen.has(k)){ seen.add(k); out.push(c); } });
-    edits[id] = Object.assign({}, edits[id]||{}, { cat: out.join(', ') });
+    edits[id] = Object.assign({}, edits[id]||{}, { cat: out.join(', '), catManual: true });
     saveEdits(); refreshAll(); closeCatPick(); openDetail(id);
   });
 }
@@ -1015,6 +811,7 @@ function updateGridFold(){
   const sc = document.querySelector('#cats .shortcuts'); if (sc) sc.hidden = !fold;
   const hf = document.getElementById('home-feeds'); if (hf) hf.classList.toggle('off', !fold);
   const qh = document.getElementById('qi-home'); if (qh) qh.classList.toggle('off', !fold);
+  ['daily', 'cellar-home'].forEach(id => { const x = document.getElementById(id); if (x) x.classList.toggle('off', !fold); });
   btn.hidden = !fold;
   elStatus.hidden = fold;
   elGrid.hidden = fold && !gridOpen;
@@ -1163,7 +960,7 @@ function openDetail(id){
   const hero = r.img
     ? `<img src="${esc(r.img)}" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph>🍲</div>'">`
     : `<div class="ph">🍲</div>`;
-  const catLabel = catList(r).length ? `${esc(catList(r).join(' · '))} ✏️` : '+ Catégorie';
+  const catLabel = catList(r).length ? `${esc(catList(r).filter(c => c !== 'Végétarien').map(catShown).join(' · '))} ✏️` : '+ Catégorie';
   const _dietTags = [
     ['sansgluten','🌾','Sans gluten'], ['proteines','💪','Protéines'],
     ['antiinflamm','🌿','Anti-inflam.'], ['vegetarien','🥦','Végétarien'],
@@ -1177,6 +974,7 @@ function openDetail(id){
     (()=>{ const x = recipeRating(r); return x ? `<span class="tag tag-rate">⭐ ${fmtRate(x.v)}/5 · ${x.n} avis</span>` : ''; })(),
     (()=>{ const d = difficulty(r); return `<span class="tag tag-diff d${d.k}">${d.ico} ${d.lbl}</span>`; })(),
     ..._dietTags,
+    sourceTag(r),
   ].join('');
   const sk = SEASON[monthNow()] || [];
   const ing = r.ing.length ? `<div class="d-sec">Ingrédients</div>${servCtlHtml(r)}${stockSummaryHtml(r)}<ul class="ing">${
@@ -1778,7 +1576,7 @@ function openEdit(id){
     <div class="edit-body">
       ${field('Titre', `<input id="e-t" value="${v(r.t)}">`)}
       ${field('Catégories', `<div class="e-cats cat-tree" id="e-cats"></div><input id="e-cat-new" autocomplete="off" placeholder="Ajouter de nouvelles (séparées par des virgules)…">`)}
-      <div class="ef-row">${field('Durée (min)', `<input id="e-min" type="number" min="0" value="${r.minEst ? '' : v(r.min)}"${r.minEst ? ` placeholder="≈ ${r.min} (estimé)"` : ''}>`)}${field('Portions', `<input id="e-serv" type="number" min="0" value="${v(r.serv)}">`)}</div>
+      <div class="ef-row">${field('Durée (min)', `<input id="e-min" type="number" min="0" value="${r.minEst ? '' : v(r.min)}"${r.minEst ? ` placeholder="≈ ${r.min} (estimé)"` : ''}>`)}${field('Portions', `<input id="e-serv" type="text" autocomplete="off" placeholder="4 ou 12 pièces" value="${esc(String(r.serv || ''))}">`)}</div>
       <label class="ef"><span>Photo</span>
         <div class="e-photo-row">
           <div class="e-photo-thumb" id="e-photo-thumb">
@@ -1801,7 +1599,7 @@ function openEdit(id){
     </div>`;
   elEdit.hidden = false; document.body.style.overflow='hidden';
   editCatSel = new Set(catList(r));
-  mountCatTree(document.getElementById('e-cats'), editCatSel, new Set(['Plat','Dessert','Ustensile']), true);
+  mountCatTree(document.getElementById('e-cats'), editCatSel);
   elEdit.querySelector('.e-cancel').addEventListener('click', closeEdit);
   elEdit.querySelector('.e-save').addEventListener('click', ()=> saveEdit(id));
   const rb = elEdit.querySelector('.e-reset'); if (rb) rb.addEventListener('click', ()=> resetEdit(id));
@@ -1851,9 +1649,12 @@ function saveEdit(id){
   const typed = (ev('e-cat-new')||'').split(',').map(s=>s.trim()).filter(Boolean);
   const seen = new Set(); const catsOut = [];
   [...editCatSel, ...typed].forEach(c=>{ const k=c.toLowerCase(); if(!seen.has(k)){ seen.add(k); catsOut.push(c); } });
+  // Catégories touchées à la main : le classement automatique ne les complète plus.
+  const before = recipeById(id), old = new Set(before ? catList(before) : []);
+  const manual = !!(before && before.catManual) || catsOut.length !== old.size || catsOut.some(c => !old.has(c));
   edits[id] = {
-    t: ev('e-t').trim(), cat: catsOut.join(', '),
-    min: parseInt(ev('e-min'),10)||0, serv: parseInt(ev('e-serv'),10)||0,
+    t: ev('e-t').trim(), cat: catsOut.join(', '), catManual: manual,
+    min: parseInt(ev('e-min'),10)||0, serv: /^\s*\d+\s*$/.test(ev('e-serv')) ? parseInt(ev('e-serv'),10) : ev('e-serv').trim(),
     img: (ev('e-img-data').trim() || ev('e-img').trim()), url: ev('e-url').trim(), vid: ev('e-vid').trim(),
     desc: ev('e-desc').trim(), ing, steps: ev('e-steps').trim(),
   };
@@ -2290,7 +2091,7 @@ const SUB_TAB_LABELS = {
   soupes:'🥣 Soupes', salades:'🥗 Salades', poissons:'🐟 Poissons', fruits_mer:'🦐 Fruits de mer', moules:'🦪 Moules', gestes:'🔪 Gestes & cuissons', pates_maison:'🥟 Pâtes maison', crepes_salees:'🥞 Crêpes salées', cakes_sales:'🍞 Cakes salés', tatins_salees:'🥧 Tatins salées',
   airfryer:'🌪️ Airfryer', thermomix:'⚙️ Thermomix', sousvide:'🌡️ Sous vide',
   tartines:'🍞 Tartines', tartinades:'🥖 Tartinades', wraps:'🌮 Wraps', tortillas:'🫓 Tortillas', roules:'🌀 Roulés', bouchees:'🫓 Bouchées', brochettes:'🍢 Brochettes', paninis:'🥪 Paninis', samoussas:'🔺 Samoussas', empanadas:'🥟 Empanadas',
-  omelettes:'🍳 Omelettes', cocottes:'🥚 Cocottes', preparations:'🍳 Préparations',
+  omelettes:'🍳 Omelettes', cocottes:'🥚 Cocottes', preparations:'🥚 Tous les œufs',
   smoothies:'🧉 Smoothies', milkshakes:'🥤 Milkshakes', mocktails:'🍹 Sans alcool',
   sauces:'🥣 Sauces', marinades:'🌿 Marinades',
   sansgluten:'🌾 Sans gluten', proteines:'💪 Protéines', antiinflamm:'🌿 Anti-inflam.',
@@ -2307,12 +2108,12 @@ const MODE_CAT = {
   italie: 'Italie', grece: 'Grèce', france: 'France',
   japon: 'Japon', asie: 'Asie', maghreb: 'Maghreb',
   allemagne: 'Allemagne', gb: 'Grande-Bretagne', australie: 'Australie',
-  bresil: 'Brésil', argentine: 'Argentine', af: 'Afrique', monde: 'Monde',
+  bresil: 'Brésil', argentine: 'Argentine', af: 'Afrique',
   arabe: 'Monde arabe', bulgarie: 'Bulgarie', hongrie: 'Hongrie', roumanie: 'Roumanie', paysbas: 'Pays-Bas', belgique: 'Belgique',
   sauces: 'Sauce', tartines: 'Tartine', tartinades: 'Tartinade', techniques: 'Technique',
   wraps: 'Wrap', tortillas: 'Tortilla', roules: 'Roulés de tortillas', milkshakes: 'Milkshake', smoothies: 'Smoothie', marinades: 'Marinade',
-  bouchees: 'Bouchée', brochettes: 'Brochette', omelettes: 'Omelette', cocottes: 'Cocotte',
-  mocktails: 'Cocktail sans alcool', preparations: 'Préparation Oeuf',
+  bouchees: 'Bouchée', brochettes: 'Brochette', omelettes: 'Omelette', cocottes: 'Œuf cocotte',
+  mocktails: 'Cocktail sans alcool', preparations: 'Œufs',
   paninis: 'Panini', samoussas: 'Samoussa', empanadas: 'Empanada',
 };
 
@@ -4474,8 +4275,7 @@ async function init(){
   document.getElementById('wizard-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openQuick(); });
   document.getElementById('ing-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openIngPick(); });
   document.getElementById('search-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; if (appMode !== 'recipes') switchMode('recipes'); openSearch(); });
-  document.getElementById('cat-menu-btn').addEventListener('click', (e)=>{ e.stopPropagation(); document.getElementById('more-menu').hidden=true; if (appMode !== 'recipes') switchMode('recipes');
-    const panel = document.getElementById('cat-panel'); if (panel){ panel.hidden = false; fillCatPanel(panel); panel.scrollIntoView({block:'nearest'}); } });
+  document.getElementById('cat-menu-btn').addEventListener('click', (e)=>{ e.stopPropagation(); document.getElementById('more-menu').hidden=true; openFilters(); });
   document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
   document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
   document.getElementById('qi-home-btn').addEventListener('click', ()=> openQuickIdea());
@@ -4689,7 +4489,7 @@ const QK_TYPES = [
   { v:'plat', label:'🍽️ Plat', f: r => qkCat(r,'Plat') },
   { v:'dessert', label:'🍰 Dessert', f: r => qkCat(r,'Dessert','Gâteaux','Viennoiserie','Biscuit','Flan','Crème dessert','Tarte sucrée') },
   { v:'boisson', label:'🥤 Boisson', f: r => qkCat(r,'Boissons','Smoothie','Milkshake','Cocktail','Cocktail sans alcool') },
-  { v:'accomp', label:'🥖 Accomp. & pains', f: r => qkCat(r,'Accompagnement','Légumes','Frites','Pommes de terre au four','Pommes de terre écrasées','Pomme de terre','Pâtes','Pain','Boulangerie') },
+  { v:'accomp', label:'🥖 Accomp. & pains', f: r => qkCat(r,'Accompagnement') || !qkCat(r,'Plat','Entrée','Apéritif','Sauce','Marinade') && qkCat(r,'Légumes','Frites','Pommes de terre au four','Pommes de terre écrasées','Pomme de terre','Pâtes','Pain','Boulangerie') },
 ];
 // Chaque recette doit pouvoir sortir : ce qui n'entre dans aucun type (sauces, pâtes maison, techniques…) va dans « Sauces & bases ».
 const QK_QUESTIONS = [
@@ -5214,6 +5014,7 @@ function setupAndroidBack(){
     ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
     ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],
     ['dup-panel',    closeDupPanel],
+    ['filter-sheet', applyFilters],
     ['catpick',      closeCatPick],
     ['ingpick',      closeIngPick],
     ['edit',         closeEdit],
