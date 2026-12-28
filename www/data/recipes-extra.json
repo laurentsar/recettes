@@ -5907,44 +5907,58 @@
     },
     {
       "id": "mar:017",
-      "t": "Marinade Poulet Citron Poivre",
+      "t": "Marinade pour brochette de poulet au barbecue",
       "cat": "Marinade",
-      "min": 35,
-      "serv": 4,
-      "desc": "Citron généreux et poivre noir concassé — minimaliste, raffiné, le poulet laissé au naturel avec caractère.",
+      "min": 25,
+      "serv": "4 personnes",
+      "desc": "Amateurs de poulet, vous cherchez une idée de marinade maison pour donner du goût à vos brochettes lors du prochain barbecue ? Cette recette de sauce est à la fois sucrée et salée. Elle est délicieuse et impossible à rater. En matière d'ingrédients, vous avez besoin de croquantes graines de sésame, d'un peu d'huile de sésame, de sauce soja et de miel. Après avoir coupé vos poulets en morceaux, vous allez les laisser mariner pendant au moins deux heures au frigidaire. Une fois cuites au barbecue, vos brochettes de poulets ont une texture moelleuse et savoureuse. Si le cœur vous en dit, vous pouvez rajouter des légumes sur les piques à brochettes ou bien proposer des frites en accompagnement. Tous vos invités vont se régaler et sans doute vous demander où vous avez acheté la sauce. Il n'en restera pas une goutte !\n\n📌 Recette 750g de Audrey.legoff du blog Aud' à la cuisine, notée 4,7/5 sur 78 avis (décembre 2026).",
       "ing": [
-        "4 morceaux de poulet",
-        "Jus et zeste de 2 citrons",
-        "2 c. à café de poivre noir grossièrement concassé",
-        "3 gousses d'ail hachées",
-        "1 c. à café de gingembre frais râpé",
-        "3 c. à soupe d'huile d'olive",
-        "Sel"
+        "3 c. à s. de graines de sésame",
+        "2 c. à s. d'huile de sésame",
+        "6 c. à s. de sauce soja",
+        "2 c. à s. bombée(s) de miel liquide",
+        "6 blancs de poulet"
       ],
-      "steps": "Mélanger jus et zeste de citron, poivre concassé, ail, gingembre et huile.\nEnrober le poulet et mariner 30 min à 2h.\n\n🔥 CUISSON\nFour 200°C ou grill : 25-30 min. Le citron caramélise légèrement.\nPresser un peu de citron frais à la sortie du four pour la fraîcheur.\nExcellent avec des asperges, des haricots verts ou une purée citronnée.\n\n❄️ CONGÉLATEUR : Parfait — simple et efficace.",
-      "url": "https://www.750g.com/poulet-au-citron-paprika-r100217.htm",
-      "img": "img/illus/mar-017.jpg"
+      "steps": [
+        "Couper les blancs de poulet en gros morceaux.",
+        "Dans un saladier, mélanger les graines de sésame, l'huile de sésame, la sauce soja et le miel.",
+        "Laisser mariner les morceaux de poulet dans cette marinade au moins 2 heures au frigidaire."
+      ],
+      "url": "https://www.750g.com/brochettes-de-poulet-marine-r50141.htm",
+      "img": "https://static.750g.com/images/1200-675/018f689cf4dc1d1c0fef6b46758bd2d1/marinade-pour-brochette-de-poulet-au-barbecue.jpeg",
+      "vid": ""
     },
     {
       "id": "mar:018",
-      "t": "Marinade Poulet Deluxe Gourmande",
+      "t": "Cuisses de poulet au barbecue et sa marinade",
       "cat": "Marinade",
-      "min": 40,
-      "serv": 4,
-      "desc": "Crème fraîche, moutarde à l'ancienne, parmesan et herbes — la marinade des grands dîners, riche et onctueuse.",
+      "min": 60,
+      "serv": "6 personnes",
+      "desc": "Amateurs de viande blanche, lors de votre prochain barbecue, vous avez envie de faire des cuisses de poulet ? Cette recette est un jeu d'enfant. Tout d'abord, avec un fouet, vous allez mélanger de l'huile, des jaunes d'œufs, de la moutarde et de la harissa. La consistance de cette sauce doit ressembler à celle de la mayonnaise. Ensuite, vous allez disposer vos cuisses de poulet sur du papier aluminium et les badigeonner avec un peu de cette sauce maison. Disposez vos cuisses de poulet sur la grille du barbecue et faites cuire le tout pendant 45 minutes. En guise d'accompagnement, vous pouvez proposer des frites, des légumes grillés ou une salade de crudités à vos invités. C'est un délice !\n\n📌 Recette 750g de titia, notée 4,8/5 sur 132 avis (décembre 2026).",
       "ing": [
-        "4 morceaux de poulet",
-        "3 c. à soupe de crème fraîche épaisse",
-        "2 c. à soupe de moutarde à l'ancienne",
-        "50 g de parmesan râpé",
-        "2 gousses d'ail hachées",
-        "Zeste d'1 citron",
-        "1 c. à soupe d'herbes de Provence",
-        "Sel, poivre"
+        "Fines herbes",
+        "Sel ou sel fin",
+        "Poivre",
+        "Huile",
+        "1 c. à s. d'harissa",
+        "2 jaunes d'oeuf",
+        "1 c. à s. de moutarde",
+        "6 cuisses de poulet"
       ],
-      "steps": "Mélanger crème fraîche, moutarde, parmesan, ail, zeste de citron et herbes.\nEnrober généreusement le poulet.\nMariner 30 min à 2h.\n\n🔥 CUISSON\nFour 190°C : 30-35 min. La crème et le parmesan forment une croûte dorée et gratinée.\nArroser mi-cuisson avec le jus de cuisson.\nServir avec des tagliatelles fraîches ou du riz.\n\n❄️ CONGÉLATEUR : Convient — décongeler lentement au frigo.\n\n💡 La crème fraîche empêche le dessèchement même après congélation.",
-      "url": "https://www.750g.com/10-marinades-pour-cuisiner-le-poulet-comme-jamais-a14376.htm",
-      "img": "img/illus/mar-018.jpg"
+      "steps": [
+        "Mettre les jaunes d'oeuf dans un plat.",
+        "Ajouter la moutarde et l'harissa.",
+        "Avec un fouet, faire monter avec de l'huile comme une mayonnaise.",
+        "Ajouter le sel, le poivre et les fines herbes.",
+        "Mettre une cuisse de poulet dans de l'aluminium.",
+        "Ajouter 2 cuillères de sauce.",
+        "Fermer les feuilles de papier d'aluminium.",
+        "Les disposer sur le barbecue.",
+        "Faire cuire pendant 45 minutes."
+      ],
+      "url": "https://www.750g.com/cuisses-de-poulets-au-barbecue-r27612.htm",
+      "img": "https://static.750g.com/images/1200-675/1a6c8de34f759d859f4c3cebee7846d7/cuisses-de-poulet-au-barbecue-et-sa-marinade.jpeg",
+      "vid": ""
     },
     {
       "id": "tomate:001",
@@ -6124,21 +6138,29 @@
     },
     {
       "id": "tomate:010",
-      "t": "Tomates Farcies Thon & Concombre",
+      "t": "Concombre et tomates cerise farcies",
       "cat": "Entrée, Été",
       "min": 15,
-      "serv": 4,
-      "desc": "Thon, concombre croquant, yaourt et aneth — fraîcheur maximale, presque un tzatziki au thon.",
+      "serv": "4 personnes",
+      "desc": "📌 Recette 750g de Philadelphia, notée 4,0/5 sur 11 avis (décembre 2026).",
       "ing": [
-        "4 grosses tomates",
-        "1 boîte de thon au naturel",
-        "½ concombre râpé et égoutté",
-        "50 g de fromage frais ou yaourt grec",
-        "1 c. à soupe d'aneth",
-        "Sel, poivre"
+        "1 cuillère d'huile d'olive",
+        "Sel ou sel fin",
+        "Poivre rose",
+        "1 bouquet de ciboulette",
+        "½ gousse d'ail",
+        "150 g de philadelphia nature light",
+        "1 concombre",
+        "8 tomates cerise"
       ],
-      "steps": "Râper le concombre, saler et égoutter 10 min dans une passoire.\nÉvider les tomates. Mélanger thon, concombre pressé, fromage frais et aneth.\nAssaisonner. Farcir. Servir très frais.",
-      "img": "img/illus/tomate-010.jpg"
+      "steps": [
+        "Lavez le concombre et coupez-le en deux dans le sens de la longueur, creusez-le un peu et coupez-le en morceaux de 3-4 cm. Rincez les tomates, coupez-en la calotte et évidez-les.",
+        "Incorporez au Philadelphia la ciboulette et l'ail hachés, une pincée de sel et l'huile.",
+        "Mélange et décorez-les de quelques baies de poivre rose et de brins de ciboulette."
+      ],
+      "img": "https://static.750g.com/images/1200-675/26af0a9d0e4072b10e4ab9dafeadef8d/concombre-et-tomates-cerise-farcies.jpeg",
+      "url": "https://www.750g.com/concombre-et-tomates-cerise-farcies-r53477.htm",
+      "vid": ""
     },
     {
       "id": "tomate:011",
@@ -11390,29 +11412,45 @@
     },
     {
       "id": "tapas:001",
-      "t": "Croquetas de Jamón",
+      "t": "Croquetas de jamón (croquettes espagnoles au jambon)",
       "cat": "Espagne, Tapas, Apéritif",
-      "desc": "Croquettes crémeuses au jambon ibérique, incontournables des bars à tapas espagnols.",
-      "min": 45,
-      "serv": "4 personnes",
+      "desc": "Croquettes crémeuses au jambon, panées et frites, classiques des bars à tapas.\n\n📌 Recette Curious Cuisiniere (Sarah), notée 4,6/5 sur 30 avis, traduite de l'anglais (décembre 2026).",
+      "min": 60,
+      "serv": "9 personnes",
       "ing": [
-        "200 g de jambon ibérique haché",
-        "500 ml de lait",
-        "60 g de beurre",
-        "80 g de farine",
-        "sel, poivre, muscade",
-        "chapelure",
-        "2 œufs battus",
-        "huile de friture"
+        "2 c. à s. de beurre doux",
+        "1 c. à s. d'huile d'olive",
+        "Un peu moins de 60 g de farine (½ cup)",
+        "480 ml de lait à température ambiante",
+        "115 g de jambon coupé en petits dés",
+        "1 pincée de noix de muscade",
+        "Sel (seulement si le jambon est peu salé)",
+        "1 œuf légèrement battu",
+        "60 à 90 g de chapelure",
+        "Huile pour la friture"
       ],
       "steps": [
-        "Faire un roux avec beurre et farine, verser le lait progressivement.",
-        "Ajouter le jambon, sel, poivre, muscade. Épaissir à feu doux.",
-        "Laisser refroidir 3 h au réfrigérateur.",
-        "Former des croquettes, paner (farine-œuf-chapelure).",
-        "Frire en huile chaude jusqu'à dorure. Égoutter, servir chaud."
+        "LA PÂTE",
+        "Faire fondre le beurre avec l'huile dans une sauteuse à feu moyen.",
+        "Ajouter la farine et mélanger pour bien l'humecter. Cuire 2 à 3 min jusqu'à ce qu'elle blondisse légèrement.",
+        "Verser le lait petit à petit en remuant sans cesse pour incorporer chaque ajout. Au début la sauce semble impossible à lisser : continuer à travailler à la maryse, elle deviendra lisse. Baisser le feu si le lait accroche. Cuire jusqu'à obtenir une béchamel épaisse, crémeuse et lisse.",
+        "Ajouter le jambon et la muscade, bien mélanger. Goûter et saler si nécessaire.",
+        "Retirer du feu, laisser tiédir, puis transférer dans un plat, couvrir de film et réfrigérer une nuit.",
+        "FAÇONNAGE",
+        "Mettre l'œuf battu dans une assiette creuse et la chapelure dans une seconde assiette.",
+        "Prélever environ 2 c. à s. de pâte froide et former de petits boudins (mains légèrement farinées pour limiter le collant).",
+        "Passer chaque croqueta dans l'œuf, puis la rouler dans la chapelure en pressant.",
+        "Les déposer sur une plaque couverte de papier cuisson, puis mettre 10 à 15 min au congélateur pour les raffermir.",
+        "CUISSON",
+        "Chauffer 1 cm d'huile dans une poêle à feu moyen-vif (une pincée de chapelure doit grésiller).",
+        "Frire les croquetas par petites fournées, 1 à 2 min par face, jusqu'à ce qu'elles soient dorées.",
+        "Égoutter sur du papier absorbant et servir chaud.",
+        "À CONGELER",
+        "Une fois les croquetas congelées dur, les garder en boîte hermétique. Avant de les frire, les laisser 10 à 15 min à température ambiante."
       ],
-      "img": "img/illus/tapas-001.jpg"
+      "img": "https://www.curiouscuisiniere.com/wp-content/uploads/2017/01/Coquetas-de-Jamon-0538.450.jpg",
+      "url": "https://www.curiouscuisiniere.com/croquetas-de-jamon/",
+      "vid": ""
     },
     {
       "id": "tapas:002",
@@ -11562,29 +11600,51 @@
     },
     {
       "id": "tapas:008",
-      "t": "Albóndigas en Salsa",
+      "t": "Albóndigas (boulettes espagnoles en sauce tomate)",
       "cat": "Espagne, Tapas, Apéritif",
-      "desc": "Boulettes de viande mijotées dans une sauce tomate au vin blanc, tapas généreuse et conviviale.",
-      "min": 40,
-      "serv": "4 personnes",
+      "desc": "Boulettes porc-bœuf au manchego, dorées puis mijotées dans une sauce tomate au vin rouge et paprika.\n\n📌 Recette Curious Cuisiniere (Sarah), notée 4,3/5 sur 103 avis, traduite de l'anglais (décembre 2026).",
+      "min": 80,
+      "serv": "6 personnes",
       "ing": [
-        "400 g de viande hachée mixte",
-        "1 oignon",
-        "2 gousses d'ail",
+        "LES BOULETTES :",
+        "1 ½ c. à s. d'huile d'olive (en deux fois)",
+        "½ oignon haché finement",
+        "2 gousses d'ail écrasées",
+        "1 tasse (env. 40 g) de pain blanc frais émietté",
+        "60 ml de bouillon de bœuf",
+        "225 g de porc haché",
+        "225 g de bœuf haché",
         "1 œuf",
-        "2 cs de chapelure",
-        "400 g de tomates concassées",
-        "100 ml de vin blanc",
-        "1 cc de paprika",
-        "sel, poivre, persil"
+        "2 c. à s. de manchego râpé (ou parmesan)",
+        "1 c. à s. de persil",
+        "½ c. à c. de sel",
+        "¼ c. à c. de poivre noir moulu",
+        "LA SAUCE :",
+        "1 c. à c. d'huile d'olive (si besoin)",
+        "1 oignon haché finement",
+        "480 ml de tomates concassées",
+        "120 ml de vin rouge (pinot noir, cabernet ou merlot)",
+        "60 ml de bouillon de bœuf",
+        "1 c. à c. de paprika",
+        "½ c. à c. de sel"
       ],
       "steps": [
-        "Mélanger viande, œuf, chapelure, ail haché, sel, poivre.",
-        "Former des boulettes, les dorer à la poêle.",
-        "Faire revenir oignon, ajouter tomates, vin, paprika.",
-        "Ajouter les boulettes, mijoter 20 min. Parsemer de persil."
+        "LES BOULETTES",
+        "Chauffer ½ c. à s. d'huile dans une petite poêle à feu moyen. Faire revenir l'oignon et l'ail 3 à 5 min jusqu'à ce qu'ils soient tendres. Laisser refroidir.",
+        "Mettre le pain dans un bol et le mouiller avec le bouillon ; laisser absorber 2 à 3 min.",
+        "Dans un saladier, mélanger porc, bœuf, œuf, fromage, persil, sel et poivre. Ajouter l'oignon refroidi et le pain imbibé, puis mélanger à la fourchette ou à la main jusqu'à ce que ce soit homogène.",
+        "Chauffer le reste de l'huile dans une grande sauteuse à feu moyen-vif.",
+        "Former des boulettes de 2,5 cm et les dorer sur toutes les faces 5 à 7 min, sans surcharger la poêle. Les réserver sur du papier absorbant (elles finiront de cuire dans la sauce).",
+        "Continuer par fournées jusqu'à épuisement de la farce.",
+        "LA SAUCE",
+        "Ajouter un peu d'huile dans la sauteuse si nécessaire et faire revenir l'oignon 3 à 5 min à feu moyen-vif.",
+        "Ajouter les tomates, le bouillon, le vin, le paprika et le sel. Bien mélanger et porter à frémissement.",
+        "Remettre les boulettes, baisser à feu moyen-doux et mijoter 20 min jusqu'à ce qu'elles soient cuites et la sauce épaisse.",
+        "Servir avec du pain croustillant."
       ],
-      "img": "img/illus/tapas-008.jpg"
+      "img": "https://www.curiouscuisiniere.com/wp-content/uploads/2018/04/Albondigas-Tapas-Spanish-Meatballs-5719-450-2.jpg",
+      "url": "https://www.curiouscuisiniere.com/spanish-meatballs/",
+      "vid": ""
     },
     {
       "id": "tapas:009",
@@ -11815,33 +11875,56 @@
     },
     {
       "id": "afrique:001",
-      "t": "Jollof Rice (Riz Épicé d'Afrique de l'Ouest)",
+      "t": "Jollof rice (façon ghanéenne)",
       "cat": "Afrique, Plat",
-      "desc": "Riz cuit dans une sauce tomate épicée, plat festif emblématique du Nigeria, Ghana et Sénégal.",
-      "min": 60,
-      "serv": "6 personnes",
+      "desc": "Riz mijoté dans une sauce tomate pimentée, avec de l'agneau grillé : la version ghanéenne du grand classique ouest-africain.\n\n📌 Recette de Freda Muyambo pour Curious Cuisiniere, notée 4,4/5 sur 43 avis, traduite de l'anglais (décembre 2026).",
+      "min": 65,
+      "serv": "4 personnes",
       "ing": [
-        "400 g de riz long grain",
-        "400 g de tomates concassées",
-        "2 poivrons rouges",
-        "2 oignons",
-        "3 gousses d'ail",
-        "2 cm de gingembre frais",
-        "2 cs d'huile",
-        "1 cs de concentré de tomate",
-        "1 cc de paprika",
-        "thym, laurier",
-        "sel, poivre",
-        "bouillon de poulet"
+        "LA VIANDE :",
+        "750 à 800 g d'agneau (ou de bœuf)",
+        "½ oignon",
+        "1 piment scotch bonnet (ou habanero)",
+        "1 cube de bouillon",
+        "3 clous de girofle (ou ¼ c. à c. de girofle moulu)",
+        "LE RIZ :",
+        "4 c. à s. d'huile",
+        "1 gros oignon coupé en dés",
+        "2 gousses d'ail hachées",
+        "2,5 cm de gingembre frais râpé",
+        "1 piment scotch bonnet (ou habanero) haché",
+        "1 c. à s. de concentré de tomate",
+        "6 grosses tomates fraîches (ou 1 boîte ½ de tomates) concassées",
+        "1 cube de bouillon (ou sel à votre goût)",
+        "1 c. à c. de thym",
+        "400 g (2 cups) de riz long (jasmin thaï)",
+        "480 ml d'eau chaude ou de bouillon",
+        "75 g de mélange carottes et petits pois (décongelés si surgelés)",
+        "1 disque de papier cuisson au diamètre de la cocotte"
       ],
       "steps": [
-        "Mixer tomates, poivrons, oignons et gingembre.",
-        "Faire revenir ail dans l'huile, ajouter le mélange, cuire 20 min.",
-        "Ajouter concentré, bouillon, épices. Porter à ébullition.",
-        "Ajouter le riz, couvrir, cuire à feu doux 25 min.",
-        "Remuer délicatement et servir avec poulet grillé."
+        "LA VIANDE",
+        "Couper l'agneau (ou le bœuf) en gros morceaux.",
+        "Mixer le demi-oignon avec l'assaisonnement (piment, cube, girofle) au robot ou au mortier pour obtenir une pâte, et en frotter la viande.",
+        "Si la viande est ferme, la mijoter avec la pâte jusqu'à ce qu'elle soit tendre, puis la retirer et la griller ou la poêler pour la rendre croustillante. Si elle est tendre, la griller directement jusqu'à cuisson. Réserver.",
+        "LE RIZ",
+        "Rincer le riz et faire bouillir de l'eau pour le faire tremper plus tard (le rinçage évite un riz collant).",
+        "Chauffer l'huile dans une cocotte à fond épais et y dorer l'oignon.",
+        "Ajouter l'ail et le gingembre quelques secondes, puis le concentré de tomate ; faire revenir un peu moins d'une minute.",
+        "Ajouter le thym et le cube, puis les tomates et le piment.",
+        "Cuire la sauce 15 à 20 min en remuant souvent pour qu'elle n'attache pas.",
+        "Ajouter toute la viande, bien l'enrober de sauce et poursuivre la cuisson.",
+        "Pendant ce temps, faire tremper le riz rincé dans l'eau bouillante.",
+        "Quand la sauce est épaisse avec un film d'huile en surface, retirer la moitié de la viande en sauce et la réserver pour le service (les Ghanéens servent souvent le jollof avec un supplément de sauce).",
+        "Égoutter le riz et l'ajouter dans la cocotte. Assaisonner avec prudence.",
+        "Ajouter l'eau ou le bouillon (environ 480 ml, un peu plus plus tard si le riz reste dur). Mélanger, porter à ébullition puis baisser à feu moyen.",
+        "Quand le liquide est presque absorbé, ajouter carottes et petits pois. Couvrir avec le papier cuisson posé juste sur le riz, fermer avec un couvercle hermétique et cuire 20 min à feu doux.",
+        "Goûter : quand les grains sont cuits, c'est prêt.",
+        "Pour un goût fumé, repasser à feu vif quelques minutes pour faire légèrement griller le fond, puis retirer du feu et servir."
       ],
-      "img": "img/illus/afrique-001.jpg"
+      "img": "https://www.curiouscuisiniere.com/wp-content/uploads/2021/07/Jollof-Rice-08.2.jpg",
+      "url": "https://www.curiouscuisiniere.com/jollof-rice-ghana/",
+      "vid": ""
     },
     {
       "id": "afrique:002",
@@ -11875,24 +11958,29 @@
     },
     {
       "id": "afrique:003",
-      "t": "Injera (Galette Éthiopienne Fermentée)",
+      "t": "Injera (galette éthiopienne au teff)",
       "cat": "Afrique, Plat",
-      "desc": "Grande galette spongieuse à base de teff fermentée 24 h, utilisée comme pain et couverts en Éthiopie.",
-      "min": 30,
-      "serv": "4 personnes",
+      "desc": "Galette souple et aigrelette à base de teff fermenté plusieurs jours, qui sert à la fois de pain et de couverts en Éthiopie. Comptez 4 à 5 jours de fermentation.\n\n📌 Recette The Daring Gourmet (Kimberly Killebrew), notée 4,9/5 sur 121 avis, traduite de l'anglais (décembre 2026).",
+      "min": 20,
+      "serv": "6 personnes",
       "ing": [
-        "500 g de farine de teff (ou sarrasin mélangé à de la farine de blé)",
-        "700 ml d'eau",
-        "1 cc de levure sèche",
-        "sel"
+        "240 g (2 cups) de farine de teff, brune ou ivoire (on peut en remplacer une partie par de la farine d'orge ou de blé ; le teff est sans gluten)",
+        "720 ml (3 cups) d'eau distillée (le fluor et le chlore gênent la fermentation)",
+        "Pour une première fois, l'autrice conseille de mélanger teff et orge ou blé : le 100 % teff est plus délicat à travailler."
       ],
       "steps": [
-        "Mélanger farine, eau, levure. Laisser fermenter 24 h à température ambiante.",
-        "La pâte doit être légèrement acide et bulleuse.",
-        "Cuire comme des crêpes dans une grande poêle légèrement huilée.",
-        "Servir avec les ragoûts (wats) posés dessus pour les partager."
+        "Avec beaucoup de teff (la façon traditionnelle éthiopienne), l'injera ne sera pas aussi spongieuse que celle des restaurants, qui utilisent surtout du blé.",
+        "Dans un grand saladier, mélanger la farine et l'eau. Couvrir sans serrer d'un film (il faut un peu d'air) et laisser 4 à 5 jours à température ambiante sans y toucher : plus c'est long, plus le goût est prononcé. Rajouter un peu d'eau si le mélange sèche.",
+        "La pâte devient pétillante et très foncée, avec parfois une couche de levure en surface (normal). Jeter cette couche et le maximum de liquide : il reste une pâte argileuse. Bien mélanger. (S'il y a de la moisissure, tout jeter.)",
+        "Porter 240 ml d'eau à ébullition dans une petite casserole. Ajouter 120 ml de pâte en fouettant sans arrêt jusqu'à épaississement (très rapide), puis reverser dans la pâte fermentée.",
+        "Détendre avec de l'eau jusqu'à la consistance d'une pâte à crêpes (environ 160 ml, variable). Elle doit sentir le noisette aigre-doux.",
+        "Chauffer une poêle antiadhésive à feu moyen (huiler très légèrement si besoin). Étaler la pâte au fond : moins fine qu'une crêpe, moins épaisse qu'un pancake.",
+        "Laisser les bulles se former et éclater, puis couvrir, couper le feu et laisser cuire à la vapeur 2 à 3 min jusqu'à ce que ce soit cuit. Ne pas trop cuire, sinon l'injera devient pâteuse.",
+        "Retirer à la spatule et recommencer avec le reste de pâte."
       ],
-      "img": "img/illus/afrique-003.jpg"
+      "img": "https://www.daringgourmet.com/wp-content/uploads/2024/07/Injera-Recipe-2.jpg",
+      "url": "https://www.daringgourmet.com/authentic-injera-ethiopian-flatbread/",
+      "vid": ""
     },
     {
       "id": "afrique:004",
@@ -12364,31 +12452,43 @@
     },
     {
       "id": "roumanie:006",
-      "t": "Cozonac (Brioche Roumaine aux Noix)",
+      "t": "Cozonac",
       "cat": "Roumanie, Dessert, Viennoiserie",
-      "desc": "Brioche moelleuse de Noël et Pâques fourrée aux noix, cacao et raisins, parfumée au rhum et citron.",
-      "min": 180,
-      "serv": "8 personnes",
+      "desc": "Le Cozonac est un gâteau typique de la gastronomie roumain et bulgare, on le prépare d'habitude pour Noël, mais il peut être préparé même pour Pâcques\n\n📌 Recette 750g de Sonia du blog La Cassata Celiaca, notée 4,2/5 sur 25 avis (décembre 2026).",
+      "min": 120,
+      "serv": "6 personnes",
       "ing": [
-        "500 g de farine",
-        "200 ml de lait",
-        "3 œufs",
-        "100 g de sucre",
-        "80 g de beurre mou",
-        "25 g de levure fraîche",
-        "zeste de citron et d'orange",
-        "vanille",
-        "rhum",
-        "garniture: 350 g de noix moulues, 100 g de sucre, 2 cs de cacao, 2 cs de rhum"
+        "200 g de beurre",
+        "50 g de levure maltées",
+        "250 g de sucre en poudre ou sucre semoule",
+        "7 oeufs",
+        "25 cl de lait",
+        "1 kg de farine",
+        "Zeste de citron",
+        "Zeste d'orange",
+        "Rhum",
+        "Vanille",
+        "¼ c. à c. de sel ou sel fin",
+        "100 g de chocolat noir",
+        "Confiture",
+        "5 c. à s. de sucre en poudre ou sucre semoule",
+        "500 g d'amandes"
       ],
       "steps": [
-        "Dissoudre levure dans lait tiède, mélanger à farine, œufs, sucre, beurre, arômes.",
-        "Pétrir longuement 20 min. Laisser lever 2 h.",
-        "Préparer la garniture : noix moulues, sucre, cacao, rhum.",
-        "Étaler la pâte, répartir la garniture, rouler en boudin.",
-        "Cuire au four 180°C 50-60 min. Refroidir avant de couper."
+        "Commencer le soir vers 18h, mélangeant dans un petit bol la levure avec une cuillère à soupe de sucre et un peu de farine; le sucre fera fondre la levure, mélanger bien et attendre que la pâte double. Fouetter bien 7 jaunes avec la moitié du sucre et le sel, ajouter les zestes des agrumes et réserver",
+        "Faire fondre le beurre. Chauffer le lait et faire fondre dans le reste du sucre. Si vous avez un robot pour pétrir voilà l'occasion pour l'utiliser, autrement pétrissez avec les mains. Moi j'ai versé dans le cuve du batteur la farine, les jaunes fouettés et la levure et j'ai commencé à pétrir. J'ai rajouté le lait sucré et 3 blancs en neige. Si la pâte est trop dure ajouter un petit peu de lait. Ajouter les essences de rhum et vanille",
+        "Verser le beurre fondu peu à la fois, attendant que la pâte l'absorbe avant d'en ajouter encore. Pétrir environ 15/20 minutes jusqu'à ce que la pâte se détache des bords du cuve. Couvrir et laisser pousser. Vers le 24, si la pâte est déjà en train de lever, la dégazer, couvrir et laisser lever toute la nuit. Le lendemain matin la pâte aura doublée et sera très parfumée.",
+        "Préparer la farce. Mixer finement les amandes non pelées avec une cuillère à soupe de sucre semoule chaque les 100 gr. Ajouter le chocolat noir haché au couteau et 4 cuillères à soupe de confiture d'abricots.",
+        "Verser la farce sur la pâte et, délicatement pour ne pas casser la pâte, l' enduire à l'aide d'une cuillère.",
+        "Enrouler la pâte pressant légèrement et déposer ce long saucisson sur une plaque à four couverte de papier sulfurisé. Laisser pousser encore.",
+        "Badigeonner la surface avec une émulsion de jaune d'oeuf et une petite partie de crème fraîche et cuire à 200°, baissant tout de suite à 180°, pour environ 45 minutes.",
+        "Couvrir la surface avec un papier aluminium pour empêcher qu'elle brûle.",
+        "Faire refroidir et couper en tranches.",
+        "Il est possible que la pâte se casse aux bords en cuisson mais c'est normal."
       ],
-      "img": "img/illus/roumanie-006.jpg"
+      "img": "https://static.750g.com/images/1200-675/340c24e6090d649203784488691d534f/cozonac.png",
+      "url": "https://www.750g.com/cozonac-r62804.htm",
+      "vid": ""
     },
     {
       "id": "roumanie:007",
@@ -12526,27 +12626,35 @@
     },
     {
       "id": "paysbas:005",
-      "t": "Pannekoeken (Crêpes Hollandaises)",
+      "t": "Pannenkoeken (crêpes hollandaises)",
       "cat": "Pays-Bas, Plat",
-      "desc": "Grandes crêpes épaisses garnies salé (lard, gouda) ou sucré (sirop, pommes caramélisées), repas convivial en famille.",
+      "desc": "Grandes crêpes hollandaises, garnies pendant la cuisson de lard, champignons et fromage, ou de pommes, raisins secs et sucre-cannelle.\n\n📌 Recette Curious Cuisiniere (Sarah), notée 4,6/5 sur 121 avis, traduite de l'anglais (décembre 2026).",
       "min": 30,
-      "serv": "4 personnes",
+      "serv": "8 crêpes",
       "ing": [
-        "250 g de farine",
-        "500 ml de lait",
         "2 œufs",
-        "pincée de sel",
-        "beurre pour cuire",
-        "garnitures: lard, gouda râpé, pommes caramélisées, sirop de sucre de canne (stroop)"
+        "480 ml de lait",
+        "½ c. à c. de sel",
+        "250 g (2 cups) de farine",
+        "Beurre pour la cuisson",
+        "GARNITURES AU CHOIX :",
+        "Lard en fines tranches, haché",
+        "Champignons en fines lamelles",
+        "Fromage râpé",
+        "Pommes en fines lamelles",
+        "Raisins secs",
+        "Sucre à la cannelle"
       ],
       "steps": [
-        "Fouetter farine, lait, œufs et sel jusqu'à obtenir une pâte lisse.",
-        "Laisser reposer 30 min.",
-        "Cuire dans une grande poêle beurrée.",
-        "Pour la version salée : cuire le lard sur la crêpe, retourner, ajouter le fromage.",
-        "Servir avec sirop ou pommes à la cannelle."
+        "Dans un grand saladier, battre les œufs jusqu'à ce qu'ils moussent légèrement. Ajouter le lait et le sel en fouettant. Incorporer la farine petit à petit en fouettant jusqu'à obtenir une pâte lisse.",
+        "Chauffer une poêle de 25 cm à feu moyen et la beurrer légèrement.",
+        "Verser 120 ml de pâte et faire tourner la poêle pour la napper. Si vous ajoutez des garnitures, les parsemer sur la pâte encore liquide. Cuire 2 à 3 min jusqu'à ce que le dessus soit presque sec et que la crêpe se décolle.",
+        "Retourner et cuire 1 à 2 min de l'autre côté, jusqu'à ce qu'elle soit légèrement dorée.",
+        "Garder les pannenkoeken au chaud dans le four tiède pendant que vous cuisez le reste de la pâte, en rebeurrant la poêle à chaque fois."
       ],
-      "img": "img/illus/paysbas-005.jpg"
+      "img": "https://www.curiouscuisiniere.com/wp-content/uploads/2017/05/Pannekoek-Dutch-Pancake-2096.450.jpg",
+      "url": "https://www.curiouscuisiniere.com/pannekoek/",
+      "vid": ""
     },
     {
       "id": "paysbas:006",
@@ -13752,26 +13860,26 @@
     },
     {
       "id": "omelette:009",
-      "t": "Omelette Chorizo & Fromage",
+      "t": "Omelette au Chorizo",
       "cat": "Omelette, Plat",
-      "desc": "Omelette épicée au chorizo grillé et fromage fondu, parfumée d'une touche de lait.",
-      "min": 10,
+      "desc": "Pour des repas faciles et rapides à faire, nous vous conseillons cette recette de tapas au chorizo. Pour un repas sur le pouce ou pour un apéritif, vous allez adorer.\n\n📌 Recette 750g de 100 Tapas.com, notée 4,1/5 sur 14 avis (décembre 2026).",
+      "min": 9,
       "serv": "2 personnes",
       "ing": [
-        "4 œufs",
-        "80 g de chorizo en rondelles",
-        "80 g de fromage râpé",
-        "2 cs de lait",
-        "beurre",
-        "sel, poivre"
+        "6 oeufs",
+        "150 g de chorizo doux",
+        "Huile d'olive",
+        "Ciboulette",
+        "Persil",
+        "Poivre"
       ],
       "steps": [
-        "Faire griller les rondelles de chorizo dans la poêle. Réserver.",
-        "Battre œufs et lait, verser dans la poêle beurrée.",
-        "Ajouter chorizo et fromage.",
-        "Plier et servir."
+        "Dans un saladier, battre les oeufs en omelette avec du poivre. Hacher le chorizo en prenant soin de retirer la peau. Laver et hacher les herbes.",
+        "Mélanger l'ensemble. Faire chauffer une poêle huilée à feu doux. Lorsque la poêle est chaude, verser l'appareil. Faire cuire l'omelette environ 3 à 4 minutes sur la première face. La retourner en vous aidant d'une assiette. Faire cuire 2 minutes l'autre face. Servir en plat ou à l'apéritif, froide ou chaude."
       ],
-      "img": "img/illus/omelette-009.jpg"
+      "img": "https://static.750g.com/images/1200-675/79dd4382bc0af4557cbb7c00305909c0/omelette-au-chorizo.jpg",
+      "url": "https://www.750g.com/omelette-au-chorizo-r8873.htm",
+      "vid": ""
     },
     {
       "id": "omelette:010",
@@ -13801,26 +13909,26 @@
     },
     {
       "id": "omelette:011",
-      "t": "Omelette Tomates & Basilic",
+      "t": "Omelette aux tomates-cerises et échalotes",
       "cat": "Omelette, Plat",
-      "desc": "Omelette estivale aux tomates cerises et basilic frais, avec du jambon et fromage fondu.",
+      "desc": "Cette omelette change de l'ordinaire pour un dîner rapide et facile à faire.\n\n📌 Recette 750g de Shadow, notée 4,1/5 sur 14 avis (décembre 2026).",
       "min": 10,
-      "serv": "2 personnes",
+      "serv": "4 personnes",
       "ing": [
-        "4 œufs",
-        "80 g de jambon",
-        "100 g de tomates cerises coupées en deux",
-        "60 g de fromage râpé",
-        "basilic frais",
-        "beurre",
-        "sel, poivre"
+        "10 oeufs",
+        "200 g de tomates cerise",
+        "2 échalotes",
+        "50 g de parmesan râpé",
+        "Huile d'olive",
+        "½ bouquet de ciboulette fraîche"
       ],
       "steps": [
-        "Battre les œufs assaisonnés, verser dans la poêle beurrée.",
-        "Déposer tomates, jambon, fromage et basilic ciselé.",
-        "Plier baveuse et servir."
+        "Peler les échalotes et les couper en 4 dans la longueur. Les faire blondir dans l'huile d'olive. Couper les tomates en 2 et les ajouter aux échalotes. Saler, poivrer et sucrer très légèrement. Laisser réduire à feu doux; les tomates doivent garder leur consistance.",
+        "Battre les oeufs, les agrémenter de ciboulette coupée finement et de parmesan râpé. Cuire l'omelette dans une poêle, la rabattre et laisser cuire 1 minute. Ajouter la préparation aux tomates sur la demi-omelette. Servir immédiatement"
       ],
-      "img": "img/illus/omelette-011.jpg"
+      "img": "https://static.750g.com/images/1200-675/25e32e5114c1741437bf95af253e17e1/omelette-aux-tomates-cerises-et-echalotes.jpg",
+      "url": "https://www.750g.com/omelette-aux-tomates-cerises-et-echalotes-r11024.htm",
+      "vid": ""
     },
     {
       "id": "omelette:012",
@@ -14105,28 +14213,29 @@
     },
     {
       "id": "cocotte:011",
-      "t": "Œuf Cocotte Saumon & Fromage Frais",
+      "t": "Œuf cocotte sur son nid de brioche au saumon",
       "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte délicat au saumon frais et fromage frais, élégant et léger.",
-      "min": 20,
-      "serv": "2 personnes",
+      "desc": "Cette recette est d'une facilité et peut coûteuse. Un délice elle fait son effet, elle peut se faire en période de fête de pâques ou autres.\n\n📌 Recette 750g de Aux papilles d'isa, notée 4,1/5 sur 12 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
       "ing": [
+        "4 tranches de saumon fumé",
+        "Fines herbes",
+        "Sel",
+        "Poivre",
+        "70g de gruyère ou parmesan",
+        "20 cl de crème",
         "4 œufs",
-        "4 cs de fromage frais (Saint-Moret)",
-        "100 g de saumon en dés",
-        "aneth frais",
-        "sel, poivre",
-        "beurre"
+        "4 champignons de Paris",
+        "4 brioches"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Enlever la mie de la brioche puis déposer les tranches de saumon que vous avez préalablement trancher en longueur et mettre dans le fond de la brioche. Mélanger la crème saler poivrer aneth persil ciboulette.",
+        "Déposer la crème puis le gruyère et enfin le jaune d'œuf, mettre à cuire à 180°C, pendant 10 mn."
       ],
-      "img": "img/illus/cocotte-011.jpg"
+      "img": "https://static.750g.com/images/1200-675/0785735b4c7bb93540f734a81c9023ff/oeuf-cocotte-sur-son-nid-de-brioche-au-saumon.jpg",
+      "url": "https://www.750g.com/oeuf-cocotte-sur-son-nid-de-brioche-au-saumon-r95624.htm",
+      "vid": ""
     },
     {
       "id": "cocotte:012",
@@ -14996,26 +15105,29 @@
     },
     {
       "id": "bouchee:020",
-      "t": "Bruschetta à la Tomate",
+      "t": "Bruschetta Italienne",
       "cat": "Tartine, Apéritif",
-      "desc": "Pain grillé à l'huile d'olive frotté à l'ail, garni de tomates fraîches et basilic.",
-      "min": 15,
-      "serv": "20 bouchées",
+      "desc": "Bruschetta à l'italienne\n\n📌 Recette 750g de godreau, notée 4,0/5 sur 29 avis (décembre 2026).",
+      "min": 13,
+      "serv": "6 personnes",
       "ing": [
-        "1 baguette en tranches",
-        "4 tomates bien mûres en dés",
+        "300 g de mozzarella",
+        "6 tranches de pain de campagne",
+        "Tomate",
         "2 gousses d'ail",
-        "4 cs d'huile d'olive vierge extra",
-        "basilic frais",
-        "fleur de sel, poivre"
+        "20 feuilles de basilic",
+        "6 c. à s. d'huile d'olive",
+        "Sel ou sel fin",
+        "Poivre"
       ],
       "steps": [
-        "Faire griller les tranches de baguette au four ou à la plancha.",
-        "Frotter immédiatement d'une gousse d'ail coupée.",
-        "Mélanger tomates, basilic, huile, sel, poivre.",
-        "Déposer la garniture sur les toasts. Servir aussitôt."
+        "Pelez, épépinez les tomates et découpez-les en fines rondelles. Découpez la mozzarella en tranches. Faites griller le pain au four sur une seule face.",
+        "Laissez-le refroidir avant de le frotter avec l'ail sur une seule face. Déposez sur un plat du côté grillé. Arrosez avec la moitié de l'huile d'olive. Répartissez les rondelles de tomates sur les tranches de pain. Ajoutez les tranches de mozzarella par-dessus.",
+        "Enfournez sous le gril 3 min. Servez tiède après avoir parsemé chaque tranche de basilic et du reste d'huile d'olive."
       ],
-      "img": "img/illus/bouchee-020.jpg"
+      "img": "https://static.750g.com/images/1200-675/76a008b99578c644db9145738a8bcd10/bruschetta-italienne.jpg",
+      "url": "https://www.750g.com/bruschetta-italienne-r9192.htm",
+      "vid": ""
     },
     {
       "id": "bouchee:021",
@@ -15042,28 +15154,35 @@
     },
     {
       "id": "brochette:001",
-      "t": "Brochettes Poulet & Poivrons",
+      "t": "Brochettes de poulet mariné et ses petits légumes",
       "cat": "Brochette, Plat",
-      "desc": "Brochettes classiques de poulet mariné aux herbes avec poivrons colorés",
-      "min": 25,
-      "serv": 4,
+      "desc": "Brochettes de poulet mariné accompagné de légumes coupés en bâtonnets cuit vapeur.\n\n📌 Recette 750g de BECK F du blog Flobento - Bento pour tous !, notée 4,3/5 sur 18 avis (décembre 2026).",
+      "min": 50,
+      "serv": "2 personnes",
       "ing": [
-        "400 g blancs de poulet",
-        "1 poivron rouge",
-        "1 poivron jaune",
-        "1 poivron vert",
-        "2 c. à s. huile d'olive",
-        "herbes de Provence",
-        "sel, poivre"
+        "2 blancs de poulet coupés en dés",
+        "10 c à s de sauce soja",
+        "5 c à s d'huile d'olive",
+        "1/2 c à c de gingembre en poudre",
+        "Quelques feuilles de basilic fraiches ou à défaut du basilic lyophilisé",
+        "2 pommes de terre",
+        "2 carottes",
+        "1 botte de radis",
+        "Une poignée de haricots vert et ou de pois gourmands"
       ],
       "steps": [
-        "Couper le poulet et les poivrons en cubes.",
-        "Mariner le poulet avec huile d'olive, herbes, sel, poivre 30 min.",
-        "Alterner poulet et poivrons sur les brochettes.",
-        "Griller 15 min en retournant à mi-cuisson."
+        "Préparez la marinade en mélangeant tous les ingrédients dans un saladier ou un sachet congélation.",
+        "Coupez vos blancs de poulet en dés. Pas trop gros ils doivent faire une bouchée et tenir sur des piques à brochettes.",
+        "Une fois vos dés de viande prêt mettez les à mariner pour 30 minutes au moins. SI vous avez opté pour le sac congélation mélangez bien en remuant le sac pour que la marinade imprègne toute la viande.",
+        "Pendant que votre viande est à mariner, rincez et épluchez vos légumes. Coupez ses derniers en fins bâtonnets et placez les dans votre cuiseur vapeur.",
+        "Une fois les légumes préparés, occupez vous de mettre les dés de poulet sur les piques à brochettes. Placez ces dernières dans le cuiseur vapeur par dessus vos légumes. Attention veillez à ne pas jetez la marinade.",
+        "Mettez ensuite les légumes + les brochettes de poulet à cuire à la vapeur pendant une vingtaine de minutes. Avant de servir faites chauffez la marinade quelques secondes au micro-onde et servez un peu de marinade dans une coupelle pour chaque personne.",
+        "Pour les très grosses faim vous pouvez accompagner le tout de nouille chinoise nature ou arrosé d'un peu de sauce soja. Il ne reste plus qu'à déguster. Bon appétit !"
       ],
-      "img": "img/illus/brochette-001.jpg",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/brochettes-de-poulet-aux-poivrons/2599257"
+      "img": "https://static.750g.com/images/1200-675/09d36323c3980c5cdc782dee718d0b38/brochettes-de-poulet-marine-et-ses-petits-legumes.jpeg",
+      "af": "https://www.moulinex.fr/recette/detail/PRO/brochettes-de-poulet-aux-poivrons/2599257",
+      "url": "https://www.750g.com/brochettes-de-poulet-marine-et-ses-petits-legumes-r77375.htm",
+      "vid": ""
     },
     {
       "id": "brochette:002",
@@ -15390,26 +15509,39 @@
     },
     {
       "id": "brochette:015",
-      "t": "Brochettes Crevettes Coco",
+      "t": "Brochettes de crevettes au barbecue",
       "cat": "Brochette, Plat",
-      "desc": "Crevettes exotiques marinées au lait de coco et curry",
-      "min": 25,
-      "serv": 4,
+      "desc": "Amateurs de fruits de mer, vous cherchez une idée avec des crevettes pour votre prochain barbecue ? Cette recette est impossible à rater. Tout d'abord, vous allez préparer une sauce du Tabasco, du jus de citron, d'ail, de graines de céleri et de poivre. Ensuite, vous allez laisser mariner vos crevettes pendant une heure et demi. Enfin, vous allez préparer vos brochettes. Pour ce faire, sur des piques à bois (ou en métal), vous allez alterner les morceaux de concombre, de tomates cerises, de poivron et de crevettes. Enfin, vous allez faire griller et retourner vos brochettes pendant un peu moins de 10 minutes. S'il vous reste de la marinade, badigeonner régulièrement vos brochettes avec ce mélange. C'est un délice !\n\n📌 Recette 750g de Barannowski, notée 4,9/5 sur 43 avis (décembre 2026).",
+      "min": 18,
+      "serv": "4 personnes",
       "ing": [
-        "500 g grosses crevettes",
-        "100 ml lait de coco",
-        "2 c. à c. curry en poudre",
-        "1 citron vert",
-        "coriandre fraîche",
-        "sel"
+        "5 grains de Tabasco",
+        "quelques graines de céleri",
+        "Sel",
+        "Poivre",
+        "1 poivron vert tranché",
+        "12 tomates cerises",
+        "2 c. à soupe de jus de citron",
+        "2 gousses d'ail écrasées et hachées",
+        "1/4 de concombre anglais tranché",
+        "750 g de crevettes fraîches ou congelées, pelées et nettoyées"
       ],
       "steps": [
-        "Mariner les crevettes avec lait de coco, curry, jus de citron vert, sel 20 min.",
-        "Enfiler sur les brochettes.",
-        "Griller 3-4 min de chaque côté.",
-        "Servir avec coriandre et rondelles de citron vert."
+        "Mettre les crevettes dans un saladier.",
+        "Ajouter le jus de citron, l'ail, les grains de Tabasco, les graines de céleri et le poivre.",
+        "Laisser mariner une heure et demi au frigidaire.",
+        "Allumer le barbecue.",
+        "Sur des piques à brochettes, alterner du concombre, des tomates cerise, des crevettes et du poivron.",
+        "Badigeonner avec de la marinade.",
+        "Disposer les brochettes sur la grille de barbecue.",
+        "Les faire griller 7 à 8 minutes.",
+        "Retourner 3 fois durant la cuisson.",
+        "Badigeonner fréquemment.",
+        "Servir."
       ],
-      "img": "img/illus/brochette-015.jpg"
+      "img": "https://static.750g.com/images/1200-675/699f7cb31273a0f59c29d650b165cf02/brochettes-de-crevettes-au-barbecue.jpeg",
+      "url": "https://www.750g.com/brochettes-de-crevettes-r36472.htm",
+      "vid": ""
     },
     {
       "id": "brochette:016",
@@ -15891,28 +16023,34 @@
     },
     {
       "id": "cakesale:011",
-      "t": "Cake Salé Thon Olives Citron",
+      "t": "Cake thon olive fromage",
       "cat": "Entrée, Cake salé",
-      "desc": "Cake méditerranéen au thon, olives vertes et zeste de citron",
-      "min": 60,
-      "serv": 8,
+      "desc": "Cette recette de cake salé au thon est un jeu d'enfant. Les petits et les grands gourmands aiment le manger avec une salade verte ou bien en picorer des petits morceaux pendant l'apéritif. C'est également une chouette idée pour un pique-nique ou bien alors un buffet dînatoire. Juste après la cuisson, vous allez démouler le cake salé sur une grille. Pour ce faire, l'utilisation du moule en silicone vous fait gagner un temps précieux. En effet, ce revêtement est tellement souple qu'il n'a pas besoin d'être huilé (ou beurré) avant. Après refroidissement totale de votre cake, le découpage puis le dressage se font en un temps record. C'est tellement bon qu'il ne restera pas une miette de cake au thon dans les assiettes !\n\n📌 Recette 750g de Communauté 750g, notée 4,3/5 sur 31 avis (décembre 2026).",
+      "min": 50,
+      "serv": "4 personnes",
       "ing": [
+        "1 grosse boîte de thon",
         "3 oeufs",
-        "150 ml lait",
-        "100 ml huile",
-        "200 g farine",
-        "1 sachet levure",
-        "1 boîte thon égoutté (200 g)",
-        "100 g olives vertes",
-        "zeste d'1 citron",
-        "sel, poivre"
+        "100 g de fromage râpé",
+        "100 g d'olives vertes dénoyautées",
+        "100 g de farine",
+        "10 cl d'huile",
+        "10 cl de lait",
+        "1 sachet de levure chimique",
+        "1 pincée de sel ou sel fin"
       ],
       "steps": [
-        "Mélanger oeufs, lait, huile, farine, levure. Assaisonner.",
-        "Incorporer le thon émietté, les olives coupées et le zeste de citron.",
-        "Verser en moule beurré, cuire 180°C 45-50 min."
+        "Préchauffez le four à 180°C.",
+        "Dans un grand bol, mélangez la farine, le sel, la levure, les œufs, le lait et l'huile petit à petit.",
+        "Égouttez et émiettez le thon.",
+        "Ajoutez-le dans la pâte avec le fromage râpé et les olives.",
+        "Beurrez un moule.",
+        "Versez la préparation au thon dans le moule.",
+        "Enfournez pendant 35 minutes à 180°C."
       ],
-      "img": "img/illus/cakesale-011.jpg"
+      "img": "https://static.750g.com/images/1200-675/4235417fccd0e8d78d89471dc70cebb2/cake-thon-olive-fromage-r57282.png",
+      "url": "https://www.750g.com/cake-thon-olive-fromage-r57282.htm",
+      "vid": ""
     },
     {
       "id": "cakesale:012",
@@ -16482,27 +16620,36 @@
     },
     {
       "id": "oeuf:005",
-      "t": "Frittata Méditerranéenne Facile",
+      "t": "Frittata de courgettes au four",
       "cat": "Préparation Oeuf, Plat",
-      "desc": "Frittata italienne aux tomates cerises, épinards, basilic et feta",
-      "min": 25,
-      "serv": 4,
+      "desc": "La \"frittata\" est une omelette italienne qu'on peut préparer nature ou avec des légumes, selon la saison. Traditionnellement elle se cuit à la poêle, mais nous vous en proposons cette version cuite au four, plus légère et plus facile à préparer.\n\n📌 Recette 750g de Silvia Santucci, notée 4,7/5 sur 11 avis (décembre 2026).",
+      "min": 75,
+      "serv": "4 personnes",
       "ing": [
-        "6 oeufs",
-        "150 g tomates cerises",
-        "100 g épinards frais",
-        "100 g feta émiettée",
-        "basilic frais",
-        "2 c. à s. huile d'olive",
-        "sel, poivre"
+        "600 g de courgettes",
+        "1 gousse d'ail",
+        "3 c. à s. d'huile d'olive",
+        "½ piment oiseau",
+        "4 pincées de sel ou sel fin",
+        "4 pincées de poivre du moulin",
+        "8 oeufs moyens",
+        "50 g de parmesan râpé",
+        "3 cl de crème liquide entières",
+        "2 pincées de sel ou sel fin",
+        "2 pincées de poivre noir du moulin",
+        "1 c. à s. d'huile d'olive",
+        "1 brin de romarin frais"
       ],
       "steps": [
-        "Préchauffer le four à 180°C.",
-        "Faire revenir les épinards et tomates cerises dans une poêle allant au four avec l'huile d'olive.",
-        "Battre les oeufs, assaisonner, verser dans la poêle. Parsemer de feta et basilic.",
-        "Cuire 3 min sur feu moyen puis enfourner 10-12 min jusqu'à prise complète."
+        "Lavez les courgettes, coupez-les en rondelles. Dans une poêle, faites revenir l'ail et le piment avec l'huile d'olive. Ajoutez les rondelles de courgettes. Salez, poivrez, faites cuire pendant 10 minutes. Les courgettes doivent rester encore un peu croquantes. Faites refroidir hors du feu.",
+        "Préchauffez le four à 200 °C (statique) Chemisez avec du papier sulfurisé un moule à manqué rond de 26 cm de diamètre.",
+        "Cassez les oeufs dans un saladier. Salez, poivrez, ajoutez la crème liquide, l'huile d'olive, le parmesan râpé, le romarin ciselé et fouettez.",
+        "Versez les rondelles de courgettes dans la préparation, mélangez et versez dans le moule.",
+        "Enfournez pendant 40 minutes, jusqu'à ce que la frittata soit cuite et sa surface légèrement dorée. Faites tiédir sur une grille avant de servir. La frittata se déguste tiède ou froide."
       ],
-      "img": "img/illus/oeuf-005.jpg"
+      "img": "https://static.750g.com/images/1200-675/a13b38552609e8ec76a2e03f398b369c/frittata-courgettes-four-img-8441.jpg",
+      "url": "https://www.750g.com/frittata-de-courgettes-au-four-r207544.htm",
+      "vid": ""
     },
     {
       "id": "oeuf:006",
@@ -16965,24 +17112,35 @@
     },
     {
       "id": "panini:001",
-      "t": "Panini Jambon Fromage Coulant",
+      "t": "Panini, le sandwich à l'italienne",
       "cat": "Panini, Apéritif",
-      "desc": "Le classique des paninis : jambon et fromage raclette fondant entre deux pains grillés",
-      "min": 10,
-      "serv": 2,
+      "desc": "Cette recette de paninis au jambon sec est facile à faire et délicieuse. Si vous n'en avez pas, vous pouvez remplacer le jambon par des tranches de viande de grison ou du blanc de dinde. Quand vous allez garnir les pains à panini avec les tranches de jambon sec et les morceaux de mozzarella, vous ne devez surtout pas ouvrir les 2 côtés des pains. En effet, de cette manière, les ingrédients ne risquent pas de s'échapper hors de votre sandwich. En ce qui concerne l'étape de la cuisson des pains, si vous n'avez pas d'appareil spécialisé à la maison, vous pouvez utiliser four ou bien un grill. Si vous n'avez pas de mozzarella, vous pouvez utiliser des tranches de cheddar ou bien de gruyère.\n\n📌 Recette 750g de Maureecette du blog Maureen, notée 4,6/5 sur 21 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
       "ing": [
-        "2 pains panini",
-        "4 tranches jambon",
-        "100 g fromage raclette en tranches",
-        "beurre"
+        "4 pain à panini",
+        "4 fines tranches de jambon sec",
+        "3 tomates",
+        "1 oignon",
+        "1 mozzarella Philadelphia",
+        "Huile d'olive",
+        "Herbes de Provence",
+        "Basilic",
+        "Sel ou sel fin",
+        "Poivre"
       ],
       "steps": [
-        "Beurrer légèrement les pains panini.",
-        "Garnir de jambon et de tranches de raclette.",
-        "Appuyer dans un grill panini préchauffé 4-5 min jusqu'à dorure et fromage fondant.",
-        "Servir immédiatement bien chaud."
+        "Couper les pains dans le sens de la longueur.",
+        "Huiler l'intérieur.",
+        "Peler et trancher finement les tomates.",
+        "Peler et trancher finement l'oignon.",
+        "Égoutter et couper la mozzarella en rondelles.",
+        "Parsemer avec une pincée d'herbes de Provence, du basilic, du sel et du poivre.",
+        "Griller les pains dans un appareil à croque monsieur (ou bien au four ou grill)."
       ],
-      "img": "img/illus/panini-001.jpg"
+      "img": "https://static.750g.com/images/1200-675/168f20ee44c9433ff4606004a82ee62f/panini-le-sandwich-a-l-italienne.jpeg",
+      "url": "https://www.750g.com/paninis-a-litalienne-r76311.htm",
+      "vid": ""
     },
     {
       "id": "panini:002",
@@ -17393,26 +17551,32 @@
     },
     {
       "id": "samoussa:007",
-      "t": "Samoussas Thon Fromage Frais",
+      "t": "Samoussa thon, crevettes et Philadelphia",
       "cat": "Samoussa, Apéritif",
-      "desc": "Samoussas frais et légers au thon, fromage frais crémeux et ciboulette",
-      "min": 25,
-      "serv": 4,
+      "desc": "une savoureuse entrée rapide une jolie association avec le philadelphia bien crémeux.\n\n📌 Recette 750g de cuisine et partage, notée 4,3/5 sur 25 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
-        "4 feuilles de brick",
-        "1 boîte thon égoutté",
-        "100 g fromage frais",
-        "1 c. à s. jus de citron",
-        "ciboulette ciselée",
-        "poivre"
+        "4 feuilles de bricks",
+        "250g de crevettes roses cuites",
+        "140g de thon émietté",
+        "2 à 3 c à s de philadelphia nature",
+        "1 échalote",
+        "1 c à c d'épices massalés",
+        "Gingembre moulu (équivalent 1/2 c à c)",
+        "1 pointe de piment d'Espelette",
+        "1 à 2 c à s d'huile d'olive",
+        "Quelques feuilles de persil plat ciselé"
       ],
       "steps": [
-        "Mélanger thon émietté, fromage frais, jus de citron, ciboulette et poivre.",
-        "Former les samoussas en triangle avec les feuilles de brick.",
-        "Badigeonner d'huile d'olive.",
-        "Cuire au four 180°C 15-20 min jusqu'à légère dorure."
+        "Faire revenir l'échalote dans un peu d'huile d'olive. Egoutter le thon et le faire revenir 2 min avec l'échalote. Saupoudrer d'épices massalé et de gingembre moulu, ajouter le persil et la pointe de piment d'Espelette. Bien remuer, hors du feu rajouter le philadelphia qui va servir de liant.",
+        "Décortiquer puis découper les crevettes en morceaux, les incorporer à la précédente préparation.",
+        "Couper les feuilles de brick en deux. Plier la partie arrondie, mettre la farce au bord de votre feuille de brick et procéder au pliage de gauche à droite en faisant un triangle à chaque fois, arrivé au bout, replier la feuille à l'intérieur du samoussa pour le fermer.",
+        "Bien les faire dorer dans une poële sur chaque face pendant quelques minutes dans de l'huile d'olive. Mettre quelques secondes sur du papier absorbant. C'est prêt, déguster avec une sauce aigre-douce hot ou pas selon les goûts."
       ],
-      "img": "img/illus/samoussa-007.jpg"
+      "img": "https://static.750g.com/images/1200-675/e7e9ee677ccdbf0c8cf434b527215189/samoussa-thon-crevettes-et-philadelphia.jpeg",
+      "url": "https://www.750g.com/samoussa-thon-crevettes-et-philadelphia-r75629.htm",
+      "vid": ""
     },
     {
       "id": "samoussa:008",
@@ -17582,25 +17746,42 @@
     },
     {
       "id": "crepe:002",
-      "t": "Crêpe Salée Saumon Fromage Frais",
+      "t": "Crêpes au saumon fumé, à la pomme et au concombre",
       "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe élégante saumon fumé et fromage frais crémeux",
-      "min": 15,
-      "serv": 4,
+      "desc": "Des crêpes délicieuses avec ce côté salé et sucré proposée par Gloria !\n\n📌 Recette 750g de Gloria, notée 4,0/5 sur 20 avis (décembre 2026).",
+      "min": 30,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "150 g saumon fumé",
-        "150 g fromage frais",
-        "aneth frais",
-        "jus de citron"
+        "Pâte à crêpe pour 8 crêpes :",
+        "30 cl de lait Gloria",
+        "2 œufs",
+        "125g de farine de blé noir",
+        "2 c à s d'huile de tournesol",
+        "Sel",
+        "8 tranches fines de saumon fumé",
+        "200g de fromage frais aux herbes (type Tartare, Boursin)",
+        "1/2 concombre",
+        "Quelques pousses d'épinard",
+        "1 pomme Granny Smith",
+        "1 jus de citron",
+        "Sel",
+        "1 bouquet de ciboulette",
+        "Quelques œufs de saumon",
+        "Poivre",
+        "Poivre du moulin"
       ],
       "steps": [
-        "Mélanger le fromage frais avec l'aneth ciselé et un trait de citron.",
-        "Étaler ce mélange sur chaque crêpe.",
-        "Ajouter les tranches de saumon fumé.",
-        "Rouler ou plier. Servir frais."
+        "Préparez la pâte à crêpes : Faites chauffer le lait Gloria au micro-ondes. Dans un saladier, mélangez les œufs battus avec la farine. Incorporez l'huile puis le lait Gloria chaud petit à petit. Préparez les crêpes dans une crêpière antiadhésive de 26 cm de diamètre. Laissez-les refroidir.",
+        "Pelez le concombre puis à l'aide d'un épluche julienne, coupez-le en spaghetti. Toujours à l'aide de l'épluche julienne, râpez la pomme sans l'éplucher puis arrosez-la de jus de citron.",
+        "Étalez le fromage frais sur chaque galette, tartinez bien toute la surface. Répartissez les tranches de saumon fumé. Enduisez les tranches de nouveau avec un peu de fromage.",
+        "Répartissez les pousses d'épinard ainsi que le concombre et la pomme.",
+        "Roulez chaque galette puis coupez-la en tronçons.",
+        "Entourez-les d'un brin de ciboulette puis dressez les petits roulés debout.",
+        "Décorez d'œufs de saumon et servez aussitôt."
       ],
-      "img": "img/illus/crepe-002.jpg"
+      "img": "https://static.750g.com/images/1200-675/293799c0e7ccefbe44435c5f5364aae9/crepes-au-saumon-fume-a-la-pomme-et-au-concombre.jpeg",
+      "url": "https://www.750g.com/crepes-au-saumon-fume-a-la-pomme-et-au-concombre-r72508.htm",
+      "vid": ""
     },
     {
       "id": "crepe:003",
@@ -17686,24 +17867,34 @@
     },
     {
       "id": "crepe:006",
-      "t": "Crêpe Salée Jambon Raclette Cornichons",
+      "t": "Crêpes au jambon gratinées",
       "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe façon raclette avec jambon, fromage fondu et cornichons acidulés",
-      "min": 15,
-      "serv": 4,
+      "desc": "Vous cherchez une idée de repas rapide pour le déjeuner ou le dîner ? Vous avez frappé à la bonne porte. Pour la Chandeleur, on a l'habitude de manger des crêpes sucrées et de les garnir avec de la confiture ou de la pâte à tartiner. Cette fois, vous allez innover avec cette délicieuse recette de crêpes au jambon gratinées. Elle est tellement simple à faire ! Tout d'abord, vous allez commencer par faire la pâte à crêpes et les cuire à la poêle. Ensuite, vous allez les garnir avec un mélange de crème fraîche ainsi que d'une tranche de jambon. Enfin, vous allez saupoudrer du fromage râpé sur vos crêpes avant de les enfourner pour un quart d'heure. En guise d'accompagnement, vous pouvez toujours proposer à vos convives de manger ces crêpes avec une salade verte bien assaisonnée. Vous allez vous régaler !\n\n📌 Recette 750g de Berthomier, notée 4,2/5 sur 24 avis (décembre 2026).",
+      "min": 60,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "200 g jambon",
-        "150 g raclette en tranches",
-        "10 cornichons tranchés"
+        "400 g de farine de blé",
+        "8 tranches de jambon",
+        "4 oeufs",
+        "Emmental rapé",
+        "Crème fraîche",
+        "Lait",
+        "Beurre salé"
       ],
       "steps": [
-        "Disposer jambon et raclette sur chaque crêpe.",
-        "Ajouter les rondelles de cornichons.",
-        "Plier en quatre.",
-        "Faire fondre à la poêle 3 min à feu moyen."
+        "Mélanger la farine et les œufs.",
+        "Ajouter petit à petit le lait.",
+        "Faire cuire les crêpes.",
+        "Faire fondre une légère noix de beurre salé dans chacune.",
+        "Préchauffer le four thermostat 8/9.",
+        "Ensuite, garnir l'intérieur de chaque crêpe avec de la crème, de l'emmental rapé, du jambon.",
+        "Rouler chacune des crêpes et les mettre dans un plat allant au four.",
+        "Une fois toutes les crêpes roulées, les recouvrir d'une fine couche de crème et d'emmental râpé.",
+        "Enfourner à bonne hauteur pendant 15 min."
       ],
-      "img": "img/illus/crepe-006.jpg"
+      "img": "https://static.750g.com/images/1200-675/d0f666d85829341f0a58eeb8bb244615/thinkstockphotos-501832099.jpg",
+      "url": "https://www.750g.com/crepes-au-jambon-gratinees-r12819.htm",
+      "vid": ""
     },
     {
       "id": "crepe:007",
@@ -17882,26 +18073,38 @@
     },
     {
       "id": "crepe:014",
-      "t": "Crêpe Salée 3 Fromages Jambon",
+      "t": "Crêpes fourrées au jambon et fromage",
       "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe généreuse au jambon et trio de fromages fondants",
-      "min": 15,
-      "serv": 4,
+      "desc": "Les crêpes sont tellement bonnes aussi en version salée. On craque pour cette recette classique et délicieuse.\n\n📌 Recette 750g de PourDeBon, notée 4,6/5 sur 16 avis (décembre 2026).",
+      "min": 166,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "200 g jambon",
-        "70 g emmental",
-        "70 g comté",
-        "70 g mozzarella",
-        "crème fraîche"
+        "150 g de farine de maïs",
+        "1 oeuf",
+        "20 cl de lait",
+        "1 c. à s. de rhum brun",
+        "30 g de beurre fondu",
+        "25 cl de lait",
+        "25 g de farine de blé",
+        "20 g de beurre",
+        "1 pincée de noix de muscade",
+        "100 g de champignons de Paris",
+        "4 tranches de jambon",
+        "1 échalote",
+        "Huile d'olive",
+        "3 branches de persil",
+        "Sel ou sel fin",
+        "Poivre",
+        "150 g de gruyère"
       ],
       "steps": [
-        "Napper légèrement les crêpes de crème fraîche.",
-        "Ajouter le jambon et les 3 fromages râpés ou en tranches.",
-        "Plier en quatre.",
-        "Faire fondre à la poêle couverte 3-4 min."
+        "Mélangez la farine et l’oeuf, ajoutez progressivement le lait, puis le rhum. Ajoutez le beurre fondu et une pincée de sel et mélangez. Faites cuire vos crêpes.",
+        "Dans une casserole, faites fondre le beurre, ajoutez la farine, mélangez et faites cuire afin d'obtenir un roux. La surface ressemble à un nid d'abeilles. Hors du feu, ajoutez le lait petit à petit, tout en fouettant. Remettez sur le feu, fouettez, donnez quelques bouillons, ajoutez la muscade, salez et poivrez. Réservez.",
+        "Pelez et émincez finement l’échalote. Faites-la revenir à feu moyen dans l’huile d’olive. Ajoutez les champignons nettoyés et émincées, ainsi que le jambon coupé en morceaux En fin de cuisson ajoutez le persil ciselé et mélangez cette sauce à la béchamel. Tartinez chaque crêpe avec un peu de ce mélange, roulez-les et déposez-les dans un plat à gratin. Versez la béchamel, parsemez de gruyère et faites cuire une dizaine de minutes en mode grill."
       ],
-      "img": "img/illus/crepe-014.jpg"
+      "img": "https://static.750g.com/images/1200-675/ea46f8277f3f783eee5e486a1fbbfc1c/crepes-fourrees-jambon-fromage.jpg",
+      "url": "https://www.750g.com/crepes-fourrees-au-jambon-et-fromage-r205572.htm",
+      "vid": ""
     },
     {
       "id": "crepe:015",
@@ -18104,26 +18307,28 @@
     },
     {
       "id": "crepe:023",
-      "t": "Crêpe Salée Épinards Ricotta",
+      "t": "Crêpes aux épinards",
       "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe italienne légère et crémeuse aux épinards et ricotta",
+      "desc": "📌 Recette 750g de Philadelphia, notée 4,3/5 sur 26 avis (décembre 2026).",
       "min": 20,
-      "serv": 4,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "200 g épinards frais",
-        "200 g ricotta",
-        "50 g parmesan râpé",
-        "muscade",
-        "sel, poivre"
+        "1 oignon (petit)",
+        "450 g d'epinards surgelés",
+        "3 c. à s. d'huile",
+        "150 g de farine de blé",
+        "200 g de philadelphia nature light",
+        "300 ml de lait",
+        "2 oeufs"
       ],
       "steps": [
-        "Faire revenir les épinards 2 min, égoutter soigneusement.",
-        "Mélanger épinards, ricotta, parmesan et muscade. Assaisonner.",
-        "Garnir chaque crêpe de cette préparation.",
-        "Plier et réchauffer 2 min à la poêle."
+        "Pour les crêpes : Battez les oeufs et le lait à l'aide d'un batteur électrique. Ajoutez du poivre et du sel. Incorporez la farine dans le mélange. Faites chauffer un peu d'huile dans une poêle anti-adhésive et cuisez quatre crêpes avec la pâte.",
+        "Pour la farce : Émincez finement l'oignon. Faites chauffer le reste de l'huile et faites-y revenir l'oignon. Ajoutez-y les épinards surgelés et laissez mijoter environ 10 minutes. Incorporez ensuite le Philadelphia et laissez-le fondre en remuant de manière constante. Assaisonnez à votre goût de sel et de poivre.",
+        "Recouvrez les crêpes de 3-4 càs de farce aux épinards et enroulez-les."
       ],
-      "img": "img/illus/crepe-023.jpg"
+      "img": "https://static.750g.com/images/1200-675/6c844c1f8c87dc3d8f610e0d2036f9a7/crepes-aux-epinards.png",
+      "url": "https://www.750g.com/crepes-aux-epinards-r53656.htm",
+      "vid": ""
     },
     {
       "id": "crepe:024",
@@ -18176,33 +18381,34 @@
     },
     {
       "id": "belgique:001",
-      "t": "Gaufres de Liège",
+      "t": "Gaufres Liègoises",
       "cat": "Belgique, Dessert, Crêpe sucrée",
-      "desc": "Les célèbres gaufres belges, croustillantes dehors et moelleuses dedans avec du sucre perlé caramélisé",
-      "min": 120,
+      "desc": "De délicieuses gaufres pour les petits et les grands gourmands !\n\n📌 Recette 750g de NATHALIE du blog chouchoo83, notée 4,4/5 sur 26 avis (décembre 2026).",
+      "min": 20,
       "serv": 10,
       "ing": [
-        "500 g farine",
-        "20 g levure boulangère fraîche (ou 7 g levure sèche)",
-        "180 ml lait tiède",
         "2 oeufs",
-        "200 g beurre mou",
-        "80 g sucre",
-        "1 sachet sucre vanillé",
-        "1 pincée de sel",
-        "200 g sucre perlé"
+        "500 g de farine",
+        "300 g de beurre",
+        "200 g de sucre grains ou perlé",
+        "65 g de sucre de canne roux ou cassonade",
+        "20 g de levure de boulanger fraîche ou 10g de levure sèche",
+        "20 cl de lait",
+        "2 sachets de sucre vanillé",
+        "½ c. à c. de cannelle",
+        "1 pincée de sel ou sel fin"
       ],
       "steps": [
-        "Diluer la levure dans le lait tiède et laisser reposer 10 min.",
-        "Mélanger la farine, le sucre, le sucre vanillé et le sel dans un grand bol.",
-        "Ajouter les oeufs et le lait avec la levure, pétrir jusqu'à obtenir une pâte homogène.",
-        "Incorporer progressivement le beurre mou et pétrir jusqu'à obtenir une pâte souple.",
-        "Couvrir et laisser lever 1 h 30 dans un endroit tiède.",
-        "Ajouter délicatement le sucre perlé à la pâte levée sans trop travailler.",
-        "Former des boules de pâte d'environ 80 g.",
-        "Cuire dans un gaufrier bien chaud 3 à 5 min jusqu'à belle dorure. Ne pas saupoudrer de sucre après : le sucre perlé caramélise naturellement dans le gaufrier."
+        "Sortez le beurre au moins 30 minutes à l'avance. Délayez la levure dans du lait à température ambiante.",
+        "Mélangez la farine, le lait additionné de la levure, les œufs, le sucre cassonade, le sucre vanillé, la cannelle et le sel dans un robot pendant 5 minutes.",
+        "Ajoutez le beurre petit à petit jusqu'à ce qu'il soit parfaitement incorporé.",
+        "Mettez dans une jatte, couvrez d'un torchon propre et laissez doubler de volume dans une pièce chaude.",
+        "Lorsque la pâte a bien gonflé, incorporez délicatement le sucre perlé et la diviser en petites boules (de la taille d'un petit abricot). Faire à nouveau gonfler pendant 30 minutes.",
+        "Faites chauffer un gaufrier et cuire pendant 7 à 9 minutes."
       ],
-      "img": "img/illus/belgique-001.jpg"
+      "img": "https://static.750g.com/images/1200-675/af7b688c3f9a92066bfbc32268f3af6c/gaufres-liegoises.jpeg",
+      "url": "https://www.750g.com/gaufres-liegoises-r75609.htm",
+      "vid": ""
     },
     {
       "id": "tapas:010",
@@ -18467,27 +18673,37 @@
     },
     {
       "id": "moule:010",
-      "t": "Moules aux Herbes Fraîches",
+      "t": "Moules marinières maison",
       "cat": "Moules, Plat",
-      "desc": "Moules beurrées et parfumées à la ciboulette et aux herbes fraîches, une recette lumineuse",
+      "desc": "C'est un classique, cette recette de moules à la marinière va combler tous vos invités. Très faciles à faire, ces moules ne demandent pas beaucoup de temps derrière les fourneaux. Tout d'abord, pour obtenir ce goût si caractéristique, vous allez parfumer vos moules avec des petits morceaux d'échalote ainsi que du persil plat haché. Ensuite, vous allez verser quelques gouttes de vin blanc dans votre casserole de moules. Et pour faire plaisir aux petits et aux grands enfants, n'hésitez pas à proposer des frites maison en guise d'accompagnement à ces moules à la marinière. Le croustillant des pommes de terre se marie à merveille avec la saveur iodée des moules, c'est un délice.\n\n📌 Recette 750g de Chef Damien, notée 4,5/5 sur 596 avis (décembre 2026).",
       "min": 15,
-      "serv": 4,
+      "serv": "4 personnes",
       "ing": [
-        "2 kg de moules",
-        "30 g de beurre",
-        "Ciboulette (1 bouquet)",
-        "Persil",
-        "Estragon",
-        "Poivre"
+        "1,2 kg de moule de bouchot",
+        "60 g d'échalotes",
+        "40 g de beurre",
+        "10 cl de vin blanc sec",
+        "¼ botte de persil plat",
+        "Poivre du moulin",
+        "Pluche de persil plat"
       ],
       "steps": [
-        "Nettoyer les moules. Ciseler finement la ciboulette, le persil et l'estragon.",
-        "Faire fondre le beurre dans une grande casserole.",
-        "Ajouter les moules, couvrir et cuire 4-5 min à feu vif.",
-        "Dès qu'elles sont ouvertes, parsemer généreusement d'herbes fraîches.",
-        "Poivrer et servir aussitôt."
+        "Couper les échalotes en petits morceaux.",
+        "Hacher le persil plat.",
+        "Nettoyer les moules.",
+        "Rincer les moules rapidement à l'eau froide.",
+        "Mettre les moules dans une casserole.",
+        "Ajouter le beurre, les échalotes et le persil plat.",
+        "Ajouter le vin blanc et un généreux tour de poivre.",
+        "Cuire à feu vif avec un couvercle pendant 5 min.",
+        "Dès que les moules sont ouvertes, retirer la casserole du feu.",
+        "Mettre les moules dans un plat.",
+        "Arroser de jus de cuisson.",
+        "Décorer de pluches de persil plat et déguster !"
       ],
-      "img": "img/illus/moule-010.jpg"
+      "img": "https://static.750g.com/images/1200-675/d74c67fc24838e45c777904c55c93b8c/stockfood-12265589-xl-mussels-in-copper-cooking-dish-and-french-baguette-with-herbs-on-wooden-background.jpg",
+      "url": "https://www.750g.com/moules-a-la-mariniere-r4248.htm",
+      "vid": ""
     },
     {
       "id": "moule:011",
@@ -19138,35 +19354,31 @@
     },
     {
       "id": "majorque:010",
-      "t": "Calamars Farcits (Calmars Farcis Majorquins)",
+      "t": "Calamars farcis inratable",
       "cat": "Espagne, Majorque, Fruits de mer, Plat",
-      "desc": "Calmars farcis d'une farce originale à la sobrassada, épinards et pignons, mijotés dans une sauce tomate au vin blanc",
-      "min": 90,
-      "serv": 4,
+      "desc": "Une recette familiale qui remporte un franc succès à chaque fois.\n\n📌 Recette 750g de Une faim de loup du blog 'Une faim de loup', notée 4,0/5 sur 94 avis (décembre 2026).",
+      "min": 70,
+      "serv": "4 personnes",
       "ing": [
-        "6 calmars",
-        "125 g de sobrassada",
-        "60 g de pignons",
-        "1 bouquet d'épinards",
-        "1 oignon",
-        "4 tomates ramellet (ou tomates séchées)",
-        "4 gousses d'ail",
-        "1/2 verre de vin blanc",
-        "Chapelure",
-        "Farine",
-        "1 brin de persil",
+        "1 kg de calamar",
+        "1 kg de tomate ou 1 boîte de tomates en conserve",
+        "400 g de chair à saucisse",
+        "1 oeuf",
+        "Morceau de pain un peu rassis",
         "Huile d'olive",
-        "1/2 c. à café de paprika doux",
-        "Sel, poivre"
+        "Oignon",
+        "Ail"
       ],
       "steps": [
-        "Laver les calmars à l'eau froide, retirer la tête et les nageoires. Retourner et hacher les nageoires. Hacher les épinards. Peler et émincer finement l'oignon. Râper les tomates. Peler l'ail.",
-        "Dans un bol, mélanger épinards, sobrassada, pignons, nageoires hachées et un peu de tomate. Farcir les calmars avec ce mélange et les tentacules. Réserver.",
-        "Dans une cocotte en terre, faire revenir l'oignon dans l'huile. Quand il est transparent, ajouter les tomates râpées, laisser mijoter quelques minutes.",
-        "Ajouter le vin et le paprika. Puis les calmars farcis entiers, les gousses d'ail entières. Saler, poivrer.",
-        "Couvrir d'eau. Bien mélanger. Laisser mijoter très doucement pendant 60 min."
+        "Si votre poissonnier ne l'a pas fait, videz les calamars. Tirer sur la tête et sans le déchirer, vider le calamar. Couper les tentacules et bien les nettoyer, bien laver l'intérieur également. Attention au sable !",
+        "Préparer la farce, mélanger la chair à saucisse, l'oeuf, le pain que vous avez fait tremper dans le lait pour le ramollir, l'ail pelé et haché, le persil lavé et ciselé. Bien mélanger.",
+        "Farcir les calamars avec cette préparation, puis faire chauffer la cocotte. Faire revenir tout doucement les calamars en ne les piquant surtout pas pour les tourner. Réserver.",
+        "Dans cette huile, mettre les tomates pelées et épépinées, ou la boîte de conserve en hiver. Faire revenir, saler, poivrer, et sucrer un peu la sauce. Ajouter les calamars et laisser mijoter.",
+        "Lorsqu'ils vous semblent presque cuits, les percer avec une pique afin que le jus s'échappe sans faire éclater le calamar. C'est prêt !"
       ],
-      "img": "img/illus/majorque-010.jpg"
+      "img": "https://static.750g.com/images/1200-675/10a949a2ee7ae744c15fa4472fa713e6/calamars-farcis-r67465.png",
+      "url": "https://www.750g.com/calamars-farcis-r67465.htm",
+      "vid": ""
     },
     {
       "id": "majorque:011",
@@ -19345,27 +19557,26 @@
     },
     {
       "id": "pizza:003",
-      "title": "Pâte à Pizza Fine et Croustillante",
+      "title": "Pâte à pizza facile et rapide",
       "cat": "Italie, Pâte à Pizza",
       "ing": [
-        "280g farine",
-        "60ml eau chaude",
-        "2 c.à.s. huile d'olive",
-        "1 c.à.c. sucre",
-        "1 c.à.c. sel",
-        "1 sachet levure sèche"
+        "Sel",
+        "1 robot-malaxeur",
+        "3 c à s d'huile d'olive",
+        "1 sachet de levure de boulanger",
+        "15 cl d'eau tiède",
+        "250g de farine"
       ],
       "steps": [
-        "Dissoudre la levure dans l'eau chaude avec le sucre. Activer 5 min.",
-        "Mélanger farine et sel. Incorporer l'eau levurée et l'huile d'olive.",
-        "Pétrir 6-8 min. La pâte sera plus ferme et sèche qu'une pâte classique.",
-        "Laisser lever 30-45 min couverte.",
-        "Étaler très finement au rouleau (2-3mm). Piquer le fond avec une fourchette.",
-        "Précuire 5 min à 240°C avant de garnir pour garantir le croustillant."
+        "Versez tous les ingrédients dans le bol de votre mixeur. Laissez malaxer pendant 5 minutes, jusqu'à ce que la pâte se décolle et ne forme plus qu'une boule.",
+        "Vous pouvez ajouter des graines de sésame, de pavots ou autres épices à la pâte."
       ],
-      "min": 60,
-      "t": "Pâte à Pizza Rapide à l'Huile d'Olive",
-      "img": "img/illus/pizza-003.jpg"
+      "min": 25,
+      "t": "Pâte à pizza facile et rapide",
+      "img": "https://static.750g.com/images/1200-675/00e040ad1ef22ee79b904ab8dbfea7ee/pate-a-pizza-facile-et-rapide.jpeg",
+      "desc": "Une recette de pâte à pizza rapide, pour ceux qui n'ont pas envie d'attendre.\n\n📌 Recette 750g de Kro Thouvenin, notée 4,1/5 sur 11 avis (décembre 2026).",
+      "url": "https://www.750g.com/pate-a-pizza-r77840.htm",
+      "vid": ""
     },
     {
       "id": "pizza:004",
@@ -19549,25 +19760,30 @@
     },
     {
       "id": "marinade:001",
-      "title": "Marinade Poulet Grecque",
+      "title": "Marinade pour bœuf au barbecue",
       "cat": "BBQ, Marinade",
       "ing": [
-        "moutarde de Dijon 2 c.à.s.",
-        "épices à steak 1 c.à.s.",
-        "sauce soja 2 c.à.s.",
-        "ail 3 gousses",
-        "origan séché 1 c.à.c.",
-        "feuilles de laurier 2"
+        "125 ml de vinaigre",
+        "125 ml d'huile végétale",
+        "5 gousses d'ail hachées",
+        "1 c. à c. de sauce Worcestershire",
+        "1 c. à c. de moutarde",
+        "2 mg de sel ou sel fin",
+        "2 tours de moulin de poivre"
       ],
       "steps": [
-        "Mélanger la moutarde de Dijon, les épices à steak et la sauce soja dans un bol.",
-        "Écraser l'ail, l'incorporer avec l'origan et les feuilles de laurier froissées.",
-        "Enduire généreusement les morceaux de poulet. Mariner au minimum 2h (idéalement une nuit) au réfrigérateur.",
-        "Cuire au BBQ à feu moyen 6-8 min par côté, ou au four à 200°C pendant 30-35 min."
+        "Hachez les gousses d'ail.",
+        "Mélangez le vinaigre, l'huile végétale, l'ail haché, la sauce Worcestershire, la moutarde, le sel et le poivre.",
+        "Laissez mariner une journée en remuant toutes les cinq heures.",
+        "Avant et pendant la cuisson, arrosez la viande avec la marinade."
       ],
-      "min": 15,
-      "t": "Marinade Moutarde-Épices pour Steak",
-      "img": "img/illus/marinade-001.jpg"
+      "min": 5,
+      "t": "Marinade pour bœuf au barbecue",
+      "img": "https://static.750g.com/images/1200-675/b4448569edd13ddca832164d870e89d2/marinade-pour-boeuf-au-barbecue.jpeg",
+      "desc": "Pour votre prochain barbecue en famille ou entre amis, vous avez envie de préparer une viande rouge ? Aujourd'hui, vous allez apprendre à préparer une marinade. Tout d'abord, la veille du barbecue, vous allez mélanger de l'huile végétale, de la moutarde, du vinaigre ainsi que de la sauce Worcestershire. Ensuite, pour donner encore plus de goût à votre marinade, vous allez rajouter de l'ail, du sel et du poivre. Avec un pinceau, vous allez badigeonner votre morceau de viande avec un peu de cette marinade. Ensuite, tout en laissant reposer le bœuf mariné pendant une journée au frigidaire, vous allez le remuer toutes les cinq heures. Enfin, lors de la cuisson sur la grille du barbecue, n'oubliez pas d'arroser régulièrement votre bœuf avec la marinade restante. C'est un délice !\n\n📌 Recette 750g de Anne-Charlotte, notée 4,7/5 sur 98 avis (décembre 2026).",
+      "serv": "4 personnes",
+      "url": "https://www.750g.com/marinade-pour-boeuf-r39823.htm",
+      "vid": ""
     },
     {
       "id": "marinade:002",
@@ -20377,22 +20593,26 @@
     },
     {
       "id": "milkshake:001",
-      "title": "Milkshake Chocolat",
+      "title": "Milkshake Nutella",
       "cat": "Boissons, Milkshake",
       "ing": [
-        "3 boules de glace chocolat",
-        "25cl lait froid",
-        "2 c.à.s cacao en poudre",
-        "chantilly"
+        "1 l de lait demi-écrémé",
+        "4 c. à c. de nutella",
+        "Glaçons"
       ],
       "steps": [
-        "Mettre la glace, le lait et le cacao dans un blender.",
-        "Mixer 30 secondes jusqu'à consistance crémeuse et homogène.",
-        "Verser dans un grand verre refroidi et garnir de chantilly."
+        "Verser le lait dans un shaker.",
+        "Ajouter le nutella et les glaçons.",
+        "Mélanger en secouant énergiquement pour briser la glace.",
+        "Servir immédiatement."
       ],
-      "min": 5,
-      "t": "Milkshake au Chocolat",
-      "img": "img/illus/milkshake-001.jpg"
+      "min": 2,
+      "t": "Milkshake Nutella",
+      "img": "https://static.750g.com/images/1200-675/66d27d669e29f548f3a767cc728444f3/milkshake-nutella.png",
+      "desc": "Boisson pour les enfant et les adultes...\n\n📌 Recette 750g de choups-x4, notée 4,3/5 sur 16 avis (décembre 2026).",
+      "serv": "4 personnes",
+      "url": "https://www.750g.com/milkshake-nutella-r57362.htm",
+      "vid": ""
     },
     {
       "id": "milkshake:002",
@@ -20783,26 +21003,29 @@
     },
     {
       "id": "tiramisu:002",
-      "title": "Tiramisu Spéculoos Caramel Express",
+      "title": "Tiramisu aux spéculos",
       "cat": "Dessert, Tiramisu, Express",
       "ing": [
-        "250g mascarpone",
-        "3 œufs",
-        "60g sucre",
-        "spéculoos",
-        "caramel au beurre salé",
-        "cacao en poudre (facultatif)"
+        "25 spéculoos",
+        "2 oeufs frais",
+        "250 g de mascarpone",
+        "100 g de sucre",
+        "Café fort ou extrait de vanille liquide",
+        "Cacao amer ou poudre de cacao non sucrée"
       ],
       "steps": [
-        "Fouetter les jaunes d'œufs avec le sucre jusqu'à blanchiment. Incorporer le mascarpone.",
-        "Monter les blancs en neige et les incorporer délicatement à la crème.",
-        "Émietter les spéculoos. Alterner couches de biscuits émiettés, crème et filet de caramel dans des verrines.",
-        "Répéter les couches en terminant par de la crème.",
-        "Réfrigérer 2h. Décorer de spéculoos émiettés et d'un filet de caramel beurre salé."
+        "Séparer les blancs des jaunes. Mélanger les jaunes avec le sucre. Ajouter le mascarpone et 3 c à s de café ou 1 c à s d'extrait de vanille. Bien mélanger.",
+        "Monter les blancs en neige très ferme. Les incorporer délicatement au mélange jaunes d'oeuf sucre. Ecraser les biscuits en poudre.",
+        "Prendre une verrine, mettre une couche de biscuit puis une couche de mélange au mascarpone et encore une couche de biscuit et terminer par du mélange au mascarpone.",
+        "Mettre au réfrigérateur une nuit. Avant de servir saupoudrer de cacao."
       ],
-      "min": 140,
-      "t": "Tiramisu Express Spéculoos",
-      "img": "img/illus/tiramisu-002.jpg"
+      "min": 10,
+      "t": "Tiramisu aux spéculos",
+      "img": "https://static.750g.com/images/1200-675/ae51c80afbb52d12408b8b879a329358/tiramisu-aux-speculos.jpeg",
+      "desc": "Une recette facile à préparer. A faire la veille. Une bonne alternative au vrai tiramisu pas très présentable en portion...\n\n📌 Recette 750g de carles, notée 4,6/5 sur 212 avis (décembre 2026).",
+      "serv": "6 personnes",
+      "url": "https://www.750g.com/tiramisu-aux-speculos-r16330.htm",
+      "vid": ""
     },
     {
       "id": "tiramisu:003",
@@ -20848,26 +21071,40 @@
     },
     {
       "id": "tiramisu:005",
-      "title": "Tiramisu Choco Noisette Express",
+      "title": "TIRAMISU au NUTELLA",
       "cat": "Dessert, Tiramisu, Express, Chocolat",
       "ing": [
-        "250g mascarpone",
-        "3 œufs",
-        "60g sucre",
-        "pâte à tartiner chocolat noisette",
-        "boudoirs",
-        "noisettes concassées"
+        "20 boudoirs",
+        "350 g de mascarpone",
+        "120 g de sucre",
+        "3 oeufs",
+        "3 c. à s. de nutella",
+        "3 c. à s. de cafés expresso",
+        "Cacao amer ou poudre de cacao non sucrée"
       ],
       "steps": [
-        "Fouetter les jaunes avec le sucre. Incorporer le mascarpone et 2 c.à.s de pâte à tartiner.",
-        "Monter les blancs en neige et les incorporer délicatement.",
-        "Tremper les boudoirs dans du lait chaud ou café léger.",
-        "Alterner couches de biscuits, crème et noisettes concassées dans les verrines.",
-        "Réfrigérer 2h. Garnir d'un filet de pâte à tartiner fondue et de noisettes."
+        "Séparez les blancs des jaunes.",
+        "Battez les jaunes d'oeuf avec le sucre jusqu'à ce que la préparation blanchisse.",
+        "Ajoutez le mascarpone à la préparation.",
+        "Mélangez la préparation jusqu'à obtenir un mélange bien lisse.",
+        "Montez les blancs en neige bien fermes.",
+        "Ajoutez-les délicatement à la préparation à base de mascarpone.",
+        "Mélangez le Nutella avec le café pour le délayer et obtenir une crème lisse, pas trop épaisse.",
+        "Trempez un biscuit boudoir rapidement dans le café et disposez-le au fond de la verrine. Renouvelez l'opération pour chaque verrine.",
+        "Ajoutez une couche de crème mascarpone.",
+        "Puis une cuillère de préparation Nutella & cacao.",
+        "Ajoutez une nouvelle couche de boudoirs trempés dans le café.",
+        "Terminez avec une couche de crème au mascarpone et placez 6h au réfrigérateur (une nuit c'est encore mieux).",
+        "Au moment de servir, saupoudrez chaque verrine d'un peu de cacao.",
+        "Dégustez bien frais !"
       ],
-      "min": 140,
-      "t": "Tiramisu Express Chocolat-Noisette",
-      "img": "img/illus/tiramisu-005.jpg"
+      "min": 25,
+      "t": "TIRAMISU au NUTELLA",
+      "img": "https://static.750g.com/images/1200-675/de0b3064a0e97fb0ad9323c5c55a1c47/tiramisu-nutella.jpg",
+      "desc": "Amateurs de pâte à tartiner, vous avez toujours rêvé de goûter un tiramisu à base de cet ingrédient pas comme les autres ? Votre rêve est sur le point d'être exaucé ! Pour le réussir, vous allez avoir besoin des ingrédients traditionnels : des œufs, du mascarpone, mais aussi d'un peu de cacao. En ce qui concerne les biscuits, nous avons choisi les boudoirs. Si vous n'en avez pas, vous pouvez opter pour des spéculoos, des petits beurre ou encore des langues de chat. En ce qui concerne la décoration, si voulez amener un peu d'acidité, vous pouvez disposer quelques framboises sur le dessus de votre tiramisu à la pâte à tartiner. Dès la première bouchée, on ne peut plus s'en passer !\n\n📌 Recette 750g de Nadia Paprikas, notée 4,8/5 sur 91 avis (décembre 2026).",
+      "serv": "8 personnes",
+      "url": "https://www.750g.com/tiramisu-au-nutella-r200287.htm",
+      "vid": ""
     },
     {
       "id": "tiramisu:006",
@@ -20926,25 +21163,28 @@
     },
     {
       "id": "punch:001",
-      "title": "Punch Classique aux Fruits",
+      "title": "Punch sans alcool",
       "cat": "Boissons, Punch, Cocktail sans alcool",
       "ing": [
-        "50cl jus d'orange",
-        "50cl jus d'ananas",
-        "50cl jus de canneberge",
-        "50cl soda citron-lime",
-        "fruits frais mélangés (fraises, kiwi, orange)",
-        "glaçons"
+        "1 l de jus d'orange",
+        "1 l de jus d'ananas",
+        "¾ l de limonade",
+        "1 verre de sirop de grenadine"
       ],
       "steps": [
-        "Mélanger les jus d'orange, d'ananas et de canneberge dans un grand bol à punch.",
-        "Couper les fruits frais en morceaux et les ajouter.",
-        "Incorporer le soda citron-lime juste avant de servir pour conserver les bulles.",
-        "Ajouter les glaçons et servir immédiatement."
+        "Dans un grand saladier, versez le jus d'orange, le jus d'ananas, la limonade et le sirop de grenadine.",
+        "Réservez au frigidaire pendant deux jours.",
+        "Mettez des glaçons dans des verres haut.",
+        "Versez le mélange dans les verres haut.",
+        "Servez."
       ],
       "min": 10,
-      "t": "Punch Tropical Multifruits",
-      "img": "img/illus/punch-001.jpg"
+      "t": "Punch sans alcool",
+      "img": "https://static.750g.com/images/1200-675/bcb54f68c72ce6f2a440b24c9204676a/thinkstockphotos-800402002-2-.jpg",
+      "desc": "Vous adorez recevoir du monde et vous voulez trouver une recette de cocktail sans alcool ? Ce punch est tellement facile à faire. Cependant, vu qu'il se boit très frais, il faut le préparer au moins au moins deux jours avant votre événement festif. Dans un saladier, vous allez mélanger les jus de fruits (d'orange et d'ananas), la limonade mais aussi le sirop de grenadine. Pour lui donner encore plus de goût à votre punch sans alcool, vous pouvez rajouter de la cannelle ou encore des gousses de vanille. Ensuite, vous allez laisser reposer ce mélange pendant deux jours au frigidaire. Une fois ce délai passé, rajoutez des glaçons dans des verres haut, versez votre punch dedans et dégustez-le sans modération !\n\n📌 Recette 750g de sellyne44140, notée 4,6/5 sur 353 avis (décembre 2026).",
+      "serv": "5 personnes",
+      "url": "https://www.750g.com/punch-sans-alcool-r82599.htm",
+      "vid": ""
     },
     {
       "id": "punch:002",
@@ -21285,24 +21525,30 @@
     },
     {
       "id": "tortilla:005",
-      "title": "Tortillas de Maïs",
+      "title": "Tortilla de maïs",
       "cat": "Mexique, Tortilla",
       "ing": [
-        "180g de farine de maïs (masa harina)",
-        "1/4 c. à café de sel",
-        "150ml d'eau tiède"
+        "60 g de farine de maïs",
+        "60 g de farine de blé blanche (T55)",
+        "15 g de beurre",
+        "1 pincée de sel ou sel fin",
+        "10 cl d'eau",
+        "Huile de cuisson"
       ],
       "steps": [
-        "Mélanger la farine de maïs et le sel dans un saladier.",
-        "Ajouter l'eau tiède progressivement et pétrir jusqu'à pâte homogène et légèrement collante.",
-        "Si la pâte est trop sèche, ajouter un peu d'eau. Laisser reposer 10 min.",
-        "Former des boules de la taille d'une balle de golf. Étaler entre deux feuilles de papier cuisson.",
-        "Cuire dans une poêle chaude à sec, 1-2 min de chaque côté jusqu'à légère coloration.",
-        "Idéales pour les tacos. Conserver enveloppées dans un torchon humide."
+        "Dans un saladier, mélanger la farine de blé, la farine de maïs et le sel.",
+        "Faire un puits au milieu, ajouter le beurre fondu et l'eau progressivement tout en remuant afin d'obtenir une pâte assez élastique.",
+        "Faire 4 boules de pâte.",
+        "Etaler chaque boule sur le plan de travail fariné.",
+        "Faire chauffer une poêle légèrement huilée et faire cuire les tortillas une à une environ 2 minutes de chaque côté."
       ],
-      "min": 30,
-      "t": "Tortillas à la Farine de Maïs",
-      "img": "img/illus/tortilla-005.jpg"
+      "min": 12,
+      "t": "Tortilla de maïs",
+      "img": "https://static.750g.com/images/1200-675/745034a346f7919ac6e157ddec3e4e63/tortilla-de-mais.png",
+      "desc": "Des tortillas de maïs.\n\n📌 Recette 750g de Passion Céréales, notée 4,1/5 sur 23 avis (décembre 2026).",
+      "serv": "6 personnes",
+      "url": "https://www.750g.com/tortilla-de-mais-r40716.htm",
+      "vid": ""
     },
     {
       "id": "tortilla:006",
@@ -37349,7 +37595,7 @@
       ],
       "head": "Brochettes",
       "labels": {
-        "brochette:001": "Poulet & Poivrons",
+        "brochette:001": "Poulet mariné et ses petits légumes",
         "brochette:002": "Teriyaki au magret de canard",
         "brochette:003": "Crevettes et saint jacques sauce agrumes",
         "brochette:004": "Caprese",
@@ -37363,7 +37609,7 @@
         "brochette:012": "Halloumi Légumes",
         "brochette:013": "Petites brochettes au porc et au miel",
         "brochette:014": "Poulet à la méditerranéenne",
-        "brochette:015": "Crevettes Coco",
+        "brochette:015": "Crevettes au barbecue",
         "brochette:016": "Tex-Mex",
         "brochette:017": "Melon aux fruits rouges",
         "brochette:018": "Poulet au barbecue",
@@ -37399,7 +37645,33 @@
         "tart:024",
         "bouchee:020"
       ],
-      "head": "Bruschetta"
+      "head": "Bruschetta",
+      "labels": {
+        "tart:001": "Tomate & Basilic",
+        "tart:002": "Jambon Cru & Mozzarella",
+        "tart:003": "Chèvre Miel & Noix",
+        "tart:004": "Pizza",
+        "tart:005": "Saumon Fumé & Avocat",
+        "tart:006": "Poulet & Guacamole",
+        "tart:007": "Fromage & Jambon Fondu",
+        "tart:008": "Chorizo & Poivrons",
+        "tart:010": "Classique à la Tomate",
+        "tart:011": "Saumon Fumé & Rose d'Avocat",
+        "tart:012": "Pistache & Ricotta au Grenat",
+        "tart:013": "Pêche Grillée, Chèvre & Miel",
+        "tart:014": "Poivrons Rôtis & Pignons",
+        "tart:015": "Burrata & Fraise au Basilic",
+        "tart:016": "Agneau Épicé & Houmous",
+        "tart:017": "Champignons & Crème de Truffe",
+        "tart:018": "Crevettes & Avocat Mojo",
+        "tart:019": "Figue, Noix & Bleu",
+        "tart:020": "Guacamole & Œuf Poché",
+        "tart:021": "Caprese Pesto & Pignons",
+        "tart:022": "Betterave & Feta Crumble",
+        "tart:023": "Poulet & Poulet Citron-Herbes",
+        "tart:024": "Dattes & Brie aux Amandes",
+        "bouchee:020": "Italienne"
+      }
     },
     {
       "name": "Burgers",
@@ -37467,7 +37739,7 @@
         "cakesale:008": "Champignons",
         "cakesale:009": "Tomates, olives et feta",
         "cakesale:010": "Courgettes et pommes de terre",
-        "cakesale:011": "Thon Olives Citron",
+        "cakesale:011": "Thon olive fromage",
         "cakesale:012": "Etorki, tomate et jambon de dinde",
         "cakesale:013": "Poivrons Grillés Mozzarella",
         "cakesale:014": "Saumon fumé",
@@ -37535,11 +37807,11 @@
       "head": "Crêpe Salée",
       "labels": {
         "crepe:001": "Crêpes jambon fromage maison",
-        "crepe:002": "Saumon Fromage Frais",
+        "crepe:002": "Crêpes au saumon fumé, à la pomme et au concombre",
         "crepe:003": "Chèvre Miel Noix",
         "crepe:004": "Crêpes salées au thon",
         "crepe:005": "Chèvre Épinards Miel",
-        "crepe:006": "Jambon Raclette Cornichons",
+        "crepe:006": "Crêpes au jambon gratinées",
         "crepe:007": "Crêpes salées à la ricotta et saumon fumé",
         "crepe:008": "4 Fromages",
         "crepe:009": "Crêpes au thon à la sauce tomate",
@@ -37547,7 +37819,7 @@
         "crepe:011": "Italienne Prosciutto Mozzarella",
         "crepe:012": "Reblochon Raclette",
         "crepe:013": "Crêpes salées",
-        "crepe:014": "3 Fromages Jambon",
+        "crepe:014": "Crêpes fourrées au jambon et fromage",
         "crepe:015": "Crêpes au jambon facile",
         "crepe:016": "Fruits de Mer",
         "crepe:017": "Saumon Fumé Avocat",
@@ -37556,7 +37828,7 @@
         "crepe:020": "Crêpe courgette et chèvre",
         "crepe:021": "Pesto Mozzarella Jambon",
         "crepe:022": "Galettes de sarrasin aux champignons, saumon fumé et Chavroux",
-        "crepe:023": "Épinards Ricotta",
+        "crepe:023": "Crêpes aux épinards",
         "crepe:024": "Poulet Champignons Crème",
         "crepe:025": "Ratatouille"
       }
@@ -37682,7 +37954,27 @@
         "mar:017",
         "mar:018"
       ],
-      "head": "Marinade Poulet"
+      "head": "Marinade Poulet",
+      "labels": {
+        "mar:001": "Citron & Herbes",
+        "mar:002": "Moutarde & Miel",
+        "mar:003": "Herbes de Provence",
+        "mar:004": "Tikka Masala",
+        "mar:005": "Teriyaki",
+        "mar:006": "BBQ",
+        "mar:007": "Lime & Chili",
+        "mar:008": "Ail & Parmesan",
+        "mar:009": "Buffalo Épicée",
+        "mar:010": "Curry Coco",
+        "mar:011": "Ranch Crémeuse",
+        "mar:012": "Mexicaine",
+        "mar:013": "Asiatique",
+        "mar:014": "Cajun",
+        "mar:015": "Yaourt & Herbes Fraîches",
+        "mar:016": "Chorizo Épicée",
+        "mar:017": "Marinade pour brochette de poulet au barbecue",
+        "mar:018": "Cuisses de poulet au barbecue et sa marinade"
+      }
     },
     {
       "name": "Milkshakes",
@@ -37724,7 +38016,7 @@
         "shake:009": "Fruits Rouges",
         "shake:010": "Noix de Coco & Ananas",
         "shake:013": "Chocolat",
-        "milkshake:001": "Chocolat",
+        "milkshake:001": "Nutella",
         "milkshake:002": "Vanille fraise",
         "milkshake:004": "Mangue express",
         "milkshake:005": "Banane",
@@ -37779,7 +38071,7 @@
         "cocotte:008": "Chorizo",
         "cocotte:009": "Bacon, Chèvre & Épinards",
         "cocotte:010": "Saucisse & Pommes de Terre",
-        "cocotte:011": "Saumon & Fromage Frais",
+        "cocotte:011": "Sur son nid de brioche au saumon",
         "cocotte:012": "Four",
         "cocotte:013": "Thon, Tomates & Fromage Blanc",
         "cocotte:014": "Cabillaud, Crème & Curry",
@@ -37840,7 +38132,7 @@
       "labels": {
         "pizza:001": "Main",
         "pizza:002": "Maison et rapide",
-        "pizza:003": "Rapide à l'Huile d'Olive",
+        "pizza:003": "Facile et rapide",
         "pizza:004": "Super moelleuse",
         "pizza:005": "Chef",
         "pizza:006": "Fine",
@@ -37951,7 +38243,15 @@
         "punch:005",
         "punch:006"
       ],
-      "head": "Punch"
+      "head": "Punch",
+      "labels": {
+        "punch:001": "Sans alcool",
+        "punch:002": "Ananas-Mangue",
+        "punch:003": "Rosé Pétillant",
+        "punch:004": "Agrumes Pétillant",
+        "punch:005": "Ananas-Citron Vert",
+        "punch:006": "Canneberge-Gingembre"
+      }
     },
     {
       "name": "Roulés",
@@ -38070,10 +38370,10 @@
         "italie:054": "Spéculoos",
         "italie:057": "Pistache",
         "tiramisu:001": "Sans café au lait chocolaté",
-        "tiramisu:002": "Express Spéculoos",
+        "tiramisu:002": "Spéculos",
         "tiramisu:003": "Fruits rouges",
         "tiramisu:004": "Citron et café",
-        "tiramisu:005": "Express Chocolat-Noisette",
+        "tiramisu:005": "NUTELLA",
         "tiramisu:006": "Framboises et pistaches",
         "tiramisu:007": "Coco-citron vert"
       }
@@ -38109,7 +38409,7 @@
         "tomate:007": "Thon Citronnées",
         "tomate:008": "Thon & Fromage Frais",
         "tomate:009": "En panier farcies au thon",
-        "tomate:010": "Thon & Concombre",
+        "tomate:010": "Concombre et tomates cerise farcies",
         "tomate:011": "Thon & Riz Complet",
         "tomate:012": "Thon Deluxe",
         "tomate:013": "Thon & Ciboulette",
