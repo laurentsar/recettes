@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.27';
+const APP_VERSION = '4.28';
 
 let ALL = [];
 let BASE = [];
@@ -41,7 +41,9 @@ function mergeEdits(){
   computeMerged(); moveMergedData();
   const base = BASE.filter(r=> !deleted.has(String(r.id)) && !mergedInto.has(String(r.id))).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
   const imp  = imports.filter(r=> !deleted.has(String(r.id))).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
-  return [...base, ...imp];
+  const all = [...base, ...imp];
+  upgradeImgs(all);
+  return all;
 }
 /* Titres récupérés sur Facebook / blogs : « GROUPE | Fondant chocolat | Facebook »,
    « Poulet au citron | Le Blog de… », emojis et hashtags → « Fondant chocolat ». */
@@ -1052,7 +1054,10 @@ function openDetail(id){
   if (_keepScroll) elDetail.querySelector('.d-scroll').scrollTop = _keepScroll;
   if (window._wlAcquire) window._wlAcquire();
   document.body.style.overflow='hidden';
+  elDetail.dataset.rid = String(r.id);
   bindServCtl(elDetail, r, ()=> openDetail(r.id));
+  const _as = elDetail.querySelector('.serv-ask'); if (_as) _as.addEventListener('click', ()=> askServ(r));
+  autoServ(r);
   elDetail.querySelector('.d-back').addEventListener('click', closeDetail);
   const cookBtnEl = elDetail.querySelector('.d-cook-btn');
   if (cookBtnEl) cookBtnEl.addEventListener('click', ()=> openCook(r.id));
@@ -2489,6 +2494,7 @@ function switchFrigoTab(tab){
 }
 
 function openSettings(){
+  renderPhotoPanel();
   document.getElementById('settings').hidden = false;
   const vEl = document.getElementById('settings-version');
   if (vEl) vEl.textContent = 'v' + APP_VERSION;
@@ -4227,7 +4233,8 @@ function renderBatchCuisson(){
         : '<p style="color:var(--muted);font-size:.85em;margin:0">Aucune étape de préparation</p>'}
     </div>`;
   }).join('');
-  pane.innerHTML = `<div class="batch-body">${html}</div>`;
+  pane.innerHTML = `<div class="batch-body"><button class="fs-go batch-tl">⏰ À table à… : quand lancer chaque recette</button>${html}</div>`;
+  pane.querySelector('.batch-tl').addEventListener('click', ()=> openTimeline([...batchSel]));
   pane.querySelectorAll('.batch-cook-start').forEach(btn=>{
     btn.addEventListener('click', ()=>{ closeBatch(); openCook(btn.dataset.bid); });
   });
@@ -4279,6 +4286,8 @@ async function init(){
   document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
   document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
   document.getElementById('qi-home-btn').addEventListener('click', ()=> openQuickIdea());
+  document.getElementById('menu-home-btn').addEventListener('click', openMenu);
+  document.getElementById('menu-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openMenu(); });
   document.getElementById('qi-dice-btn').addEventListener('click', ()=> openQuickIdea(true));
   document.getElementById('dup-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openDupPanel(); });
   document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
@@ -4408,6 +4417,8 @@ async function init(){
     const ip=document.getElementById('ingpick');
     if(!elCocktailDetail.hidden) closeCocktailDetail();
     else if(ip && !ip.hidden) closeIngPick();
+    else if(!document.getElementById('tl-panel').hidden) closeTimeline();
+    else if(!document.getElementById('menu-panel').hidden) closeMenu();
     else if(!elEdit.hidden) closeEdit();
     else if(!elCook.hidden) closeCook();
     else if(!elImport.hidden) closeImport();
@@ -5010,6 +5021,8 @@ function scRefreshFavs(){
 function setupAndroidBack(){
   // Du plus prioritaire (modale au-dessus) au moins prioritaire (fiche).
   const CLOSERS = [
+    ['tl-panel',     closeTimeline],
+    ['menu-panel',   ()=>{ if (mn.tab !== 'menu'){ mn.tab = 'menu'; renderMenu(); } else closeMenu(); }],
     ['qi-panel',     closeQuickIdea],
     ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
     ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],

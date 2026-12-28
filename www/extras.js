@@ -117,7 +117,8 @@ function scaledIngs(r){
   });
 }
 function servCtlHtml(r){
-  const b = baseServ(r); if (!b) return '';
+  const b = baseServ(r);
+  if (!b) return needServ(r) ? '<button class="serv-ask">🍽️ Indiquer les portions</button>' : '';
   const w = servWanted(r);
   const unit = String(r.serv).replace(/^\D*\d+\s*/, '').trim() || 'pers.';
   return `<div class="serv-ctl" data-id="${esc(String(r.id))}">
@@ -567,12 +568,12 @@ function fmtShopQty(q, unit){
 // assigned : [{ r, day, meal }] → rayons → articles cumulés.
 function aggregateShopping(assigned){
   const items = new Map();
-  for (const { r, day, meal } of assigned){
+  for (const { r, day, meal, tag: lbl } of assigned){
     for (const line of scaledIngs(r)){
       const p = parseShopLine(line); if (!p) continue;
       const it = items.get(p.key) || { key: p.key, name: p.name, qty: new Map(), noQty: false, from: [], raw: p.raw };
       if (p.q != null && isFinite(p.q)) it.qty.set(p.unit, (it.qty.get(p.unit) || 0) + p.q); else it.noQty = true;
-      const tag = `${day}${meal === 'lunch' ? ' midi' : ' soir'} · ${r.t}`;
+      const tag = lbl || `${day}${meal === 'lunch' ? ' midi' : ' soir'} · ${r.t}`;
       if (!it.from.includes(tag)) it.from.push(tag);
       if (p.name.length < it.name.length) it.name = p.name;
       items.set(p.key, it);

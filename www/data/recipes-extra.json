@@ -1069,7 +1069,8 @@
         "Astuces et conseils diététiques :",
         "– La carotte est un légume racine de la famille des Ombellifères. Pauvre en calories, 100 g de carottes apportent environ 33 kcal. La principale caractéristique nutritionnelle de ce légume réside dans sa teneur élevée en béta-carotène (ou provitamine A). La vitamine A est essentielle pour la croissance, la formation des dents, la résistance aux infections et le mécanisme de la vision.",
         "– Selon l’épaisseur des rondelles de carottes, le temps de cuisson va varier : goûter une rondelle pour vérifier la cuisson. Dès qu’elles sont carottes sont bien colorées et confites, vous pouvez couvrir les carottes d’un papier aluminium pour poursuivre la cuisson."
-      ]
+      ],
+      "serv": 4
     },
     {
       "id": "dropbox:1890171165",
@@ -1426,33 +1427,37 @@
     {
       "id": "dropbox:b4265baf-7628-4337-acfc-7bcac9ae4b3e",
       "img": "img/illus/dropbox-b4265baf-7628-4337-acfc-7bcac9ae4b3e.jpg",
-      "cat": "Apéritif"
+      "cat": "Apéritif",
+      "serv": "20 crackers"
     },
     {
       "id": "dropbox:a501b658-095b-43dd-ae6b-6549c5ab79e4",
-      "img": "img/illus/dropbox-a501b658-095b-43dd-ae6b-6549c5ab79e4.jpg",
-      "cat": "Entrée, Noël, Canard",
-      "min": 30,
-      "desc": "Foie gras maison en ballotins, poché dans l'eau bouillante feu coupé puis affiné 48 h au frigo. Méthode éprouvée depuis plus de 15 ans : le seul secret, ce sont des foies de qualité.",
+      "img": "https://static.750g.com/images/1200-675/8bbaede1550d5c1da441dd2f532efaf7/terrine-de-foie-gras-de-canard.jpg",
+      "cat": "Entrée, Noël",
+      "min": 75,
+      "desc": "Une terrine de foie gras toute simple, mais parfumée aux 4 épices\n\n📌 Recette 750g de Marjolaine sur son blog : En cuisine c'est tout, notée 4,0/5 sur 20 avis (décembre 2026).",
       "ing": [
-        "1 foie gras de canard cru déveiné (500 à 600 g maximum)",
-        "Sel de Guérande moulu : 12 g par kilo de foie",
-        "Poivre : 4 g par kilo de foie",
-        "Sucre roux : 2 g par kilo de foie"
+        "600 g de foie gras de canard",
+        "9 g de sel",
+        "1 g de quatre épices",
+        "1 g de poivre",
+        "2 c. à s. d'armagnac"
       ],
       "steps": [
-        "Choisir un foie de canard déveiné de 500 à 600 g maximum : plus gros, il risque de fondre et il y a trop de perte.",
-        "Le portionner en 2 ou 3 morceaux.",
-        "Mélanger le sel (12 g/kg), le poivre (4 g/kg) et le sucre roux (2 g/kg). Assaisonner les morceaux, surtout l'intérieur. Remettre un tour de sel et de poivre entre les 2 lobes : on en perd toujours.",
-        "Former des ballotins serrés avec du film alimentaire compatible micro-ondes (résistant à la chaleur), en faisant plusieurs tours croisés.",
-        "Mettre au froid 2 h.",
-        "Remplir une cocotte-minute d'eau (pour 2 foies) et porter à ébullition.",
-        "Quand l'eau bout, plonger les ballotins et couper le feu aussitôt. Poser un couvercle ou une assiette pour que les foies ne remontent pas à la surface.",
-        "Une fois l'eau assez froide pour y mettre les mains, récupérer les foies et les laisser refroidir dehors (au frais).",
-        "Une fois froids, les placer 48 h au réfrigérateur.",
-        "Enlever le film et déguster.",
-        "Conservation : s'ils ne sont pas consommés dans la semaine, les congeler — retirer le film de cuisson et en remettre un neuf avant congélation, ou mieux, les mettre sous vide."
-      ]
+        "Sortez le foie gras du réfrigérateur. Plongez-le dans un mélange à part égales d'eau et de lait.",
+        "Laissez le tout reposer à température ambiante pendant 2 heures, hors du réfrigérateur. Dénervez le foie délicatement, puis reconstituez chacun des lobes en refermant leur chair vers le centre.",
+        "Mélangez intimement sel, poivre et 4 épices. Répartissez l'assaisonnement sur les deux faces.",
+        "Ajoutez enfin 2 cuillères à soupe d'armagnac qui aura le rôle de conservateur et de dissoudre le sel qui ne fond pas dans la graisse. Choisissez une terrine de taille proche de celle du foie.",
+        "Déposez la face lisse du petit lobe dans le fond de la terrine et recouvrez avec le gros lobe, face lisse sur le dessus. Tassez pour qu'il n'y ait plus d'air dedans et laissez reposer au frais au moins 4 heures.",
+        "Sortez-la 1/2heure avant de la cuire pour que le choc de température ne soit pas trop violent. Préchauffez le four à 120°C.",
+        "Plongez la terrine dans un bain-marie déjà chaud, jusqu'à 2cm du haut de la terrine. Couvrez de papier sulfurisé et faites-la cuire 40 à 45 minutes environ.",
+        "Videz alors la graisse de la terrine dans un bol en retenant le foie avec les mains. Ajoutez un peu d'eau dans la graisse.",
+        "Les impuretés vont tomber au fond et la graisse sur le dessus sera pure. Laissez refroidir les deux séparément pendant 2 heures au frais.",
+        "Faites refondre un peu de graisse pure et recouvrez la terrine de 5mm de graisse. Filmez et laissez au moins 2 jours au frais avant de la déguster."
+      ],
+      "t": "Terrine de foie gras de canard",
+      "url": "https://www.750g.com/terrine-de-foie-gras-de-canard-r21195.htm",
+      "serv": "8 personnes"
     },
     {
       "id": "dropbox:12188ae5-c23d-47d7-9046-ff72f1f600b1",
@@ -1475,7 +1480,8 @@
     {
       "id": "dropbox:be88afa5-4bbc-42b3-b7ac-4f12a6093354",
       "img": "img/illus/dropbox-be88afa5-4bbc-42b3-b7ac-4f12a6093354.jpg",
-      "cat": "Plat, Poisson"
+      "cat": "Plat, Poisson",
+      "serv": 4
     },
     {
       "id": "dropbox:-29192180",
@@ -1515,7 +1521,33 @@
     },
     {
       "id": "dropbox:-149866285",
-      "img": "img/illus/dropbox-149866285.jpg"
+      "img": "https://static.750g.com/images/1200-675/0352342aeb5f753bd622b927d098eadf/risotto-dautomne-au-potiron.jpg",
+      "t": "Risotto d'automne au potiron",
+      "desc": "Un risotto subtilement parfumé qui se met aux couleurs de l\"automne grâce à son alliance avec le potiron.\n\n📌 Recette 750g de Chef Christophe, notée 4,3/5 sur 19 avis (décembre 2026).",
+      "ing": [
+        "1 bouquet garni",
+        "1,5 l de bouillon de volaille",
+        "60 g de beurre",
+        "40 g de parmesan râpé",
+        "2 oignons",
+        "250 g de riz à risotto",
+        "Sel",
+        "Poivre",
+        "300 g de potiron (chair)",
+        "4 potiron",
+        "Feuille de menthe ou feuille de persil plat"
+      ],
+      "steps": [
+        "Épluchez et taillez très finement les oignons. Préparez la chair de potiron : enlevez la peau, les fibres et les graines et détaillez en petits cubes.",
+        "Dans une cocotte, faites fondre le beurre et ajoutez les oignons. Laissez-les revenir, mais ils ne doivent pas se colorer. Versez le riz. Mélangez-le avec les oignons jusqu'à ce qu'il devienne transparent.",
+        "Ajoutez les cubes de potiron. Mélangez 1 à 2 minutes puis versez 1 volume de bouillon (2 fois la contenance du récipient de riz). Remuez avec une cuillère de bois jusqu'à ce que le riz commence à absorber le bouillon. Lorsque le bouillon est presque entierement absorbé, ajoutez à nouveau un volume de bouillon et recommencez l'opération.",
+        "Salez, poivrez et ajoutez le bouquet garni. Couvrez et laissez cuire sur feu doux environ 20 minutes. Le riz doit être bien fondant.",
+        "Quand le riz est cuit, incorporez les 20g de beurre et le parmesan sans écraser les grains de riz. Répartissez le risotto dans vos petits potirons évidés et décorez avec une feuille de menthe ou une pluche de persil plat."
+      ],
+      "url": "https://www.750g.com/risotto-dautomne-au-potiron-r96684.htm",
+      "min": 40,
+      "serv": "4 personnes",
+      "cat": "Plat, Italie, Riz & risotto, Europe"
     },
     {
       "id": "dropbox:9c0c9c15-757c-4cea-85fc-4a683c0b6d02",
@@ -1523,7 +1555,34 @@
     },
     {
       "id": "dropbox:1793649744",
-      "img": "img/illus/dropbox-1793649744.jpg"
+      "img": "https://static.750g.com/images/1200-675/cf285f3029b939a26eb64051b17385ab/tarte-aux-poireaux-et-fromage-de-chevre.jpeg",
+      "t": "Tarte aux poireaux et fromage de chèvre",
+      "desc": "Une délicieuse tarte au chèvre frais, avec des pignons de pin grillés et des poireaux fondants.\n\n📌 Recette 750g de Amora, notée 4,4/5 sur 43 avis (décembre 2026).",
+      "ing": [
+        "1 rouleau de pâte feuilletée",
+        "200 g de fromage de chèvre frais",
+        "50 g de parmesan râpé",
+        "50 g de beurre",
+        "30 g de pignons de pin grillés",
+        "20 cl de crème fraîche liquide",
+        "2 blancs de poireau",
+        "2 c. à s. de moutarde mi-forte Amora",
+        "1 jaune d'oeuf battu",
+        "Poivre"
+      ],
+      "steps": [
+        "Préchauffez le four 160°C.",
+        "Étalez la pâte feuilletée et déposez-la dans un moule à tarte. Piquez-la avec une fourchette. Faîtes la cuire 5 minutes puis sortez le moule du four.",
+        "Épluchez et coupez les blancs de poireaux en lamelles de 4-5 cm. Lavez-les. Dans une poêle, faîtes revenir les lamelles de poireaux dans 40g de beurre, pendant une douzaine de minutes, en remuant régulièrement.",
+        "Dans un récipient, écrasez le fromage de chèvre et incorporez-y le jaune d'oeuf, la crème fraîche, la moutarde et le poivre.",
+        "Étalez le tout sur le fond de tarte puis disposez les poireaux dessus.",
+        "Parsemez de petits morceaux de beurre et saupoudrez de parmesan.",
+        "Faîtes cuire 20 minutes et servez."
+      ],
+      "url": "https://www.750g.com/tarte-aux-poireaux-et-fromage-de-chevre-r50543.htm",
+      "min": 62,
+      "serv": "4 personnes",
+      "cat": "Plat, Tarte salée & quiche"
     },
     {
       "id": "dropbox:b6e8e4d7-5e89-4fd4-9ef8-0f706f492edf",
@@ -1532,8 +1591,30 @@
     },
     {
       "id": "dropbox:14530873",
-      "img": "img/illus/dropbox-14530873.jpg",
-      "cat": "Boissons"
+      "img": "https://static.750g.com/images/1200-675/8b11a9b611c0bd84bed839a966295b76/vin-de-figues.png",
+      "cat": "Boissons",
+      "t": "Vin de figues",
+      "desc": "La recette du vin de figues à déguster toute l'année !\n\n📌 Recette 750g de Chef Damien, notée 4,0/5 sur 27 avis (décembre 2026).",
+      "ing": [
+        "1 bâton de cannelle",
+        "10 grains de poivre",
+        "10 figues",
+        "3 feuilles de figuier",
+        "2 l de vin rouge corsé",
+        "30 cl d'eau de vie de fruits"
+      ],
+      "steps": [
+        "Laver les figues et les couper en quartier",
+        "Laver les feuilles de figuier",
+        "Mélanger tous les ingrédients de la recette",
+        "Laisser macérer 2 mois dans une bonbonne",
+        "Filtrer le vin et mettre en bouteille.",
+        "Stocker dans une cave bien fraîche.",
+        "Déguster au bout de 6 mois !"
+      ],
+      "url": "https://www.750g.com/vin-de-figues-r15140.htm",
+      "min": 10,
+      "serv": "10 personnes"
     },
     {
       "id": "dropbox:-564005755",
@@ -3837,7 +3918,8 @@
     },
     {
       "id": "dropbox:1496714261",
-      "cat": "Sénégal, Plat"
+      "cat": "Sénégal, Plat",
+      "serv": 10
     },
     {
       "id": "dropbox:-51214319",
@@ -3860,7 +3942,8 @@
         "5.Récupérer la chaire des aubergines et l’écraser à la fourchette. Ajouter une gousse d’ail coupée très finement, le jus d’un demi-citron, 1 cuillère à soupe d’huile d’olive, du sel et du poivre. Bien mélanger.",
         "6.Verser les yaourts dans un bol, ajouter 1 cuillère à soupe d’huile d’olive, du sel et du poivre.",
         "7.Servir les lentilles avec les aubergines par-dessus, et recouvrir le tout de yaourt."
-      ]
+      ],
+      "serv": 4
     },
     {
       "id": "dropbox:489d78c9-79f1-4b0f-a56a-3764143650ac",
@@ -3883,7 +3966,8 @@
         "Badigeonner le fond du plat d’un filet d’huile d’olive",
         "Verser la sauce bordelaise sur le poisson",
         "Enfourner 20 à 25 minutes à 180 °C"
-      ]
+      ],
+      "serv": 4
     },
     {
       "id": "dropbox:-1576030105",
@@ -4382,6 +4466,18 @@
     {
       "id": "dropbox:cb364473-fd85-41f3-96ed-09a83f8fba70",
       "serv": 4
+    },
+    {
+      "id": "dropbox:5d8ad666-2667-4ae7-ac65-0979d3d96783",
+      "serv": "10 portions"
+    },
+    {
+      "id": "dropbox:72d7154b-8623-4e7c-88ab-48c0ff92d1a0",
+      "serv": "4 portions"
+    },
+    {
+      "id": "dropbox:11d16d81-8c80-4718-81fa-359ee7b07a1c",
+      "serv": "6 parts"
     }
   ],
   "recipes": [
@@ -4872,23 +4968,37 @@
     },
     {
       "id": "italie:pizza:014",
-      "t": "Pizza Mare e Monti",
-      "cat": "Italie, Pizza, Plat",
+      "t": "Pizza aux fruits de mer maison",
+      "cat": "Italie, Pizza, Plat, Europe",
       "area": "Italie",
-      "min": 25,
-      "serv": 2,
-      "desc": "\"Mer et montagne\" — fruits de mer et champignons ensemble sur une pizza sans fromage pour laisser briller les saveurs.",
+      "min": 30,
+      "serv": "4 personnes",
+      "desc": "Voici une pizza pleine de saveur !\n\n📌 Recette 750g de Chef Damien, notée 4,3/5 sur 26 avis (décembre 2026).",
       "ing": [
-        "Pâte à pizza",
-        "200 g de sauce tomate",
-        "150 g de fruits de mer (crevettes, palourdes, calamars)",
-        "100 g de champignons",
-        "1 gousse d'ail",
-        "Persil",
-        "Huile d'olive"
+        "175 g de farine",
+        "5 g de levure de boulanger",
+        "5 cl d'eau",
+        "5 cl de lait",
+        "1 c. à s. d'huile d'olive",
+        "1 pincée de sel",
+        "150 g de sauce tomate",
+        "60 g de gruyère râpé",
+        "60 g de calamars",
+        "60 g de moules décortiquées",
+        "50 g de crevettes décortiquées",
+        "½ oignon",
+        "1 filet d'huile d'olive",
+        "Feuille d'aneth (quelque)"
       ],
-      "steps": "Sauter les champignons et les fruits de mer séparément à l'ail dans l'huile. Assaisonner. Préchauffer four à 250°C. Étaler la pâte, sauce tomate (sans fromage). Poser les garnitures. Cuire 8-10 min. Parsemer de persil haché.",
-      "img": "img/illus/italie-pizza-014.jpg"
+      "steps": [
+        "Commencez tout d'abord par préparer la pâte à pizza. Mélangez le lait et l'eau puis diluez la levure fraîche dans le mélange. Ajoutez ensuite la farine en alternant les couches de farine et les couches de liquide pour faciliter le pétrissage de la pâte. Ajoutez le sel et l'huile d'olive.",
+        "Pétrissez la pâte pendant 4 à 5 minutes pour lui donner du corps. La pâte doit être élastique à la fin du pétrissage. Disposez ensuite la pâte dans le coin le plus tiède de la cuisine et couvrez-la avec un torchon pour ne pas qu'elle croûte. Laissez la pousser pendant environ 1h, jusqu'à ce qu'elle double de volume.",
+        "Quand la pâte a fini de pousser, dégazez-la en la malaxant quelques secondes puis étalez-la pour obtenir une épaisseur d'environ un demi centimètre. Etalez ensuite la sauce tomate uniformément sur la pâte.",
+        "Emincez l'oignon. Faites sauter à feu vif l'oignon dans une poêle avec un filet d'huile d'olive. Ajoutez les fruits de mer dans la poêle. Assaisonnez.",
+        "Ajoutez uniformément le mélange de fruits de mer et d'oignons sur la pizza. Parsemez de gruyère et d'aneth pour finir. Enfournez la pizza dans un four préchauffé à 200°C pendant 15 à 20 min. Il ne vous reste plus qu'à déguster la pizza dès la sortie du four !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/6a35292e02827bc56380e8f726b645d4/adobestock-987646107.jpeg",
+      "url": "https://www.750g.com/pizza-aux-fruits-de-mer-r82010.htm"
     },
     {
       "id": "italie:pizza:015",
@@ -12568,31 +12678,29 @@
     },
     {
       "id": "arabe:002",
-      "t": "Mansaf (Agneau au Yaourt Fermenté)",
-      "cat": "Monde arabe, Plat",
-      "desc": "Plat national jordanien : agneau cuit dans un yaourt fermenté (jameed) sur un lit de riz et pain shrak.",
-      "min": 120,
+      "t": "Agneau au riz (mansaf)",
+      "cat": "Monde arabe, Plat, Maghreb & Moyen-Orient",
+      "desc": "📌 Recette 750g de Laura.",
+      "min": 110,
       "serv": "6 personnes",
       "ing": [
-        "1 kg d'épaule d'agneau en morceaux",
-        "500 g de riz long",
-        "500 ml de yaourt grec épais",
-        "1 oignon",
-        "3 gousses d'ail",
-        "1 cc de curcuma",
-        "1 cc de cannelle",
-        "1 cc de cardamome",
-        "sel, poivre",
-        "amandes et pignons grillés",
-        "persil frais"
+        "1 c à s de cardamome",
+        "2 c à c de sel",
+        "1/2 c à c de poivre",
+        "100g d'amandes pilées",
+        "100g de pignons de pin",
+        "300g de riz",
+        "3 yaourts",
+        "1 kg d'agneau"
       ],
       "steps": [
-        "Cuire l'agneau dans l'eau salée épicée 1 h 30 jusqu'à tendreté.",
-        "Diluer le yaourt avec du bouillon chaud, chauffer sans bouillir.",
-        "Cuire le riz dans le bouillon d'agneau.",
-        "Dresser : riz, agneau, napper de sauce yaourt, garnir de fruits secs."
+        "Dans une cocotte, faire revenir la viande coupée en cubes, dans l'huile. Laisser mijoter 10 minutes.",
+        "Ajouter 1 l d'eau, puis le sel, le poivre et le cardamome. Laisser cuire à couvert 1 heure.",
+        "Dans une cocotte, mettre les yaourts et laisser mijoter 5 minutes. Ajouter la viande égouttée. Laisser cuire 15 minutes.",
+        "Faire revenir les pignons de pin et les amandes, les ajouter dans la cocotte, et laisser cuire 5 minutes de plus."
       ],
-      "img": "img/illus/arabe-002.jpg"
+      "img": "https://static.750g.com/images/1200-675/5863ab24f664c45e3845b85f776d1b07/recette-agneau-au-riz-mansaf-0-1-.png",
+      "url": "https://www.750g.com/agneau-au-riz-mansaf-r94932.htm"
     },
     {
       "id": "arabe:003",
@@ -12759,28 +12867,36 @@
     },
     {
       "id": "arabe:009",
-      "t": "Basbousa (Gâteau de Semoule)",
-      "cat": "Monde arabe, Dessert, Gâteaux",
-      "desc": "Gâteau moelleux à la semoule imbibé de sirop parfumé à l'eau de fleur d'oranger, très répandu dans tout le monde arabe.",
-      "min": 45,
-      "serv": "8 personnes",
+      "t": "Basboussa, pâtisserie orientale semoule et noix de coco",
+      "cat": "Monde arabe, Dessert, Gâteaux, Maghreb & Moyen-Orient",
+      "desc": "Patisserie orientale à déguster avec un bon thé à la menthe.\n\n📌 Recette 750g de Amandeetmiel, notée 4,3/5 sur 37 avis (décembre 2026).",
+      "min": 30,
+      "serv": "6 personnes",
       "ing": [
-        "250 g de semoule fine",
+        "1 volume de semoule moyenne",
+        "1 volume de farine",
+        "1 volume de lait",
+        "1 volume de beurre fondu",
+        "1 volume de noix de coco",
+        "1 volume de sucre",
+        "10 cl de crème liquide",
+        "2 oeufs",
+        "1 sachet de sucre vanillé",
+        "2 c. à c. de levure chimique",
+        "300 ml d'eau",
         "150 g de sucre",
-        "150 g de yaourt",
-        "100 g de beurre fondu",
-        "1 sachet de levure",
-        "1 cs d'eau de fleur d'oranger",
-        "amandes entières pour décorer",
-        "sirop: 200 g sucre, 150 ml eau, eau de fleur d'oranger"
+        "1 sachet de sucre vanillé",
+        "½ jus de citron",
+        "Amande concassée"
       ],
       "steps": [
-        "Mélanger semoule, sucre, yaourt, beurre, levure et fleur d'oranger.",
-        "Verser dans un moule beurré, décorer d'amandes.",
-        "Cuire au four 180°C 25-30 min.",
-        "Napper du sirop chaud dès la sortie du four."
+        "Préparation du sirop: mélangez l'eau, le sucre, la vanille et le jus de citron dans une casserole et porter à ébullition pendant 3 minutes sans cesser de remuer, jusqu'à ce que le mélange s'épaississe. Laissez refroidir.",
+        "Mélangez tous les ingrédients de la pâte et mettre au four chaud, 20 min à 180°C.",
+        "Dès que la pâte est bien dorée, retirez du four et arrosez immédiatement du sirop de sucre (attention pour les personnes qui n'aiment pas le trop sucré ne versez pas la totalité du sirop) et saupoudrez d'amandes concassées.",
+        "Laissez refroidir quelques heures avant de découper le gâteau et le mettre dans des caissettes papier."
       ],
-      "img": "img/illus/arabe-009.jpg"
+      "img": "https://static.750g.com/images/1200-675/8215242c905ab35d6ea33247af7bd935/basboussa.png",
+      "url": "https://www.750g.com/basboussa-r31685.htm"
     },
     {
       "id": "arabe:010",
@@ -12902,25 +13018,25 @@
     },
     {
       "id": "tapas:004",
-      "t": "Pa amb Tomàquet",
-      "cat": "Espagne, Tapas, Apéritif",
-      "desc": "Pain frotté à la tomate et nappé d'huile d'olive, base absolue de la cuisine catalane.",
-      "min": 10,
+      "t": "Pan con tomate espagnol",
+      "cat": "Espagne, Tapas, Apéritif, Europe",
+      "desc": "Recette pour le salon du blog culinaire 4 Tapas du Sud Ouest Joëlle Dubois (Le coin de Joelle), Anne Lataillade (Papilles et Pupilles) Recette de Vincent Poussard, chef de L'AAPrA\n\n📌 Recette 750g de Anne du blog 'Papilles pupilles'.",
+      "min": 12,
       "serv": "4 personnes",
       "ing": [
-        "1 baguette ou pain de campagne tranché",
-        "3 tomates bien mûres coupées en deux",
-        "2 gousses d'ail",
-        "huile d'olive vierge extra",
-        "fleur de sel"
+        "Jambon de Bayonne",
+        "Huile d'olive",
+        "1 tomate",
+        "1 gousse d'ail",
+        "1 baguette"
       ],
       "steps": [
-        "Toaster les tranches de pain.",
-        "Frotter d'abord d'ail, puis frotter généreusement avec la tomate coupée.",
-        "Arroser d'un filet d'huile d'olive.",
-        "Saler de fleur de sel, servir tel quel ou avec du jambon, fromage."
+        "Tranchez dans une baguette des tartines d'environ 1 cm d'épaisseur. Faites les griller.",
+        "A l'aide d'une gousse d'ail non épluchée, frottez le pain. Puis, ensuite frottez avec une tomate.",
+        "Mouillez avec un peu d'huile d'olive et recouvrez pour finir de chiffonade de jambon de Bayonne."
       ],
-      "img": "img/illus/tapas-004.jpg"
+      "img": "https://static.750g.com/images/1200-675/c922e21ea25118b9f084af2cc1c7abbb/pan-con-tomate-espagnol.png",
+      "url": "https://www.750g.com/pan-con-tomate-r61211.htm"
     },
     {
       "id": "tapas:005",
@@ -13069,25 +13185,35 @@
     },
     {
       "id": "bulgarie:001",
-      "t": "Banitsa (Feuilleté Bulgare au Fromage)",
-      "cat": "Bulgarie, Entrée",
-      "desc": "Feuilleté traditionnel de phyllo et fromage bulgare (sirene), croustillant dehors et fondant dedans, servi au petit-déjeuner.",
+      "t": "La Banitza",
+      "cat": "Bulgarie, Entrée, Europe",
+      "desc": "La Banitsa (ou Banitza) est un plat Bulgare, qu'on fait également en Grèce (tyropita) ou en Serbie (gibanica). On la trouve sucrée ou salée et on peut y mettre des épinards, des herbes, de la viande hachée ou en version sucrée : des pommes, des amandes ou des raisins secs .\n\n📌 Recette 750g de Ipanama, notée 4,1/5 sur 20 avis (décembre 2026).",
       "min": 50,
-      "serv": "6 personnes",
+      "serv": "4 personnes",
       "ing": [
-        "10 feuilles de pâte phyllo",
-        "400 g de fromage bulgare ou de féta émietté",
-        "4 œufs",
-        "150 ml de yaourt nature",
-        "100 g de beurre fondu"
+        "250 g de pâte filo (8 à 10 feuilles)",
+        "1 paquet de feta de brebis (marinée ou non)",
+        "20 g de beurre fondu",
+        "2 c. à s. d'huile d'olive (à mélanger au beurre)",
+        "1 yaourt nature",
+        "2 oeufs",
+        "Poivre du moulin",
+        "Jambon cru effiloché ou reste de viande hachée bœuf ou Agneau rissolé",
+        "Epinard cuit (parsemés sur la pate avec quelques pignons de pins grillés)",
+        "Poivron rouge grillés et cuits en lamelles",
+        "Pesto réparti en petites touches sur la pate",
+        "1 c. à c. d'origan séché",
+        "Herbes fraîches ciselées (coriandre fraiche ou persil ou menthe)",
+        "2 pincées d'ail en poudre ou 1 belle gousse hachée"
       ],
       "steps": [
-        "Battre les œufs avec le yaourt et le fromage émietté.",
-        "Badigeonner chaque feuille de beurre fondu.",
-        "Alterner feuilles beurrées et farce au fromage dans un plat beurré.",
-        "Cuire au four 180°C 35-40 min jusqu'à dorure. Laisser tiédir avant de couper."
+        "Battre les œufs et ajouter le yaourt. Bien remuer pour obtenir un mélange uniforme Ecraser le fromage dedans à l'aide d'une fourchette pour obtenir des grumeaux de la taille d'un grain de riz (pas de la purée !) Incorporer le mélange d'œufs au fromage écrasé, bien remuer (cela devint une crème avec de beaux grumeaux de fromage)",
+        "Prenez 2 feuilles filo et superposez les (j'ai essayé avec 1 seule mais ça se déchire, avec 2 c'est plus facile). Etaler 1/5 du mélange dessus et roulez la feuille sur elle même en cigare.",
+        "Prenez un petit moule à tarte (le mien fait 23 cm en tout) et le huiler avec le mélange beurre/huile à l'aide d'un pinceau. Poser votre cigare de filo dedans en le roulant et répétez l'opération avec les autres feuilles. A chaque fois, posez les bout à bout dans le plat de manière à obtenir un escargot (en principe à la fin il ne reste plus de place).",
+        "Finir d'étaler le beurre/huile, au pinceau, généreusement sur cet escargot dessus et sur les cotés, comme vous pouvez (la matière grasse va s'incorporer tout seule pendant la cuisson, mais ne la zappez pas, c'est ce qui fera le croustillant)."
       ],
-      "img": "img/illus/bulgarie-001.jpg"
+      "img": "https://static.750g.com/images/1200-675/a0ce69870ad4d540dd1eccdbcee84b31/la-banitza.png",
+      "url": "https://www.750g.com/la-banitza-r56397.htm"
     },
     {
       "id": "bulgarie:002",
@@ -13408,32 +13534,36 @@
     },
     {
       "id": "afrique:005",
-      "t": "Bobotie (Hachis au Curry d'Afrique du Sud)",
-      "cat": "Afrique, Plat",
-      "desc": "Plat national sud-africain : hachis de bœuf au curry, chutney et raisins, recouvert d'une couverture d'œufs et lait dorée au four.",
-      "min": 65,
+      "t": "Bobotie d'Afrique du Sud",
+      "cat": "Afrique, Plat, Plat mijoté",
+      "desc": "Une recette familiale sud africaine.\n\n📌 Recette 750g de Marie Claire Saint Maux du blog Un demi siècle de recettes.",
+      "min": 50,
       "serv": "4 personnes",
       "ing": [
-        "600 g de viande hachée de bœuf",
-        "2 oignons",
-        "2 cs de curry en poudre",
-        "2 cs de chutney de mangue",
-        "2 cs de raisins secs",
-        "2 cs de vinaigre",
-        "50 g d'amandes effilées",
-        "feuilles de laurier",
-        "2 œufs",
-        "250 ml de lait",
-        "sel"
+        "2 c à s de pignons grillés",
+        "Une poignée de feuille de curry (Murraya Kœnigii)",
+        "3 œufs",
+        "30 cl de crème fraîche",
+        "2 c à s de vinaigre",
+        "1 c à s de confiture d'abricots",
+        "2 tranches de pain de mie",
+        "2 oignons hachés",
+        "2 c à s d'huile d'olive",
+        "15g de poudre de curry de bonne qualité",
+        "800g de haché de porc",
+        "Bœuf"
       ],
       "steps": [
-        "Faire revenir oignons, ajouter viande et curry.",
-        "Incorporer chutney, raisins, vinaigre, amandes.",
-        "Verser dans un plat à gratin avec les feuilles de laurier.",
-        "Battre œufs et lait, verser sur le dessus.",
-        "Cuire au four 160°C 40 min. Servir avec riz au curcuma."
+        "Faire tremper la mie de pain et l'essorer.",
+        "Mettre une casserole sur le feu, y faire chauffer l'huile pour y dorer la viande. L'écraser à la fourchette en la retournant constamment. Ajouter le curry, la confiture et le vinaigre. Saler et poivrer.",
+        "Quand la viande est cuite la transférer dans un plat à gratin.",
+        "Faire griller les pignons dans une poêle sans matière grasse.",
+        "Battre la crème fraîche avec les oeufs, saler et poivrer. Verser cette préparation sur la viande.",
+        "Parsemer de feuilles de curry. Cuire au four jusqu'à ce que la crème soit consistante.",
+        "Garnir avec les pignons. Servir avec du riz jaune et une salade."
       ],
-      "img": "img/illus/afrique-005.jpg"
+      "img": "https://static.750g.com/images/1200-675/b2be275391a82a7a72c78c87fec92e1d/bobotie-d-afrique-du-sud.png",
+      "url": "https://www.750g.com/bobotie-r51902.htm"
     },
     {
       "id": "afrique:006",
@@ -14633,27 +14763,36 @@
     },
     {
       "id": "wrap:033",
-      "t": "Wrap Viande & Avocat",
+      "t": "Wrap poulet avocat",
       "cat": "Wrap, Apéritif",
-      "desc": "Version fraîche et gourmande : bœuf haché, avocat crémeux, cheddar et citron vert.",
-      "min": 20,
-      "serv": "2 personnes",
+      "desc": "Vous cherchez une recette de wrap pour un pique-nique ou un déjeuner sur le pouce avec vos collègues de bureau ? Cette recette avec des morceaux d'escalopes de poulet et des lamelles d'avocat est un jeu d'enfant à préparer. Pour donner un peu de crémeux à ce wrap, vous allez tartiner votre tortilla avec du fromage frais nature ou bien aromatisé avec des herbes.\n\n📌 Recette 750g de 750g, notée 4,9/5 sur 90 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
       "ing": [
-        "2 tortillas",
-        "250 g de viande hachée",
-        "1 avocat écrasé",
-        "100 g de cheddar râpé",
-        "jus d'½ citron vert",
-        "sel, poivre"
+        "2 poignée de pousses de roquette",
+        "4 cuillères à soupe de graine de grenade fraîche",
+        "2 avocats",
+        "4 cuillères à soupe de fromage frais",
+        "2 escalope de poulet",
+        "4 galettes de blé"
       ],
       "steps": [
-        "Faire dorer la viande hachée dans une poêle avec l'oignon émincé.",
-        "Assaisonner et ajouter les garnitures selon la variante.",
-        "Chauffer les tortillas 30 s dans une poêle ou au micro-ondes.",
-        "Garnir, rouler en serrant bien. Couper en deux en diagonale.",
-        "Optionnel : faire griller le wrap fermé 2 min de chaque côté pour le sceller."
+        "Réchauffez les wraps.",
+        "Dans une poêle antiadhésive, faites fondre une noisette de beurre avec quelques gouttes d'huile de tournesol.",
+        "Faites revenir le poulet à feu doux.",
+        "Laissez tiédir.",
+        "Découpez le poulet en lanières.",
+        "Enlevez la peau de l'avocat.",
+        "Coupez-le en grosses lanières.",
+        "Déposez le wrap sur une planche à découper.",
+        "Tartinez un tiers avec une cuillère à soupe de fromage frais.",
+        "Disposez dessus les lanières d'avocat et de poulet, les pousses d'épinards ainsi que les graines de grenades.",
+        "Roulez le wrap.",
+        "Collez la dernière partie avec une pointe de fromage frais",
+        "Dégustez bien frais."
       ],
-      "img": "img/illus/wrap-033.jpg"
+      "img": "https://static.750g.com/images/1200-675/default/placeholder-img-default-emerald.png",
+      "url": "https://www.750g.com/wraps-de-printemps-au-st-moret-r-r83588.htm"
     },
     {
       "id": "wrap:034",
@@ -15186,26 +15325,28 @@
     },
     {
       "id": "omelette:006",
-      "t": "Omelette Chèvre & Jambon",
-      "cat": "Omelette, Plat",
-      "desc": "Omelette fondante au chèvre et jambon, avec un filet de crème fraîche pour plus d'onctuosité.",
-      "min": 10,
-      "serv": "2 personnes",
+      "t": "Omelette à la roquette et au fromage de chèvre",
+      "cat": "Omelette, Plat, Œufs",
+      "desc": "C'est assez rare quand je fais des omelettes... je n'en raffole pas ;-) Mais comme il me restait du chèvre et de la roquette... je me suis dit : pourquoi pas ? Et ma foi, c'était bien bon :-)\n\n📌 Recette 750g de Communauté 750g.",
+      "min": 20,
+      "serv": "1 personne",
       "ing": [
         "4 œufs",
-        "100 g de jambon",
-        "100 g de fromage de chèvre en tranches",
-        "2 cs de crème fraîche",
-        "beurre",
-        "sel, poivre"
+        "3 c à s de lait",
+        "1 bûchette de chèvre",
+        "Quelques feuilles de roquette",
+        "1 oignon pas trop gros",
+        "Sel",
+        "Poivre noir",
+        "Huile d'olive"
       ],
       "steps": [
-        "Battre œufs et crème fraîche avec sel et poivre.",
-        "Verser dans la poêle beurrée chaude.",
-        "Disposer jambon et rondelles de chèvre.",
-        "Plier et servir dès que le chèvre commence à fondre."
+        "Rincez la roquette et épongez-la délicatement. Coupez le fromage de chèvre en tranches Pelez et émincez l'oignon en rondelles, faites-les revenir dans une poêle avec un peu d'huile d'olive jusqu'à ce qu'elles deviennent translucides...",
+        "Battez les oeufs avec le lait, salez, poivrez et versez dans la poêle sur les oignons. Laissez cuire l'omelette selon votre goût, ajoutez les tranches de fromage de chèvre et la roquette. Laissez encore cuire 1 ou 2 minutes pour que le fromage fonde légèrement.",
+        "Servez immédiatement en poivrant encore un peu et ajoutez quelques gouttes de crème de balsamique si vous aimez..."
       ],
-      "img": "img/illus/omelette-006.jpg"
+      "img": "https://static.750g.com/images/1200-675/d0e4c7c143d409e21673201c7d841528/omelette-a-la-roquette-et-au-fromage-de-chevre.jpg",
+      "url": "https://www.750g.com/omelette-a-la-roquette-et-au-fromage-de-chevre-r100227.htm"
     },
     {
       "id": "omelette:007",
@@ -15235,26 +15376,30 @@
     },
     {
       "id": "omelette:008",
-      "t": "Omelette Saumon & Fromage Frais",
-      "cat": "Omelette, Plat",
-      "desc": "Omelette raffinée au saumon fumé et fromage frais, parsemée de ciboulette fraîche.",
+      "t": "Omelette aux 2 saumons",
+      "cat": "Omelette, Plat, Œufs",
+      "desc": "L'omelette aux deux saumons ou l'art d'agrémenter les restes...Un petit reste de saumon frais du midi, quelques œufs cassés, une petite sauce pour accompagner le tout et le tour est joué.\n\n📌 Recette 750g de Elisah du blog Aux plaisirs Culin'air de Marie.",
       "min": 10,
       "serv": "2 personnes",
       "ing": [
-        "4 œufs",
-        "80 g de saumon fumé en morceaux",
-        "60 g de fromage frais (Saint-Moret ou Philadelphia)",
-        "ciboulette fraîche",
-        "beurre",
-        "sel, poivre"
+        "2 grandes tranches de saumon fumé",
+        "100 g de saumon frais",
+        "2 c. à s. de crème liquide",
+        "4 oeufs",
+        "Sel",
+        "Poivre",
+        "1 bouquet de ciboulette",
+        "Persil",
+        "1 échalote",
+        "2 c. à s. de fromage frais"
       ],
       "steps": [
-        "Battre les œufs légèrement assaisonnés.",
-        "Verser dans la poêle beurrée à feu moyen.",
-        "Déposer saumon, cuillerées de fromage frais et ciboulette.",
-        "Plier baveuse et servir."
+        "Battre les oeufs au fouet puis ajouter la crème, sel, poivre. Graisser une poêle et verser l'omelette, ajouter le saumon frais déjà cuit et lorsque l'omelette est presque cuite ajouter le saumon fumé en lamelles.",
+        "Pendant ce temps-là, préparer la sauce : mélanger le fromage, l'échalote émincée, les herbes hachées, sel et poivre.",
+        "Servir l'omelette avec la crème. Bon appétit..."
       ],
-      "img": "img/illus/omelette-008.jpg"
+      "img": "https://static.750g.com/images/1200-675/385932f8a6a6bf028f6c5deea231a59f/omelette-aux-2-saumons.png",
+      "url": "https://www.750g.com/omelette-aux-2-saumons-r38178.htm"
     },
     {
       "id": "omelette:009",
@@ -15511,29 +15656,26 @@
     },
     {
       "id": "cocotte:007",
-      "t": "Œuf Cocotte Lardons & Champignons",
-      "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte forestier aux lardons rissolés et champignons sautés.",
-      "min": 25,
+      "t": "Œufs cocotte aux lardons",
+      "cat": "Œuf cocotte, Entrée, Œufs",
+      "desc": "Entrée simple et rapide\n\n📌 Recette 750g de laura73.",
+      "min": 20,
       "serv": "2 personnes",
       "ing": [
-        "4 œufs",
-        "4 cs de crème fraîche",
-        "80 g de lardons fumés",
-        "150 g de champignons sautés",
-        "sel, poivre",
-        "beurre",
-        "persil"
+        "Sel",
+        "Poivre",
+        "Fromage râpé",
+        "150 g de lardons fumés allumettes",
+        "4 c. à s. de crème fraîche épaisse",
+        "2 oeufs"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Préchauffez votre four à 200°C (th.6-7). Faire revenir les allumettes de lardons.",
+        "Mettre 2 cuillères à soupe de crème fraîche épaisse, les allumettes de lardons et le fromage râpé dans les cocottes. Bien mélanger.",
+        "Casser l'oeuf par dessus la préparation. Recouvrir la cocotte. Enfournez pendant environ 10 minutes (le jaune ne doit pas être cuit). Saler et poivrer votre oeuf avant de servir."
       ],
-      "img": "img/illus/cocotte-007.jpg"
+      "img": "https://static.750g.com/images/1200-675/15d4bb58470550e23e3d8b106eed26f2/oeuf-en-cocotte.jpeg",
+      "url": "https://www.750g.com/oeuf-en-cocotte-r70640.htm"
     },
     {
       "id": "cocotte:008",
@@ -15768,29 +15910,27 @@
     },
     {
       "id": "cocotte:017",
-      "t": "Œuf Cocotte Saumon, Chèvre & Asperges",
-      "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte printanier au saumon fumé, chèvre crémeux et pointes d'asperges.",
-      "min": 22,
-      "serv": "2 personnes",
+      "t": "Œufs cocotte au saumon fumé",
+      "cat": "Œuf cocotte, Entrée, Œufs",
+      "desc": "Petites cocotte sympa et facile !\n\n📌 Recette 750g de mylolo38.",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
-        "4 œufs",
-        "4 cs de crème fraîche",
-        "80 g de saumon fumé",
-        "60 g de fromage de chèvre",
-        "6 pointes d'asperges cuites",
-        "sel, poivre",
-        "beurre"
+        "20 g de beurre",
+        "5 mélange 5 baies",
+        "Estragon haché",
+        "4 c. à s. de crème fraîche liquide",
+        "50 g de saumon fumé",
+        "4 oeufs"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Préchauffer le four 180°c, et mettre sur la grille un plat à gratin contenant de l'eau (2-3cm)",
+        "Beurrer les ramequins et mettre du mélange 5 baies au fond.",
+        "Déposer un peu de saumon dans les ramequins, casser un oeuf dessus, puis disposer à nouveau du saumon. Ajouter une cuillère de crème fraîche dans chaque ramequins et parsemer d'estragon haché.",
+        "Mettre les ramequins dans le bain marie au four et cuire ainsi 10 minutes."
       ],
-      "img": "img/illus/cocotte-017.jpg"
+      "img": "https://static.750g.com/images/1200-675/191c141efacf7eca5181f1bdd61c89e1/oeufs-cocotte-au-saumon-fume.png",
+      "url": "https://www.750g.com/oeufs-cocotte-au-saumon-fume-r47766.htm"
     },
     {
       "id": "cocotte:018",
@@ -17539,29 +17679,31 @@
     },
     {
       "id": "cakesale:015",
-      "t": "Cake Salé Courgette Parmesan Tomates Séchées",
+      "t": "Cake courgette feta et tomates séchées moellissime",
       "cat": "Entrée, Cake salé",
-      "desc": "Cake savoureux aux courgettes, parmesan et tomates séchées concentrées",
-      "min": 60,
-      "serv": 8,
+      "desc": "Un cake extra moelleux, non gras et plein de belles saveurs estivales. Idéal pour les brunchs et autres slunchs\n\n📌 Recette 750g de tellou, notée 3,9/5 sur 28 avis (décembre 2026).",
+      "min": 75,
+      "serv": null,
       "ing": [
+        "2 courgettes (petites) ou jusqu'à 3 petites courgettes",
+        "200 g de feta",
+        "200 g de farine",
+        "20 cl de lait concentré non sucré",
         "3 oeufs",
-        "150 ml lait",
-        "100 ml huile d'olive",
-        "200 g farine",
-        "1 sachet levure",
-        "2 courgettes râpées",
-        "80 g parmesan râpé",
-        "80 g tomates séchées",
-        "sel, poivre"
+        "60 g de tomates séchées",
+        "2 c. à c. de basilic haché",
+        "1 sachet de levure chimique",
+        "Sel",
+        "Poivre"
       ],
       "steps": [
-        "Râper les courgettes et bien les égoutter.",
-        "Mélanger oeufs, lait, huile, farine, levure, parmesan. Assaisonner.",
-        "Incorporer courgettes et tomates séchées coupées.",
-        "Cuire au four 180°C 45-50 min."
+        "Préchauffer le four à 180°. Dans une poêle, faire revenir dans un peu d'huile d'olive, les courgettes épluchées et découpées en dés.",
+        "Battre les oeufs et le lait concentré ensemble. Ajouter la farine et la levure.",
+        "Saler et poivrer. Ajouter la feta coupée en dés, les tomates grossièrement coupées et enfin les courgettes.",
+        "Verser la pâte dans un moule à cake chemisé de papier sulfurisé et enfourner pendant 45mn environ. Laisser refroidir avant de démouler puis déguster!"
       ],
-      "img": "img/illus/cakesale-015.jpg"
+      "img": "https://static.750g.com/images/1200-675/a866b30da3ffbffee33dcc89d10bfd4c/cake-courgette-feta-et-tomates-sechees-moellissime.jpg",
+      "url": "https://www.750g.com/cake-courgette-feta-et-tomates-sechees-moellissime-r17481.htm"
     },
     {
       "id": "cakesale:016",
@@ -17643,55 +17785,59 @@
     },
     {
       "id": "cakesale:019",
-      "t": "Cake Salé Crevettes Curry Coriandre",
+      "t": "Cake aux crevettes, tomates séchées et coriandre",
       "cat": "Entrée, Cake salé",
-      "desc": "Cake exotique aux crevettes, curry doux et coriandre fraîche",
-      "min": 60,
-      "serv": 8,
+      "desc": "Ce cake est une valeur sûre à l'heure de l'apéro. De nouvelles saveurs sont proposées dans ce cake.\n\n📌 Recette 750g de Gariguette, notée 4,1/5 sur 8 avis (décembre 2026).",
+      "min": 70,
+      "serv": "6 personnes",
       "ing": [
+        "1 tasse à café de lait",
+        "1 tasse à café d'huile d'olive",
+        "200 g de gruyère râpé",
+        "1 sachet de levure",
         "3 oeufs",
-        "150 ml lait",
-        "100 ml huile",
-        "200 g farine",
-        "1 sachet levure",
-        "200 g crevettes décortiquées",
-        "1 c. à c. curry doux",
+        "4 pétales de tomates séchées",
         "1 bouquet de coriandre",
-        "sel, poivre"
+        "100 g de farine",
+        "200 g de crevettes"
       ],
       "steps": [
-        "Poêler rapidement les crevettes avec le curry 2 min. Laisser refroidir.",
-        "Mélanger oeufs, lait, huile, farine, levure. Assaisonner.",
-        "Incorporer crevettes et coriandre ciselée.",
-        "Cuire au four 180°C 45-50 min."
+        "Décortiquez les crevettes et les émincer en petits dés. Découpez les tomates séchées en petits cubes. Hachez la coriandre. Réserver.",
+        "Dans un saladier, mélangez la farine, les œufs, la levure, le lait, l'huile, le gruyère. Ajoutez les crevettes, les tomates et la coriandre.",
+        "Préchauffez le four à 180°C. Beurrez un moule à cake et versez dedans la préparation. Cuire pendant 50 minutes dans un bain-marie.",
+        "Vérifiez la cuisson en piquant avec une lame de couteau : si elle est sèche, c'est prêt sinon prolongez la cuisson. Démoulez et laissez refroidir sur une grille.",
+        "Tranchez le cake en tranches et ou en cubes, accompagné de cure-dents apéritifs."
       ],
-      "img": "img/illus/cakesale-019.jpg"
+      "img": "https://static.750g.com/images/1200-675/ba094f571b781e71c68975b08653d0fd/cake-aux-crevettes-tomates-sechees-et-coriandre.jpeg",
+      "url": "https://www.750g.com/cake-aux-crevettes-tomates-sechees-et-coriandre-r86901.htm"
     },
     {
       "id": "cakesale:020",
-      "t": "Cake Salé Épinards Ricotta Pignons",
+      "t": "Cake chèvre-épinards-pignons",
       "cat": "Entrée, Cake salé",
-      "desc": "Cake fondant aux épinards, ricotta crémeuse et pignons de pin grillés",
-      "min": 60,
-      "serv": 8,
+      "desc": "Un cake tout vert au coeur fondant de chèvre. Les pignons apportent la petite touche craquante !\n\n📌 Recette 750g de Alexanne du blog Les Bonheurs d'Anne & Alex.",
+      "min": 65,
+      "serv": "6 personnes",
       "ing": [
-        "3 oeufs",
-        "150 ml lait",
-        "80 ml huile",
-        "200 g farine",
-        "1 sachet levure",
-        "150 g épinards cuits et essorés",
-        "150 g ricotta",
-        "50 g pignons de pin",
-        "sel, poivre, muscade"
+        "1 sachet de levure chimique",
+        "1 grosse poignée de pignon de pin",
+        "Noix de muscade",
+        "Sel",
+        "½ bûche de bûchette de chèvre",
+        "250 g d'epinards",
+        "2 oeufs",
+        "10 cl de lait",
+        "1 c. à s. d'huile d'olive",
+        "180 g de farine"
       ],
       "steps": [
-        "Faire revenir les épinards, égoutter soigneusement. Griller les pignons à sec.",
-        "Mélanger oeufs, lait, huile, ricotta, farine, levure. Assaisonner avec muscade.",
-        "Incorporer épinards et pignons.",
-        "Cuire au four 180°C 45-50 min."
+        "Dans un saladier, battre légèrement les oeufs avec l'huile et le lait.",
+        "Ajouter la farine, la levure puis les épinards et assaisonner de sel et muscade. Verser la moitié de ce mélange dans un moule à cake (21 cm), parsemer de petits morceaux de chèvre et ajouter le reste du mélange.",
+        "Dans une poêle, faire griller les pignons de pin à sec pour développer leur arôme et les répartir sur le cake.",
+        "Faire cuire 45 minutes au four préchauffé à 180°C. Avant de démouler, laisser le cake refroidir un peu."
       ],
-      "img": "img/illus/cakesale-020.jpg"
+      "img": "https://static.750g.com/images/1200-675/6ebefdd2e22433875ab502854242af6f/cake-chevre-epinards-pignons.png",
+      "url": "https://www.750g.com/cake-chevre-epinards-pignons-r52454.htm"
     },
     {
       "id": "cakesale:021",
@@ -17919,24 +18065,25 @@
     },
     {
       "id": "oeuf:001",
-      "t": "Oeufs Brouillés Crémeux Maison",
-      "cat": "Préparation Oeuf, Plat",
-      "desc": "Oeufs brouillés soyeux et crémeux, cuits à feu doux avec beurre et crème fraîche",
+      "t": "Œufs brouillés à la ciboulette",
+      "cat": "Œufs, Plat",
+      "desc": "Une bonne idée pour changer des omelettes, c'est plus crémeux, plus fondant, un vrai régal avec une tartine et une salade!\n\n📌 Recette 750g de Ciboulette, notée 4,5/5 sur 41 avis (décembre 2026).",
       "min": 10,
-      "serv": 2,
+      "serv": "2 personnes",
       "ing": [
-        "4 oeufs",
-        "20 g beurre",
-        "2 c. à s. crème fraîche",
-        "sel, poivre"
+        "Sel",
+        "Poivre",
+        "1 botte de ciboulette",
+        "1 c. à s. de crème fraîche épaisse",
+        "6 oeufs"
       ],
       "steps": [
-        "Casser les oeufs dans une casserole froide avec le beurre. Assaisonner.",
-        "Cuire à feu très doux en remuant constamment avec une spatule.",
-        "Retirer du feu dès que les oeufs commencent à prendre – ils continueront à cuire.",
-        "Incorporer la crème fraîche hors du feu pour stopper la cuisson. Servir immédiatement."
+        "Ciselez la ciboulette.",
+        "Battez les oeufs dans un saladier. Ajoutez la crème fraîche, 3 cuillères à soupe de ciboulette, le sel et le poivre puis mélangez.",
+        "Versez le tout dans une poêle et faites cuire sur feu très doux en remuant régulièrement jusqu'à l'obtention d'une texture crémeuse qui vous convienne."
       ],
-      "img": "img/illus/oeuf-001.jpg"
+      "img": "https://static.750g.com/images/1200-675/23cd645378df5496fa737b25b21ca8b4/oeufs-brouilles-a-la-ciboulette.jpg",
+      "url": "https://www.750g.com/oeufs-brouilles-a-la-ciboulette-r91648.htm"
     },
     {
       "id": "oeuf:002",
@@ -18192,52 +18339,57 @@
     },
     {
       "id": "oeuf:011",
-      "t": "Omelette Espagnole Traditionnelle",
-      "cat": "Préparation Oeuf, Plat",
-      "desc": "La tortilla española authentique : oeufs, pommes de terre et oignon, épaisse et moelleuse",
-      "min": 40,
-      "serv": 4,
+      "t": "La tortilla espagnole traditionnelle",
+      "cat": "Œufs, Plat, Omelette",
+      "desc": "Recette traditionnelle de la tortilla espagnole qui me vient de ma mère.\n\n📌 Recette 750g de Birouchka.",
+      "min": 50,
+      "serv": "2 personnes",
       "ing": [
-        "6 oeufs",
-        "4 pommes de terre",
-        "1 oignon",
-        "150 ml huile d'olive",
-        "sel"
+        "1 petite poignée de sel",
+        "½ verre d'huile d'olive",
+        "4 oeufs",
+        "2 oignons",
+        "6 pommes de terre moyennes"
       ],
       "steps": [
-        "Éplucher et couper les pommes de terre et l'oignon en fines tranches.",
-        "Cuire à feu doux dans l'huile d'olive 20 min jusqu'à tendreté. Égoutter.",
-        "Battre les oeufs avec sel, incorporer les pommes de terre et oignon.",
-        "Cuire dans une poêle huilée à feu moyen 5 min, retourner avec une assiette et cuire l'autre face 3-5 min."
+        "Peler les pommes de terre et les oignons. Couper les pommes de terre en rondelles fines et les oignons. Saler le tout.",
+        "Dans une poêle, faire chauffer l'huile d'olive et y faire revenir les pommes de terre et les oignons durant 20 à 25 minutes à couvert. Les pommes de terre doivent être dorées et grossièrement écrasées à l'aide d'une cuillère en bois par ex.",
+        "Pendant ce temps, battre les oeufs en omelette. Lorsque les pommes de terre sont cuites, les plonger dans cette omelette et les laisser s'imbiber quelques minutes.",
+        "Remettre le tout dans la poêle chaude et laisser cuire à feu assez vif durant environ 7 minutes, en mélangeant bien l'omelette au départ, puis sans y toucher par la suite. seuls les bords doivent être légèrement décollés durant la cuisson. La première face est cuite lorsque la tortilla se tient bien en un seul morceau et se détache facilement.",
+        "Se servir alors d'une assiette pour la retourner (ou la faire sauter pour les plus téméraires) et la cuire 5 minutes de mieux sur l'autre côté. La tortilla est meilleure lorsqu'elle est juste cuite à coeur, encore moelleuse."
       ],
-      "img": "img/illus/oeuf-011.jpg"
+      "img": "https://static.750g.com/images/1200-675/bf9f731ed95bbdc525a6b8858c8fcb5d/la-tortilla-espagnole-traditionnelle.png",
+      "url": "https://www.750g.com/la-tortilla-espagnole-r83321.htm"
     },
     {
       "id": "oeuf:012",
-      "t": "Shakshuka Tomate Épicée",
-      "cat": "Préparation Oeuf, Plat",
-      "desc": "Oeufs pochés dans une sauce tomate épicée aux poivrons, recette du Moyen-Orient",
-      "min": 30,
-      "serv": 4,
+      "t": "Chakchouka ou Tchakchouka (Poêlée de poivrons grillés et tomates à l’œuf)",
+      "cat": "Œufs, Plat",
+      "desc": "Ce plat berbère que l’on retrouve dans tous les pays du maghreb est devenu très tendance dans ces dernières années. Contrairement à ce que l’on pourrait imaginer, c’est un grand classique des petits déjeuners et il se mange avec du pain. Il se prépare avec des poivrons et des tomates fraîches ou de la pulpe de tomates en boîte.\n\n📌 Recette 750g de Pascale Weeks.",
+      "min": 85,
+      "serv": "4 personnes",
       "ing": [
-        "6 oeufs",
-        "400 g tomates concassées",
-        "2 poivrons rouges",
-        "1 oignon",
-        "2 gousses d'ail",
-        "1 c. à c. cumin",
-        "1 c. à c. paprika",
-        "huile d'olive",
-        "sel, poivre",
-        "persil ou coriandre"
+        "4 tomates",
+        "4 poivrons",
+        "4 oeufs",
+        "3 gousses d'ail",
+        "3 branches de persil plat",
+        "2 c. à s. de concentré de tomates",
+        "Huile d'olive",
+        "Cumin en poudre",
+        "Paprika",
+        "Piment de Cayenne ou poivre de Cayenne",
+        "Sel",
+        "Poivre"
       ],
       "steps": [
-        "Faire revenir oignon et poivrons émincés 5 min dans l'huile d'olive.",
-        "Ajouter ail, cumin, paprika, tomates concassées. Mijoter 15 min.",
-        "Creuser des puits dans la sauce, y casser les oeufs délicatement.",
-        "Couvrir et cuire 8-10 min jusqu'à ce que les blancs soient pris. Parsemer d'herbes fraîches."
+        "Mettez les poivrons sur une plaque de cuisson et enfournez à 200°C pendant une quarantaine de minutes, en les retournant à mi-cuisson. Ils doivent être bien grillés. Mettez-les dans un grand bol et recouvrez d’une assiette. Laissez tiédir puis pelez les poivrons après avoir retiré le chapeau et les graines. Coupez la chair en lanières.",
+        "Pendant la cuisson des poivrons, retirez le pédoncule des tomates et pelez-les, soit à l’aide d’un couteau économe spécial peaux fines, soit en les plongeant dans de l’eau bouillante pendant 10 secondes. Coupez la chair en dés.",
+        "Faites chauffer 4 cuillères à soupe d’huile dans une grande poêle. Ajoutez les gousses d’ail pelées et râpées, 1 cuillère à café de cumin, 1 cuillère à café de paprika et quelques pincées de piment de cayenne. Ajoutez les dés de tomates, mélangez et faites revenir 5 minutes. Ajoutez les lanières de poivrons, le concentré de tomates, salez et mélangez. Faites mijoter pendant une vingtaine de minutes, vous devez avoir quelque chose de compoté.",
+        "Creusez 4 trous à l’aide d’une cuillère et cassez les oeufs dans chaque trou. Couvrez d’un couvercle et faites cuire pendant quelques minutes, jusqu’à ce que le blanc soit pris et le jaune encore un peu coulant. Poivrez, ajoutez le persil plat ciselé et servez avec du pain."
       ],
-      "img": "img/illus/oeuf-012.jpg"
+      "img": "https://static.750g.com/images/1200-675/5e52a38d9cec440115857bdc2604be5e/adobestock-202875196.jpeg",
+      "url": "https://www.750g.com/chakchouka-ou-tchakchouka-poelee-de-poivrons-grilles-et-tomates-a-l-oeuf-r207740.htm"
     },
     {
       "id": "mocktail:001",
@@ -18266,25 +18418,27 @@
     },
     {
       "id": "mocktail:002",
-      "t": "Virgin Piña Colada",
+      "t": "Pina Colada sans alcool",
       "cat": "Cocktail sans alcool",
-      "desc": "Piña Colada sans alcool crémeuse ananas et coco, exotique et gourmande",
+      "desc": "Vous cherchez une idée de cocktail sans alcool pour trinquer avec vos invités ? Cette recette de virgin pina colada tombe à pic car elle ne contient pas une goutte de rhum ! Pour réussir cette boisson, vous avez besoin de trois ingrédients : du jus d'ananas, du jus d'orange et du lait de coco.Tout d'abord, vous allez remplir la moitié du shaker avec des glaçons.\n\n📌 Recette 750g de Caraïbos, notée 3,9/5 sur 33 avis (décembre 2026).",
       "min": 5,
-      "serv": 2,
+      "serv": "4 personnes",
       "ing": [
-        "200 ml jus d'ananas",
-        "100 ml lait de coco",
-        "50 ml crème de coco",
-        "glaçons",
-        "ananas frais pour décorer"
+        "4 cl de jus d'ananas Caraïbos",
+        "4 cl de jus d'orange Caraïbos",
+        "4 cl de lait de coco"
       ],
       "steps": [
-        "Mettre jus d'ananas, lait de coco, crème de coco et glaçons dans un blender.",
-        "Mixer jusqu'à obtenir une texture crémeuse et homogène.",
-        "Verser dans des grands verres.",
-        "Décorer d'ananas frais et d'une paille."
+        "Remplir à demi un shaker avec des glaçons.",
+        "Verser les ingrédients le jus d'ananas, le jus d'orange et le lait de coco.",
+        "Frapper.",
+        "Râper de la noix de coco en copeaux.",
+        "Mettre le morceau d'ananas sur le coin du verre.",
+        "Saupoudrez la boisson avec les copeaux de noix de coco.",
+        "Déguster."
       ],
-      "img": "img/illus/mocktail-002.jpg"
+      "img": "https://static.750g.com/images/1200-675/3937631481637bac4f2ca3412a992551/adobestock-611491632.jpeg",
+      "url": "https://www.750g.com/virgin-colada-r73865.htm"
     },
     {
       "id": "mocktail:003",
@@ -18927,25 +19081,24 @@
     },
     {
       "id": "samoussa:006",
-      "t": "Samoussas Poire Chocolat",
-      "cat": "Samoussa, Apéritif",
-      "desc": "Samoussas sucrés poire fondante et chocolat noir, dessert croustillant",
-      "min": 20,
-      "serv": 4,
+      "t": "Samoussas poires chocolat",
+      "cat": "Samoussa, Dessert",
+      "desc": "Une recette pleine de douceur qui peut être faite avec du chocolat au lait ou du chocolat noir\n\n📌 Recette 750g de Les douceurs d'ema et tom du blog 'Les douceurs d'Ema et Tom', notée 3,9/5 sur 17 avis (décembre 2026).",
+      "min": 30,
+      "serv": "8 personnes",
       "ing": [
-        "4 feuilles de brick",
-        "1 poire",
-        "80 g chocolat noir",
-        "1 c. à c. sucre glace",
-        "beurre fondu"
+        "1 beurre fondu",
+        "Pépite caramélisée",
+        "Chocolat au lait",
+        "1 boite de poire au sirop",
+        "8 feuilles de brick ou à pastilla"
       ],
       "steps": [
-        "Éplucher et couper la poire en petits dés. Casser le chocolat en morceaux.",
-        "Mélanger poire et chocolat. Répartir sur les feuilles de brick.",
-        "Former les samoussas en triangle, badigeonner de beurre fondu.",
-        "Cuire au four 180°C 15 min. Saupoudrer de sucre glace."
+        "Coupez les feuilles de brick en 2, les badigeonnez avec un peu de beurre fondu. Pliez le bord rond sur le droit de manière à avoir un rectangle. Mettre à une extrémité 3-4 carrés de poire, 2 morceaux de chocolat et un peu de pépites. Repliez le tout en triangle.",
+        "Mettre à cuire 10 minutes dans un four préchauffé à 180°C (th 6)."
       ],
-      "img": "img/illus/samoussa-006.jpg"
+      "img": "https://static.750g.com/images/1200-675/84024a743aa65470e1ec0395fbf718c3/samoussas-poires-chocolat.jpeg",
+      "url": "https://www.750g.com/samoussas-poires-chocolat-r71780.htm"
     },
     {
       "id": "samoussa:007",
@@ -19183,25 +19336,28 @@
     },
     {
       "id": "crepe:003",
-      "t": "Crêpe Salée Chèvre Miel Noix",
-      "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe raffinée au fromage de chèvre, miel et noix croquantes",
-      "min": 15,
-      "serv": 4,
+      "t": "Galette au chèvre, miel et noix",
+      "cat": "France, Crêpe salée, Plat, Europe",
+      "desc": "Une délicieuse galette assez classique mais qui ravie les amateurs de sucré-salé!\n\n📌 Recette 750g de Pauline du blog On nem, on riz.",
+      "min": 30,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "150 g fromage de chèvre",
-        "2 c. à s. miel",
-        "60 g cerneaux de noix",
-        "roquette (facultatif)"
+        "1 c à s de persil",
+        "Sel",
+        "Poivre",
+        "4 filets de miel",
+        "4 noix",
+        "1 bûche de chèvre",
+        "4 galettes de sarrasin"
       ],
       "steps": [
-        "Émietter le fromage de chèvre sur chaque crêpe.",
-        "Parsemer de noix concassées.",
-        "Arroser d'un filet de miel.",
-        "Plier en quatre, réchauffer 2 min à la poêle. Garnir de roquette."
+        "Préchauffez le four sur position grill.",
+        "Cassez les noix et coupez la bûche de chèvre en rondelles.",
+        "Pour chaque galette : pliez les bords de façon à former un carré. Déposez 3 rondelles de chèvre, parsemez de morceaux de noix, de persil, salez et poivrez. Enfournez jusqu'à ce que le chèvre soit fondu.",
+        "Sortez les galettes et nappez-les d'un filet de miel. Servez aussitôt avec une salade."
       ],
-      "img": "img/illus/crepe-003.jpg"
+      "img": "https://static.750g.com/images/1200-675/86fa3c82896780bd2f15f7c175dd6a39/galette-au-chevre-miel-et-noix.jpg",
+      "url": "https://www.750g.com/galette-au-chevre-miel-et-noix-r47969.htm"
     },
     {
       "id": "crepe:004",
@@ -19378,26 +19534,38 @@
     },
     {
       "id": "crepe:010",
-      "t": "Crêpe Salée Poulet Curry",
-      "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe exotique au poulet mariné au curry et crème fraîche",
-      "min": 20,
-      "serv": 4,
+      "t": "Crêpes Turques au poulet",
+      "cat": "France, Crêpe salée, Plat, Europe",
+      "desc": "De délicieuses crêpes légèrement briochées, au poulet et aux légumes.\n\n📌 Recette 750g de Chef Damien, notée 4,8/5 sur 21 avis (décembre 2026).",
+      "min": 35,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "250 g poulet cuit émincé",
-        "2 c. à c. curry en poudre",
-        "150 ml crème fraîche",
+        "200 g de farine",
+        "20 g de beurre ramolli",
+        "12,5 cl de lait tiède",
+        "10 g de levure de boulanger fraîche",
+        "1 c. à c. de sel",
+        "1 c. à c. de sucre",
+        "200 g de blancs de poulet",
+        "2 gousses d'ail hachées",
         "1 oignon",
-        "beurre"
+        "1 poivron rouge",
+        "1 poivron vert",
+        "½ bouquet de persil haché",
+        "3 c. à s. d'huile d'olive",
+        "1 c. à c. de paprika",
+        "1 c. à c. de gingembre",
+        "Sel",
+        "Poivre"
       ],
       "steps": [
-        "Faire revenir l'oignon dans le beurre. Ajouter le poulet et le curry, cuire 3 min.",
-        "Incorporer la crème fraîche. Laisser mijoter 5 min.",
-        "Garnir les crêpes de ce mélange.",
-        "Plier et réchauffer à la poêle 2 min."
+        "Dans le bol du pétrin ou à la main faites une pâte avec tous les ingrédients, elle doit être ferme et non collante, légèrement élastique. Couvrez et laissez reposer 45 minutes.",
+        "Dans une poêle, faites dorer l'oignon émincé. Ajoutez les poivrons coupés en petits dés, l'ail haché, sel poivre et les épices puis laissez rôtir 2 minutes. Ajoutez le blanc de poulet coupé en petits dés, mélangez. Ajoutez un fond d'eau de temps en temps et laissez mijoter à feu moyen et laissez cuire en remuant de temps en temps jusqu'à l'évaporation du jus. Laissez complètement refroidir.",
+        "Divisez la pâte en 7 boules égales, étalez finement sur le plan de travail en forme de rond. Mettez de la farce d'un côté puis repliez en soudant bien les bords.",
+        "Faites dorer quelques minutes de chaque côté à feu moyen-doux dans une poêle légèrement beurrée."
       ],
-      "img": "img/illus/crepe-010.jpg"
+      "img": "https://static.750g.com/images/1200-675/c9123ef9efe725052312927c90dbea53/img-0485.jpg",
+      "url": "https://www.750g.com/crepes-turques-au-poulet-r202190.htm"
     },
     {
       "id": "crepe:011",
@@ -19554,26 +19722,31 @@
     },
     {
       "id": "crepe:017",
-      "t": "Crêpe Salée Saumon Fumé Avocat",
-      "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe fraîche et délicate saumon fumé, avocat crémeux et citron",
-      "min": 15,
-      "serv": 4,
+      "t": "Galette de sarrasin au saumon fumé",
+      "cat": "France, Crêpe salée, Plat, Europe",
+      "desc": "Voici une recette de galette à base de farine de sarrasin, très savoureuse avec la touche fumée apportée par le saumon.\n\n📌 Recette 750g de Patricia du blog La Table de Pénélope, notée 4,2/5 sur 72 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
       "ing": [
-        "8 crêpes salées",
-        "150 g saumon fumé",
-        "2 avocats mûrs",
-        "jus d'1 citron",
-        "aneth frais",
-        "sel, poivre"
+        "220 g de farine de sarrasin",
+        "120 g de crème fraîche au lait cru",
+        "4 tranches de saumon fumé",
+        "100 g de fromage frais",
+        "2 oeufs (gros)",
+        "20 cl de lait",
+        "10 brins d'aneth",
+        "1 c. à s. d'huile",
+        "20 g de beurre",
+        "Sel",
+        "Poivre"
       ],
       "steps": [
-        "Écraser les avocats avec le jus de citron, sel et poivre.",
-        "Étaler l'avocat sur chaque crêpe.",
-        "Ajouter les tranches de saumon fumé et l'aneth.",
-        "Rouler et servir frais."
+        "Versez la farine de sarrasin dans un saladier et creusez un puits. Dans un bol, battez les œufs, puis versez-les dans le puits. Mélangez bien. Tout en continuant de mélanger, ajoutez 1 pincée de sel, l’huile, le lait et 10 cl d’eau. Fouettez bien et laissez reposer pendant 30 minutes à température ambiante.",
+        "Découpez les tranches de saumon en lamelles. Rincez, séchez et ciselez l’aneth. Dans un bol, mélangez la crème, le fromage frais, l’aneth et un peu de poivre. Conservez un peu de crème nature et d’aneth ciselée si vous le souhaitez pour la décoration.",
+        "Faites cuire les galettes dans une grande poêle, avec à chaque fois une noisette de beurre. Maintenez-les au chaud dans une assiette. Au moment de déguster, remettez une galette dans la poêle beurrée. Étalez le mélange crème/fromage, puis déposez dessus des lamelles de saumon. Salez, poivrez et repliez la galette. Faites de même avec les autres galettes et servez aussitôt."
       ],
-      "img": "img/illus/crepe-017.jpg"
+      "img": "https://static.750g.com/images/1200-675/4f88b59903d70de7087eabd5b926ecda/adobestock-189436696.jpeg",
+      "url": "https://www.750g.com/galette-de-sarrasin-au-saumon-fume-r46797.htm"
     },
     {
       "id": "crepe:018",
@@ -20844,29 +21017,30 @@
     },
     {
       "id": "majorque:013",
-      "t": "Ensaïmada Llisa (Ensaimada Nature)",
-      "cat": "Espagne, Majorque, Dessert, Viennoiserie",
-      "desc": "Le symbole gastronomique de Majorque : brioche en escargot au saindoux, légère et filante, saupoudrée de sucre glace",
-      "min": 240,
-      "serv": 8,
+      "t": "Ensaimada (brioche des Baléares)",
+      "cat": "Espagne, Majorque, Dessert, Viennoiserie, Europe",
+      "desc": "L'ensaimada est une pâtisserie typique de Majorque. Qui se déguste nature où fourré avec la confiture de cheveux d'ange, ou confiture de courge spaghetti . Ayant fait de la confiture de courge spaghetti j'ai fourré ces brioches avec. C'est vraiment très bon, mais comme toutes brioches ça sèche vite.\n\n📌 Recette 750g de Carmencita.",
+      "min": 45,
+      "serv": null,
       "ing": [
-        "1 kg de farine",
-        "250 g de saindoux",
-        "100 g de sucre",
-        "40 g de levure fraîche pressée",
-        "3 œufs",
-        "1 c. à soupe d'huile d'olive",
-        "Sucre glace"
+        "150g de beurre mou",
+        "1 c à s de fleurs d'oranger",
+        "Confiture courge spaghetti",
+        "Sucre glace",
+        "2 œufs",
+        "1 c à c de sel",
+        "2 sachets de levure briochin",
+        "230g de lait tiède",
+        "100g de sucre",
+        "2 c à s d' huile d' olive",
+        "500g de farine"
       ],
       "steps": [
-        "Diluer la levure dans un peu d'eau tiède (ou lait). Dans un bol, faire un puits dans la farine, verser la levure diluée et le sucre. Pétrir pour obtenir une pâte souple. Laisser reposer 2 h dans un endroit tiède jusqu'à doubler de volume.",
-        "Ajouter les œufs un par un, avec de la farine si nécessaire, en pétrissant bien. Former une pâte consistante et laisser reposer encore 20 min.",
-        "Fariner le plan de travail et étaler la pâte en long morceau fin. Badigeonner d'une couche de saindoux.",
-        "Rouler et former une spirale. Laisser reposer dans un endroit tiède pour doubler de volume.",
-        "Huiler une plaque à pâtisserie. Déposer l'ensaimada. Cuire à feu moyen jusqu'à croustillant.",
-        "Laisser refroidir et saupoudrer de sucre glace."
+        "Mettre dans le bol du robot qui va tourner pendant toute la durée de la préparation de la pâte, la farine avec la levure, le sucre, le sel et mélanger. Ajouter petit à petit le lait tiédi, la fleur d'oranger puis les oeufs entiers et l'huile d'olive. Augmenter la puissance du robot pour pétrir la pâte énergiquement, laisser tourner pendant 10 min jusqu'à ce que vous obteniez un pâte souple. Laisser lever 1 h dans un endroit chaud et sans courant d'air, elle doit avoir doublé de volume. La dégazer en l'écrasant avec la paume de la main. L'étaler et déposer le beurre mou coupé en morceaux.",
+        "Replier la pâte et passer le rouleau à pâtisserie, la replier et ainsi de suite jusqu'à ce que le beurre ai été absorbé. Diviser la part en 15 parts égales, étaler et mettre la confiture cheveux d'ange fermer, et délicatement former un boudin d'à peu près 20 cm, ensuite former un colimaçon, badigeonner légèrement d'huile chaque ensaimada et laisser lever 45 min. Préchauffer le four à 180° th 6 et faire cuire environ 15 min. Les laisser tiédir et les saupoudrer de sucre glace."
       ],
-      "img": "img/illus/majorque-013.jpg"
+      "img": "https://static.750g.com/images/1200-675/de059b11acb0aab5d725353528df531c/ensaimada-brioche-des-baleares.png",
+      "url": "https://www.750g.com/ensaimada-brioche-des-baleares-r65884.htm"
     },
     {
       "id": "majorque:014",
@@ -22071,22 +22245,22 @@
     },
     {
       "id": "milkshake:005",
-      "title": "Milkshake Banane",
-      "cat": "Boissons, Milkshake, Banane",
+      "title": "Milkshake à la banane, léger et nourrissant",
+      "cat": "Boissons, Milkshake",
       "ing": [
-        "3 boules de glace vanille",
-        "2 bananes mûres",
-        "20cl lait froid",
-        "chantilly"
+        "200 g de bananes",
+        "½ bouteille de lait",
+        "50 g de sucre en poudre ou sucre semoule"
       ],
       "steps": [
-        "Éplucher et couper les bananes en morceaux.",
-        "Mettre dans le blender avec la glace et le lait.",
-        "Mixer jusqu'à consistance crémeuse et onctueuse. Garnir de chantilly."
+        "Mettez le sucre, le lait froid, les bananes coupées dans un mixer ( et deux/ trois des glaçons si vous voulez un peu de mousse). Mixez le tout une minute ou deux à forte vitesse. Et vous obtenez un délicieux milkshake à la banane. Remplacez les bananes par un autre fruit (pêche, fraise) selon vos envies en gardant les proportions (remplacez les 200 g de bananes par 200 g de fraises)."
       ],
       "min": 5,
-      "t": "Milkshake Banane",
-      "img": "img/illus/milkshake-005.jpg"
+      "t": "Milkshake à la banane, léger et nourrissant",
+      "img": "https://static.750g.com/images/1200-675/c48d5569855af8d3c349e94e053fa5ef/milkshake-a-la-banane.png",
+      "desc": "Boisson onctueuse à la banane\n\n📌 Recette 750g de duchaine, notée 3,7/5 sur 55 avis (décembre 2026).",
+      "url": "https://www.750g.com/milkshake-a-la-banane-r18061.htm",
+      "serv": "5 personnes"
     },
     {
       "id": "milkshake:007",
@@ -22171,23 +22345,25 @@
     },
     {
       "id": "milkshake:011",
-      "title": "Milkshake Caramel",
-      "cat": "Boissons, Milkshake, Caramel",
+      "title": "Milk shake caramel beurre salé",
+      "cat": "Boissons, Milkshake",
       "ing": [
-        "3 boules de glace caramel ou vanille",
-        "25cl lait froid",
-        "3 c.à.s caramel liquide",
-        "fleur de sel",
-        "chantilly"
+        "2 c à c de beurre salé",
+        "20 cl de lait",
+        "Glace au caramel avec des morceaux de caramel"
       ],
       "steps": [
-        "Mettre la glace, le lait et le caramel dans un blender.",
-        "Mixer jusqu'à consistance crémeuse.",
-        "Garnir de chantilly, d'un filet de caramel et d'une pincée de fleur de sel."
+        "Mettre 3 boules de glace.",
+        "Mettre le lait.",
+        "Mettre le beurre salé.",
+        "Mixer le tout."
       ],
-      "min": 5,
-      "t": "Milkshake Caramel Beurre Salé",
-      "img": "img/illus/milkshake-011.jpg"
+      "min": 15,
+      "t": "Milk shake caramel beurre salé",
+      "img": "https://static.750g.com/images/1200-675/de76b0d61ea8ea79ec8bf6913c87d9d4/milk-shake-caramel-beurre-sale.jpeg",
+      "desc": "De la gourmandise\n\n📌 Recette 750g de Bénédicte du blog 'Les gourmandises de Bénédicte'.",
+      "url": "https://www.750g.com/milk-shake-caramel-beurre-sale-r72133.htm",
+      "serv": "2 personnes"
     },
     {
       "id": "milkshake:012",
@@ -22809,29 +22985,34 @@
     },
     {
       "id": "cheesecake:005",
-      "title": "Cheesecake Mangue Passion Sans Cuisson",
-      "cat": "Dessert, Cheesecake, Mangue, Sans cuisson",
+      "title": "Cheese Cake à la mangue",
+      "cat": "Dessert, Cheesecake, Sans cuisson",
       "ing": [
-        "200g biscuits sablés au coco",
-        "80g beurre fondu",
-        "400g fromage frais",
-        "20cl crème liquide entière",
-        "60g sucre glace",
-        "200g purée de mangue",
-        "2 fruits de la passion",
-        "3 feuilles gélatine"
+        "1 belle mangue bien mûre",
+        "3 c à c de liqueur de mangue ( facultatif)",
+        "3g d'Agar Agar",
+        "1 gousse de vanille",
+        "50g de sucre",
+        "50g de beurre fondu",
+        "200g de fromage blanc 20% de matière grasse",
+        "1 œuf",
+        "150g de spéculoos"
       ],
       "steps": [
-        "Émietter les biscuits et mélanger au beurre fondu. Tasser dans le moule et réfrigérer.",
-        "Faire tremper la gélatine dans l'eau froide. La dissoudre dans un peu de purée de mangue chauffée.",
-        "Fouetter le fromage frais avec le sucre glace et la purée de mangue.",
-        "Incorporer la gélatine refroidie, puis la crème fouettée délicatement.",
-        "Verser sur la base. Réfrigérer 4h.",
-        "Décorer avec la pulpe des fruits de la passion au moment de servir."
+        "Dans un mixeur émiettez les spéculoos, et rajoutez le beurre fondu. Beurrez et remplissez le fond de vos cercles( ou de votre moule). Puis remettre au frais.",
+        "Dans un bol y mettre le fromage, le sucre et l'oeuf. Mixez jusqu'à obtention d'une texture crémeuse et onctueuse. Fendre la gousse de vanille en deux et grattez les graines. Laissez infuser dans la crème.",
+        "Epluchez votre mangue et la couper en brunoise, et la faire compoter dans une casserole sous feu doux avec la liqueur (ou 3 cuillères à soupe d'eau). Quand la mangue à bien fondu rajouter l'Agar agar et laissez encore 2 min sur le feu.",
+        "Préchauffez votre four à 160°C (th.5).",
+        "Retirer vos cercle du réfrigérateur. Retirer la gousse de vanille de la crème et la superposer sur le biscuit. Enfournez pour 30min au centre du four. Votre cheese cake doit être cuit autour mais encore tremblant au centre. Laissez le refroidir dans le four porte ouverte.",
+        "Terminez par une couche de compoter de mangue. On laisse tranquillement le cheese cake s'endormir dans le réfrigérateur pour 6h de sommeil.",
+        "Démoulez votre cheese cake et servir."
       ],
-      "min": 280,
-      "t": "Cheesecake Mangue Sans Cuisson",
-      "img": "img/illus/cheesecake-005.jpg"
+      "min": 45,
+      "t": "Cheese Cake à la mangue",
+      "img": "https://static.750g.com/images/1200-675/734f8aab12aa88701ca23d804cef6d23/cheese-cake-a-la-mangue.png",
+      "desc": "Une petite note exotique.\n\n📌 Recette 750g de Mes plaisirs & compagnie du blog 'Mes plaisirs & compagnie', notée 4,1/5 sur 27 avis (décembre 2026).",
+      "url": "https://www.750g.com/cheese-cake-a-la-mangue-r67495.htm",
+      "serv": "4 personnes"
     },
     {
       "id": "tortilla:001",
@@ -39644,12 +39825,12 @@
         "cakesale:012": "Etorki, tomate et jambon de dinde",
         "cakesale:013": "Poivrons Grillés Mozzarella",
         "cakesale:014": "Saumon fumé",
-        "cakesale:015": "Courgette Parmesan Tomates Séchées",
+        "cakesale:015": "Courgette feta et tomates séchées moellissime",
         "cakesale:016": "Poulet Rôti Maïs Poivrons",
         "cakesale:017": "Feta olives",
         "cakesale:018": "Carottes Fromage Frais aux Herbes",
-        "cakesale:019": "Crevettes Curry Coriandre",
-        "cakesale:020": "Épinards Ricotta Pignons",
+        "cakesale:019": "Crevettes, tomates séchées et coriandre",
+        "cakesale:020": "Chèvre-épinards-pignons",
         "cakesale:021": "Sucré-salé aux pommes, chèvre et noix",
         "cakesale:022": "Tomates séchées et basilic",
         "cakesale:023": "Lardons, poireaux et chèvre",
@@ -39721,21 +39902,21 @@
       "labels": {
         "crepe:001": "Crêpes jambon fromage maison",
         "crepe:002": "Crêpes au saumon fumé, à la pomme et au concombre",
-        "crepe:003": "Chèvre Miel Noix",
+        "crepe:003": "Galette au chèvre, miel et noix",
         "crepe:004": "Crêpes salées au thon",
         "crepe:005": "Chèvre Épinards Miel",
         "crepe:006": "Crêpes au jambon gratinées",
         "crepe:007": "Crêpes salées à la ricotta et saumon fumé",
         "crepe:008": "4 Fromages",
         "crepe:009": "Crêpes au thon à la sauce tomate",
-        "crepe:010": "Poulet Curry",
+        "crepe:010": "Crêpes Turques au poulet",
         "crepe:011": "Italienne Prosciutto Mozzarella",
         "crepe:012": "Reblochon Raclette",
         "crepe:013": "Crêpes salées",
         "crepe:014": "Crêpes fourrées au jambon et fromage",
         "crepe:015": "Crêpes au jambon facile",
         "crepe:016": "Fruits de Mer",
-        "crepe:017": "Saumon Fumé Avocat",
+        "crepe:017": "Galette de sarrasin au saumon fumé",
         "crepe:018": "Oeuf Bacon Cheddar",
         "crepe:019": "Crabe Crevettes",
         "crepe:020": "Crêpe courgette et chèvre",
@@ -39967,12 +40148,12 @@
         "milkshake:001": "Nutella",
         "milkshake:002": "Vanille fraise",
         "milkshake:004": "Mangue express",
-        "milkshake:005": "Banane",
+        "milkshake:005": "Banane, léger et nourrissant",
         "milkshake:007": "KitKat",
         "milkshake:008": "Myrtille",
         "milkshake:009": "Ananas",
         "milkshake:010": "Marrons-café",
-        "milkshake:011": "Caramel Beurre Salé",
+        "milkshake:011": "Milk shake caramel beurre salé",
         "milkshake:012": "Butterscotch",
         "milkshake:013": "Beurre de Cacahuète",
         "milkshake:014": "Cookies & Cream",
@@ -40015,7 +40196,7 @@
         "cocotte:004": "Reblochon",
         "cocotte:005": "Tomates, Mozzarella & Basilic",
         "cocotte:006": "Rouge au jambon",
-        "cocotte:007": "Lardons & Champignons",
+        "cocotte:007": "Œufs cocotte aux lardons",
         "cocotte:008": "Chorizo",
         "cocotte:009": "Bacon, Chèvre & Épinards",
         "cocotte:010": "Saucisse & Pommes de Terre",
@@ -40025,7 +40206,7 @@
         "cocotte:014": "Cabillaud, Crème & Curry",
         "cocotte:015": "Tartare de Saumon",
         "cocotte:016": "Œufs cocotte poivrons et champignons",
-        "cocotte:017": "Saumon, Chèvre & Asperges",
+        "cocotte:017": "Œufs cocotte au saumon fumé",
         "cocotte:018": "Cuit dans un pain",
         "cocotte:019": "Œufs cocotte au comté, tomates sechées et ciboulette"
       }
@@ -40492,7 +40673,7 @@
         "wrap:030": "Poulet croustillant sauce au raifort",
         "wrap:031": "Bœuf et légumes",
         "wrap:032": "Viande & Oignons Caramélisés",
-        "wrap:033": "Viande & Avocat",
+        "wrap:033": "Poulet avocat",
         "wrap:034": "Viande & Sauce Fromagère",
         "wrap:035": "Viande & Courgettes",
         "wrap:036": "Viande & Fromage Bleu",

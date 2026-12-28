@@ -32,6 +32,7 @@
           <button id="rate-menu-btn" class="more-menu-item">⭐ Trier par note (mieux notées)</button>
           <button id="dup-menu-btn" class="more-menu-item">🔁 Doublons possibles</button>
           <button id="wizard-btn" class="more-menu-item">🔎 Recherche express</button>
+          <button id="menu-menu-btn" class="more-menu-item">🍽️ Menu complet</button>
           <button id="scroll-menu-btn" class="more-menu-item">📱 Mode Scroll (mes stocks d'abord)</button>
           <div class="more-menu-sep"></div>
           <button id="sync-btn" class="more-menu-item" title="Synchroniser les recettes" aria-label="Synchroniser">↻ Synchroniser</button>
@@ -64,7 +65,7 @@
   </header>
 
   <main id="main">
-    <div id="qi-home" class="qi-home"><button id="qi-home-btn" class="qi-home-btn">⚡ Vite, une idée !<small>Une recette rapide, choisie pour toi</small></button><button id="qi-dice-btn" class="qi-dice-btn" aria-label="Surprends-moi">🎲</button></div>
+    <div id="qi-home" class="qi-home"><button id="qi-home-btn" class="qi-home-btn">⚡ Vite, une idée !<small>Une recette rapide, choisie pour toi</small></button><button id="qi-dice-btn" class="qi-dice-btn" aria-label="Surprends-moi">🎲</button><button id="menu-home-btn" class="menu-home-btn">🍽️ Compose-moi un menu <small>entrée, plat, dessert</small></button></div>
     <div id="daily"></div>
     <div id="cellar-home"></div>
     <div id="home-feeds"></div>
@@ -84,6 +85,8 @@
   <div id="filter-sheet" class="ck-overlay" hidden></div>
   <div id="dup-panel" class="editview" hidden></div>
   <div id="qi-panel" class="qi-panel" hidden></div>
+  <div id="menu-panel" class="qi-panel" hidden></div>
+  <div id="tl-panel" class="qi-panel tl-panel" hidden></div>
   <div id="frigo" class="frigo" hidden>
     <div class="frigo-head">
       <button class="frigo-head-back" id="frigo-back" aria-label="Retour">←</button>
@@ -259,6 +262,9 @@
         <p class="settings-note">Version installée : <strong id="settings-version"></strong></p>
         <button id="check-update-btn" class="settings-check-update-btn">Vérifier les mises à jour</button>
         <div id="check-update-status" class="settings-note" style="min-height:1.2em"></div>
+        <div class="settings-section-title">📷 Photos hors ligne</div>
+        <p class="settings-note">Les photos déjà vues restent sur le téléphone, même après une mise à jour. Tu peux aussi les télécharger à l'avance, de préférence en Wi-Fi.</p>
+        <div id="photo-panel"></div>
         <div class="settings-section-title">💾 Sauvegarde des données</div>
         <p class="settings-note">Tes données vivent sur ce téléphone : désinstaller l'app les efface. Renseigne Home Assistant ci-dessous et la sauvegarde devient automatique.</p>
         <div id="backup-panel"></div>
@@ -269,6 +275,8 @@
   <script src="categories.js"></script>
   <script src="extras.js"></script>
   <script src="import-plus.js"></script>
+  <script src="photos.js"></script>
+  <script src="menu.js"></script>
   <script src="app.js"></script>
   <script>window.UPDATE_REPO='laurentsar/recettes';window.APP_VERSION=APP_VERSION;</script>
   <script src="update-check.js" defer></script>
