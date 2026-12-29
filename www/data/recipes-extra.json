@@ -1822,9 +1822,29 @@
     },
     {
       "id": "corse:017",
-      "img": "img/photos/corse-017.jpg",
-      "cat": "Corse, Fruits de mer, Plat",
-      "desc": "Langouste corse grillée simplement avec beurre à l'ail et herbes du maquis.\n\n📷 Photo : Olivdediego — CC BY-SA 4.0, Wikimedia Commons"
+      "img": "https://img-3.journaldesfemmes.fr/RDNyZN3pyKJB_bOVvlI09uSaqGw=/750x500/1dfe45a190534d7c9f475d2fd83def44/ccmcms-jdf/39896764.jpg",
+      "cat": "Fruits de mer, Plat",
+      "desc": "Des tranches de langouste dorées à la poêle, à l’ail, au persil et au citron.\n\n📌 Recette Journal des Femmes, notée 4,2/5 sur 29 avis (décembre 2026).",
+      "t": "Queues de langoustes grillées à l’ail et au citron",
+      "serv": "4 personnes",
+      "min": 30,
+      "ing": [
+        "4 queues de langouste (surgelées)",
+        "1 citron",
+        "1 bouquet de persil",
+        "Herbes de Provence",
+        "4 gousses d’ail",
+        "2 c. à s. d’huile d’olive",
+        "Sel, poivre"
+      ],
+      "steps": [
+        "Si les langoustes sont surgelées, les enfermer dans un sac plastique hermétique et les décongeler dans de l’eau froide, sans contact avec l’eau. Garder le jus de décongélation.",
+        "Couper les langoustes en tranches avec leur morceau de coquille. Parsemer chaque face d’herbes de Provence.",
+        "Chauffer l’huile d’olive dans une poêle et y cuire les langoustes.",
+        "Ajouter l’ail et le persil hachés, le jus du citron et le jus de décongélation. C’est prêt quand les coquilles sont rouges et la chair ferme et dorée."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/314830-queues-de-langoustes-grillees-a-l-ail-et-au-citron",
+      "area": ""
     },
     {
       "id": "corse:019",
@@ -3675,8 +3695,27 @@
     },
     {
       "id": "tmx:006",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Panna_cotta_with_chocolate_mousse.jpg/500px-Panna_cotta_with_chocolate_mousse.jpg",
-      "cat": "Italie, Dessert, Thermomix, Crème dessert"
+      "img": "https://www.platetrecette.fr/wp-content/uploads/2018/07/panna-cotta-aux-abricots-au-Thermomix.jpg",
+      "cat": "Italie, Dessert, Thermomix, Crème dessert",
+      "t": "Panna cotta aux abricots au Thermomix",
+      "serv": "4 pots",
+      "min": 10,
+      "desc": "Une panna cotta aux abricots mixés, préparée au Thermomix.\n\n📌 Recette Plat et Recette, notée 4,4/5 sur 8 avis (décembre 2026).",
+      "ing": [
+        "80 g d’abricots dénoyautés",
+        "6 g de gélatine",
+        "500 g de crème fraîche",
+        "100 g de sucre"
+      ],
+      "steps": [
+        "Tremper la gélatine 10 minutes dans l’eau froide.",
+        "Mettre les abricots dans le bol et mixer 20 secondes à vitesse 10.",
+        "Ajouter la crème et le sucre et régler 8 minutes à 90 °C, vitesse 3.",
+        "À la sonnerie, ajouter la gélatine essorée et mélanger 25 secondes à vitesse 5.",
+        "Verser dans des verrines, laisser refroidir et placer au frais.",
+        "Décorer et déguster."
+      ],
+      "url": "https://www.platetrecette.fr/panna-cotta-abricots-thermomix/"
     },
     {
       "id": "tmx:008",
@@ -3857,7 +3896,36 @@
     },
     {
       "id": "tmx:002",
-      "img": "img/illus/tmx-002.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/oYz7st9iaIJGm1fzmnTXY8uwtRM=/750x500/c3c52862eab4417485f8e8766aa2f80f/ccmcms-jdf/39712122.jpg",
+      "t": "Blanquette de poulet rapide et gourmande",
+      "serv": "6 personnes",
+      "min": 60,
+      "cat": "Plat, Poulet, Viande",
+      "desc": "Une blanquette de poulet aux carottes, en cocotte, liée à la crème et au citron.\n\n📌 Recette Journal des Femmes, notée 5,0/5 sur 12 avis (décembre 2026).",
+      "ing": [
+        "6 blancs de poulet",
+        "6 carottes",
+        "1 gros oignon",
+        "2 branches de thym frais",
+        "2 gousses d’ail",
+        "2 feuilles de laurier",
+        "Persil frais",
+        "Huile d’olive",
+        "Beurre",
+        "3 c. à s. de crème fraîche",
+        "1 jaune d’œuf",
+        "1 c. à s. de farine",
+        "1/2 jus de citron",
+        "Sel, poivre"
+      ],
+      "steps": [
+        "Couper le poulet en cubes de 3 cm, l’oignon en demi-tranches et les carottes épluchées en tranches de 1 à 2 cm. Éplucher et écraser l’ail.",
+        "Chauffer l’huile d’olive dans une cocotte en fonte et y colorer légèrement l’oignon et l’ail. Ajouter les carottes, puis le poulet, et bien mélanger. Ajouter le thym et le laurier, couvrir d’eau froide et fermer. Cuire à feu doux pendant 45 minutes.",
+        "Prélever le bouillon. Dans une petite casserole, fondre le beurre, ajouter la farine puis deux ou trois louches de bouillon en fouettant pour éviter les grumeaux. Ajouter la crème et le jus de citron. Laisser refroidir.",
+        "Ajouter le jaune d’œuf en mélangeant rapidement. Verser la sauce sur le poulet et chauffer très doucement, sans faire bouillir.",
+        "Servir chaud, parsemé de persil, avec du riz ou des pommes de terre vapeur."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3127256-blanquette-de-poulet-rapide-et-gourmande"
     },
     {
       "id": "tmx:007",
@@ -4179,8 +4247,29 @@
     },
     {
       "id": "af:002",
-      "cat": "Dessert, Flan, Airfryer",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/Flan+patissier/2977061"
+      "cat": "Dessert, Flan",
+      "af": "",
+      "t": "Flan parisien de Christophe Michalak (sans pâte)",
+      "serv": "8 personnes",
+      "min": 125,
+      "desc": "Un flan crémeux sans pâte, d’après la recette de Christophe Michalak.\n\n📌 Recette Journal des Femmes, notée 4,6/5 sur 9 avis (décembre 2026).",
+      "ing": [
+        "125 g de sucre fin",
+        "50 g de Maïzena",
+        "100 g de jaunes d’œufs",
+        "125 g de crème fraîche",
+        "500 g de lait entier"
+      ],
+      "steps": [
+        "Mélanger le sucre et la Maïzena dans un saladier. Ajouter les jaunes d’œufs et fouetter.",
+        "Ajouter la crème fraîche et mélanger, puis le lait.",
+        "Verser dans une casserole et porter à ébullition en fouettant, jusqu’à épaississement.",
+        "Verser la crème dans un moule à gâteau en silicone et placer 1 heure au réfrigérateur.",
+        "Cuire 45 minutes dans le four préchauffé à 180 °C. Laisser refroidir sur une grille, puis au réfrigérateur. Démouler une fois bien froid.",
+        "Conseil de la source : la moitié de la Maïzena peut être remplacée par 25 g de poudre vanillée Impérial."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3117744-flan-parisien-de-christophe-michalak",
+      "img": "https://img-3.journaldesfemmes.fr/cuTSzrBZA2AwLuoRl35mNR1tt1o=/750x500/830255fbde3048208a3ac89f28d59d8a/ccmcms-jdf/39704347.jpg"
     },
     {
       "id": "tmx:005",
@@ -4479,13 +4568,40 @@
     },
     {
       "id": "af:001",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/chips-de-courgettes-panees/2767281"
+      "af": "",
+      "t": "Courgettes à l’Airfryer",
+      "serv": "4 personnes",
+      "min": 23,
+      "cat": "Entrée, Airfryer, Accompagnement, Légumes, Végétarien",
+      "desc": "Des demi-rondelles de courgette aux herbes de Provence, dorées à l’Airfryer.\n\n📌 Recette Journal des Femmes.",
+      "ing": [
+        "500 g de courgettes",
+        "1 c. à s. d’huile d’olive",
+        "1 gousse d’ail",
+        "1 c. à c. d’herbes de Provence",
+        "1 pincée de sel",
+        "1 pincée de poivre"
+      ],
+      "steps": [
+        "Laver les courgettes et les couper en demi-rondelles.",
+        "Écraser la gousse d’ail.",
+        "Dans un grand bol, mélanger l’huile d’olive, les herbes de Provence, l’ail, le sel et le poivre.",
+        "Ajouter les courgettes et bien les enrober.",
+        "Préchauffer l’Airfryer à 200 °C pendant 3 minutes.",
+        "Ranger les courgettes dans le panier sans les superposer.",
+        "Cuire 12 à 15 minutes à 200 °C, en remuant à mi-cuisson.",
+        "Servir aussitôt."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3247198-courgettes-au-airfryer",
+      "img": "https://img-3.journaldesfemmes.fr/3cteAHL8f6I_dgc6QOhxXmrUY3o=/750x500/a31629b44a9740d9960798064c21658b/ccmcms-jdf/40098107.jpg",
+      "pair": ""
     },
     {
       "id": "dropbox:99cbaae6-413b-44f2-a30c-a18d9cbc5d2a",
       "af": "https://www.moulinex.fr/recette/detail/PRO/chips-de-courgettes-panees/2767281",
       "cat": "Apéritif, Courgette, Légumes",
-      "serv": "4 personnes"
+      "serv": "4 personnes",
+      "pair": ""
     },
     {
       "id": "dropbox:3ccc4864-cd86-4afc-b665-efdc8ede033b",
@@ -6396,19 +6512,30 @@
     },
     {
       "id": "af:020",
-      "t": "Flan Coco Façon Îles — Airfryer",
-      "cat": "Airfryer, Dessert, Flan",
-      "min": 30,
-      "serv": 4,
-      "desc": "Flan exotique au lait de coco et noix de coco râpée, texture légèrement granuleuse et parfum des îles. Simple, dépaysant, fondant.",
+      "t": "Petits flans des îles (vanille, coco, rhum)",
+      "cat": "Dessert, Flan",
+      "min": 70,
+      "serv": "6 personnes",
+      "desc": "Des petits flans à la crème de coco, au miel et au rhum vieux, cuits au bain-marie.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "2 œufs",
-        "200 ml de lait de coco",
-        "40 g de sucre",
-        "30 g de noix de coco râpée"
+        "60 g de lait concentré sucré",
+        "5 cl de crème liquide",
+        "20 cl de crème de coco (pas de lait de coco)",
+        "20 cl de lait demi-écrémé",
+        "4 œufs entiers",
+        "6 c. à s. de miel doux",
+        "1/2 gousse de vanille",
+        "2 c. à s. de rhum brun"
       ],
-      "steps": "PRÉPARER L'APPAREIL\nBattre les œufs avec le sucre.\nAjouter le lait de coco et la noix de coco râpée, mélanger.\nVerser dans les moules en laissant 1 cm de marge.\n\n🥣 PETITS RAMEQUINS (individuels)\nTempérature : 150°C · Programme BAKE (cuisson douce)\nTemps de cuisson : 18 min\nUn parfum exotique et une texture légèrement granuleuse due à la noix de coco.\nLe centre doit trembler légèrement à la sortie.\n\n🍳 GRAND PLAT (à partager)\nTempérature : 150°C · Programme BAKE (cuisson douce)\nTemps de cuisson : 28 à 32 min\nLaisser tiédir pour un fondant absolu.\nServir froid pour une texture plus ferme.\n\n💡 ASTUCES\nAjouter 1 c. à soupe de rhum ambré pour une version adulte.\nServir avec un coulis de mangue ou d'ananas pour l'effet cocktail plage.\nLa noix de coco râpée remonte à la surface et dore légèrement — c'est voulu.",
-      "img": "img/illus/af-020.jpg"
+      "steps": [
+        "Préchauffer le four à 140 °C.",
+        "Porter à frémissement la crème de coco, la crème liquide, le lait concentré, le lait, le rhum et les graines de vanille.",
+        "Fouetter les œufs avec le miel. Verser dessus le liquide frémissant en filet, en fouettant sans arrêt.",
+        "Répartir dans 6 ramequins ou pots en verre. Cuire au bain-marie 45 minutes à 1 heure selon le four : les crèmes doivent être bien prises et former une croûte dorée.",
+        "Ne pas démouler. Déguster bien frais, dans leurs pots."
+      ],
+      "img": "https://img-3.journaldesfemmes.fr/thC6Umo_KWaerVQI2g8-ubjlVUY=/750x500/22f30c7b6f4c40b089bbea986aa2ac4d/ccmcms-jdf/39910369.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/322654-petits-flans-des-iles-vanille-coco-rhum"
     },
     {
       "id": "af:021",
@@ -10034,42 +10161,58 @@
     },
     {
       "id": "af:023",
-      "t": "Boulettes de Lentilles Corail — Airfryer",
-      "cat": "Airfryer, Santé, Plat",
-      "min": 30,
-      "serv": 2,
-      "desc": "Boulettes végétariennes aux lentilles corail et épices, croustillantes à l'airfryer sans friture. Riches en fibres, pauvres en graisses saturées.",
+      "t": "Boulettes de lentilles corail",
+      "cat": "Santé, Plat",
+      "min": 60,
+      "serv": "4 boulettes",
+      "desc": "Des boulettes de lentilles corail au curry et aux fines herbes, cuites au four.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "200 g de lentilles corail cuites et égouttées",
-        "1 œuf",
-        "50 g de chapelure",
-        "1 gousse d'ail",
-        "1 c. à café de cumin",
-        "½ c. à café de coriandre",
-        "½ oignon haché finement",
+        "100 g de lentilles corail",
+        "30 cl de bouillon de légumes",
+        "1 oignon",
+        "1 gousse d’ail",
+        "1 c. à s. de fines herbes",
+        "1 c. à s. de chapelure",
+        "1 pincée de curry",
         "Sel, poivre"
       ],
-      "steps": "Réduire les lentilles cuites en purée à la fourchette (pas trop lisse).\nMélanger avec œuf, chapelure, ail, oignon et épices. Assaisonner.\nFormer des boulettes de la taille d'une noix.\nRéfrigérer 15 min (tiennent mieux à la cuisson).\n\n🌡️ AIRFRYER — Air Fry 190°C : 12 min\nRetourner à mi-cuisson. Doivent être dorées et fermes.\n\nServir avec une sauce au yaourt et coriandre, salade et quinoa.\n\n💡 Les lentilles sont riches en fibres solubles qui aident à réduire le cholestérol LDL.",
-      "img": "img/illus/af-023.jpg"
+      "steps": [
+        "Porter le bouillon à ébullition et y jeter les lentilles. Cuire doucement environ 25 minutes en remuant souvent, jusqu’à évaporation de l’eau. Laisser refroidir.",
+        "Hacher finement l’oignon et l’ail. Les ajouter aux lentilles avec les fines herbes et le curry, saler et poivrer. Incorporer la chapelure.",
+        "Former les boulettes et les cuire au four sur du papier sulfurisé, à 250 °C, environ 25 minutes."
+      ],
+      "img": "https://img-3.journaldesfemmes.fr/KPKNc8r7xgksYJR2hH_Idwvt9fM=/750x500/4006e886e9d349e7ae35135b92ab709d/ccmcms-jdf/39901739.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/314188-boulettes-de-lentilles-corail"
     },
     {
       "id": "af:024",
-      "t": "Cabillaud en Croûte d'Herbes — Airfryer",
-      "cat": "Airfryer, Santé, Plat, Poisson",
-      "min": 18,
-      "serv": 2,
-      "desc": "Filet de cabillaud nappé d'une croûte d'herbes et chapelure, cuit à l'airfryer. Protéiné, maigre, savoureux.",
+      "t": "Cabillaud en croûte d’herbes et noisettes",
+      "cat": "Plat, Poisson",
+      "min": 35,
+      "serv": "4 personnes",
+      "desc": "Des pavés de cabillaud au four, couverts d’un beurre croustillant aux noisettes, sarrasin et herbes.\n\n📌 Recette Cuisine Addict.",
       "ing": [
-        "2 filets de cabillaud (150-180 g chacun)",
-        "3 c. à soupe de chapelure panko",
-        "1 c. à soupe de persil haché",
-        "1 c. à soupe de ciboulette",
-        "Zeste d'½ citron",
-        "1 c. à soupe d'huile d'olive",
-        "Sel, poivre"
+        "4 pavés de cabillaud",
+        "Huile d’olive",
+        "Sel, poivre",
+        "50 g de noisettes",
+        "2 c. à s. de sarrasin grillé (kasha)",
+        "2 brins de ciboulette",
+        "2 brins de persil plat",
+        "50 g de beurre à température ambiante",
+        "16 pommes de terre rattes",
+        "200 g de roquette",
+        "1 citron jaune"
       ],
-      "steps": "Sécher les filets avec du papier absorbant.\nMélanger chapelure, persil, ciboulette, zeste de citron et huile.\nBadigeonner les filets d'huile. Poser dessus la croûte d'herbes en appuyant légèrement.\n\n🌡️ AIRFRYER — Air Fry 180°C : 10 min\nNe pas retourner — la croûte doit rester dessus.\nLe poisson est cuit quand il se détache en feuillets.\n\nServir avec légumes vapeur et quartier de citron.\n\n💡 Le cabillaud est maigre et sans graisses saturées — idéal pour le cholestérol.",
-      "img": "img/illus/af-024.jpg"
+      "steps": [
+        "Effeuiller le persil et couper les extrémités de la ciboulette. Mixer les noisettes, le sarrasin grillé et les herbes. Ajouter le beurre mou, mélanger et étaler sur 0,5 cm entre du papier cuisson. Faire prendre au congélateur.",
+        "Cuire les pommes de terre à l’eau bouillante ou à la vapeur jusqu’à ce qu’elles soient tendres. Garder au chaud.",
+        "Préchauffer le four à 180 °C. Éponger les pavés et les poser dans un plat garni de papier cuisson. Huiler, saler, poivrer et cuire une dizaine de minutes.",
+        "Couper le beurre aux noisettes en rectangles de la taille des pavés. En poser un sur chaque pavé et passer 1 à 2 minutes sous le gril, en surveillant. (Le reste se garde 3 mois au congélateur.)",
+        "Servir avec les pommes de terre et la roquette, arrosé d’un trait de jus de citron."
+      ],
+      "img": "https://cuisine-addict.com/wp-content/uploads/2021/05/recette-cabillaud-pane-herbes.jpg",
+      "url": "https://cuisine-addict.com/cabillaud-en-croute-herbes-et-noisettes/"
     },
     {
       "id": "af:025",
@@ -10113,21 +10256,32 @@
     },
     {
       "id": "af:027",
-      "t": "Truite aux Amandes — Airfryer",
-      "cat": "Airfryer, Santé, Plat, Poisson",
-      "min": 18,
-      "serv": 2,
-      "desc": "Filets de truite avec croûte d'amandes effilées, dorés à l'airfryer. Classique français revisité, riche en oméga-3.",
+      "t": "Truite aux amandes, sauce au champagne",
+      "cat": "Plat, Poisson",
+      "min": 20,
+      "serv": "2 personnes",
+      "desc": "Une truite dorée au beurre et finie au four, avec une sauce crémeuse au champagne et aux amandes.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 21 avis (décembre 2026).",
       "ing": [
-        "2 filets de truite",
-        "40 g d'amandes effilées",
-        "1 c. à soupe d'huile d'olive",
-        "Jus d'½ citron",
-        "Persil haché",
+        "600 g de truite",
+        "15 cl de champagne brut",
+        "50 g d’amandes effilées",
+        "40 g de beurre doux",
+        "Huile d’amande",
+        "Farine",
+        "Huile d’arachide",
+        "Crème fraîche",
+        "1 citron jaune",
         "Sel, poivre"
       ],
-      "steps": "Sécher les filets. Assaisonner de sel et poivre.\nBadigeonner d'huile. Parsemer d'amandes effilées en appuyant pour adhérer.\n\n🌡️ AIRFRYER — Air Fry 180°C : 12 min\nNe pas retourner — les amandes dorent dessus.\nSurveiller la coloration des amandes les 3 dernières minutes.\n\nArroser de jus de citron à la sortie. Parsemer de persil.\nServir avec ratatouille légère ou légumes vapeur.\n\n💡 La truite arc-en-ciel est riche en oméga-3, moins grasse que le saumon mais aussi bénéfique.",
-      "img": "img/illus/af-027.jpg"
+      "steps": [
+        "Torréfier les amandes à la poêle en remuant. Dès qu’elles sont dorées, les réserver sur une assiette.",
+        "Chauffer le beurre dans la poêle avec un filet d’huile d’arachide. Fariner légèrement la truite et la dorer sur les deux faces en l’arrosant du jus de cuisson.",
+        "Finir la cuisson au four à 200-230 °C, 5 à 10 minutes selon la taille du poisson.",
+        "Jeter les graisses de cuisson, remettre la poêle sur le feu et déglacer au champagne en remuant bien. Laisser réduire, ajouter la crème et réduire encore un peu : la sauce doit rester souple et onctueuse.",
+        "Hors du feu, ajouter les amandes, un trait d’huile d’amande et un trait de jus de citron. Rectifier l’assaisonnement, verser sur la truite et servir chaud."
+      ],
+      "img": "https://img-3.journaldesfemmes.fr/dtvVgNnb6JeKuaCgPwNLgMrZhsU=/750x500/e0cafdf170d84fe0bb353804667c3bb1/ccmcms-jdf/39813388.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/307455-truite-aux-amandes"
     },
     {
       "id": "af:028",
@@ -13776,33 +13930,53 @@
     },
     {
       "id": "arabe:007",
-      "t": "Mandi (Agneau Fumé au Riz)",
-      "cat": "Monde arabe, Plat",
-      "desc": "Agneau et riz parfumés cuits lentement au four traditionnel yéménite avec un charbon fumant pour la fumée.",
-      "min": 180,
+      "t": "Mandi au poulet (riz fumé aux épices)",
+      "cat": "Monde arabe, Plat, Poulet, Viande",
+      "desc": "Le mandi : poulet aux épices hawaij cuit au-dessus du riz basmati, puis fumé au charbon. La marinade peut durer jusqu’à 24 heures.\n\n📌 Recette Amira’s Pantry, notée 5,0/5 sur 8 avis (décembre 2026), traduite en français.",
+      "min": 165,
       "serv": "6 personnes",
       "ing": [
-        "1 kg d'épaule d'agneau",
-        "500 g de riz basmati",
-        "2 oignons",
-        "4 gousses d'ail",
-        "2 cs de ghee",
-        "1 cc de cardamome",
-        "1 cc de cumin",
-        "1 cc de coriandre",
-        "1 cc de curcuma",
-        "bâton de cannelle",
-        "clous de girofle",
-        "safran",
-        "sel"
+        "1,4 à 2,3 kg de morceaux de poulet, avec os et peau",
+        "1/2 c. à c. de sel",
+        "8 cl d’huile",
+        "1 c. à s. de mélange d’épices hawaij",
+        "1 pincée de safran",
+        "Pour le riz :",
+        "385 g de riz basmati",
+        "710 ml d’eau",
+        "1 bâton de cannelle",
+        "2 feuilles de laurier",
+        "1/2 c. à c. de poivre en grains",
+        "1/2 c. à c. de graines de coriandre",
+        "3 à 4 gousses de cardamome entières",
+        "Poivrons et piments mélangés, à votre goût",
+        "1 c. à s. de ghee, de beurre ou d’huile",
+        "Sel",
+        "1/2 c. à c. de graines de cumin (facultatif)",
+        "1/2 c. à c. de clous de girofle (facultatif)",
+        "2 citrons noirs séchés (loomi) (facultatif)",
+        "1 morceau de charbon (facultatif)"
       ],
       "steps": [
-        "Mariner l'agneau dans les épices, ghee et ail 2 h.",
-        "Cuire l'agneau au four 180°C 2 h sous papier alu.",
-        "Cuire le riz dans le bouillon de cuisson épicé.",
-        "Poser le tout dans un grand récipient avec un charbon ardent pour fumer 5 min (optionnel)."
+        "Poser le poulet sur un grand plat et saler les deux côtés.",
+        "Mélanger l’huile et le hawaij dans un petit bol.",
+        "Émietter le safran entre les doigts par-dessus et bien mélanger.",
+        "Badigeonner le poulet de ce mélange, couvrir et laisser mariner 1 heure au réfrigérateur.",
+        "Préchauffer le four à 175 °C.",
+        "Dans un plat à four profond, mélanger le riz, la cannelle, le laurier, la cardamome, le poivre, la coriandre, le sel et les épices facultatives.",
+        "Ajouter les poivrons, les piments et le ghee, puis verser l’eau.",
+        "Poser une grille sur le plat et y ranger le poulet. Sans grille : couvrir le plat d’une double feuille d’aluminium épais percée de trous et poser le poulet dessus.",
+        "Couvrir d’aluminium et cuire au four jusqu’à ce que le poulet atteigne au moins 74 °C à cœur (environ 1 h 15 de cuisson en tout).",
+        "Retirer l’aluminium du dessus et passer 5 à 10 minutes sous le gril, jusqu’à ce que le poulet soit doré et croustillant.",
+        "Chauffer le morceau de charbon sur une flamme jusqu’à ce qu’il soit brûlant.",
+        "Retirer le poulet et la feuille sur laquelle il était posé, puis remettre le poulet directement sur le riz.",
+        "Avec une pince, déposer le charbon dans un petit bol résistant à la chaleur, au milieu du plat.",
+        "Verser 1 cuillère à soupe d’huile sur le charbon et refermer aussitôt hermétiquement avec de l’aluminium.",
+        "Laisser reposer 10 à 15 minutes à couvert pour que la fumée parfume le plat.",
+        "Retirer le poulet et les épices entières, aérer le riz et servir le poulet dessus."
       ],
-      "img": "img/illus/arabe-007.jpg"
+      "img": "https://amiraspantry.com/wp-content/uploads/2021/04/mandi-IG.jpg",
+      "url": "https://amiraspantry.com/mandi-recipe/"
     },
     {
       "id": "arabe:008",
@@ -15293,52 +15467,54 @@
     },
     {
       "id": "wrap:013",
-      "t": "Wrap Classique Viande & Fromage",
+      "t": "Wraps de jambon au fromage frais",
       "cat": "Wrap, Apéritif",
-      "desc": "Le wrap viande hachée par excellence : bœuf haché, fromage fondu, oignons et paprika dans une tortilla grillée.",
-      "min": 20,
-      "serv": "2 personnes",
+      "desc": "Des roulés de tortilla au jambon et au fromage ail et fines herbes, en tranches pour l’apéritif.\n\n📌 Recette Journal des Femmes, notée 4,4/5 sur 23 avis (décembre 2026).",
+      "min": 15,
+      "serv": "6 personnes",
       "ing": [
-        "2 tortillas",
-        "300 g de viande hachée de bœuf",
-        "1 oignon émincé",
-        "100 g de fromage râpé",
-        "1 cc de paprika",
-        "sel, poivre"
+        "4 tortillas de blé",
+        "4 tranches de jambon cuit",
+        "130 g de fromage ail et fines herbes"
       ],
       "steps": [
-        "Faire dorer la viande hachée dans une poêle avec l'oignon émincé.",
-        "Assaisonner et ajouter les garnitures selon la variante.",
-        "Chauffer les tortillas 30 s dans une poêle ou au micro-ondes.",
-        "Garnir, rouler en serrant bien. Couper en deux en diagonale.",
-        "Optionnel : faire griller le wrap fermé 2 min de chaque côté pour le sceller."
+        "Étaler les tortillas et les tartiner chacune d’environ 30 g de fromage.",
+        "Poser une tranche de jambon dessus.",
+        "Rouler bien serré en pressant avec les doigts.",
+        "Couper les rouleaux en tranches, en mettant les bords de côté."
       ],
-      "img": "img/illus/wrap-013.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/rleLIXqMMfEZUfgyiv-25bZlPFQ=/750x500/283a529748f74019b504574f5502a089/ccmcms-jdf/39887261.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/349184-wraps-de-jambon-au-fromage-frais"
     },
     {
       "id": "wrap:014",
-      "t": "Wrap Mexicain Épicé",
-      "cat": "Wrap, Apéritif",
-      "desc": "Version tex-mex épicée avec haricots rouges, mozzarella et épices mexicaines.",
-      "min": 20,
-      "serv": "2 personnes",
+      "t": "Wrap au poulet mexicain",
+      "cat": "Wrap, Apéritif, Poulet",
+      "desc": "Des wraps au poulet épicé et au maïs grillé, avec une sauce fraîche au fromage blanc et au citron.\n\n📌 Recette Journal des Femmes.",
+      "min": 35,
+      "serv": "4 wraps",
       "ing": [
-        "2 tortillas",
-        "300 g de viande hachée",
-        "1 oignon",
-        "100 g de haricots rouges égouttés",
-        "100 g de mozzarella",
-        "1 cs d'épices mexicaines (cumin, paprika, piment, origan)",
-        "sel"
+        "1 sachet de wraps",
+        "4 filets de poulet en dés",
+        "1 oignon rouge ciselé finement",
+        "200 g de maïs égoutté",
+        "10 tomates cerises coupées en 2",
+        "1 sachet de roquette",
+        "4 c. à s. d’huile d’olive",
+        "5 c. à s. de mélange d’épices mexicain",
+        "250 g de fromage blanc",
+        "1 citron",
+        "Sel, poivre"
       ],
       "steps": [
-        "Faire dorer la viande hachée dans une poêle avec l'oignon émincé.",
-        "Assaisonner et ajouter les garnitures selon la variante.",
-        "Chauffer les tortillas 30 s dans une poêle ou au micro-ondes.",
-        "Garnir, rouler en serrant bien. Couper en deux en diagonale.",
-        "Optionnel : faire griller le wrap fermé 2 min de chaque côté pour le sceller."
+        "Faire revenir le poulet dans 2 cuillères à soupe d’huile d’olive. Ajouter l’oignon et 2 cuillères à soupe d’épices, saler, poivrer et cuire 10 minutes à feu moyen en remuant.",
+        "Dorer le maïs dans 2 cuillères à soupe d’huile d’olive avec 2 cuillères à soupe d’épices, du sel et du poivre, 5 minutes à feu moyen en remuant.",
+        "Mélanger le fromage blanc avec le jus du citron, 1 cuillère à soupe d’épices, du sel et du poivre.",
+        "Sur la moitié de chaque wrap, déposer de la roquette, du poulet, du maïs et des tomates cerises.",
+        "Napper de sauce et refermer le wrap."
       ],
-      "img": "img/illus/wrap-014.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/2TXXluZe-dBReTkFtRyGv3IhKy8=/750x500/89847ab93cac428c997eb1074a158530/ccmcms-jdf/40000715.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3093197-wraps-de-poulet-a-la-mexicaine"
     },
     {
       "id": "wrap:015",
@@ -15513,27 +15689,26 @@
     },
     {
       "id": "wrap:022",
-      "t": "Wrap Deluxe 3 Fromages",
+      "t": "Wraps au fromage de chèvre frais",
       "cat": "Wrap, Apéritif",
-      "desc": "Le wrap fromage ultime : bœuf haché avec mozzarella, cheddar et parmesan pour un fondant exceptionnel.",
-      "min": 20,
-      "serv": "2 personnes",
+      "desc": "Des wraps sans cuisson au chèvre frais, jambon blanc, tomates séchées et ciboulette.\n\n📌 Recette Journal des Femmes, notée 4,6/5 sur 12 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
       "ing": [
-        "2 tortillas",
-        "300 g de viande hachée",
-        "50 g de mozzarella",
-        "50 g de cheddar râpé",
-        "30 g de parmesan râpé",
-        "sel, poivre"
+        "4 tortillas de blé",
+        "180 g de fromage de chèvre frais",
+        "3 belles tranches de jambon blanc",
+        "8 tomates séchées",
+        "10 brins de ciboulette",
+        "Poivre"
       ],
       "steps": [
-        "Faire dorer la viande hachée dans une poêle avec l'oignon émincé.",
-        "Assaisonner et ajouter les garnitures selon la variante.",
-        "Chauffer les tortillas 30 s dans une poêle ou au micro-ondes.",
-        "Garnir, rouler en serrant bien. Couper en deux en diagonale.",
-        "Optionnel : faire griller le wrap fermé 2 min de chaque côté pour le sceller."
+        "Égoutter et émincer les tomates séchées. Ciseler 6 brins de ciboulette. Couper le jambon en fines lanières.",
+        "Tartiner les tortillas de chèvre frais jusqu’à 1 cm du bord environ. Parsemer de ciboulette et de tomates, poivrer et ajouter le jambon.",
+        "Rouler en serrant un peu. Nouer avec un brin de ciboulette."
       ],
-      "img": "img/illus/wrap-022.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/JHFGb3XW_oNUerhwL3vFNiqO3cc=/750x500/37e0e57780494b6392f474e0379050b4/ccmcms-jdf/39911921.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/327458-wraps-au-fromage-de-chevre-frais"
     },
     {
       "id": "wrap:023",
@@ -15871,26 +16046,27 @@
     },
     {
       "id": "wrap:036",
-      "t": "Wrap Viande & Fromage Bleu",
-      "cat": "Wrap, Apéritif",
-      "desc": "Pour les amateurs de saveurs corsées : bœuf haché, fromage bleu crémeux et crème légère.",
-      "min": 20,
-      "serv": "2 personnes",
+      "t": "Wraps poulet et Bresse Bleu",
+      "cat": "Wrap, Apéritif, Poulet",
+      "desc": "Des wraps sans cuisson au poulet fumé, au Bresse Bleu et à la sauce moutarde.\n\n📌 Recette Journal des Femmes.",
+      "min": 10,
+      "serv": "4 personnes",
       "ing": [
-        "2 tortillas",
-        "300 g de viande hachée",
-        "80 g de fromage bleu (roquefort ou gorgonzola)",
-        "2 cs de crème légère",
-        "poivre noir"
+        "8 galettes de maïs",
+        "4 tranches de poulet fumé",
+        "6 grosses cuillères de fromage blanc",
+        "2 grosses cuillères de moutarde en grains",
+        "4 tomates",
+        "8 feuilles de salade",
+        "1 fromage Bresse Bleu"
       ],
       "steps": [
-        "Faire dorer la viande hachée dans une poêle avec l'oignon émincé.",
-        "Assaisonner et ajouter les garnitures selon la variante.",
-        "Chauffer les tortillas 30 s dans une poêle ou au micro-ondes.",
-        "Garnir, rouler en serrant bien. Couper en deux en diagonale.",
-        "Optionnel : faire griller le wrap fermé 2 min de chaque côté pour le sceller."
+        "Mélanger le fromage blanc et la moutarde. Couper les tranches de poulet en deux et les tomates et le fromage en fines rondelles.",
+        "Étaler un peu de sauce sur chaque galette, puis ajouter une feuille de salade, le poulet, la tomate et le fromage.",
+        "Rouler et replier la base pour former le wrap."
       ],
-      "img": "img/illus/wrap-036.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/bOdRX4DqxOgKm3Uotx0whLxsRtQ=/750x500/1bf508dde9784e57b1373cae1e872cd2/ccmcms-jdf/39715764.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3132318-wraps-poulet-et-fromage-bresse-bleu-bresse-wrap-s"
     },
     {
       "id": "wrap:037",
@@ -16729,29 +16905,27 @@
     },
     {
       "id": "cocotte:009",
-      "t": "Œuf Cocotte Bacon, Chèvre & Épinards",
+      "t": "Œuf cocotte au bacon",
       "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte vert et savoureux : bacon croustillant, chèvre et épinards frais.",
-      "min": 22,
-      "serv": "2 personnes",
+      "desc": "Des œufs cocotte au jaune coulant, nappés d’une crème au bacon.\n\n📌 Recette Journal des Femmes, notée 4,2/5 sur 40 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
       "ing": [
-        "4 œufs",
-        "4 cs de crème fraîche",
-        "4 tranches de bacon grillé",
-        "60 g de chèvre",
-        "60 g d'épinards frais tombés au beurre",
-        "sel, poivre",
-        "beurre"
+        "4 œufs frais",
+        "5 tranches de bacon",
+        "20 cl de crème liquide",
+        "Ciboulette",
+        "Poivre"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Préchauffer le four à 180-200 °C. Casser un œuf dans chaque ramequin et cuire au bain-marie 5 à 10 minutes : le jaune doit rester liquide.",
+        "Pendant ce temps, hacher le bacon. Chauffer la crème et y ajouter le bacon, en en gardant un peu. Poivrer.",
+        "Verser la crème au bacon dans les ramequins.",
+        "Parsemer du reste de bacon et de ciboulette ciselée.",
+        "Servir avec des mouillettes."
       ],
-      "img": "img/illus/cocotte-009.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/eAJ_5k-L2WJHiq3M5zixpeGTtk8=/750x500/12a7c7b38ce14975986fd855f041d9b3/ccmcms-jdf/39916032.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/312110-oeuf-cocotte-au-bacon"
     },
     {
       "id": "cocotte:010",
@@ -16883,27 +17057,29 @@
     },
     {
       "id": "cocotte:015",
-      "t": "Œuf Cocotte Tartare de Saumon",
+      "t": "Œufs cocotte saumon et gorgonzola",
       "cat": "Cocotte, Entrée",
-      "desc": "Œuf cocotte au tartare de saumon citronnée, finesse et fraîcheur dans un ramequin.",
-      "min": 18,
+      "desc": "Des œufs cocotte sur une crème au saumon fumé, au gorgonzola et à la moutarde.\n\n📌 Recette Journal des Femmes.",
+      "min": 25,
       "serv": "2 personnes",
       "ing": [
-        "4 œufs",
-        "4 cs de crème fraîche",
-        "150 g de saumon cru en tartare (citron, aneth, échalote)",
-        "sel, poivre",
-        "beurre"
+        "4 c. à s. de crème fraîche",
+        "1 c. à s. de moutarde",
+        "2 œufs",
+        "1 tranche de saumon fumé",
+        "30 g de gorgonzola",
+        "10 g de beurre",
+        "Sel, poivre"
       ],
       "steps": [
-        "Préchauffer le four à 180°C. Beurrer les ramequins.",
-        "Casser 1-2 œufs dans chaque ramequin.",
-        "Ajouter la crème et la garniture selon la variante.",
-        "Assaisonner de sel et poivre.",
-        "Cuire au bain-marie 12-15 min (jaune coulant) ou 18 min (cuit).",
-        "Servir immédiatement avec des mouillettes de pain grillé."
+        "Préchauffer le four à 180 °C.",
+        "Beurrer les mini-cocottes.",
+        "Couper le saumon en fines lamelles et le mélanger à la crème, au gorgonzola en morceaux et à la moutarde. Saler et poivrer. Répartir dans les cocottes.",
+        "Casser délicatement les œufs et les déposer dessus.",
+        "Cuire 10 minutes à 180 °C."
       ],
-      "img": "img/illus/cocotte-015.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/azw3A2Mt76beBll024cubAOa6TU=/750x500/18cd93f6f1c04bc393396daaa89a4fa3/ccmcms-jdf/39718288.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3135566-oeufs-cocotte-saumon-et-gorgonzola"
     },
     {
       "id": "cocotte:016",
@@ -17596,26 +17772,26 @@
     },
     {
       "id": "bouchee:017",
-      "t": "Tartelettes Chèvre & Miel",
+      "t": "Tartelettes figues, chèvre et miel",
       "cat": "Bouchée, Apéritif",
-      "desc": "Mini tartelettes à la pâte croustillante, garnies de fromage de chèvre et miel de fleurs.",
-      "min": 25,
-      "serv": "12 tartelettes",
+      "desc": "Des tartelettes en pâte brisée aux figues fraîches, au chèvre et au miel.\n\n📌 Recette Journal des Femmes.",
+      "min": 150,
+      "serv": "10 personnes",
       "ing": [
-        "1 rouleau de pâte brisée",
-        "150 g de fromage de chèvre frais",
-        "3 cs de miel",
-        "thym frais",
-        "noix concassées",
-        "poivre"
+        "1 pâte brisée",
+        "Une dizaine de figues",
+        "1 bûche de chèvre",
+        "Miel",
+        "Graines de moutarde (dans la pâte maison)"
       ],
       "steps": [
-        "Foncer des mini-moules à tartelette de pâte brisée.",
-        "Cuire à blanc 10 min à 180°C.",
-        "Garnir de chèvre, arroser de miel, parsemer de thym et noix.",
-        "Remettre au four 8-10 min. Servir tiède."
+        "Préparer la pâte brisée en y ajoutant des graines de moutarde et la laisser reposer 1 heure au réfrigérateur.",
+        "Préchauffer le four à 180 °C. Étaler la pâte, découper des petits ronds et en garnir des moules à tartelettes. Cuire 20 minutes.",
+        "Couper les figues et le chèvre en petits morceaux. Garnir chaque tartelette de chèvre, puis de figues, et ajouter un peu de miel.",
+        "Cuire 30 minutes en surveillant, puis laisser tiédir avant de démouler."
       ],
-      "img": "img/illus/bouchee-017.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/_r33RiXooROp4dfcs6RUBAvtUA0=/750x500/1bcb3379c5514a8ead4144e22bd62544/ccmcms-jdf/39691828.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3103241-tartelettes-figues-chevre-et-miel"
     },
     {
       "id": "bouchee:018",
@@ -18484,25 +18660,25 @@
     },
     {
       "id": "cocktail:exo10",
-      "t": "Cocktail Pêche Mangue Pétillant",
+      "t": "Cocktail pétillant à la mangue, fraises et menthe",
       "cat": "Cocktail sans alcool",
-      "desc": "Cocktail doré et fruité à la pêche et mangue, frais et pétillant",
-      "min": 5,
-      "serv": 2,
+      "desc": "Un cocktail sans alcool de mangue et de fraises mixées, allongé d’eau pétillante.\n\n📌 Recette Journal des Femmes.",
+      "min": 10,
+      "serv": "2 personnes",
       "ing": [
-        "150 ml jus de pêche",
-        "100 ml jus de mangue",
-        "150 ml eau gazeuse",
-        "menthe fraîche",
-        "glaçons"
+        "1 mangue bien mûre, et quelques fines tranches pour décorer",
+        "8 fraises moyennes, et 2 ou 3 pour décorer",
+        "3 à 4 feuilles de menthe, et un peu pour décorer",
+        "Eau pétillante bien fraîche",
+        "Glaçons"
       ],
       "steps": [
-        "Mélanger le jus de pêche et le jus de mangue.",
-        "Verser sur des glaçons dans un grand verre.",
-        "Compléter avec l'eau gazeuse.",
-        "Garnir de menthe fraîche et d'une tranche de pêche."
+        "Éplucher et dénoyauter la mangue, puis la couper en morceaux. Rincer les fraises et les couper en deux. Mixer les fruits avec la menthe.",
+        "Verser dans les verres et compléter d’eau pétillante, selon votre goût.",
+        "Ajouter quelques glaçons et décorer d’une demi-fraise, de lamelles de mangue et de menthe. Servir aussitôt."
       ],
-      "img": "img/illus/cocktail-exo10.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/78j1xgIkBlqEua28gyVUfwlRPxg=/750x500/2760469480c14bedaae5986e9003f2a8/ccmcms-jdf/39706489.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3120400-cocktail-petillant-a-la-mangue-fraises-et-menthe"
     },
     {
       "id": "cocktail:exo11",
@@ -19867,25 +20043,28 @@
     },
     {
       "id": "panini:006",
-      "t": "Panini Poulet Curry",
-      "cat": "Panini, Apéritif",
-      "desc": "Panini exotique au poulet mariné au curry avec fromage fondant et oignons",
-      "min": 15,
-      "serv": 2,
+      "t": "Panini au poulet et mozzarella",
+      "cat": "Panini, Apéritif, Poulet",
+      "desc": "Des paninis au poulet et aux oignons, avec tomates et mozzarella fondante.\n\n📌 Recette Journal des Femmes.",
+      "min": 40,
+      "serv": "4 personnes",
       "ing": [
-        "2 pains panini",
-        "200 g poulet cuit en lamelles",
-        "1 c. à s. sauce curry",
-        "80 g fromage râpé",
-        "1 oignon émincé"
+        "4 pains à panini",
+        "500 g de filets de poulet",
+        "2 tomates",
+        "1 mozzarella",
+        "2 oignons",
+        "Huile d’olive",
+        "Sel, poivre"
       ],
       "steps": [
-        "Faire revenir le poulet avec la sauce curry 2 min.",
-        "Faire suer l'oignon émincé 3 min.",
-        "Garnir les pains de poulet au curry, oignon et fromage.",
-        "Griller au panini 4-5 min."
+        "Couper le poulet en lamelles. Éplucher et émincer les oignons. Couper les tomates et la mozzarella en tranches.",
+        "Cuire les oignons et le poulet à la poêle dans de l’huile d’olive. Saler et poivrer.",
+        "Ouvrir les pains et les garnir de poulet aux oignons, de tomates et de mozzarella.",
+        "Cuire 10 minutes au grill à panini, ou au four en fonction gril."
       ],
-      "img": "img/illus/panini-006.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/OMfiAWW0A9-OPMBSm17LZUzW1uI=/750x500/156244e023bd4a7789c196b5ae2ed3bc/ccmcms-jdf/40009396.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3095631-panini-au-poulet-la-recette-facile"
     },
     {
       "id": "panini:007",
@@ -19989,23 +20168,23 @@
     },
     {
       "id": "panini:011",
-      "t": "Panini Nutella Banane",
-      "cat": "Panini, Apéritif",
-      "desc": "Panini sucré gourmand au Nutella et banane, fondant et réconfortant",
-      "min": 8,
-      "serv": 2,
+      "t": "Pain brioché chocolat-banane façon panini",
+      "cat": "Panini, Dessert, Chocolat",
+      "desc": "Des petits pains briochés à la banane et au chocolat noir fondu, passés à l’appareil à panini.\n\n📌 Recette Journal des Femmes.",
+      "min": 12,
+      "serv": "2 personnes",
       "ing": [
-        "2 pains panini",
-        "4 c. à s. Nutella",
-        "2 bananes en rondelles"
+        "4 petits pains briochés",
+        "2 à 3 bananes",
+        "Chocolat noir"
       ],
       "steps": [
-        "Tartiner généreusement les pains de Nutella.",
-        "Disposer les rondelles de banane.",
-        "Fermer et griller au panini 3-4 min jusqu'à légère dorure.",
-        "Servir chaud, le Nutella bien fondant."
+        "Fondre le chocolat en morceaux au bain-marie. Ouvrir les pains briochés.",
+        "Éplucher les bananes, les couper dans la longueur puis en 2. Les poser sur les pains, napper d’un peu de chocolat fondu et refermer.",
+        "Passer 2 minutes dans l’appareil à panini bien chaud (ou au gril ou à la poêle). Servir avec le reste du chocolat fondu."
       ],
-      "img": "img/illus/panini-011.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/Q5z17nQJ7nAvd4N5niix3nerHe0=/750x500/dbb5ecbee1e24e52b048b678d286d78e/ccmcms-jdf/39705859.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3119614-pain-brioche-chocolat-banane-comme-des-panini"
     },
     {
       "id": "panini:012",
@@ -21252,28 +21431,31 @@
     },
     {
       "id": "moule:005",
-      "t": "Moules au Curry et Lait de Coco",
-      "cat": "Moules, Plat",
-      "desc": "Moules parfumées à l'exotisme du curry doux et du lait de coco, fraîcheur assurée",
-      "min": 20,
-      "serv": 4,
+      "t": "Crème de coco aux moules et au curry",
+      "cat": "Moules, Plat, Soupe",
+      "desc": "Une crème de coco parfumée au curry, garnie de moules, à servir bien chaude en hiver ou, en été, froide après 1 heure au réfrigérateur.\n\n📌 Recette Journal des Femmes, notée 5,0/5 sur 14 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
       "ing": [
-        "2 kg de moules",
-        "1 c. à soupe de curry en poudre doux",
-        "200 ml de lait de coco",
-        "1 échalote",
-        "1 gousse d'ail",
-        "Coriandre fraîche"
+        "200 g de moules décoquillées surgelées (ou 500 g de moules fraîches)",
+        "50 cl de lait de coco",
+        "4 échalotes",
+        "4 gousses d’ail",
+        "2 c. à c. de curry en poudre",
+        "2 à 3 c. à s. de crème fraîche épaisse",
+        "1 c. à s. d’huile d’olive",
+        "Un peu de margarine",
+        "Quelques pluches de cerfeuil"
       ],
       "steps": [
-        "Nettoyer les moules.",
-        "Faire revenir l'échalote et l'ail émincés dans un peu d'huile.",
-        "Ajouter le curry et faire revenir 1 min pour libérer les arômes.",
-        "Verser le lait de coco et porter à frémissement.",
-        "Ajouter les moules, couvrir et cuire 4-5 min à feu vif.",
-        "Parsemer de coriandre fraîche et servir avec du riz basmati."
+        "Hacher finement les échalotes et l’ail dégermé. Sortir les moules du congélateur ou, avec des moules fraîches, les faire ouvrir dans une casserole puis les décoquiller.",
+        "Fondre la margarine dans l’huile. Ajouter l’ail, les échalotes et le curry et chauffer 2 minutes en remuant, sans colorer.",
+        "Verser le lait de coco et porter à ébullition. Laisser frémir 4 à 5 minutes.",
+        "Ajouter la crème en remuant, puis les moules, et réchauffer 1 minute.",
+        "Servir bien chaud, parsemé de cerfeuil."
       ],
-      "img": "img/moules/03.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/QYsZncfFLPjKfOPkSL2LtTqQLm0=/750x500/3b9a461fe3254abea396b847df53145e/ccmcms-jdf/39811172.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/308129-creme-de-coco-aux-moules-et-au-curry"
     },
     {
       "id": "moule:006",
@@ -21654,58 +21836,63 @@
     },
     {
       "id": "moule:020",
-      "t": "Moules Sauce Moutarde",
+      "t": "Moules sauce poulette",
       "cat": "Moules, Plat",
-      "desc": "Sauce crémeuse à la moutarde à l'ancienne.",
-      "min": 20,
-      "serv": 4,
+      "desc": "Un classique : des moules au vin blanc, liées d’une sauce à la crème, à l’œuf et au citron.\n\n📌 Recette Journal des Femmes, notée 4,4/5 sur 25 avis (décembre 2026).",
+      "min": 60,
+      "serv": "2 personnes",
       "ing": [
-        "2 kg de moules",
-        "2 échalotes",
-        "15 cl de vin blanc sec",
-        "20 cl de crème fraîche",
-        "2 c. à s. de moutarde à l'ancienne",
-        "1 c. à s. de moutarde de Dijon",
-        "20 g de beurre",
-        "Persil"
+        "2 l de moules",
+        "15 cl de vin blanc",
+        "25 cl de bouillon de volaille",
+        "1 échalote",
+        "45 g de beurre",
+        "25 g de farine",
+        "10 cl de crème fraîche",
+        "1 œuf",
+        "1 c. à s. de jus de citron",
+        "Persil",
+        "Poivre"
       ],
       "steps": [
-        "Gratter et laver les moules, retirer les barbes et jeter celles qui sont cassées ou restent ouvertes.",
-        "Émincer les échalotes et les faire suer dans le beurre 2 min.",
-        "Ajouter le vin blanc, puis les moules. Couvrir et cuire 5 min à feu vif.",
-        "Retirer les moules, filtrer le jus et le remettre dans la cocotte.",
-        "Ajouter la crème et les deux moutardes, laisser réduire 3 min.",
-        "Remettre les moules, mélanger, parsemer de persil et servir."
+        "Nettoyer et rincer les moules à grande eau. Fondre 20 g de beurre dans une cocotte et y blondir l’échalote émincée.",
+        "Ajouter les moules, 2 cuillères à soupe de persil ciselé, le vin blanc et le bouillon. Poivrer et remuer pour que toutes les moules s’ouvrent.",
+        "Récupérer le jus et garder les moules au chaud. Dans la cocotte, fondre 25 g de beurre, ajouter la farine d’un coup et mélanger. Verser peu à peu le jus des moules en fouettant, puis laisser réduire et épaissir à feu vif.",
+        "Dans un bol, mélanger la crème, l’œuf et le jus de citron. Ajouter une louche de sauce et mélanger.",
+        "Verser le bol dans la cocotte et laisser épaissir en mélangeant. Remettre les moules, bien les enrober, parsemer de persil et servir très chaud."
       ],
-      "img": "img/moules/15.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/Jf032xERK7gjkWS8afzPSJLl0Cc=/750x500/b1df8cd94c1846119832c7ef3a658deb/ccmcms-jdf/39916059.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/321965-moules-sauce-poulette"
     },
     {
       "id": "moule:021",
-      "t": "Moules à la Crème de Tomate",
+      "t": "Moules à la crème et à la tomate",
       "cat": "Moules, Plat",
-      "desc": "Sauce onctueuse tomate et crème.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Des moules au vin blanc et à la tomate, nappées d’une sauce à la crème, à l’ail et au persil.\n\n📌 Recette Journal des Femmes, notée 4,7/5 sur 166 avis (décembre 2026).",
+      "min": 30,
+      "serv": "4 personnes",
       "ing": [
-        "2 kg de moules",
-        "1 échalote",
-        "2 gousses d'ail",
-        "200 g de coulis de tomate",
-        "2 c. à s. de concentré de tomate",
-        "20 cl de crème fraîche",
-        "10 cl de vin blanc sec",
-        "1 c. à s. d'huile d'olive",
-        "Persil"
+        "4 kg de moules",
+        "50 cl de vin blanc sec",
+        "2 tomates",
+        "300 g d’échalotes",
+        "1 bouquet garni (thym, laurier)",
+        "50 g d’ail",
+        "15 g de persil",
+        "90 g de beurre salé",
+        "40 g de Maïzena",
+        "400 g de crème fraîche",
+        "Huile d’olive"
       ],
       "steps": [
-        "Gratter et laver les moules, retirer les barbes et jeter celles qui sont cassées ou restent ouvertes.",
-        "Émincer l'échalote et l'ail, les faire revenir dans l'huile 2 min.",
-        "Ajouter le concentré, le coulis de tomate et le vin blanc, cuire 5 min.",
-        "Ajouter la crème et mélanger.",
-        "Ajouter les moules, couvrir et cuire 5 min à feu vif.",
-        "Parsemer de persil et servir."
+        "Nettoyer et trier les moules : jeter celles qui sont cassées ou ouvertes et ne se referment pas quand on les choque. Couper les tomates en rondelles et émincer grossièrement les échalotes.",
+        "Chauffer de l’huile d’olive dans une cocotte. Ajouter les moules, le vin blanc, les échalotes, les tomates, le thym, le laurier et 5 g de persil. Chauffer à feu vif en mélangeant souvent, jusqu’à ce que toutes les moules soient ouvertes.",
+        "Sortir les moules en laissant le jus dans la cocotte et le faire réduire de moitié. Le filtrer dans une passoire garnie de papier absorbant pour retenir le sable, et le garder pour la sauce.",
+        "Hacher l’ail et 10 g de persil. Fondre le beurre dans une casserole, ajouter l’ail et le persil et cuire 3 minutes. Ajouter la Maïzena, bien mélanger et cuire 2 minutes à feu moyen. Ajouter la crème et le jus des moules et mélanger à feu doux jusqu’à ce que la sauce épaississe.",
+        "Remettre les moules dans la cocotte, verser la sauce et réchauffer 5 minutes à feu moyen."
       ],
-      "img": "img/moules/16.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/2V9M4MApyWAJdH5gHDu6wQE8joo=/750x500/74f79daf66c94d59a4d275cfce349b31/ccmcms-jdf/39874344.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/344713-moules-a-la-creme"
     },
     {
       "id": "moule:022",
@@ -23116,26 +23303,42 @@
     },
     {
       "id": "effiloche:016",
-      "title": "Bœuf Effiloché Grand Classique",
+      "title": "Effiloché de bœuf fondant au four en 7 heures",
       "cat": "Bœuf, Plat, Viande",
       "ing": [
-        "1 kg paleron de bœuf",
-        "2 oignons",
-        "4 gousses d'ail",
-        "500ml bouillon de bœuf",
-        "2 carottes",
-        "sel, poivre noir"
+        "1,2 kg de bœuf à braiser (paleron, joue ou bavette)",
+        "500 g de ketchup de qualité",
+        "3 échalotes moyennes",
+        "15 cl de sirop de cranberry ou d’érable",
+        "3 c. à s. de paprika fumé",
+        "3 feuilles de laurier fraîches",
+        "2 g de sel fin",
+        "4 g de poivre du moulin",
+        "1 cube de bouillon de bœuf",
+        "20 cl d’eau tiède"
       ],
       "steps": [
-        "Couper le paleron en 2-3 morceaux. Saler et poivrer généreusement.",
-        "Faire revenir les oignons et les carottes dans une cocotte huilée pendant 5 min. Réserver.",
-        "Saisir le paleron sur toutes les faces jusqu'à belle coloration. Remettre les légumes.",
-        "Ajouter l'ail entier et couvrir de bouillon de bœuf chaud.",
-        "Cuire 3-4h à feu très doux (ou 1h30 en cocotte-minute). Effilocher à la fourchette et servir avec les légumes et le bouillon réduit."
+        "Préchauffer le four à 110 °C.",
+        "Éplucher et émincer finement les échalotes.",
+        "Mélanger le ketchup, le paprika fumé, le sel et le poivre dans un grand bol.",
+        "Incorporer les échalotes.",
+        "Verser une fine couche de sauce au fond du plat.",
+        "Y poser le bœuf et l’enduire généreusement du reste de sauce.",
+        "Napper de sirop.",
+        "Verser l’eau tiède au fond du plat et y émietter le cube de bouillon.",
+        "Disposer le laurier autour de la viande.",
+        "Couvrir hermétiquement de film spécial cuisson.",
+        "Cuire 7 heures au four.",
+        "Effilocher la viande chaude avec deux fourchettes.",
+        "Réduire le jus de cuisson en casserole jusqu’à ce qu’il soit sirupeux.",
+        "Mélanger la sauce réduite avec la viande."
       ],
-      "min": 240,
-      "t": "Bœuf Effiloché Fondant au Bouillon",
-      "img": "img/illus/effiloche-016.jpg"
+      "min": 450,
+      "t": "Effiloché de bœuf fondant au four en 7 heures",
+      "img": "https://recettesparisiennes.com/wp-content/uploads/2025/08/Sandwichs-boeuf-effiloche-persil-oignon.webp",
+      "serv": "6 personnes",
+      "desc": "Un bœuf à braiser cuit 7 heures à basse température dans une sauce au ketchup et au paprika fumé, puis effiloché.\n\n📌 Recette Recettes Parisiennes.",
+      "url": "https://recettesparisiennes.com/recette-effiloche-de-boeuf/"
     },
     {
       "id": "charlotte:001",
@@ -24500,26 +24703,35 @@
     },
     {
       "id": "pate:005",
-      "t": "Pâte à Samoussas Maison",
-      "cat": "Pâte maison, Inde, Samoussa",
-      "desc": "Pâte à l'huile pour samoussas croustillants.",
-      "min": 40,
-      "serv": 20,
+      "t": "Samoussas faciles au bœuf et au curry",
+      "cat": "Inde, Samoussa, Apéritif",
+      "desc": "Des samoussas en feuilles de brick au bœuf, champignons noirs et curry doux, cuits au four. La source ne précise pas quand ajouter les petits pois, la sauce soja, le vinaigre et la coriandre.\n\n📌 Recette Journal des Femmes, notée 4,4/5 sur 13 avis (décembre 2026).",
+      "min": 30,
+      "serv": "6 personnes",
       "ing": [
-        "250 g de farine",
-        "4 c. à s. d'huile",
-        "100 ml d'eau tiède",
-        "1/2 c. à c. de sel"
+        "300 g de bœuf haché à 5 %",
+        "80 g de petits pois en conserve",
+        "25 g de champignons noirs séchés",
+        "1 oignon",
+        "30 g de gingembre frais ou surgelé",
+        "1 petite gousse d’ail",
+        "6 feuilles de brick",
+        "2 c. à s. de pâte de curry doux",
+        "1 c. à c. de 4 épices en poudre",
+        "1 c. à c. de curry",
+        "3 c. à s. de sauce soja",
+        "1 c. à s. de vinaigre balsamique",
+        "1 petit bouquet de coriandre fraîche (facultatif)"
       ],
       "steps": [
-        "Mélanger la farine et le sel, ajouter l'huile et sabler du bout des doigts.",
-        "Ajouter l'eau progressivement et pétrir 5 min pour obtenir une pâte ferme.",
-        "Couvrir et laisser reposer 30 min.",
-        "Diviser en boules, étaler en disques fins et couper chaque disque en deux.",
-        "Former un cône avec chaque demi-disque, garnir et souder le bord à l'eau.",
-        "Frire à 170 °C ou cuire au four à 200 °C, badigeonnés d'huile, 15-20 min."
+        "Réhydrater les champignons noirs environ 10 minutes dans l’eau, puis les hacher finement. Émincer l’oignon et réduire l’ail en purée.",
+        "Dans un wok, dorer la viande avec un peu d’huile. Ajouter la pâte de curry, le curry, les 4 épices et le gingembre et cuire 5 minutes à feu moyen. Préchauffer le four à 180 °C.",
+        "Ajouter l’oignon, l’ail et les champignons noirs. Couvrir et cuire 10 minutes à feu doux.",
+        "Couper les feuilles de brick en 2. Poser une grosse cuillère à soupe de farce sur le bord et plier en triangle.",
+        "Cuire environ 10 minutes au four à chaleur tournante. Avec un four statique, les retourner à mi-cuisson. Servir dès qu’ils sont dorés."
       ],
-      "img": "img/pates/05.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/hm6xIZHCsVg2xlOtRys66Z3Yk2g=/750x500/5ac7c70ccc9e46b4bd2eb6f524451000/ccmcms-jdf/39874353.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/344710-samoussa-facile"
     },
     {
       "id": "pate:006",
@@ -25659,51 +25871,59 @@
     },
     {
       "id": "tatin:005",
-      "t": "Tatin Provençale",
+      "t": "Tatin provençale au chèvre et au pesto",
       "cat": "Plat, Tatin salée",
-      "desc": "Poivrons confits, tomates séchées, olives et mozzarella.",
-      "min": 45,
-      "serv": 4,
+      "desc": "Une tatin de ratatouille sur fond de pesto et de chèvre frais.\n\n📌 Recette Journal des Femmes.",
+      "min": 70,
+      "serv": "6 personnes",
       "ing": [
-        "1 pâte à pizza",
-        "2 poivrons confits (en bocal ou rôtis)",
-        "6 tomates séchées",
-        "50 g d'olives noires",
-        "1 c. à c. d'herbes de Provence",
-        "1 boule de mozzarella"
+        "1 courgette",
+        "1 poivron rouge",
+        "1 poivron vert",
+        "1 aubergine",
+        "1 oignon",
+        "1 gousse d’ail",
+        "2 feuilles de laurier",
+        "Herbes de Provence",
+        "1 pâte brisée",
+        "1 petit pot de pesto",
+        "4 palets de chèvre frais",
+        "Sel, poivre"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Huiler un moule à manqué de 26-28 cm.",
-        "Disposer les lanières de poivron, les tomates séchées, les olives et la mozzarella en tranches au fond du moule. Saupoudrer d'herbes de Provence.",
-        "Recouvrir avec la pâte à pizza en rentrant les bords à l'intérieur du moule, et piquer à la fourchette.",
-        "Cuire 25-30 min, jusqu'à ce que la pâte soit bien dorée.",
-        "Laisser tiédir 5 min puis retourner sur un plat. Servir tiède avec une salade."
+        "Émincer l’oignon et couper les légumes en dés. Les mettre dans une sauteuse avec un fond d’eau, ou les faire revenir à l’huile d’olive.",
+        "Ajouter l’ail, le laurier et les herbes de Provence. Saler, poivrer, couvrir et cuire environ 30 minutes en remuant de temps en temps.",
+        "Préchauffer le four à 210 °C (thermostat 7). Garnir un moule à manqué de papier sulfurisé, le badigeonner de pesto et y poser les palets de chèvre.",
+        "Verser les légumes fondants sur le pesto et le chèvre.",
+        "Couvrir avec la pâte brisée, souder les bords et piquer la pâte. Enfourner environ 30 minutes.",
+        "Laisser tiédir, retourner délicatement sur un plat et servir."
       ],
-      "img": "img/tatins/05.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/F98Xeqp742TeJhnFuUyNwKCCdgQ=/750x500/efc95c0d50794e838b4a5080dbfb4028/ccmcms-jdf/39869125.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/318273-tatin-provencale-au-chevre-et-au-pesto"
     },
     {
       "id": "tatin:006",
-      "t": "Tatin Pomme de Terre Lardons",
-      "cat": "Plat, Tatin salée",
-      "desc": "Pommes de terre fondantes, lardons et crème, façon tartiflette.",
-      "min": 55,
-      "serv": 4,
+      "t": "Tarte pommes de terre et lardons",
+      "cat": "Plat, Tarte salée & quiche",
+      "desc": "Une tarte feuilletée aux pommes de terre, lardons et oignon, gratinée au gruyère.\n\n📌 Recette Journal des Femmes, notée 4,3/5 sur 25 avis (décembre 2026).",
+      "min": 35,
+      "serv": "6 personnes",
       "ing": [
-        "1 pâte à pizza",
-        "3 pommes de terre cuites",
-        "150 g de lardons",
-        "10 cl de crème fraîche",
-        "1 oignon",
-        "Ciboulette"
+        "1 pâte feuilletée",
+        "3 pommes de terre",
+        "200 g de lardons",
+        "5 c. à s. de crème fraîche",
+        "Oignon",
+        "Gruyère râpé"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Huiler un moule à manqué de 26-28 cm.",
-        "Faire dorer les lardons et l'oignon émincé. Disposer les rondelles de pommes de terre au fond du moule, ajouter les lardons et la crème.",
-        "Recouvrir avec la pâte à pizza en rentrant les bords à l'intérieur du moule, et piquer à la fourchette.",
-        "Cuire 25-30 min, jusqu'à ce que la pâte soit bien dorée.",
-        "Laisser tiédir 5 min puis retourner sur un plat. Parsemer de ciboulette."
+        "Étaler la pâte dans un moule à quiche et couvrir le fond d’environ 4 cuillères à soupe de crème fraîche.",
+        "Cuire les pommes de terre à l’eau en les gardant fermes. Faire revenir les lardons et l’oignon à la poêle, puis ajouter les pommes de terre cuites en cubes et 1 cuillère à soupe de crème fraîche.",
+        "Verser sur la pâte et parsemer de gruyère.",
+        "Cuire au four, thermostat 6 (180 °C), environ 15 minutes."
       ],
-      "img": "img/tatins/06.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/B9LecO-t5_TVEtxFphZynDL3RaQ=/750x500/a805dcc1bf2e4b5db4e8301ede779f4a/ccmcms-jdf/40078004.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/334070-tarte-pommes-de-terres-et-lardons"
     },
     {
       "id": "tatin:007",
@@ -26363,30 +26583,32 @@
     },
     {
       "id": "sousvide:023",
-      "t": "Egg bites (bouchées d'œufs façon Starbucks)",
-      "cat": "Sous vide, Apéritif, Préparation Oeuf, Protéines",
+      "t": "Egg bites aux blancs d’œufs, poivron et épinards",
+      "cat": "Apéritif, Préparation Oeuf, Protéines",
       "area": "",
-      "min": 75,
-      "serv": "6 bocaux",
-      "desc": "Les petits flans d'œufs au fromage ultra veloutés, parfaits pour un petit-déjeuner protéiné.\n\n📷 Photo : Jessica Spengler — CC BY 2.0, Wikimedia Commons",
+      "min": 40,
+      "serv": "6 personnes",
+      "desc": "Des bouchées moelleuses de blancs d’œufs et de fromages, cuites au four au bain-marie.\n\n📌 Recette Feel Good Foodie, notée 5,0/5 sur 139 avis (décembre 2026), traduite en français.",
       "ing": [
-        "6 œufs",
-        "60 g de fromage frais (type Saint-Môret)",
-        "60 g de gruyère râpé",
-        "2 c. à soupe de crème",
-        "4 tranches de bacon grillées émiettées",
-        "sel, poivre",
-        "6 petits bocaux à vis"
+        "450 g de blancs d’œufs",
+        "1/2 tasse de mozzarella râpée (12 cl en volume)",
+        "1/2 tasse de cottage cheese (12 cl en volume)",
+        "1/4 de tasse de feta émiettée (6 cl en volume)",
+        "1/4 de tasse de poivron rouge grillé en petits dés (6 cl en volume)",
+        "1/4 de tasse d’épinards hachés fin (6 cl en volume)",
+        "Sel, poivre",
+        "Huile de cuisson en spray",
+        "Eau bouillante"
       ],
       "steps": [
-        "Préchauffer le bain à 77°C.",
-        "Mixer œufs, fromage frais, gruyère, crème, sel et poivre 30 s.",
-        "Répartir le bacon dans les bocaux beurrés, verser l'appareil aux ¾.",
-        "Fermer les couvercles « au doigt » (pas trop serré). Cuire 1 h.",
-        "Démouler, passer 1 min sous le gril si désiré. Se gardent 5 jours au frigo."
+        "Préchauffer le four à 175 °C. Poser un moule à 12 muffins en silicone sur une plaque à rebord et le graisser.",
+        "Mixer les blancs d’œufs, la mozzarella, le cottage cheese et la feta environ 30 secondes, jusqu’à ce que le mélange soit lisse et mousseux.",
+        "Répartir le poivron et les épinards dans les moules. Verser le mélange presque jusqu’en haut, saler et poivrer.",
+        "Mettre la plaque au milieu du four et y verser de l’eau bouillante, jusqu’à mi-hauteur des moules environ.",
+        "Cuire 30 à 35 minutes, jusqu’à ce que le dessus soit ferme au toucher. Laisser refroidir 5 minutes avant de démouler."
       ],
-      "img": "img/sousvide/23.jpg",
-      "url": "",
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2025/04/Egg-White-Bites-12.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/egg-white-bites/",
       "vid": ""
     },
     {
@@ -27051,27 +27273,26 @@
     },
     {
       "id": "allumette:005",
-      "t": "Allumettes au Potimarron et Parmesan",
+      "t": "Allumettes feuilletées au parmesan",
       "cat": "Apéritif, Bouchée, Allumettes",
-      "desc": "Allumettes d'automne à la purée de potimarron, parmesan et muscade.",
-      "min": 30,
-      "serv": "20 allumettes",
+      "desc": "Des lanières de pâte feuilletée au parmesan et à la fleur de sel, dorées au four.\n\n📌 Recette Journal des Femmes, notée 4,2/5 sur 12 avis (décembre 2026).",
+      "min": 15,
+      "serv": "6 personnes",
       "ing": [
-        "1 pâte feuilletée",
-        "150 g de purée de potimarron",
-        "60 g de parmesan râpé",
-        "1 jaune d'œuf",
-        "1 pincée de noix de muscade",
-        "Sel"
+        "1 pâte feuilletée prête à l’emploi",
+        "1 œuf",
+        "50 g de parmesan",
+        "Fleur de sel",
+        "Poivre blanc du moulin"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Dérouler la pâte feuilletée sur une plaque recouverte de papier cuisson.",
-        "Assaisonner la purée de potimarron (bien égouttée) de muscade et de sel, l'étaler en couche fine sur la pâte.",
-        "Badigeonner les bords de jaune d'œuf et parsemer de parmesan.",
-        "Couper en bandes de 1,5 cm de large avec un couteau ou une roulette, les espacer légèrement (on peut les torsader).",
-        "Enfourner 12 à 15 min jusqu'à ce qu'elles soient bien dorées. Laisser tiédir sur une grille avant de servir."
+        "Préchauffer le four à 240 °C et garnir la plaque de papier sulfurisé.",
+        "Dérouler la pâte et la badigeonner d’œuf entier battu.",
+        "Saupoudrer de parmesan râpé, saler et poivrer légèrement.",
+        "Couper la pâte en fines lanières d’un geste vif. Les poser sur la plaque et cuire jusqu’à ce qu’elles soient bien dorées. Servir aussitôt."
       ],
-      "img": "img/allumettes/05.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/Gx0PmeN3wC6goyEU_ztibOAWcvI=/750x500/9999f968be20483bb79f374b1712a661/ccmcms-jdf/39871647.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/348150-allumettes-feuilletees-au-parmesan"
     },
     {
       "id": "pinsa:001",
@@ -27367,29 +27588,37 @@
     },
     {
       "id": "boeuf:002",
-      "t": "Bœuf Mijoté, Purée Maison",
+      "t": "Bœuf mijoté aux légumes d’automne",
       "cat": "Bœuf, Plat, Viande",
-      "desc": "Bœuf fondant au bouillon, servi avec une purée maison bien beurrée.",
-      "min": 180,
-      "serv": 4,
+      "desc": "Un bœuf mijoté au vin rouge et au lard fumé, avec carottes, potiron et panais.\n\n📌 Recette Journal des Femmes.",
+      "min": 115,
+      "serv": "4 personnes",
       "ing": [
-        "1 kg de bœuf à mijoter",
-        "1 kg de pommes de terre",
-        "3 carottes",
-        "2 oignons",
-        "50 cl de bouillon de bœuf",
-        "50 g de beurre",
-        "20 cl de lait",
-        "Huile, sel, poivre"
+        "600 à 700 g de bœuf à mijoter, en cubes",
+        "400 g de carottes en rondelles",
+        "400 g de potiron en gros cubes",
+        "400 g de panais en rondelles",
+        "100 g de lard fumé en lardons",
+        "2 oignons en morceaux",
+        "2 gousses d’ail en morceaux",
+        "1 branche de thym",
+        "Un peu de persil haché",
+        "2 c. à s. d’huile",
+        "1 c. de farine",
+        "20 cl de vin rouge",
+        "1/2 l d’eau",
+        "1 cube de bouillon",
+        "Sel, poivre"
       ],
       "steps": [
-        "Couper le bœuf en gros cubes et le faire dorer dans une cocotte huilée.",
-        "Ajouter oignons émincés et carottes en rondelles, faire revenir 5 min.",
-        "Verser le bouillon, saler, poivrer, couvrir et mijoter 2 h 30 à feu doux.",
-        "Pour la purée : cuire les pommes de terre 25 min à l'eau salée, écraser avec le beurre et le lait chaud.",
-        "Servir le bœuf et sa sauce réduite à côté de la purée."
+        "Dorer la viande sur toutes ses faces à feu vif dans une cocotte. Ajouter les oignons et cuire jusqu’à ce qu’ils soient un peu transparents.",
+        "Saupoudrer de farine, saler un peu, poivrer, ajouter le thym et mélanger.",
+        "Ajouter le lard, un tiers des carottes et l’ail. Verser le vin et le bouillon (l’eau et le cube).",
+        "Porter à ébullition à feu vif, puis baisser à feu très doux, couvrir et laisser mijoter 1 h 30. Rajouter un peu d’eau si besoin pour que cela n’attache pas.",
+        "Pendant ce temps, cuire le reste des légumes à la vapeur (20 minutes au cuiseur vapeur ou 10 minutes à l’autocuiseur). Servir avec la viande, parsemé de persil."
       ],
-      "img": "img/boeuf/02.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/1z9VQxdOmej9CCqEZWMR-PiO0UQ=/750x500/facfbe20d9af4c9ba5a33e9152b9e660/ccmcms-jdf/39890409.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/345933-boeuf-mijote-aux-legumes-d-automne"
     },
     {
       "id": "boeuf:003",
@@ -27987,28 +28216,31 @@
     },
     {
       "id": "flan:009",
-      "t": "Flan aux Framboises",
+      "t": "Flan pâtissier citron-framboises",
       "cat": "Dessert, Flan",
-      "desc": "Flan vanille surmonté de framboises fraîches.",
-      "min": 70,
-      "serv": 8,
+      "desc": "Un flan pâtissier au citron sur pâte brisée, garni de framboises.\n\n📌 Recette Journal des Femmes, notée 4,4/5 sur 8 avis (décembre 2026).",
+      "min": 80,
+      "serv": "8 personnes",
       "ing": [
+        "1 pâte brisée",
         "1 l de lait",
-        "6 œufs",
-        "120 g de sucre",
-        "1 gousse de vanille",
-        "250 g de framboises",
-        "100 g de sucre (caramel)"
+        "2 gros œufs",
+        "170 g de sucre",
+        "100 g de Maïzena",
+        "Le jus de 2 citrons et demi",
+        "Le zeste finement râpé d’un citron",
+        "400 g de framboises fraîches ou surgelées",
+        "50 g de semoule fine"
       ],
       "steps": [
-        "Préparer le caramel : faire fondre 100 g de sucre à sec dans une casserole jusqu'à coloration ambrée, le verser au fond d'un moule à flan de 20 cm.",
-        "Préchauffer le four à 160 °C.",
-        "Chauffer le lait vanillé. Fouetter œufs et sucre, verser le lait chaud.",
-        "Verser dans le moule, cuire au bain-marie 50 min à 1 h : le centre doit être pris mais encore légèrement tremblotant.",
-        "Laisser refroidir puis réfrigérer au moins 4 h. Passer une lame autour et démouler sur un plat.",
-        "Garnir généreusement de framboises fraîches au moment de servir."
+        "Préchauffer le four à 180 °C. Garnir un moule à manqué de 24 cm avec la pâte brisée et la piquer. Répartir la semoule puis les framboises (décongelées si elles sont surgelées). Garder au frais pendant la préparation de la crème.",
+        "Au fouet électrique, battre les œufs avec la Maïzena, le jus des citrons et 125 ml de lait pris sur le litre. Porter à ébullition le reste du lait avec le sucre et le zeste.",
+        "Verser le lait bouillant sur les œufs en fouettant. Remettre à feu très doux et remuer sans cesse jusqu’à ce que la crème soit légèrement épaissie, sans la laisser frémir plus de quelques secondes. Hors du feu, laisser tiédir 10 à 15 minutes en remuant souvent.",
+        "Verser la crème sur les framboises, lisser et cuire 45 minutes à 180 °C. Couvrir d’aluminium à la fin si cela colore trop.",
+        "Laisser refroidir complètement dans le moule avant de démouler. Servir très frais."
       ],
-      "img": "img/flans/10.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/0n0jRng4mi0WLveZ5bYhkFO4PRQ=/750x500/56f6de54e4174c488cce9af30861545e/ccmcms-jdf/39878431.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/344248-flan-patissier-citron-framboises"
     },
     {
       "id": "flan:010",
@@ -28734,28 +28966,45 @@
     },
     {
       "id": "burger:008",
-      "t": "Burger Végétarien aux Légumes Grillés",
+      "t": "Burger végétarien aux galettes de flocons d’avoine et légumes",
       "cat": "Plat, Burger, Végétarien",
-      "desc": "Courgette, aubergine et poivron grillés, roquette et sauce yaourt.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Un burger végétarien aux galettes d’avoine, carotte, courgette et maïs, sauce au fromage blanc.\n\n📌 Recette Journal des Femmes.",
+      "min": 30,
+      "serv": "4 personnes",
       "ing": [
-        "4 pains burger",
-        "1 courgette",
-        "1 aubergine",
-        "1 poivron rouge",
-        "Roquette",
-        "Tomate",
-        "Sauce yaourt : 1 yaourt grec, 1/2 citron, 1 gousse d'ail, menthe",
-        "Huile d'olive, sel, poivre"
+        "Pour les galettes :",
+        "8 c. à s. de flocons d’avoine",
+        "1 carotte",
+        "1 petite courgette",
+        "100 g de maïs doux en grains",
+        "1 oignon rouge",
+        "6 c. à s. de crème de soja",
+        "1 œuf (ou 1 c. à s. de graines de chia)",
+        "1 c. à s. de graines mélangées (sésame, lin, pavot)",
+        "1 c. à s. bombée de farine",
+        "Sel, poivre",
+        "Pour la garniture :",
+        "4 pains à burger",
+        "1 tomate",
+        "1 oignon rouge",
+        "Graines germées",
+        "4 à 8 feuilles de salade",
+        "Pour la sauce :",
+        "4 c. à s. de fromage blanc",
+        "1 c. à c. de moutarde",
+        "1 petit bouquet de coriandre fraîche ciselée",
+        "Sel, poivre"
       ],
       "steps": [
-        "Couper les légumes en tranches épaisses, les huiler, saler et les griller 3 à 4 min par face au gril ou à la plancha.",
-        "Mélanger yaourt, jus de citron, ail râpé et menthe ciselée.",
-        "Garnir : sauce yaourt, roquette, légumes grillés, tomate.",
-        "Toaster les pains côté mie, puis monter le burger et servir aussitôt."
+        "Mélanger les flocons d’avoine et la crème de soja et laisser gonfler quelques minutes. Avec des graines de chia à la place de l’œuf, les faire tremper dans un verre d’eau jusqu’à ce qu’un gel se forme.",
+        "Laver les légumes et les râper finement, émincer l’oignon et égoutter le maïs. Mélanger les légumes avec l’avoine et l’œuf (ou le chia). Ajouter la farine, mélanger, saler et poivrer.",
+        "Couper la tomate et l’oignon rouge en fines rondelles et laver la salade.",
+        "Mélanger tous les ingrédients de la sauce.",
+        "Chauffer de l’huile d’olive à feu vif dans une poêle. Déposer des cuillerées de pâte, les aplatir et cuire 2 à 3 minutes de chaque côté. Pendant ce temps, griller les pains.",
+        "Étaler 1 cuillère à soupe de sauce sur les pains, puis monter avec la salade, la tomate, l’oignon, une galette chaude, une rondelle de tomate et les graines germées. Déguster aussitôt."
       ],
-      "img": "img/burgers/08.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/WE8D4pSH7_Wq75Qt5zdhdnOyy5Q=/750x500/ee40731cceb04999bb16835fa8e3e43d/ccmcms-jdf/39718877.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3136304-burger-vegetarien-aux-galettes-de-flocons-d-avoine-et-legumes"
     },
     {
       "id": "burger:009",
@@ -29565,29 +29814,28 @@
     },
     {
       "id": "stjacques:005",
-      "t": "Saint-Jacques Poêlées, Chorizo et Purée de Panais",
+      "t": "Saint-Jacques poêlées, chorizo et tuile au gruyère",
       "cat": "Plat, Fruits de mer, Saint-Jacques",
-      "min": 40,
-      "serv": 4,
-      "img": "img/new2/sj5.jpg",
-      "desc": "Purée de panais onctueuse, chorizo croustillant et noix juste saisies.",
+      "min": 15,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/wkmryJ9rPDczO9uR2HJZOBowXGg=/750x500/4d1d28fad97647d49858dc9543988fee/ccmcms-jdf/39686156.jpg",
+      "desc": "Des noix de Saint-Jacques poêlées aux quatre-épices, sur chorizo grillé, avec une tuile au gruyère.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "16 noix de Saint-Jacques",
-        "80 g de chorizo doux en fines tranches",
-        "500 g de panais",
-        "20 cl de lait",
-        "30 g de beurre",
-        "Sel, poivre, 1 pincée de muscade"
+        "400 g de noix de Saint-Jacques sans corail",
+        "16 fines tranches de chorizo",
+        "20 g de beurre",
+        "1 c. à c. de quatre-épices",
+        "100 g de gruyère AOP suisse râpé",
+        "Sel, poivre"
       ],
       "steps": [
-        "Éplucher les panais, les couper en morceaux et les cuire 20 min dans le lait (compléter d'eau à hauteur) jusqu'à ce qu'ils soient tendres.",
-        "Égoutter en gardant un peu de lait, mixer avec 20 g de beurre et le lait nécessaire. Saler, poivrer, ajouter la muscade. Garder au chaud.",
-        "Faire griller les tranches de chorizo à sec dans une poêle 1 à 2 min ; réserver sur du papier absorbant en gardant le gras dans la poêle.",
-        "Sortir les noix de Saint-Jacques du réfrigérateur 15 min avant, les sécher soigneusement sur du papier absorbant.",
-        "Saisir les noix dans le gras du chorizo et le reste du beurre, 1 min 30 à 2 min par face.",
-        "Dresser la purée, déposer les noix et le chorizo croustillant."
+        "Préchauffer le four à 180-200 °C. Étaler une fine couche de gruyère sur du papier sulfurisé et poivrer.",
+        "Enfourner 5 à 7 minutes en surveillant la couleur. Une fois froides, décoller les tuiles et les réserver.",
+        "Dans une poêle chaude, colorer le chorizo sans trop le dessécher. L’éponger et le répartir dans les assiettes.",
+        "Dans la même poêle, ajouter le beurre puis les noix de Saint-Jacques, légèrement assaisonnées de sel, de poivre et de quatre-épices. Colorer 1 minute de chaque côté à feu moyen.",
+        "Déposer les noix sur le chorizo, ajouter les tuiles de gruyère et servir aussitôt."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3096189-saint-jacques-poelees-chorizo-et-tuile-au-gruyere-aop-suisse",
       "vid": ""
     },
     {
@@ -33376,30 +33624,31 @@
     },
     {
       "id": "genoise:004",
-      "t": "Génoise Roulée aux Amandes",
+      "t": "Génoise roulée noisette et confiture d’abricot aux amandes",
       "cat": "Dessert, Gâteaux, Noël, Biscuit roulé",
       "min": 30,
-      "serv": "1 bûche (6-8 pers.)",
-      "img": "img/new3/gen4.jpg",
-      "desc": "Génoise souple et aérienne pour bûche de Noël, facile à rouler sans casser.",
+      "serv": "8 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/XyhZV4XBBoO-xopJufeRy3fQ-P8=/750x500/551a07fdeaee481f81de65c6680fde68/ccmcms-jdf/39700424.jpg",
+      "desc": "Un biscuit roulé à la noisette, garni de confiture d’abricot aux amandes.\n\n📌 Recette Journal des Femmes.",
       "ing": [
+        "125 g de sucre en poudre",
+        "125 g de farine",
         "4 œufs",
-        "100 g de sucre",
-        "70 g de farine",
-        "40 g de poudre d'amande",
-        "2 gouttes d'extrait d'amande amère (facultatif)",
-        "1 pincée de sel"
+        "1 c. à c. de levure",
+        "100 g de noisettes en poudre",
+        "1/2 pot de confiture d’abricot aux amandes",
+        "2 à 3 poignées d’amandes effilées",
+        "2 c. à s. de sucre glace",
+        "Quelques confettis en sucre"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C et chemiser une plaque (environ 30 × 40 cm) de papier cuisson.",
-        "Fouetter les œufs entiers et le sucre au batteur 8 à 10 min, jusqu'à ce que le mélange blanchisse, triple de volume et forme un ruban.",
-        "Incorporer délicatement la farine tamisée, la poudre d'amande, l'extrait et le sel à la spatule.",
-        "Étaler la pâte régulièrement sur la plaque (1 cm d'épaisseur environ).",
-        "Cuire 8 à 10 min : la génoise doit être dorée et souple au toucher, pas sèche.",
-        "Dès la sortie du four, la retourner sur un torchon humide (ou une feuille de papier cuisson saupoudrée de sucre), retirer le papier et la rouler aussitôt avec le torchon. Laisser refroidir roulée.",
-        "Dérouler, garnir (crème au beurre, ganache, crème de marrons, confiture…) et rouler à nouveau pour former la bûche."
+        "Monter les blancs d’œufs en neige ferme. Ajouter le sucre en battant, puis les jaunes. Ajouter la farine, la levure et la poudre de noisettes, et finir de mélanger à la main. Étaler sur une plaque couverte de papier sulfurisé et cuire 20 minutes à 180 °C, pas plus.",
+        "Pendant la cuisson, humidifier et essorer un torchon propre et l’étaler sur le plan de travail.",
+        "Poser une feuille de papier sulfurisé sur la génoise cuite et la renverser sur le torchon, sans ôter la feuille de cuisson. Rouler avec le torchon, sans trop serrer, et laisser refroidir.",
+        "Dérouler, retirer la feuille de cuisson et étaler généreusement la confiture sur ce côté. Rouler de nouveau sans fissurer la génoise.",
+        "Étaler un peu de confiture sur le dessus et parsemer d’amandes effilées et de confettis. Saupoudrer de sucre glace."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3112813-genoise-roulee-noisette-et-confiture-d-abricot-aux-amandes",
       "vid": ""
     },
     {
@@ -34878,27 +35127,31 @@
     },
     {
       "id": "tmx:114",
-      "t": "Sauce fromage blanc et herbes au Thermomix",
-      "cat": "Sauce, Condiment, Thermomix",
-      "min": 5,
-      "serv": 4,
-      "desc": "Version Thermomix de la recette « Sauce fromage blanc et herbes ».",
+      "t": "Dip au fromage blanc et aux herbes",
+      "cat": "Sauce, Condiment",
+      "min": 10,
+      "serv": "8 personnes",
+      "desc": "Une sauce fraîche au fromage blanc, à l’ail et aux herbes, pour tremper des crudités.\n\n📌 Recette Journal des Femmes, notée 4,1/5 sur 8 avis (décembre 2026).",
       "ing": [
         "200 g de fromage blanc",
-        "1 c. à s. de ciboulette ciselée",
-        "1 c. à s. de persil ciselé",
-        "1 c. à c. de jus de citron",
-        "Sel",
-        "Poivre"
+        "1 gousse d’ail",
+        "3 branches de persil plat",
+        "Quelques brins de ciboulette",
+        "1 c. à c. de moutarde de Dijon",
+        "1 c. à s. de vinaigre de vin",
+        "1 c. à s. de jus de citron",
+        "Sel, poivre"
       ],
       "steps": [
-        "Mettre tous les ingrédients dans le bol.",
-        "Mixer 15 sec / vitesse 4."
+        "Mixer l’ail dégermé avec le persil.",
+        "Dans un bol, mélanger le fromage blanc, la moutarde, le vinaigre, le jus de citron, l’ail, le persil et la ciboulette ciselée. Saler et poivrer.",
+        "Couvrir et mettre au réfrigérateur 2 heures au minimum.",
+        "Servir avec un plateau de crudités : carottes, radis, tomates cerises, concombre, chou-fleur, céleri, endive…"
       ],
-      "img": "img/photos/sauce-005.jpg",
-      "url": "",
+      "img": "https://img-3.journaldesfemmes.fr/xmz8Zcogrsl_x79YKGWu9EXB3gE=/750x500/c7782e13ccec4b49a1e9403a4186e310/ccmcms-jdf/39919896.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/318465-dip-au-fromage-blanc-et-aux-herbes",
       "vid": "",
-      "pair": "sauce:005"
+      "pair": ""
     },
     {
       "id": "tmx:115",
@@ -35008,29 +35261,31 @@
     },
     {
       "id": "empanada:023",
-      "t": "Empanadas Épinards & Feta",
+      "t": "Empanadas espagnoles aux épinards et au manchego",
       "cat": "Apéritif, Empanada, Végétarien",
       "min": 40,
-      "serv": 4,
-      "img": "img/new4/emp3.jpg",
-      "desc": "Empanadas végétariennes aux épinards fondants et à la feta.",
+      "serv": "6 empanadas",
+      "img": "https://spainonafork.com/wp-content/uploads/2020/01/empanadasHOR-11.png",
+      "desc": "Des empanadas en pâte à pizza, garnies d’épinards et de fromage manchego, cuites au four.\n\n📌 Recette Spain on a Fork, traduite en français.",
       "ing": [
-        "1 pâte brisée",
-        "150 g d'épinards",
-        "100 g de feta",
-        "1 c. à soupe de crème liquide",
-        "1 c. à soupe d'huile d'olive",
-        "1 jaune d'œuf pour dorer (facultatif)",
-        "Sel, poivre"
+        "2 pâtes à pizza prêtes à l’emploi",
+        "300 g d’épinards frais",
+        "2 c. à s. d’huile d’olive vierge extra",
+        "3 gousses d’ail hachées",
+        "1/2 oignon en petits dés",
+        "1 tasse de manchego doux râpé (24 cl en volume)",
+        "1 œuf",
+        "Farine pour le plan de travail",
+        "Sel marin, poivre noir"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Faire tomber les épinards 3 min dans l'huile d'olive, puis bien les presser pour retirer l'eau.",
-        "Mélanger les épinards avec la feta émiettée et la crème. Poivrer, saler légèrement.",
-        "Découper des disques de 12 cm dans la pâte, garnir une moitié, replier et souder les bords.",
-        "Dorer au jaune d'œuf et cuire 20 min."
+        "Chauffer une grande poêle à feu moyen avec 6 cl d’eau et les épinards, à couvert. Après 4 minutes, couper le feu, mélanger, puis égoutter dans une passoire en pressant avec le dos d’une cuillère. Hacher grossièrement.",
+        "Dans la même poêle, chauffer l’huile d’olive 2 minutes à feu moyen. Faire revenir l’oignon et l’ail 3 minutes, jusqu’à ce que l’oignon soit translucide. Hors du feu, ajouter les épinards et le manchego, saler, poivrer et mélanger en pressant pour obtenir une farce compacte.",
+        "Étaler les pâtes sur environ 6 mm et découper 6 disques à l’aide d’un bol de 13 cm de diamètre.",
+        "Fariner chaque disque des deux côtés, déposer environ 1/4 de tasse de farce (6 cl), replier en demi-cercle et souder les bords à la fourchette, des deux côtés. Poser sur une plaque garnie de papier cuisson et dorer à l’œuf battu avec un peu de sel.",
+        "Cuire 15 minutes au four préchauffé à 210 °C (chaleur du bas et gril). Servir chaud, à température ambiante ou froid."
       ],
-      "url": "",
+      "url": "https://spainonafork.com/epic-spanish-empanadas-with-spinach-cheese/",
       "vid": ""
     },
     {
@@ -35066,28 +35321,30 @@
     },
     {
       "id": "chausson:002",
-      "t": "Chaussons Thon & Tomate",
+      "t": "Chausson au thon et au gruyère",
       "cat": "Apéritif, Empanada, Chausson",
       "min": 35,
-      "serv": 4,
-      "img": "img/new4/chau2.jpg",
-      "desc": "Chaussons feuilletés au thon, sauce tomate et fromage.",
+      "serv": "3 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/hE2DU2Dq9K0WXgYwSXd3AjIxnYo=/750x500/1a1c81701b07498faa65e1f881b14744/ccmcms-jdf/39899399.jpg",
+      "desc": "Un grand chausson en pâte brisée, au thon, au gruyère et à la crème.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "1 pâte feuilletée",
-        "1 boîte de thon",
-        "3 c. à soupe de sauce tomate",
-        "50 g de fromage râpé",
-        "Sel, poivre",
-        "1 jaune d'œuf pour dorer"
+        "1 pâte brisée prête à l’emploi",
+        "150 g de gruyère râpé",
+        "1 boîte moyenne de thon au naturel",
+        "2 œufs",
+        "2 grosses c. à s. de crème fraîche épaisse",
+        "Noix de muscade",
+        "Sel, poivre"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Égoutter et émietter le thon, le mélanger avec la sauce tomate et le fromage râpé. Poivrer.",
-        "Découper la pâte feuilletée en 4 carrés ou disques.",
-        "Répartir la garniture sur une moitié de chaque morceau, replier et souder les bords en appuyant avec une fourchette.",
-        "Dorer au jaune d'œuf, faire 2 petites entailles sur le dessus et cuire 20 à 25 min jusqu'à ce que la pâte soit bien gonflée et dorée."
+        "Étaler la pâte dans un plat à tarte et la piquer à la fourchette.",
+        "Mélanger les œufs et la crème, saler, poivrer et ajouter une pointe de muscade.",
+        "Ajouter le thon égoutté et 100 g de gruyère. Mélanger.",
+        "Verser au milieu de la pâte et rabattre un côté sur l’autre pour former un chausson en demi-cercle.",
+        "Replier le bord inférieur sur la partie haute pour que la garniture ne fuie pas.",
+        "Parsemer du reste de gruyère. Cuire environ 30 minutes à 180 °C."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/334775-chausson-au-thon-et-au-gruyere",
       "vid": ""
     },
     {
@@ -35234,27 +35491,28 @@
     },
     {
       "id": "chausson:008",
-      "t": "Chaussons Jambon & Fromage",
+      "t": "Chausson jambon-chèvre",
       "cat": "Apéritif, Empanada, Chausson",
-      "min": 35,
-      "serv": 4,
-      "img": "img/new4/chau8.jpg",
-      "desc": "Chaussons feuilletés jambon-fromage, simples et fondants.",
+      "min": 40,
+      "serv": "3 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/lsUL_HXp89K2-9COoq2hvP_ZZkI=/750x500/a67bc98c16504056b3539abb1e3b5a8c/ccmcms-jdf/39801141.jpg",
+      "desc": "Un chausson feuilleté au jambon, au crottin de chèvre, à la tomate et aux champignons.\n\n📌 Recette Journal des Femmes, notée 4,7/5 sur 13 avis (décembre 2026).",
       "ing": [
-        "1 pâte feuilletée",
-        "2 tranches de jambon",
-        "100 g de fromage râpé (ou emmental en tranches)",
-        "Poivre",
-        "1 jaune d'œuf pour dorer"
+        "1 rouleau de pâte feuilletée",
+        "1 grosse tomate",
+        "2 tranches de jambon blanc",
+        "2 crottins de chèvre",
+        "4 champignons de Paris",
+        "1 jaune d’œuf"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Couper le jambon en morceaux et le mélanger avec le fromage.",
-        "Découper la pâte feuilletée en 4 carrés ou disques.",
-        "Répartir la garniture sur une moitié de chaque morceau, replier et souder les bords en appuyant avec une fourchette.",
-        "Dorer au jaune d'œuf, faire 2 petites entailles sur le dessus et cuire 20 à 25 min jusqu'à ce que la pâte soit bien gonflée et dorée."
+        "Étaler la pâte sur une plaque en gardant sa feuille de cuisson. Préchauffer le four à 180 °C.",
+        "Couper la tomate en fines rondelles et l’épépiner. Couper les champignons en fines lamelles et les crottins en rondelles, de quoi couvrir la moitié de la pâte.",
+        "Couper les tranches de jambon en deux. Sur une moitié de la pâte, disposer la tomate, le jambon, le chèvre, puis les champignons.",
+        "Mouiller les bords du côté garni, rabattre l’autre moitié et souder en pinçant puis en roulant les bords.",
+        "Dorer au jaune d’œuf et cuire environ 30 minutes. Si le dessus colore trop vite, le couvrir d’aluminium."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/306751-chausson-jambon-chevre",
       "vid": ""
     },
     {
@@ -35862,31 +36120,32 @@
     },
     {
       "id": "briouate:010",
-      "t": "Briouates Pomme de Terre & Épinards",
+      "t": "Cigares (ou briouates) pomme de terre-mozzarella",
       "cat": "Maghreb, Apéritif, Samoussa, Briouate, Végétarien",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri10.jpg",
-      "desc": "Briouates à la pomme de terre écrasée et aux épinards.",
+      "min": 50,
+      "serv": "14 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/HYsYz6NjrRwCTS4W5e6PFfqikoc=/750x500/9a0811ad507b45df81016bf949efd4df/ccmcms-jdf/39886032.jpg",
+      "desc": "Des cigares croustillants à la purée de pommes de terre aux herbes, au cœur de mozzarella.\n\n📌 Recette Journal des Femmes, notée 4,2/5 sur 10 avis (décembre 2026).",
       "ing": [
-        "8 feuilles de brick",
-        "300 g de pommes de terre",
-        "200 g d'épinards",
-        "1 gousse d'ail",
-        "1 pincée de cumin",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "5 pommes de terre",
+        "1 oignon",
+        "Persil, coriandre",
+        "1 boule de mozzarella",
+        "Lait",
+        "28 petites feuilles de pastilla (feuilles de brick)",
+        "2 c. à s. de farine",
+        "Un peu d’eau",
+        "Huile",
+        "Sel, poivre"
       ],
       "steps": [
-        "Cuire les pommes de terre 20 min à l'eau salée et les écraser.",
-        "Faire tomber les épinards avec l'ail haché, bien les presser et les hacher.",
-        "Mélanger le tout avec le cumin, saler, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Cuire les pommes de terre à l’eau. Faire suer l’oignon en petits dés dans un peu d’huile, avec du sel et du poivre. Couper la mozzarella en fines lanières. Écraser les pommes de terre et y mélanger l’oignon, le persil, la coriandre, du sel, du poivre et un tout petit peu de lait.",
+        "Former des boudins de ce mélange. Creuser un sillon, y glisser une lanière de mozzarella et refermer.",
+        "Délayer la farine avec un peu d’eau : le mélange doit être un peu pâteux. Poser un boudin au milieu d’une feuille de pastilla.",
+        "Rabattre le bas, puis les 2 côtés, et rouler en serrant. Coller l’extrémité avec le mélange farine-eau.",
+        "Poser les cigares sur un plateau, sans les appuyer sur la partie collée. Les cuire en friture, ou au four badigeonnés d’un peu d’huile."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/349301-cigares-ou-briouates-pomme-de-terre-mozzarella",
       "vid": ""
     },
     {
@@ -36037,60 +36296,68 @@
     },
     {
       "id": "briouate:016",
-      "t": "Briouates Crevettes & Fromage",
-      "cat": "Maghreb, Apéritif, Samoussa, Briouate",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri16.jpg",
-      "desc": "Briouates aux crevettes et fromage fondu.",
+      "t": "Cigares (ou briouates) crevettes-légumes",
+      "cat": "Maghreb, Apéritif, Samoussa, Briouate, Crevette",
+      "min": 45,
+      "serv": "10 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/hTgHwwIInKlDVgIMt7bg0D2ESnU=/750x500/5506515435e94f1a82939625eb683e25/ccmcms-jdf/39885342.jpg",
+      "desc": "Des cigares croustillants aux crevettes, carottes, poivrons et mozzarella.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "8 feuilles de brick",
-        "250 g de crevettes décortiquées",
-        "100 g de fromage frais (ou fondu)",
-        "50 g de fromage râpé",
-        "1 gousse d'ail",
-        "1 c. à soupe de persil ciselé",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "5 carottes",
+        "2 poivrons rouges",
+        "1 boîte de champignons de Paris",
+        "500 g de crevettes décortiquées",
+        "1 oignon",
+        "Persil",
+        "Coriandre",
+        "3 gousses d’ail",
+        "Piment d’Espelette",
+        "Sauce soja",
+        "1/2 mozzarella",
+        "28 feuilles de pastilla (feuilles de brick)",
+        "2 c. à s. de farine",
+        "Un peu d’eau",
+        "Huile",
+        "Sel, poivre"
       ],
       "steps": [
-        "Faire sauter les crevettes coupées en morceaux avec l'ail haché 3 min.",
-        "Mélanger avec les fromages et le persil. Saler, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Couper les carottes et les poivrons en julienne, l’oignon et les champignons en dés et la mozzarella en lamelles.",
+        "Cuire les carottes, les poivrons et l’oignon à feu doux dans un peu d’huile, en les gardant croquants. Ajouter les champignons, l’ail haché et les crevettes, puis le sel, le poivre, le piment d’Espelette, le persil et la coriandre. Ajouter la sauce soja à la fin et laisser caraméliser un peu. Laisser refroidir la farce.",
+        "Mélanger la farine avec un peu d’eau pour obtenir une colle pas trop liquide. Mettre un peu de farce et un morceau de mozzarella au bas de chaque feuille, rabattre le bas, puis les 2 côtés, et rouler en serrant. Coller l’extrémité.",
+        "Poser les cigares sur un plateau, sans les appuyer sur la partie collée. Les cuire en friture, ou au four badigeonnés d’un peu d’huile."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/349370-cigares-ou-briouates-crevettes-legumes",
       "vid": ""
     },
     {
       "id": "briouate:017",
-      "t": "Briouates Façon Pizza",
-      "cat": "Maghreb, Apéritif, Samoussa, Briouate, Végétarien",
-      "min": 40,
-      "serv": "16 pièces",
-      "img": "img/new4/bri17.jpg",
-      "desc": "Briouates garnies comme une pizza : tomate, mozzarella, olives et origan.",
+      "t": "Briouates au saumon",
+      "cat": "Maghreb, Apéritif, Samoussa, Briouate, Poisson",
+      "min": 52,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/-66FUM6D0pB9h4rXVaChadZur6w=/750x500/d21e550c42fa4f588f082faf1f9f7c3b/ccmcms-jdf/39913833.jpg",
+      "desc": "Des briouates frites au saumon frais, aux carottes et à la pomme de terre, relevées de piment.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 27 avis (décembre 2026).",
       "ing": [
-        "8 feuilles de brick",
-        "4 c. à soupe de sauce tomate épaisse",
-        "125 g de mozzarella",
-        "50 g d'olives noires",
-        "1 tomate",
-        "1 c. à café d'origan",
-        "Sel, poivre",
-        "40 g de beurre fondu (ou huile pour la friture)"
+        "200 g de saumon frais",
+        "2 carottes râpées",
+        "3 pommes de terre cuites à l’eau",
+        "1 petit oignon en petits dés",
+        "Persil haché",
+        "Basilic",
+        "1 c. à s. d’huile d’olive",
+        "Piment de Cayenne",
+        "1 c. à c. de sauce soja",
+        "10 feuilles de brick",
+        "Huile de friture",
+        "Sel, poivre"
       ],
       "steps": [
-        "Couper la mozzarella, la tomate épépinée et les olives en petits dés.",
-        "Mélanger avec la sauce tomate et l'origan. Saler, poivrer.",
-        "Couper les feuilles de brick en deux. Replier chaque demi-feuille dans la longueur pour obtenir une bande.",
-        "Déposer une cuillerée de farce à une extrémité et plier en triangle successivement jusqu'au bout de la bande. Coller l'extrémité avec un peu de beurre fondu.",
-        "Badigeonner de beurre fondu et cuire 12 à 15 min au four à 200 °C (ou 10 min à l'Airfryer à 180 °C, ou frire 2 min de chaque côté dans l'huile chaude) jusqu'à ce qu'elles soient dorées et croustillantes.",
-        "Égoutter sur du papier absorbant et servir chaud ou tiède."
+        "Faire suer les carottes râpées et l’oignon à l’huile pendant 10 minutes.",
+        "Ajouter le saumon en petits morceaux et parsemer de basilic et de persil.",
+        "Réduire les pommes de terre en purée et les ajouter. Saler, poivrer, relever de piment de Cayenne et de sauce soja, et laisser 2 minutes sur le feu.",
+        "Façonner les briouates et les faire frire."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/316049-briouates-au-saumon",
       "vid": ""
     },
     {
@@ -36340,29 +36607,28 @@
     },
     {
       "id": "filetmignon:001",
-      "t": "Filet Mignon Miel et Romarin",
+      "t": "Filet mignon moelleux aux échalotes et sauce au miel",
       "cat": "Plat, Viande, Porc, Filet mignon",
-      "min": 40,
-      "serv": 4,
-      "img": "img/new4/fm1.jpg",
-      "desc": "Filet mignon rôti, laqué au miel et parfumé au romarin.",
+      "min": 60,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/YWOwPorPlZXgE9Cri4C1hPAR_E0=/750x500/e27c96fb150b4bf6a04298d0f09990cc/ccmcms-jdf/40000081.jpg",
+      "desc": "Un filet mignon cuit en cocotte au vin blanc et au miel, avec des échalotes entières.\n\n📌 Recette Journal des Femmes, notée 4,3/5 sur 34 avis (décembre 2026).",
       "ing": [
-        "1 filet mignon de porc (600 g)",
-        "3 c. à soupe de miel",
-        "1 branche de romarin",
-        "1 c. à soupe d'huile d'olive",
-        "1 gousse d'ail",
-        "10 cl d'eau ou de bouillon",
+        "1 filet mignon de porc",
+        "8 échalotes",
+        "20 cl de vin blanc",
+        "2 c. à s. de miel",
+        "Huile",
         "Sel, poivre"
       ],
       "steps": [
-        "Préchauffer le four à 180 °C.",
-        "Saler et poivrer le filet mignon, puis le dorer sur toutes ses faces 5 min dans une cocotte avec un filet d'huile et une noix de beurre.",
-        "Badigeonner le filet de miel, ajouter le romarin et la gousse d'ail écrasée.",
-        "Enfourner 25 min en arrosant régulièrement avec le jus (ajouter l'eau au fond du plat si le miel caramélise trop).",
-        "Laisser reposer 5 min sous aluminium. Trancher le filet en médaillons et servir nappé de sauce."
+        "Laver les échalotes sans les éplucher.",
+        "Chauffer l’huile dans une cocotte et dorer le filet de tous les côtés.",
+        "Saler, poivrer, puis ajouter le vin blanc, le miel et les échalotes.",
+        "Couvrir et cuire 50 minutes en retournant le filet de temps en temps.",
+        "Rajouter du vin blanc dans la sauce si nécessaire."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/324056-filet-mignon-echalotes-et-sauce-au-miel",
       "vid": ""
     },
     {
@@ -36583,28 +36849,28 @@
     },
     {
       "id": "veloute:004",
-      "t": "Velouté de Carottes au Cumin",
+      "t": "Velouté fenouil-carottes au cumin",
       "cat": "Soupe, Entrée, Velouté",
       "min": 40,
-      "serv": 4,
-      "img": "img/new4/vel4.jpg",
-      "desc": "Velouté de carottes doux, relevé d'une pointe de cumin.",
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/z3rBPjVpL9ysC94CgkoGNK7cUu0=/750x500/dd596824b18d434ca0fe31502b278c2c/ccmcms-jdf/39919551.jpg",
+      "desc": "Un velouté tout simple de fenouil et de carottes, relevé de cumin.\n\n📌 Recette Journal des Femmes, notée 4,3/5 sur 31 avis (décembre 2026).",
       "ing": [
-        "800 g de carottes",
-        "1 oignon",
-        "1 pomme de terre",
-        "1 c. à café de cumin",
-        "1 l de bouillon de légumes",
-        "1 filet d'huile d'olive",
+        "4 fenouils",
+        "6 belles carottes",
+        "10 cl de crème fraîche",
+        "1 l d’eau",
+        "Cumin",
         "Sel, poivre"
       ],
       "steps": [
-        "Éplucher et couper les carottes en rondelles, la pomme de terre en cubes, émincer l'oignon.",
-        "Faire revenir l'oignon dans l'huile avec le cumin 2 min.",
-        "Ajouter les légumes, couvrir de bouillon et cuire 25 min.",
-        "Mixer finement, ajouter un peu de bouillon si le velouté est trop épais, saler, poivrer et servir bien chaud."
+        "Laver les fenouils et les couper en petits morceaux.",
+        "Éplucher les carottes et les couper en rondelles.",
+        "Mettre les légumes dans une marmite, couvrir avec l’eau, saler et poivrer. Cuire 30 minutes.",
+        "Mixer et ajouter un peu de crème fraîche.",
+        "Servir saupoudré de cumin."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/339426-veloute-fenouil-carottes-au-cumin",
       "vid": ""
     },
     {
@@ -36885,26 +37151,44 @@
     },
     {
       "id": "blinis:004",
-      "t": "Blinis Crevettes & Avocat",
-      "cat": "Apéritif, Bouchée, Blinis",
-      "min": 15,
-      "serv": "12 blinis",
-      "img": "img/new4/bli4.jpg",
-      "desc": "Blinis à l'avocat écrasé citronné et aux crevettes.",
+      "t": "Blinis aux crevettes, citron et gingembre",
+      "cat": "Apéritif, Bouchée, Blinis, Crevette",
+      "min": 45,
+      "serv": "10 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/pVC1efFNl0hBV1LaQMJlAgA4xO8=/750x500/5dfe3b89fa6343d899cf2239d9b3555b/ccmcms-jdf/39683979.jpg",
+      "desc": "Des blinis maison garnis d’une mousse au citron et à l’aneth et de crevettes au gingembre.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "12 blinis",
-        "12 crevettes cuites décortiquées",
-        "1 avocat",
-        "1/2 citron vert (jus)",
-        "1 pincée de piment d'Espelette",
-        "Sel"
+        "Pour les blinis :",
+        "190 g de farine",
+        "1 sachet de levure chimique",
+        "1 pincée de sel",
+        "150 g de lait",
+        "1 c. à s. de crème fraîche épaisse",
+        "2 œufs",
+        "Beurre pour la poêle",
+        "Pour la mousse :",
+        "Le jus et le zeste d’un citron jaune",
+        "1/2 bouquet d’aneth",
+        "150 g de crème liquide à 30 %",
+        "100 g de mascarpone",
+        "Sel, poivre",
+        "Pour les crevettes :",
+        "63 crevettes moyennes décortiquées",
+        "1 c. à s. d’huile d’olive",
+        "3 cm de gingembre frais",
+        "Pour servir :",
+        "Un peu de roquette",
+        "Quelques baies roses",
+        "Graines de sésame grillées"
       ],
       "steps": [
-        "Préparer ou acheter des blinis (voir Blinis Classiques ou Blinis au Yaourt) et les laisser refroidir.",
-        "Écraser l'avocat avec le jus de citron, saler.",
-        "Tartiner les blinis d'avocat, déposer une crevette et saupoudrer de piment."
+        "Mélanger les œufs, la crème fraîche, le sel et le lait. Ajouter la farine et la levure tamisées. Couvrir d’un linge et laisser reposer 30 minutes à température ambiante.",
+        "Pour la mousse, monter la crème liquide en chantilly assez ferme, puis ajouter le mascarpone, le jus et le zeste de citron, l’aneth ciselé, du sel et du poivre.",
+        "Chauffer une poêle avec un peu de beurre. Verser l’équivalent d’une cuillère à soupe de pâte par blini et cuire 2 à 3 minutes de chaque côté.",
+        "Chauffer l’huile d’olive dans une poêle et cuire les crevettes avec le gingembre, juste le temps de les colorer.",
+        "Garnir chaque blini de roquette, d’un peu de mousse, de 3 crevettes, de baies roses, de sésame et d’un brin d’aneth."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3094145-blinis-aux-crevettes-citron-et-gingembre",
       "vid": ""
     },
     {
@@ -36980,27 +37264,29 @@
     },
     {
       "id": "blinis:008",
-      "t": "Blinis Champignons & Parmesan",
+      "t": "Blinis légers au parmesan",
       "cat": "Apéritif, Bouchée, Blinis, Végétarien",
-      "min": 15,
-      "serv": "12 blinis",
-      "img": "img/new4/bli8.jpg",
-      "desc": "Blinis aux champignons poêlés et copeaux de parmesan.",
+      "min": 20,
+      "serv": "6 blinis",
+      "img": "https://www.platetrecette.fr/wp-content/uploads/2017/07/blinis-legers-au-parmesan-Weight-Watchers.jpg",
+      "desc": "Des blinis moelleux au yaourt grec et au parmesan, cuits sans matière grasse.\n\n📌 Recette Plat et Recette.",
       "ing": [
-        "12 blinis",
-        "200 g de champignons",
-        "1 gousse d'ail",
-        "15 g de beurre",
-        "30 g de parmesan en copeaux",
-        "Persil",
+        "125 g de yaourt grec 0 %",
+        "1 œuf",
+        "60 g de farine",
+        "30 g de parmesan râpé",
+        "Herbes de Provence",
         "Sel, poivre"
       ],
       "steps": [
-        "Préparer ou acheter des blinis (voir Blinis Classiques ou Blinis au Yaourt) et les laisser refroidir.",
-        "Émincer les champignons et les faire sauter 5 min au beurre avec l'ail haché. Saler, poivrer.",
-        "Garnir les blinis de champignons tièdes, ajouter des copeaux de parmesan et du persil."
+        "Mélanger le yaourt et l’œuf battu dans un bol.",
+        "Incorporer la farine, le parmesan, le sel, le poivre et les herbes, jusqu’à obtenir une pâte lisse.",
+        "Chauffer une poêle antiadhésive à feu moyen, sans matière grasse.",
+        "Verser 1 grosse cuillère à soupe de pâte par blini. Cuire 2 à 3 minutes, jusqu’à ce que des bulles se forment.",
+        "Retourner et cuire encore 1 à 2 minutes.",
+        "Servir chaud ou tiède avec la garniture de votre choix."
       ],
-      "url": "",
+      "url": "https://www.platetrecette.fr/blinis-legers-parmesan-weight-watchers/",
       "vid": ""
     },
     {
@@ -38403,31 +38689,36 @@
     },
     {
       "id": "bucheglacee:004",
-      "t": "Bûche Glacée Spéculoos Caramel",
-      "cat": "Dessert, Noël, Glacé, Sans cuisson, Caramel",
-      "min": 30,
-      "serv": "1 bûche (8 pers.)",
-      "img": "img/noel/buche4.jpg",
-      "desc": "Bûche glacée au spéculoos avec un insert de caramel, sur base de biscuits émiettés.",
+      "t": "Bûche glacée au chocolat, vanille et spéculoos",
+      "cat": "Dessert, Noël, Glacé, Chocolat",
+      "min": 125,
+      "serv": "8 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/83mL9XnsstoRjmxqqN8lcH3NkUU=/750x500/d7a8a77a55684a6682f62e29ed4356fa/ccmcms-jdf/39706605.jpg",
+      "desc": "Une bûche glacée chocolat et vanille, avec une couche de spéculoos et un glaçage au chocolat caramel.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "400 ml de crème liquide entière très froide",
-        "200 g de lait concentré sucré",
-        "150 g de pâte de spéculoos",
-        "200 g de biscuits spéculoos",
-        "50 g de beurre fondu",
-        "150 g de sauce caramel au beurre salé"
+        "200 g de chocolat noir ou au lait",
+        "6 jaunes d’œufs",
+        "130 g de sucre en poudre",
+        "1 c. à c. de vanille en poudre",
+        "20 cl de lait",
+        "30 cl de crème liquide",
+        "250 g de biscuits spéculoos",
+        "Pour le glaçage :",
+        "2 feuilles de gélatine",
+        "350 g de chocolat caramel",
+        "80 g de crème liquide",
+        "40 g de glucose",
+        "30 g de beurre demi-sel"
       ],
       "steps": [
-        "Chemiser un moule à cake ou à bûche (environ 25 cm) de film alimentaire en le laissant dépasser.",
-        "Mélanger le lait concentré et la pâte de spéculoos.",
-        "Fouetter la crème liquide entière très froide en chantilly ferme (bol et fouets passés 10 min au congélateur).",
-        "Incorporer délicatement la chantilly au mélange.",
-        "Verser la moitié de la crème dans le moule, napper de 80 g de caramel, puis couvrir avec le reste de crème.",
-        "Mixer 150 g de spéculoos avec le beurre fondu et tasser sur la crème.",
-        "Filmer et laisser prendre au congélateur 6 h minimum (idéalement une nuit).",
-        "Avant de servir, sortir la bûche du congélateur quelques minutes, la démouler sur le plat de service à l'aide du film et retirer le film. Napper du reste de caramel et décorer de spéculoos entiers et émiettés."
+        "Mélanger les jaunes d’œufs avec le sucre et la vanille. Fondre le chocolat au bain-marie et réserver. Chauffer le lait et le verser sur les jaunes en mélangeant. Remettre à feu doux jusqu’à ce que la crème anglaise épaississe un peu, puis la partager dans 2 grands bols. Ajouter le chocolat dans le premier et garder le second nature, à la vanille.",
+        "Quand les 2 crèmes sont froides, monter les 30 cl de crème liquide en chantilly assez ferme et la répartir dans les deux. Verser la crème au chocolat dans une gouttière à bûche en silicone. Mettre au congélateur 35 à 40 minutes.",
+        "Mixer les spéculoos et les tasser un peu sur la crème. Remettre au congélateur 20 à 25 minutes au moins. Ajouter la crème à la vanille et laisser toute une nuit au congélateur.",
+        "Le lendemain, tremper la gélatine dans de l’eau froide. Fondre le chocolat caramel au bain-marie et ajouter le beurre hors du feu. Porter la crème et le glucose à ébullition, verser sur le chocolat, puis ajouter la gélatine égouttée et bien mélanger. Laisser descendre à environ 28 °C.",
+        "Poser la bûche démoulée sur une grille et verser le glaçage sur toute la longueur : il fige très vite.",
+        "Décorer et remettre au congélateur. Sortir la bûche 5 minutes avant de servir."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3120568-buche-glacee-au-chocolat-vanille-et-speculoos",
       "vid": ""
     },
     {
@@ -38691,28 +38982,31 @@
     },
     {
       "id": "canapenoel:004",
-      "t": "Toasts Crevettes & Avocat",
+      "t": "Toasts concombre, avocat et crevettes",
       "cat": "Apéritif, Bouchée, Noël, Crevette",
-      "min": 15,
-      "serv": "16 pièces",
-      "img": "img/noel/canape4.jpg",
-      "desc": "Petits toasts garnis d'un écrasé d'avocat citronné et d'une crevette rose.",
+      "min": 20,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/tBi28sKBfsn1UOO9aYTSWfHFGzc=/750x500/9561f84b016246f68c3e6f6e623066f3/ccmcms-jdf/40037185.jpg",
+      "desc": "Des rondelles de concombre garnies d’avocat au citron vert et d’une crevette dorée au paprika.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "16 petits toasts (ou rondelles de baguette grillées)",
-        "2 avocats mûrs",
-        "Le jus d'1 citron vert",
-        "1 pincée de piment d'Espelette",
-        "16 crevettes roses cuites et décortiquées",
-        "Quelques brins d'aneth ou de coriandre",
-        "Sel, poivre"
+        "1 concombre",
+        "2 avocats",
+        "1 c. à s. de jus de citron vert",
+        "1 c. à s. d’oignon rouge haché (facultatif)",
+        "1 c. à s. de coriandre",
+        "1 pincée de sel",
+        "1 pincée de poivre",
+        "20 crevettes décortiquées et cuites",
+        "1 c. à s. d’huile d’olive",
+        "1/2 c. à c. de paprika ou de piment doux",
+        "1/2 c. à c. d’ail en poudre ou haché"
       ],
       "steps": [
-        "Écraser la chair des avocats à la fourchette avec le jus de citron vert, le piment, du sel et du poivre.",
-        "Tartiner généreusement chaque toast d'écrasé d'avocat (ou le pocher à la douille).",
-        "Déposer une crevette sur chaque toast.",
-        "Décorer d'un brin d'aneth et d'un tour de poivre. Servir rapidement pour que l'avocat ne noircisse pas."
+        "Mélanger les crevettes avec l’huile d’olive, le paprika, l’ail, du sel, du poivre et un peu de coriandre. Les poêler 2 à 3 minutes de chaque côté, jusqu’à ce qu’elles soient dorées. Réserver.",
+        "Écraser les avocats à la fourchette. Ajouter le jus de citron vert, l’oignon rouge, la coriandre, du sel et du poivre, et mélanger.",
+        "Couper le concombre en rondelles d’environ 1 cm. Déposer une petite cuillerée d’avocat sur chacune, puis une crevette. Parsemer d’herbes fraîches si vous voulez."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3233200-toasts-concombre-avocat-et-crevettes",
       "vid": ""
     },
     {
@@ -38893,31 +39187,26 @@
     },
     {
       "id": "afmai:002",
-      "t": "Fleurs de Courgettes Farcies Ricotta & Herbes — Airfryer",
-      "cat": "Airfryer, Entrée, Végétarien",
-      "min": 25,
-      "serv": 4,
-      "img": "img/noel/mai-c2.jpg",
-      "desc": "Menu Airfryer 1er mai (version classique) : fleurs de courgettes farcies à la ricotta, parmesan et herbes fraîches.",
+      "t": "Fleurs de courgettes farcies à la ricotta et au jambon",
+      "cat": "Entrée",
+      "min": 20,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/JJrJKneAbsl7aWgN7eKmZ201pKI=/750x500/749beef9b5254f728d320a6f1c31f9fa/ccmcms-jdf/39717937.jpg",
+      "desc": "Des fleurs de courgettes garnies de ricotta, de jambon italien et d’origan, dorées à la poêle.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "12 fleurs de courgettes",
-        "250 g de ricotta",
-        "40 g de parmesan râpé",
-        "1 œuf",
-        "Le zeste d'½ citron",
-        "2 c. à soupe d'herbes fraîches ciselées (basilic, menthe, ciboulette)",
-        "1 c. à soupe d'huile d'olive",
-        "Sel, poivre"
+        "10 fleurs de courgettes",
+        "150 g de ricotta",
+        "1 c. à c. de poivre",
+        "2 c. à c. d’origan",
+        "5 c. à s. d’huile d’olive",
+        "3 tranches de jambon italien (prosciutto)"
       ],
       "steps": [
-        "Ouvrir délicatement les fleurs, retirer le pistil et les rincer sans les abîmer.",
-        "Mélanger la ricotta, le parmesan, l'œuf, le zeste de citron et les herbes. Saler et poivrer.",
-        "Garnir les fleurs à la poche à douille (ou à la petite cuillère) et refermer les pétales en les torsadant.",
-        "Badigeonner légèrement d'huile d'olive et disposer dans le panier sans les superposer.",
-        "Airfryer à 180 °C pendant 8 à 10 min, jusqu'à ce qu'elles soient dorées.",
-        "Servir aussitôt avec un filet d'huile d'olive."
+        "Rincer les fleurs et les sécher sur du papier absorbant. Retirer le pistil sans les abîmer.",
+        "Hacher le jambon et le mélanger avec la ricotta, le poivre, l’origan et 2 cuillères à soupe d’huile d’olive.",
+        "Garnir les fleurs de cette farce. Chauffer 3 cuillères à soupe d’huile d’olive dans une poêle et dorer les fleurs 10 minutes en les tournant régulièrement."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3135114-fleurs-de-courgettes-farcies-a-la-ricotta-et-au-jambon",
       "vid": ""
     },
     {
@@ -39029,26 +39318,25 @@
     },
     {
       "id": "afmai:007",
-      "t": "Asperges Rôties au Citron & Parmesan — Airfryer",
-      "cat": "Airfryer, Entrée, Santé, Légumes, Asperge, Végétarien",
-      "min": 15,
-      "serv": 4,
-      "img": "img/noel/mai-d2.jpg",
-      "desc": "Menu Airfryer 1er mai (version diabétique) : asperges vertes rôties, zeste de citron et copeaux de parmesan.",
+      "t": "Asperges vertes grillées, huile d’olive au citron et parmesan",
+      "cat": "Entrée, Santé, Légumes, Asperge, Végétarien",
+      "min": 20,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/WgVm93lGxhIr7SPguqsTFe-k8cE=/750x500/419471c264124187b2c3736c1ff3da90/ccmcms-jdf/39706363.jpg",
+      "desc": "Des asperges vertes croquantes, juste grillées, à l’huile d’olive au citron et au parmesan.\n\n📌 Recette Journal des Femmes, notée 4,7/5 sur 39 avis (décembre 2026).",
       "ing": [
-        "1 botte d'asperges vertes",
-        "1 c. à soupe d'huile d'olive",
-        "Le zeste et le jus d'½ citron",
-        "30 g de parmesan",
+        "12 asperges vertes",
+        "1 filet d’huile d’olive au citron",
+        "50 g de parmesan frais râpé",
+        "1 filet d’huile d’olive ou du beurre",
         "Sel, poivre"
       ],
       "steps": [
-        "Casser la base dure des asperges.",
-        "Les enrober d'huile d'olive, de sel et de poivre.",
-        "Airfryer à 200 °C pendant 7 à 9 min selon leur grosseur, en secouant à mi-cuisson.",
-        "Arroser de jus de citron, parsemer de zeste et de copeaux de parmesan. Servir aussitôt."
+        "Rincer les asperges et couper le bout dur. Les cuire 3 à 4 minutes à l’eau bouillante salée, selon leur épaisseur. Égoutter et passer sous l’eau froide pour garder leur couleur.",
+        "Dans une poêle, chauffer un peu de beurre ou d’huile d’olive et griller les asperges 1 à 2 minutes (facultatif). Saler et poivrer.",
+        "Enfiler les asperges sur une pique en bois si vous voulez. Disposer sur une assiette, arroser de quelques gouttes d’huile au citron et parsemer de parmesan juste avant de servir."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3120246-asperges-vertes-grillees-huile-d-olive-au-citron-et-parmesan",
       "vid": ""
     },
     {
@@ -39108,27 +39396,24 @@
     },
     {
       "id": "afmai:010",
-      "t": "Compote de Pommes Maison à la Cannelle — Airfryer",
-      "cat": "Airfryer, Dessert, Santé, Pommes",
-      "min": 30,
-      "serv": 4,
-      "img": "img/noel/mai-d5.jpg",
-      "desc": "Menu Airfryer 1er mai (version diabétique) : compote rôtie à l'airfryer, parfumée à la cannelle, sans sucre ajouté.",
+      "t": "Compote pomme-banane-cannelle",
+      "cat": "Dessert, Santé, Pommes",
+      "min": 170,
+      "serv": "3 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/_pkX2hacS1Pf8eNTVyelSvm2BnE=/750x500/97bb6e28a6264337a798ccd27b1946a1/ccmcms-jdf/39907961.jpg",
+      "desc": "Une compote de pommes et de banane à la cannelle, à servir bien fraîche.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "6 pommes (Golden, Gala ou Reinette)",
-        "1 c. à café de cannelle",
-        "1 c. à café d'extrait de vanille",
-        "3 c. à soupe d'eau",
-        "1 c. à café de jus de citron"
+        "1 banane",
+        "3 pommes",
+        "2 sachets de sucre vanillé",
+        "1/2 verre d’eau",
+        "Cannelle"
       ],
       "steps": [
-        "Éplucher, épépiner et couper les pommes en dés.",
-        "Les mettre dans un plat allant à l'airfryer avec l'eau, le jus de citron, la cannelle et la vanille. Couvrir de papier aluminium.",
-        "Airfryer à 180 °C pendant 15 à 20 min en mélangeant à mi-cuisson, jusqu'à ce que les pommes soient fondantes.",
-        "Écraser à la fourchette ou mixer selon la texture voulue.",
-        "Servir tiède ou froide."
+        "Éplucher les pommes et la banane et les couper en petits morceaux. Les cuire avec l’eau et le sucre 30 minutes à feu doux, en mélangeant de temps en temps.",
+        "Ajouter la cannelle, couper le feu et laisser tiédir. Mixer, répartir dans 3 ramequins et mettre environ 2 heures au réfrigérateur."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/319783-compote-pomme-banane-cannelle",
       "vid": ""
     },
     {
@@ -39159,116 +39444,114 @@
     },
     {
       "id": "afmai:012",
-      "t": "Champignons Farcis aux Herbes — Airfryer",
-      "cat": "Airfryer, Entrée, Santé, Sans gluten, Végétarien",
-      "min": 20,
-      "serv": 4,
-      "img": "img/noel/mai-s2.jpg",
-      "desc": "Menu Airfryer 1er mai (version sans gluten) : gros champignons farcis au fromage frais, ail et herbes.",
+      "t": "Champignons aux fines herbes et au parmesan",
+      "cat": "Entrée, Santé, Sans gluten, Végétarien",
+      "min": 35,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/dNKF4y15-GWUNgrH2CL9V1jAbdU=/750x500/8385cba4f4ba4e719853b51a7b5925b4/ccmcms-jdf/39899037.jpg",
+      "desc": "Des champignons farcis au fromage ail et fines herbes, gratinés au parmesan, au four.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "12 gros champignons de Paris",
-        "100 g de fromage frais",
-        "30 g de parmesan râpé",
-        "1 gousse d'ail",
-        "2 c. à soupe de persil haché",
-        "1 c. à soupe d'huile d'olive",
-        "Sel, poivre"
+        "20 champignons de Paris",
+        "6 portions de fromage ail et fines herbes",
+        "Parmesan râpé"
       ],
       "steps": [
-        "Retirer les pieds des champignons et les hacher finement.",
-        "Faire revenir les pieds hachés et l'ail 3 min à la poêle, puis mélanger avec le fromage frais, le parmesan et le persil. Saler, poivrer.",
-        "Badigeonner les chapeaux d'huile et les garnir de farce.",
-        "Airfryer à 180 °C pendant 10 à 12 min, jusqu'à ce que le dessus soit doré.",
-        "Servir chaud, parsemé de persil."
+        "Éplucher les champignons et retirer les pieds.",
+        "Les farcir de fromage ail et fines herbes.",
+        "Saupoudrer de parmesan.",
+        "Préchauffer le four à 175 °C.",
+        "Cuire les champignons 15 à 20 minutes à 175 °C, chaleur tournante.",
+        "Déposer dans un plat et déguster."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/338456-champignon-aux-fines-herbes-et-au-parmesan",
       "vid": ""
     },
     {
       "id": "afmai:013",
-      "t": "Brochettes de Poulet Marinées & Légumes Grillés — Airfryer",
-      "cat": "Airfryer, Plat, Santé, Sans gluten, Brochette, Poulet, Viande",
-      "min": 30,
-      "serv": 4,
-      "img": "img/noel/mai-s3.jpg",
-      "desc": "Menu Airfryer 1er mai (version sans gluten) : brochettes de poulet mariné, poivron et oignon rouge.",
+      "t": "Brochettes de poulet mariné et légumes grillés",
+      "cat": "Plat, Santé, Sans gluten, Brochette, Poulet, Viande",
+      "min": 40,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/EainLBajG6A-T2UE3Cy2s2bku9E=/750x500/9ed2caf2e9324af18f3801fd1d6fca8b/ccmcms-jdf/39811850.jpg",
+      "desc": "Des brochettes de poulet marinées au citron, à l’ail et au thym, et leurs légumes, au barbecue.\n\n📌 Recette Journal des Femmes, notée 4,6/5 sur 16 avis (décembre 2026).",
       "ing": [
-        "600 g de blancs de poulet",
-        "1 poivron rouge",
-        "1 oignon rouge",
+        "3 blancs de poulet",
+        "Le jus de 2 citrons",
+        "4 gousses d’ail",
+        "Quelques branches de thym",
+        "Huile d’olive",
         "1 courgette",
-        "2 c. à soupe d'huile d'olive",
-        "1 citron (jus)",
-        "1 gousse d'ail",
-        "1 c. à café de paprika",
-        "1 c. à café d'herbes de Provence",
-        "Sel, poivre"
+        "3 tomates (ou une dizaine de tomates cerises)",
+        "2 carottes",
+        "1 poivron rouge ou vert",
+        "Piques à brochettes"
       ],
       "steps": [
-        "Couper le poulet en cubes de 3 cm et le mélanger avec l'huile, le jus de citron, l'ail haché, le paprika, les herbes, sel et poivre. Laisser mariner au frais 30 min.",
-        "Couper les légumes en morceaux de même taille.",
-        "Monter les brochettes en alternant poulet et légumes (piques courtes, adaptées au panier).",
-        "Airfryer à 200 °C pendant 12 à 15 min en les retournant à mi-cuisson.",
-        "Servir avec une salade ou la ratatouille."
+        "Couper le poulet en morceaux de même taille. Le faire mariner 2 heures avec le jus des citrons, l’ail écrasé, le thym et une bonne rasade d’huile d’olive, à couvert et au frais. Piquer ensuite le poulet sur des brochettes.",
+        "Couper les légumes en morceaux ou en rondelles et les piquer sur d’autres brochettes.",
+        "Préparer un feu de barbecue assez fort. Poser les brochettes sur une grille, pas trop près du foyer, et les retourner régulièrement pendant la cuisson."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/307887-brochettes-de-poulet-marine-et-legumes-grilles",
       "vid": ""
     },
     {
       "id": "afmai:014",
-      "t": "Ratatouille Provençale — Airfryer",
-      "cat": "Airfryer, Accompagnement, Santé, Sans gluten, Légumes, Végétarien",
-      "min": 35,
-      "serv": 4,
-      "img": "img/noel/mai-s4.jpg",
-      "desc": "Menu Airfryer 1er mai (version sans gluten) : légumes du soleil rôtis à l'airfryer, ail et herbes de Provence.",
+      "t": "Ratatouille provençale aux olives noires",
+      "cat": "Accompagnement, Santé, Sans gluten, Légumes, Végétarien",
+      "min": 70,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/mx2P5b2YrFHO75KCir7jq5FZ15A=/750x500/422cc0b464804cc5b9662953162cbe24/ccmcms-jdf/39810479.jpg",
+      "desc": "Une ratatouille mijotée aux courgettes, poivrons, tomates et olives noires.\n\n📌 Recette Journal des Femmes, notée 4,6/5 sur 10 avis (décembre 2026).",
       "ing": [
-        "1 aubergine",
-        "1 courgette",
-        "1 poivron rouge",
-        "1 poivron jaune",
-        "1 oignon",
-        "250 g de tomates cerises",
-        "2 gousses d'ail",
-        "2 c. à soupe d'huile d'olive",
-        "1 c. à soupe d'herbes de Provence",
-        "Basilic frais, sel, poivre"
+        "1 grosse courgette",
+        "2 poivrons rouges",
+        "2 poivrons verts",
+        "500 g de tomates",
+        "170 g d’olives noires dénoyautées",
+        "3 oignons",
+        "2 gousses d’ail",
+        "1 feuille de laurier",
+        "Thym",
+        "1 c. à c. de marjolaine",
+        "Piment de Cayenne",
+        "7 c. à s. d’huile d’olive",
+        "Sel, poivre"
       ],
       "steps": [
-        "Couper l'aubergine, la courgette, les poivrons et l'oignon en dés de 2 cm.",
-        "Les mélanger avec l'huile, l'ail haché, les herbes, sel et poivre.",
-        "Airfryer à 190 °C pendant 15 min en secouant à mi-cuisson.",
-        "Ajouter les tomates cerises et poursuivre 5 à 7 min.",
-        "Parsemer de basilic frais. Servir chaud ou froid."
+        "Laver la courgette, la peler si elle est grosse, la couper en deux, l’épépiner et la couper en lamelles pas trop fines. Épépiner les poivrons et les couper en lanières. Couper les tomates en quatre, émincer les oignons et écraser l’ail.",
+        "Chauffer 4 cuillères à soupe d’huile d’olive sur feu assez vif, dorer les courgettes et les réserver.",
+        "Ajouter 3 cuillères à soupe d’huile et faire revenir les poivrons et les oignons 3 minutes en remuant. Remettre les courgettes, avec les tomates, les olives égouttées, l’ail, le laurier, le thym, la marjolaine et le piment. Saler et poivrer.",
+        "Mélanger 5 minutes et rectifier l’assaisonnement. Baisser le feu, couvrir et laisser mijoter 45 minutes à feu doux, en remuant de temps en temps."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/308375-ratatouille-provencale",
       "vid": ""
     },
     {
       "id": "afmai:015",
-      "t": "Moelleux au Chocolat Sans Farine — Airfryer",
-      "cat": "Airfryer, Dessert, Sans gluten, Chocolat",
-      "min": 20,
-      "serv": 4,
+      "t": "Gâteau au chocolat sans farine",
+      "cat": "Dessert, Gâteaux, Sans gluten, Chocolat",
+      "min": 55,
+      "serv": "6 personnes",
       "img": "img/noel/mai-s5.jpg",
-      "desc": "Menu Airfryer 1er mai (version sans gluten) : moelleux au chocolat fondant à cœur, sans farine.",
+      "desc": "Un gâteau au chocolat noir et aux amandes, sans farine, allégé par des blancs en neige. Compter 40 minutes de cuisson pour une texture dense, façon brownie, et 50 minutes pour un gâteau plus sec.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "150 g de chocolat noir",
-        "80 g de beurre",
-        "3 œufs",
-        "60 g de sucre",
-        "20 g de poudre d'amande (facultatif)",
-        "Fruits rouges pour servir"
+        "200 g de chocolat noir",
+        "1 c. à s. de café",
+        "1 c. à s. de rhum ou de cognac (facultatif)",
+        "150 g de sucre en poudre",
+        "150 g de beurre",
+        "100 g de poudre d’amandes",
+        "5 œufs, blancs et jaunes séparés"
       ],
       "steps": [
-        "Faire fondre le chocolat et le beurre ensemble, puis laisser tiédir.",
-        "Fouetter les œufs et le sucre jusqu'à ce que le mélange blanchisse.",
-        "Incorporer le chocolat fondu puis la poudre d'amande.",
-        "Répartir dans 4 ramequins beurrés.",
-        "Airfryer à 170 °C pendant 8 à 10 min : le dessus doit être pris et le cœur encore tremblotant.",
-        "Laisser reposer 5 min, démouler et servir avec des fruits rouges."
+        "Préchauffer le four à 180 °C et beurrer un moule d’environ 20 cm.",
+        "Fondre doucement au bain-marie le chocolat, le beurre, le sucre, le café et le rhum, et bien lisser.",
+        "Hors du feu, ajouter les amandes, puis les jaunes d’œufs un à un.",
+        "Monter les blancs en neige ferme avec une pincée de sel. En fouetter une cuillerée dans le mélange au chocolat pour l’assouplir, puis incorporer le reste délicatement, de bas en haut.",
+        "Verser dans le moule et cuire 40 à 50 minutes. Surveiller sur la fin et baisser un peu le four si cela brunit trop.",
+        "Laisser refroidir avant de démouler. Servir poudré de sucre glace ou avec une crème anglaise."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/333083-gateau-au-chocolat-sans-farine",
       "vid": ""
     },
     {
@@ -39441,25 +39724,30 @@
     },
     {
       "id": "jujunoel:007",
-      "t": "Truffes Orange & Chocolat",
+      "t": "Truffes au chocolat noir, orange douce et pistache",
       "cat": "Dessert, Confiserie, Chocolat, Noël",
-      "min": 20,
-      "serv": "~20 truffes",
-      "img": "img/noel/truffe.jpg",
-      "desc": "Truffes fondantes au chocolat noir parfumées au zeste d'orange, roulées dans le cacao.",
+      "min": 25,
+      "serv": "Environ 20 truffes",
+      "img": "https://img-3.journaldesfemmes.fr/KHHv22UHwXdelzAw1YDz1633raE=/750x500/f9d4996e9743444dba6132bf04131510/ccmcms-jdf/39705614.jpg",
+      "desc": "Des truffes à la crème végétale, parfumées à la pistache et à l’orange douce.\n\n📌 Recette Journal des Femmes.",
       "ing": [
         "200 g de chocolat noir",
-        "100 ml de crème liquide",
-        "Zeste d'1 orange",
-        "Cacao en poudre"
+        "10 cl de crème végétale liquide (avoine, riz ou amande)",
+        "40 g de pâte de pistache",
+        "3 gouttes d’huile essentielle d’orange douce",
+        "1 pincée de sel",
+        "Pour l’enrobage :",
+        "Cacao en poudre, thé matcha, graines de sésame ou noix de coco râpée"
       ],
       "steps": [
-        "Faire chauffer la crème et la verser sur le chocolat haché. Attendre 1 min puis lisser.",
-        "Ajouter le zeste d'orange et mélanger.",
-        "Laisser refroidir et placer au frais 2 h.",
-        "Former des boules et les rouler dans le cacao. Conserver au frais."
+        "Porter doucement la crème végétale à ébullition dans une casserole.",
+        "Pendant ce temps, couper le chocolat en copeaux dans un grand bol.",
+        "Verser la crème bouillante dessus et mélanger à la spatule jusqu’à ce que la crème soit lisse.",
+        "Ajouter la pâte de pistache, l’huile essentielle et le sel, mélanger, puis laisser reposer 2 heures au minimum.",
+        "Prélever de petites quantités à la cuillère à café, former des boulettes entre les paumes et les rouler dans l’enrobage choisi.",
+        "Garder au réfrigérateur et déguster dans les 5 jours."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3119274-truffes-au-chocolat-noir-orange-douce-et-pistache",
       "vid": ""
     },
     {
@@ -39777,46 +40065,42 @@
     },
     {
       "id": "tmx:118",
-      "t": "Galette des rois à la crème d'amande au Thermomix",
-      "cat": "Dessert, Gâteaux, Thermomix",
-      "min": 15,
-      "serv": 8,
-      "img": "img/photos/tmx-118.jpg",
-      "desc": "Recette Thermomix : pâte feuilletée express maison et crème d'amande, avec un chiquetage marguerite. Niveau moyen, 15 min de préparation, 1 h 20 au total.",
+      "t": "Galette des rois à la crème d’amande fondante",
+      "cat": "Dessert, Gâteaux",
+      "min": 195,
+      "serv": "8 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/KjUlHT3Es68t-xu-ZZ81Qqzhn4w=/750x500/f279175b3282437cb5166718bedd2771/ccmcms-jdf/39907182.jpg",
+      "desc": "Une galette feuilletée à la crème d’amande, avec des éclats d’amandes torréfiées, du rhum et de la vanille.\n\n📌 Recette Journal des Femmes, notée 4,6/5 sur 10 avis (décembre 2026).",
       "ing": [
-        "PÂTE FEUILLETÉE EXPRESS :",
-        "200 g de beurre demi-sel, préalablement congelé et en morceaux (1-2 cm)",
-        "200 g de farine de blé, et un peu pour le plan de travail",
-        "90 g d'eau froide",
-        "CRÈME D'AMANDE :",
-        "100 g de sucre en poudre",
-        "100 g d'amandes en poudre",
-        "10 g de fécule de maïs",
-        "10 g de sucre vanillé maison",
-        "10 g de rhum (facultatif)",
-        "100 g de beurre doux, mou",
+        "500 g de pâte feuilletée pur beurre",
+        "1 ou 2 fèves",
+        "Pour la crème d’amande :",
+        "2 œufs",
+        "150 g d’amandes mondées réduites en poudre (ou de poudre d’amandes)",
+        "100 g d’amandes entières non mondées, torréfiées puis hachées",
+        "170 g de beurre mou en dés",
+        "170 g de sucre en poudre",
+        "60 g de crème fraîche épaisse",
+        "1/2 gousse de vanille",
+        "1/2 fève tonka râpée (facultatif)",
+        "2 c. à s. de rhum ambré",
+        "Pour la dorure :",
         "1 œuf",
-        "MONTAGE ET FINITION :",
-        "1 œuf, battu à la fourchette",
-        "2 pincées de sel",
-        "1 fève"
+        "1 c. à s. d’eau",
+        "Pour le sirop :",
+        "60 g de sucre",
+        "5 cl d’eau",
+        "2 gouttes d’alcool ou d’arôme au choix (facultatif)"
       ],
       "steps": [
-        "PÂTE FEUILLETÉE EXPRESS",
-        "Mettre le beurre, la farine et l'eau froide dans le bol, puis mixer 20 sec/vitesse 6. Retirer la pâte du bol, former une boule puis l'aplatir en un carré approximatif. Envelopper la pâte de film alimentaire et réfrigérer 20 minutes ou placer 5 minutes au congélateur. Nettoyer le bol.",
-        "Déballer la pâte sur le plan de travail légèrement fariné. À l'aide d'un rouleau à pâtisserie, l'abaisser en un rectangle dont la longueur fait 3 fois la largeur (60 × 20 cm). Plier la pâte en trois et la faire pivoter d'un quart de tour de manière à avoir le pli sur la gauche. Renouveler l'opération complète 2 fois, puis filmer la pâte de nouveau et réfrigérer 20 minutes ou placer 5 minutes au congélateur avant utilisation.",
-        "Préchauffer le four à 180 °C (Th. 6). Tapisser une plaque de four de papier cuisson et réserver.",
-        "CRÈME D'AMANDE",
-        "Mettre le sucre en poudre dans le bol et mixer 10 sec/vitesse 10 pour obtenir du sucre glace.",
-        "Ajouter les amandes en poudre, la fécule de maïs, le sucre vanillé, le rhum, le beurre et l'œuf, puis mélanger 35 sec/vitesse 3.",
-        "MONTAGE ET FINITION",
-        "Déballer la pâte et la couper en deux à l'aide de la spatule. À l'aide d'un rouleau à pâtisserie, abaisser chaque pâton en un disque en veillant à ce que l'un soit légèrement plus grand que l'autre (1 cm environ). Poser le plus petit des disques sur la plaque préparée et réserver.",
-        "Garnir le disque posé sur la plaque d'une couche homogène de crème d'amande en laissant le pourtour libre sur 1 cm pour la soudure. Ajouter la fève, puis humidifier légèrement le pourtour du disque à l'aide d'un pinceau de cuisine. Poser délicatement le grand disque sur l'ensemble, puis souder les bords en appuyant légèrement avec les doigts.",
-        "Pour une jolie finition, réaliser un chiquetage marguerite. Pour cela, poser les doigts sur la pâte, au bord de la galette, en les écartant légèrement. Avec le côté non tranchant d'une lame de couteau, ramener légèrement la pâte vers les doigts à espaces réguliers (2-3 cm), sans l'inciser, de manière à former des pétales. Battre l'œuf et le sel à la fourchette puis dorer la galette à l'aide du pinceau.",
-        "Enfourner et cuire 40 minutes à 180 °C. Servir tiède.",
-        "💡 VARIANTE — Chiquetage classique : posez l'index et le majeur à plat sur le bord de la pâte et, avec le côté non tranchant d'une lame de couteau, ramenez légèrement la pâte entre les deux doigts. Décalez ensuite vos doigts d'½ cm et renouvelez l'opération de manière à obtenir un crantage régulier tout autour."
+        "Réduire en poudre les amandes mondées. Au couteau, hacher les amandes non mondées en petites pépites.",
+        "Travailler le beurre et le sucre en pommade. Ajouter les œufs un à un, la poudre d’amandes, puis la crème. Parfumer avec le rhum, les graines de vanille et la fève tonka râpée. Ajouter les pépites d’amandes et mélanger.",
+        "Étaler la pâte en deux disques de 24 et 26 cm. Poser le plus petit sur une plaque couverte de papier sulfurisé humidifié et le piquer à la fourchette. Humidifier le bord sur 2 cm. Garnir de crème d’amande jusqu’à 2 cm du bord et placer la fève, pas au centre.",
+        "Couvrir avec le disque de 26 cm et souder les bords. Faire de petites entailles sur le pourtour et un petit trou au centre pour la vapeur. Dessiner un motif avec le dos d’un couteau.",
+        "Battre l’œuf avec l’eau et dorer le dessus. Réserver 2 heures au réfrigérateur. Pour le sirop, porter l’eau et le sucre à ébullition, cuire 3 minutes, puis ajouter l’arôme hors du feu et laisser refroidir.",
+        "Préchauffer le four à 200 °C et dorer de nouveau. Cuire 10 minutes à 200 °C, puis environ 20 minutes à 170 °C, en surveillant la couleur. À la sortie du four, glacer avec le sirop. Servir tiède ou froid."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/333638-galette-des-rois-a-la-creme-d-amande-fondante",
       "vid": ""
     },
     {
@@ -41071,7 +41355,10 @@
         "allumette:004",
         "allumette:005"
       ],
-      "head": "Allumettes"
+      "head": "Allumettes",
+      "labels": {
+        "allumette:005": "Parmesan"
+      }
     },
     {
       "name": "Bœuf effiloché",
@@ -41110,7 +41397,7 @@
         "effiloche:013": "Pepperoncini",
         "effiloche:014": "Effilochée de queue de bœuf et purée de panais",
         "effiloche:015": "Bœuf à la bière brune en 2 cuissons",
-        "effiloche:016": "Fondant au Bouillon"
+        "effiloche:016": "Au four, 7 heures"
       }
     },
     {
@@ -41146,14 +41433,14 @@
         "briouate:007": "Champignons et comté",
         "briouate:008": "Poireaux & Chèvre",
         "briouate:009": "Courgette & Feta",
-        "briouate:010": "Pomme de Terre & Épinards",
+        "briouate:010": "Pomme de terre & mozzarella",
         "briouate:011": "Fromage & Olives",
         "briouate:012": "Carotte & Fromage",
         "briouate:013": "Poivrons & Mozzarella",
         "briouate:014": "Fromages et œufs",
         "briouate:015": "Bricks au thon et à la pomme de terre",
-        "briouate:016": "Crevettes & Fromage",
-        "briouate:017": "Façon Pizza",
+        "briouate:016": "Crevettes, légumes et mozzarella",
+        "briouate:017": "Saumon",
         "briouate:018": "Patate Douce & Feta",
         "briouate:019": "Trois Fromages",
         "briouate:020": "Légumes & Chermoula"
@@ -41287,7 +41574,8 @@
       "labels": {
         "burger:001": "Classique au cheddar",
         "burger:015": "Poulet grillé au yaourt",
-        "burger:002": "Bacon, farci au cheddar"
+        "burger:002": "Bacon, farci au cheddar",
+        "burger:008": "Galettes d’avoine et légumes"
       }
     },
     {
@@ -41371,13 +41659,13 @@
       "head": "Chaussons",
       "labels": {
         "chausson:001": "Pastels poulet-fromage",
-        "chausson:002": "Thon & Tomate",
+        "chausson:002": "Thon & gruyère",
         "chausson:003": "Chèvre & Miel",
         "chausson:004": "Viandes hachées",
         "chausson:005": "Saumon & Fromage Frais",
         "chausson:006": "Légumes Grillés & Mozzarella",
         "chausson:007": "Poulet Curry & Lait de Coco",
-        "chausson:008": "Jambon & Fromage",
+        "chausson:008": "Jambon & chèvre",
         "chausson:009": "Ricotta",
         "chausson:010": "Chausson aux pommes à la cannelle"
       }
@@ -41469,7 +41757,8 @@
       ],
       "head": "Empanadas",
       "labels": {
-        "empanada:011": "Pomme et cannelle"
+        "empanada:011": "Pomme et cannelle",
+        "empanada:023": "Épinards & manchego"
       }
     },
     {
@@ -41483,7 +41772,7 @@
       ],
       "head": "Filet Mignon",
       "labels": {
-        "filetmignon:001": "Miel et Romarin",
+        "filetmignon:001": "Échalotes et miel",
         "filetmignon:002": "Champignons-moutarde",
         "filetmignon:003": "Porc au maroilles",
         "filetmignon:004": "Pruneaux d'Agen",
@@ -41522,7 +41811,7 @@
         "flan:006": "Vanille",
         "flan:007": "Petits flans à la noix de coco",
         "flan:008": "Café et caramel",
-        "flan:009": "Framboises",
+        "flan:009": "Citron et framboises",
         "flan:010": "Citron",
         "flan:012": "Coco et chocolat comme un bounty",
         "flan:013": "Mangue",
@@ -41564,7 +41853,10 @@
         "genoise:005",
         "genoise:006"
       ],
-      "head": "Génoise Roulée"
+      "head": "Génoise Roulée",
+      "labels": {
+        "genoise:004": "Noisette, abricot et amandes"
+      }
     },
     {
       "name": "Jarrets braisés",
@@ -41714,13 +42006,13 @@
         "cocotte:006": "Rouge au jambon",
         "cocotte:007": "Œufs cocotte aux lardons",
         "cocotte:008": "Chorizo",
-        "cocotte:009": "Bacon, Chèvre & Épinards",
+        "cocotte:009": "Bacon",
         "cocotte:010": "En pomme de terre",
         "cocotte:011": "Sur son nid de brioche au saumon",
         "cocotte:012": "Four",
         "cocotte:013": "Thon, Tomates & Fromage Blanc",
         "cocotte:014": "Cabillaud, Crème & Curry",
-        "cocotte:015": "Tartare de Saumon",
+        "cocotte:015": "Saumon fumé et gorgonzola",
         "cocotte:016": "Œufs cocotte poivrons et champignons",
         "cocotte:017": "Œufs cocotte au saumon fumé",
         "cocotte:018": "Cuit dans un pain",
@@ -41972,7 +42264,7 @@
         "stjacques:002": "Poêlée de Saint-Jacques",
         "stjacques:003": "Coquilles Saint-Jacques au safran",
         "stjacques:004": "Sauce à l'orange",
-        "stjacques:005": "Chorizo et Purée de Panais"
+        "stjacques:005": "Chorizo et tuile au gruyère"
       }
     },
     {
@@ -42037,7 +42329,6 @@
         "tatin:003",
         "tatin:004",
         "tatin:005",
-        "tatin:006",
         "tatin:007",
         "tatin:008"
       ],
@@ -42047,8 +42338,7 @@
         "tatin:002": "Chèvre, poires et miel",
         "tatin:003": "Oignons caramélisés",
         "tatin:004": "Forestière",
-        "tatin:005": "Provençale",
-        "tatin:006": "Pomme de Terre Lardons",
+        "tatin:005": "Provençale, chèvre et pesto",
         "tatin:007": "Jambon Fromage",
         "tatin:008": "Bresaola Rucola"
       }
@@ -42178,8 +42468,8 @@
         "wrap:010": "Jambon Tomates Séchées",
         "wrap:011": "Jambon & Maïs",
         "wrap:012": "Jambon Curry Doux",
-        "wrap:013": "Classique Viande & Fromage",
-        "wrap:014": "Mexicain Épicé",
+        "wrap:013": "Jambon et fromage frais",
+        "wrap:014": "Poulet mexicain",
         "wrap:015": "Bacon & Cheddar",
         "wrap:016": "Poulet et salade",
         "wrap:017": "Chorizo & Fromage",
@@ -42187,7 +42477,7 @@
         "wrap:019": "BBQ Fondant",
         "wrap:020": "Poulet au curry",
         "wrap:021": "Viande & Champignons",
-        "wrap:022": "Deluxe 3 Fromages",
+        "wrap:022": "Chèvre frais et jambon",
         "wrap:023": "Viande & Jalapeños",
         "wrap:024": "Viande & Pommes de Terre",
         "wrap:025": "Bolognaise",
@@ -42201,7 +42491,7 @@
         "wrap:033": "Poulet avocat",
         "wrap:034": "Viande & Sauce Fromagère",
         "wrap:035": "Viande & Courgettes",
-        "wrap:036": "Viande & Fromage Bleu",
+        "wrap:036": "Poulet et Bresse Bleu",
         "wrap:037": "Deluxe Suprême"
       }
     },
@@ -42226,11 +42516,11 @@
         "blinis:001": "Classiques",
         "blinis:002": "Classique",
         "blinis:003": "Saumon fumé et crème à l'aneth",
-        "blinis:004": "Crevettes & Avocat",
+        "blinis:004": "Crevettes, citron et gingembre",
         "blinis:005": "Chèvre, Miel & Noix",
         "blinis:006": "Thon & Fromage Frais",
         "blinis:007": "Poulet & Crème Curry",
-        "blinis:008": "Champignons & Parmesan",
+        "blinis:008": "Parmesan (légers)",
         "blinis:009": "Tomate, Mozzarella & Pesto",
         "blinis:010": "Fromage Frais & Concombre",
         "blinis:011": "Œufs Mimosa",
