@@ -164,7 +164,7 @@ function mnPool(){
     if (mn.mood === 'gf' && !checkDiet(r, 'sansgluten')) continue;
     const w = mnWork(r);
     if (w.prep + w.cook > mn.time || w.rest > 24 * 60) continue;
-    const s = Math.max(ratingScore(r), 3.6) + (favs.has(r.id) ? 0.5 : 0) + (seasonHitsInText((r.ing || []).join(' '), sk).length ? 0.6 : 0) + (sourceInfo(r).ok ? 0.3 : 0);
+    const s = Math.max(ratingScore(r), 3.6) + (favs.has(r.id) ? 0.5 : 0) + (seasonHitsInText((r.ing || []).join(' '), sk).length ? 0.6 : 0) + (sourceInfo(r).ok ? 0.3 : 0) - backSeat(r) * 3;
     P[k].push({ r, s });
   }
   _mnKey = key; return (_mnPool = P);

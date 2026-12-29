@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.31';
+const APP_VERSION = '4.32';
 
 let ALL = [];
 let BASE = [];
@@ -308,8 +308,8 @@ function seasonHitsInText(txt, kws){
 function todayKey(){ const d=new Date(); return d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate(); }
 function pickDaily(){
   const m = monthNow();
-  const scored = ALL.map(r=>({r, hits: seasonalHits(r,m)})).filter(x=>x.hits.length>0)
-    .sort((a,b)=> (isRealPhoto(b.r)?1:0) - (isRealPhoto(a.r)?1:0) || b.hits.length - a.hits.length);
+  const scored = ALL.map(r=>({r, hits: seasonalHits(r,m), back: backSeat(r)})).filter(x=>x.hits.length>0)
+    .sort((a,b)=> a.back - b.back || (isRealPhoto(b.r)?1:0) - (isRealPhoto(a.r)?1:0) || b.hits.length - a.hits.length);
   const pool = scored.slice(0, 30);
   if (!pool.length) return null;
   return pool[ todayKey() % pool.length ];
@@ -1075,6 +1075,9 @@ function openDetail(id){
   { const h = elDetail.querySelector('.d-hero'), pb = elDetail.querySelector('.d-photo'); if (h && pb) h.appendChild(pb); }
   elDetail.querySelectorAll('.d-main .ing li:not(.ing-head)').forEach(li=> li.addEventListener('click',()=> li.classList.toggle('done')));
   elDetail.querySelector('.tag-cat-btn').addEventListener('click', ()=> openCatPick(r.id));
+  { const f = elDetail.querySelector('.tag-from'), n = elDetail.querySelector('.tag-nosrc');
+    if (f) f.addEventListener('click', ()=> openDetail(f.dataset.id));
+    if (n) n.addEventListener('click', ()=>{ const id = String(r.id); closeDetail(); openTri(id); }); }
   elDetail.querySelectorAll('.d-fam-chip').forEach(btn => btn.addEventListener('click', () => { if (!btn.classList.contains('active')) openDetail(btn.dataset.id); }));
   const famOn = elDetail.querySelector('.d-fam-chip.active');
   if (famOn) famOn.parentElement.scrollLeft = famOn.offsetLeft - 16;
@@ -4289,6 +4292,7 @@ async function init(){
   document.getElementById('menu-home-btn').addEventListener('click', openMenu);
   document.getElementById('menu-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openMenu(); });
   document.getElementById('qi-dice-btn').addEventListener('click', ()=> openQuickIdea(true));
+  document.getElementById('tri-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openTri(); });
   document.getElementById('dup-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openDupPanel(); });
   document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
@@ -4826,6 +4830,7 @@ function wzRenderResults(body){
   const scored = ALL
     .map(r=>({r, score: wzScore(r, habitScores) + Math.random()*4}))
     .filter(x=>x.score>=0)
+    .map(x=>{ if (backSeat(x.r)) x.score -= 30; return x; })
     .sort((a,b)=>b.score-a.score);
   const results = scored.slice(0,10);
 
@@ -4929,8 +4934,8 @@ function scBuild(){
   }
   // Un produit à consommer vaut un ingrédient manquant de moins.
   top.sort((a, b) => (a.miss - (a.late.length ? 1 : 0)) - (b.miss - (b.late.length ? 1 : 0))
-    || b.fresh - a.fresh || b.c.covered - a.c.covered || a.rnd - b.rnd);
-  rest.sort((a, b) => a.rnd - b.rnd);
+    || backSeat(a.r) - backSeat(b.r) || b.fresh - a.fresh || b.c.covered - a.c.covered || a.rnd - b.rnd);
+  rest.sort((a, b) => backSeat(a.r) - backSeat(b.r) || a.rnd - b.rnd);
   sc.nTop = top.length; sc.items = top.concat(rest); sc.page = 0;
 }
 function scSlide(it, i){
@@ -5041,6 +5046,7 @@ function setupAndroidBack(){
     ['batch',        closeBatch],
     ['panier',       closePanier],
     ['detail',       closeDetail],
+    ['tri-panel',    closeTri],
     ['scroll',       closeScroll],
   ];
   const isOpen   = id => { const el = document.getElementById(id); return !!el && !el.hidden; };

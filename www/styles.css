@@ -1038,3 +1038,19 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .tl-row.past{opacity:.5}
 .tl-row.k-serve{background:var(--card);border-radius:10px;padding-left:8px;margin-left:-8px}
 .serv-ask{background:none;border:1px dashed var(--line);color:var(--muted);border-radius:999px;padding:9px 14px;font-size:.88em;margin:4px 0 10px;cursor:pointer}
+/* ===== v4.32 : tri des recettes sans source ===== */
+#tri-panel{z-index:45}
+.tag-from,.tag-nosrc{font:inherit;font-size:.82em;cursor:pointer}
+.tag-nosrc{border-style:dashed;color:var(--muted)}
+.tri-body{padding:12px 14px 40px;max-width:560px;margin:0 auto}
+.tri-tabs{display:flex;gap:6px;margin-bottom:12px}
+.tri-tab{flex:1;padding:10px 4px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700;font-size:.85em}
+.tri-tab.on{border-color:var(--accent);color:var(--accent)}
+.tri-bar{height:5px;border-radius:5px;background:var(--card);overflow:hidden;margin:4px 0 12px}.tri-bar i{display:block;height:100%;background:var(--accent)}
+.tri-marks{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.tri-marks span{border:1px solid var(--accent);border-radius:999px;padding:4px 10px;font-size:.82em;font-weight:700}
+.tri-acts{display:flex;gap:8px;margin-top:14px}
+.tri-acts button{flex:1;min-height:50px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:800;font-size:.95em}
+.tri-acts .tri-later{flex:.8;font-weight:600;color:var(--muted)}
+.tri-acts .tri-keep{background:var(--accent);border-color:var(--accent);color:#fff}
+.tri-undo{display:block;width:100%;margin-top:10px;padding:10px;border:none;background:none;color:var(--accent);font-weight:700;font-size:.88em}
+.tri-body .dup-help{margin-top:14px}

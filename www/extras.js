@@ -351,8 +351,9 @@ function renderHomeFeeds(){
   const liked = new Set(ALL.filter(r => { const c = cookedInfo(r); return c && c.stars >= 4; }).map(r => FAMS.get(String(r.id))).filter(Boolean));
   const discover = [];
   liked.forEach(f => f.ids.forEach(id => { const r = recipeById(id); if (r && !cookedInfo(r) && r.img) discover.push(r); }));
+  discover.sort((a, b) => backSeat(a) - backSeat(b));
   const quick = dayShuffle(pool.filter(r => { const t = totalMinutes(r); return t && t <= 30; }), 7)
-    .sort((a, b) => (recipeRating(b) ? 1 : 0) - (recipeRating(a) ? 1 : 0)).slice(0, 15);
+    .sort((a, b) => backSeat(a) - backSeat(b) || (recipeRating(b) ? 1 : 0) - (recipeRating(a) ? 1 : 0)).slice(0, 15);
   const best = pool.filter(r => { const x = recipeRating(r); return x && x.n >= 20 && x.v >= 4.3; })
     .sort((a, b) => ratingScore(b) - ratingScore(a));
   const bestToday = dayShuffle(best.slice(0, 60), 3).slice(0, 15);
@@ -403,12 +404,12 @@ function antiGaspiPicks(n){
   }
   const picks = [];
   for (let k = 0; k < n && cands.length; k++){
-    let best = null, bs = -1;
+    let best = null, bs = -Infinity;
     for (const c of cands){
       if (picks.includes(c)) continue;
       let u = 0; c.used.forEach((_, name) => { u += w.get(name) || 0; });
       const miss = c.total - c.covered;
-      const s = u * 2 + c.pct * 4 - Math.min(miss, 6) * 0.6 + (recipeRating(c.r) ? 0.5 : 0) + (isRealPhoto(c.r) ? 0.3 : 0);
+      const s = u * 2 + c.pct * 4 - Math.min(miss, 6) * 0.6 + (recipeRating(c.r) ? 0.5 : 0) + (isRealPhoto(c.r) ? 0.3 : 0) - backSeat(c.r) * 3;
       if (s > bs){ bs = s; best = c; }
     }
     if (!best) break;
@@ -835,7 +836,8 @@ function qiBuild(){
     s += Math.random() * 1.4;                                 // varier d'une fois à l'autre
     list.push({ r, s, cov });
   }
-  qiDeck = list.sort((a, b) => b.s - a.s);
+  list.forEach(x => { x.back = backSeat(x.r); });
+  qiDeck = list.sort((a, b) => a.back - b.back || b.s - a.s);
   qiPos = 0; qiShown.clear();
 }
 function openQuickIdea(surprise){
@@ -911,4 +913,86 @@ function moveMergedData(){
   });
   if (fv) saveFavs();
   if (ck) try { localStorage.setItem('cookedLog', JSON.stringify(cookedLog)); } catch(e){}
+}
+
+/* ---------- tri des recettes sans source : une par une, Garder ou Masquer ---------- */
+let triKept = new Set(JSON.parse(localStorage.getItem('triKept') || '[]'));
+function saveTriKept(){ try { localStorage.setItem('triKept', JSON.stringify([...triKept])); } catch(e){} }
+const TRI_KINDS = [['', 'Toutes'], ['Plat', 'Plats'], ['Dessert', 'Desserts'], ['Entrée', 'Entrées'], ['Apéritif', 'Apéro'], ['Accompagnement', 'Accompagnements'], ['Sauce', 'Sauces']];
+let tri = null;
+function triAll(){                                             // toutes les recettes sans source, masquées comprises
+  const hid = BASE.filter(r => deleted.has(String(r.id)) && noSource(r)).map(r => tidyRecipe(applyPatch(r, edits[r.id])));
+  const seen = new Set(hid.map(r => String(r.id)));
+  return ALL.filter(r => noSource(r) && !seen.has(String(r.id))).concat(hid);
+}
+const triPlanned = (id)=> Object.values(mealPlan || {}).some(d => Object.values(d || {}).map(String).includes(id));
+const triMarks = (r)=> [favs.has(r.id) ? '❤️ Dans tes favoris' : '', cookedInfo(r) ? '✅ Déjà cuisinée' : '', triPlanned(String(r.id)) ? '📅 Au planning' : ''].filter(Boolean);
+function openTri(firstId){
+  let el = document.getElementById('tri-panel');
+  if (!el){ el = document.createElement('div'); el.id = 'tri-panel'; el.className = 'editview'; document.body.appendChild(el); }
+  // Favoris et recettes déjà cuisinées en dernier : ce sont celles qu'on garde le plus souvent.
+  const all = triAll().map((r, i) => ({ r, i, k: String(r.id) === firstId ? -1 : triMarks(r).length ? 1 : 0 })).sort((a, b) => a.k - b.k || a.i - b.i).map(x => x.r);
+  tri = { all, tab: 'todo', kind: '', skip: new Set(), last: null, dirty: false };
+  el.hidden = false; el.scrollTop = 0; document.body.style.overflow = 'hidden';
+  renderTri();
+}
+function closeTri(){
+  const el = document.getElementById('tri-panel'); if (el) el.hidden = true;
+  document.body.style.overflow = '';
+  if (tri && tri.dirty) refreshAll();
+  tri = null;
+}
+const triState = (r)=> deleted.has(String(r.id)) ? 'hidden' : triKept.has(String(r.id)) ? 'kept' : 'todo';
+function triSet(r, st){
+  const id = String(r.id), was = triState(r);
+  if (st === 'hidden') deleted.add(id); else deleted.delete(id);
+  if (st === 'kept') triKept.add(id); else triKept.delete(id);
+  saveDeleted(); saveTriKept(); tri.dirty = true;
+  return was;
+}
+function renderTri(){
+  const el = document.getElementById('tri-panel'); if (!el || !tri) return;
+  const by = { todo: [], kept: [], hidden: [] };
+  tri.all.forEach(r => by[triState(r)].push(r));
+  const inKind = (r)=> !tri.kind || catList(r).includes(tri.kind);
+  const tabs = [['todo', 'À trier'], ['kept', 'Gardées'], ['hidden', 'Masquées']].map(([k, l]) => `<button class="tri-tab${tri.tab === k ? ' on' : ''}" data-v="${k}">${l} · ${by[k].length}</button>`).join('');
+  let body;
+  if (tri.tab === 'todo'){
+    let list = by.todo.filter(inKind);
+    if (list.length && list.every(r => tri.skip.has(String(r.id)))) tri.skip.clear();
+    list = list.filter(r => !tri.skip.has(String(r.id)));
+    const r = tri.cur = list[0] || null;
+    const done = by.kept.length + by.hidden.length;
+    const kinds = TRI_KINDS.map(([v, l]) => [v, l, v ? by.todo.filter(x => catList(x).includes(v)).length : by.todo.length]).filter(x => !x[0] || x[2] || x[0] === tri.kind);
+    const t = r ? totalMinutes(r) : 0, marks = r ? triMarks(r) : [];
+    body = `<div class="qi-chips">${kinds.map(([v, l, n]) => `<button class="tri-kind${tri.kind === v ? ' on' : ''}" data-v="${v}">${l} ${n}</button>`).join('')}</div>
+      <div class="tri-bar"><i style="width:${tri.all.length ? Math.round(done / tri.all.length * 100) : 100}%"></i></div>` +
+      (r ? `<div class="qi-card tri-card" data-id="${esc(String(r.id))}">
+        <div class="qi-img">${r.img ? `<img src="${esc(r.img)}" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=qi-ph>🍲</div>'">` : '<div class="qi-ph">🍲</div>'}</div>
+        <div class="qi-body"><div class="qi-t">${esc(r.t)}</div>
+          <div class="qi-meta">${[t ? '⏱️ ' + fmtMin(t) : '', (r.ing || []).length + ' ingr.', esc(catList(r).slice(0, 3).join(' · '))].filter(Boolean).join(' · ')}</div>
+          ${marks.length ? `<div class="tri-marks">${marks.map(m => `<span>${m}</span>`).join('')}</div>` : ''}
+          <div class="qi-hint">Touche la carte pour voir la recette</div></div></div>
+        <div class="tri-acts"><button class="tri-hide">🙈 Masquer</button><button class="tri-later">Plus tard</button><button class="tri-keep">👍 Garder</button></div>`
+      : `<div class="qi-empty">${tri.kind ? 'Plus rien à trier dans cette catégorie.' : '🎉 Tout est trié !'}</div>`) +
+      (tri.last ? `<button class="tri-undo">↩ Annuler : « ${esc(tri.last.r.t)} » ${tri.last.st === 'hidden' ? 'masquée' : 'gardée'}</button>` : '') +
+      `<div class="dup-help">Ces recettes sont dans l'appli sans page d'origine connue. Rien n'est effacé : une recette masquée se rétablit dans l'onglet « Masquées ».</div>`;
+  } else {
+    const list = by[tri.tab];
+    body = list.length ? list.map(r => `<div class="dup-hrow"><span>${esc(r.t)}${triMarks(r).length ? `<small>${triMarks(r).join(' · ')}</small>` : ''}</span><button class="tri-back" data-id="${esc(String(r.id))}">${tri.tab === 'hidden' ? '↺ Rétablir' : '↺ À trier'}</button></div>`).join('')
+      : `<div class="qi-empty">${tri.tab === 'hidden' ? 'Aucune recette masquée.' : 'Aucune recette gardée pour l’instant.'}</div>`;
+  }
+  el.innerHTML = `<div class="edit-head"><button class="tri-close">← Fermer</button><h2>Recettes sans source</h2><span style="width:70px"></span></div>
+    <div class="tri-body"><div class="tri-tabs">${tabs}</div>${body}</div>`;
+  const on = (sel, fn)=> el.querySelectorAll(sel).forEach(b => { b.onclick = ()=> fn(b); });
+  on('.tri-close', closeTri);
+  on('.tri-tab', b => { tri.tab = b.dataset.v; el.scrollTop = 0; renderTri(); });
+  on('.tri-kind', b => { tri.kind = b.dataset.v; renderTri(); });
+  on('.tri-card', b => openDetail(b.dataset.id));
+  const act = (st)=> { const r = tri.cur; triSet(r, st); tri.last = { r, st }; renderTri(); };
+  on('.tri-hide', () => act('hidden'));
+  on('.tri-keep', () => act('kept'));
+  on('.tri-later', () => { tri.skip.add(String(tri.cur.id)); renderTri(); });
+  on('.tri-undo', () => { const r = tri.last.r; triSet(r, 'todo'); tri.last = null; tri.all = [r, ...tri.all.filter(x => x !== r)]; tri.skip.delete(String(r.id)); renderTri(); });
+  on('.tri-back', b => { const r = tri.all.find(x => String(x.id) === b.dataset.id); triSet(r, 'todo'); tri.last = null; toast(tri.tab === 'hidden' ? '↺ Recette rétablie' : '↺ De nouveau à trier'); renderTri(); });
 }

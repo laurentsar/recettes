@@ -219,7 +219,7 @@ const VIRTUAL = {
   '≤ 1 h': r => { const m = minutesOf(r); return m > 0 && m <= 60; },
   'Vegan': r => dietOf(r, 'vegan'), 'Sans gluten': r => dietOf(r, 'sansgluten'), 'Riche en protéines': r => dietOf(r, 'proteines'), 'Keto': r => dietOf(r, 'keto'),
   'Bien notées': r => { const x = recipeRating(r); return !!x && x.v >= 4; },
-  'Source vérifiée': r => sourceInfo(r).ok,
+  'Source vérifiée': r => sourceInfo(r).ok, 'Sans source': r => noSource(r),
 };
 const FILTER_SECTIONS = [
   { k:'temps', label:'⏱️ Temps', one:true, groups:[[null, ['≤ 15 min','≤ 30 min','≤ 45 min','≤ 1 h']]] },
@@ -245,7 +245,7 @@ const FILTER_SECTIONS = [
   { k:'regime', label:'🥗 Régime', all:true, note:'Déduit des ingrédients : en cas d’allergie, vérifie les étiquettes.', groups:[[null, ['Végétarien','Vegan','Sans gluten','Riche en protéines','Keto','Santé','Sans lactose']]] },
   { k:'appareil', label:'🔌 Appareil', groups:[[null, ['Airfryer','Thermomix','Sous vide','Barbecue','Sans cuisson']]] },
   { k:'occasion', label:'🎉 Occasion', groups:[[null, ['Noël','Été','Automne','Junior','Goûter','Streetfood']]] },
-  { k:'plus', label:'✨ Sélection', all:true, groups:[[null, ['Bien notées','Source vérifiée']]] },
+  { k:'plus', label:'✨ Sélection', all:true, groups:[[null, ['Bien notées','Source vérifiée','Sans source']]] },
 ];
 const SECTION_OF = {};
 FILTER_SECTIONS.forEach(s => s.groups.forEach(([, l]) => l.forEach(c => { SECTION_OF[c] = s; })));
@@ -354,7 +354,7 @@ function mountCatTree(container, selected){
 }
 
 /* ---------- source ---------- */
-const _SRC_NAMES = { '750g.com':'750g', 'marmiton.org':'Marmiton', 'cuisine.journaldesfemmes.fr':'Journal des Femmes', 'recipetineats.com':'RecipeTin Eats', 'cuisineaz.com':'Cuisine AZ', 'espace-recettes.fr':'Espace Recettes', 'cuisineactuelle.fr':'Cuisine Actuelle' };
+const _SRC_NAMES = { 'food.com':'Food.com', 'platetrecette.fr':'Plat et Recette', 'recettesparisiennes.com':'Recettes Parisiennes', 'cuisine-addict.com':'Cuisine Addict', 'feelgoodfoodie.net':'Feel Good Foodie', 'leitesculinaria.com':'Leite’s Culinaria', 'themediterraneandish.com':'The Mediterranean Dish', 'amiraspantry.com':'Amira’s Pantry', 'tasteofartisan.com':'Taste of Artisan', 'whereismyspoon.co':'Where Is My Spoon', 'spainonafork.com':'Spain on a Fork', 'daringgourmet.com':'The Daring Gourmet', 'curiouscuisiniere.com':'Curious Cuisiniere', '750g.com':'750g', 'marmiton.org':'Marmiton', 'cuisine.journaldesfemmes.fr':'Journal des Femmes', 'recipetineats.com':'RecipeTin Eats', 'cuisineaz.com':'Cuisine AZ', 'espace-recettes.fr':'Espace Recettes', 'cuisineactuelle.fr':'Cuisine Actuelle' };
 // « Vérifiée » : recette recopiée depuis sa page d'origine et contrôlée (ligne « 📌 Recette … » de la description).
 function sourceInfo(r){
   let host = '';
@@ -366,5 +366,14 @@ const archiveUrl = (u)=> 'https://web.archive.org/web/2024/' + u;
 function sourceTag(r){
   const s = sourceInfo(r);
   if (s.ok) return `<span class="tag tag-src">✅ Source vérifiée · ${esc(s.name)}</span>`;
-  return s.host ? `<span class="tag">${r.gone ? '🗄️' : '🔗'} ${esc(s.name)}</span>` : '';
+  if (s.host) return `<span class="tag">${r.gone ? '🗄️' : '🔗'} ${esc(s.name)}</span>`;
+  const o = adaptedFrom(r);
+  if (o) return `<button class="tag tag-from" data-id="${esc(String(o.id))}">↪️ Adaptée de « ${esc(o.t)} »</button>`;
+  return noSource(r) ? '<button class="tag tag-nosrc" title="Trier les recettes sans source">❔ Sans source</button>' : '';
 }
+// from : adaptation (Airfryer, Thermomix…) d'une autre recette de l'appli.
+const adaptedFrom = (r)=> r.from ? recipeById(r.from) : null;
+// Recette fournie avec l'appli, sans page d'origine connue. Tes propres recettes ne sont jamais concernées.
+function noSource(r){ return !r.url && !adaptedFrom(r) && !imports.some(x => String(x.id) === String(r.id)); }
+// Passe après les autres dans les suggestions, sauf si tu l'as gardée, cuisinée ou mise en favori.
+function backSeat(r){ return noSource(r) && !triKept.has(String(r.id)) && !favs.has(r.id) && !cookedInfo(r) ? 1 : 0; }

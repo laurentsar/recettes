@@ -1,4 +1,4 @@
-const CACHE = 'recettes-app-v4.31';
+const CACHE = 'recettes-app-v4.32';
 const PHOTOS = 'recettes-photos';   // gardé d'une version à l'autre
 const SHELL = [
   './', './index.html', './styles.css', './categories.js', './extras.js', './import-plus.js', './photos.js', './menu.js', './app.js', './update-check.js', './autobackup.js',

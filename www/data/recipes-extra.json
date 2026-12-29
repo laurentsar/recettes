@@ -1041,9 +1041,35 @@
     },
     {
       "id": "espagne:029",
-      "steps": "Chauffer le lait avec la cannelle, le zeste et le sucre. Tremper les tranches de pain dans ce lait parfumé. Laisser bien imbiber. Passer dans l'œuf battu. Faire frire jusqu'à dorure. Égoutter. Rouler dans le mélange sucre-cannelle. Servir tiède.",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/FrenchToast.JPG/500px-FrenchToast.JPG",
-      "cat": "Espagne, Dessert, Viennoiserie"
+      "steps": [
+        "Chauffer le lait, le miel, le sucre, la cannelle et les zestes jusqu'au frémissement. Retirer du feu et laisser tiédir 30 minutes, puis filtrer.",
+        "Disposer le pain dans un grand plat, verser le lait et laisser reposer 30 minutes, jusqu'à ce qu'il soit absorbé.",
+        "Mélanger le sucre et la cannelle de l'enrobage.",
+        "Battre les œufs dans une assiette creuse. Couvrir d'huile le fond d'une grande poêle à feu moyen.",
+        "Passer délicatement chaque tranche dans l'œuf et la dorer 1 à 2 minutes par face.",
+        "Égoutter, saupoudrer de sucre à la cannelle et arroser de miel."
+      ],
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2024/03/Mediterranean-Dish-Torrijas-LEAD-8.jpg",
+      "cat": "Espagne, Dessert, Viennoiserie",
+      "t": "Torrijas (pain perdu espagnol)",
+      "serv": "6 tranches",
+      "min": 90,
+      "desc": "Le pain perdu de la Semaine sainte, au lait infusé à la cannelle et aux agrumes.\n\n📌 Recette The Mediterranean Dish, traduite en français.",
+      "ing": [
+        "6 tranches épaisses de pain rassis",
+        "70 cl de lait entier",
+        "2 c. à s. de miel",
+        "2 c. à s. de sucre",
+        "1 bâton de cannelle",
+        "2 larges zestes de citron ou d'orange",
+        "2 gros œufs",
+        "Huile d'olive pour la poêle",
+        "Pour l'enrobage :",
+        "100 g de sucre",
+        "2 c. à c. de cannelle moulue",
+        "Miel (facultatif)"
+      ],
+      "url": "https://www.themediterraneandish.com/torrijas-spanish-french-toast/"
     },
     {
       "id": "dropbox:a38d453a-b399-49a9-9015-a8520da67249",
@@ -1637,7 +1663,18 @@
     },
     {
       "id": "dropbox:-564005755",
-      "img": "img/illus/dropbox-564005755.jpg"
+      "img": "img/illus/dropbox-564005755.jpg",
+      "url": "https://www.platetrecette.fr/yaourt-neiges-thermomix/",
+      "serv": "8 pots",
+      "cat": "Dessert, Thermomix, Crème dessert",
+      "min": 606,
+      "desc": "Des yaourts à la crème fraîche, doux et onctueux. Sans yaourtière : mettre les pots dans une cocotte fermée avec 2 cm d’eau chaude, changer l’eau chaude à mi-parcours, pour la même durée en tout.\n\n📌 Recette Plat et Recette.",
+      "steps": [
+        "Mettre le fouet, puis la crème, le sucre et le ferment dans le bol. Mélanger 30 sec / vitesse 4.",
+        "Ajouter le lait et mélanger 20 sec / vitesse 4.",
+        "Verser dans des pots à yaourt et lancer la yaourtière pour 10 heures.",
+        "Garder au moins 4 heures au réfrigérateur."
+      ]
     },
     {
       "id": "dropbox:1847695048",
@@ -2456,8 +2493,32 @@
     },
     {
       "id": "espagne:012",
-      "img": "img/photos/espagne-012.jpg",
-      "desc": "Riz noir à l'encre de seiche, spécialité méditerranéenne servie avec aïoli.\n\n📷 Photo : JArribasphoto — CC BY-SA 4.0, Wikimedia Commons"
+      "img": "https://img-3.journaldesfemmes.fr/1G3YqWE15xYamqxfe5Ms07XAMgA=/750x500/8addca6aed134ff4b157e0c37eb9ea31/ccmcms-jdf/39896597.jpg",
+      "desc": "Le riz noir à l’encre de seiche, servi avec un aïoli.\n\n📌 Recette Journal des Femmes, notée 4,0/5 sur 8 avis (décembre 2026).",
+      "t": "Arroz negro",
+      "serv": "4 personnes",
+      "min": 50,
+      "cat": "Espagne, Plat",
+      "ing": [
+        "800 g de petits encornets",
+        "600 g de riz",
+        "1 petit oignon",
+        "2 gousses d'ail",
+        "3 tomates bien mûres en petits morceaux",
+        "4 c. à s. d'huile d'olive",
+        "Fumet de poisson (2 volumes pour 1 volume de riz)",
+        "Encre de calmar",
+        "1 cuillère de pimentón (paprika)",
+        "Sel"
+      ],
+      "steps": [
+        "Chauffer l'huile dans une poêle à paella et y dorer les encornets légèrement salés.",
+        "Ajouter l'oignon haché et l'ail en lamelles. Après 2 minutes, ajouter les tomates et le pimentón.",
+        "Verser le riz et l'encre et faire revenir.",
+        "Verser le fumet chaud. Compter 30 à 40 minutes de cuisson en tout.",
+        "Servir avec de l'aïoli."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/325344-arroz-negro"
     },
     {
       "id": "espagne:014",
@@ -2473,7 +2534,33 @@
     },
     {
       "id": "espagne:019",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pimiento_piquillo.jpg/500px-Pimiento_piquillo.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/JUrPYWCBnIh0dqS4hwKatGDzTmg=/750x500/b465074414ba47419c91216bb4d5b0b4/ccmcms-jdf/39895668.jpg",
+      "t": "Piquillos fourrés à la brandade de morue",
+      "serv": "3 personnes",
+      "min": 1530,
+      "cat": "Espagne, Entrée",
+      "desc": "De petits poivrons rouges garnis de morue et de pomme de terre. Le temps total comprend 24 h de dessalage.\n\n📌 Recette Journal des Femmes, notée 4,0/5 sur 9 avis (décembre 2026).",
+      "ing": [
+        "500 g de filet de morue salée",
+        "1 bocal de piquillos",
+        "800 g de pommes de terre",
+        "3 grosses gousses d'ail écrasées",
+        "1 c. à s. d'huile d'olive",
+        "1/2 à 1 verre de lait",
+        "1/2 citron",
+        "1 pincée de piment d'Espelette",
+        "Persil"
+      ],
+      "steps": [
+        "Rincer la morue et la faire tremper 24 heures dans l'eau froide en changeant l'eau plusieurs fois.",
+        "Cuire les pommes de terre dans de l'eau non salée environ 20 minutes. Les écraser avec le lait.",
+        "Porter à ébullition de l'eau avec le jus du 1/2 citron et y cuire la morue 8 à 10 minutes. Garder un peu d'eau de cuisson.",
+        "Effeuiller la morue en retirant toutes les arêtes.",
+        "La mélanger à la purée avec l'huile, l'ail et le piment. Détendre avec un peu d'eau de cuisson si besoin.",
+        "Égoutter les piquillos et les garnir à la petite cuillère. Parsemer de persil.",
+        "Cuire 10 à 12 minutes à 180 °C."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/335337-pimientos-del-piquillos-fourres-a-la-brandade-de-morue"
     },
     {
       "id": "espagne:021",
@@ -2564,8 +2651,36 @@
     },
     {
       "id": "espagne:030",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ensa%C3%AFmada.jpg/500px-Ensa%C3%AFmada.jpg",
-      "cat": "Espagne, Dessert, Viennoiserie"
+      "img": "https://img-3.journaldesfemmes.fr/ygZwDu_X3-Ng8QiSEg5GhlKWjqs=/750x500/0925554df424408d8d7da69ac8f77d11/ccmcms-jdf/39917945.jpg",
+      "cat": "Espagne, Dessert, Viennoiserie",
+      "t": "Ensaimadas de Majorque",
+      "serv": "4 personnes",
+      "min": 155,
+      "desc": "Des spirales briochées et légères, poudrées de sucre glace. Version à l’huile, à la fleur d’oranger.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 27 avis (décembre 2026).",
+      "ing": [
+        "280 g de farine T45 (dont 20 g pour le plan de travail)",
+        "50 g de maïzena",
+        "1 sachet de levure sèche de boulanger",
+        "40 g de sucre",
+        "1 œuf",
+        "15 cl d'eau tiède",
+        "50 g de beurre fondu",
+        "1 c. à c. de sel",
+        "1 à 2 c. à s. d'eau de fleur d'oranger",
+        "4 c. à s. d'huile neutre",
+        "5 cl de lait",
+        "Sucre glace"
+      ],
+      "steps": [
+        "Mélanger l'eau tiède, 1 c. à c. de sucre et la levure, et laisser reposer 15 minutes.",
+        "Ajouter l'œuf battu, la fleur d'oranger, le reste de sucre, le beurre, la farine, la maïzena et le sel. Pétrir au moins 15 minutes, puis laisser lever 1 heure.",
+        "Rabattre la pâte sur un plan bien fariné et former des boules de 50 à 70 g. Elle colle, c'est normal.",
+        "Aplatir chaque boule en rectangle, la badigeonner d'huile et la rouler en un fin boudin. L'enrouler en spirale.",
+        "Poser sur une plaque couverte de papier sulfurisé et laisser lever 40 minutes au tiède.",
+        "Badigeonner de lait et cuire 5 minutes à 190 °C. Badigeonner encore et cuire 10 minutes, pas plus : elles doivent rester très claires.",
+        "Laisser tiédir et saupoudrer largement de sucre glace."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/326262-ensaimadas-de-majorque"
     },
     {
       "id": "portugal:002",
@@ -3325,8 +3440,50 @@
     },
     {
       "id": "italie:014",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lasagne_-_stonesoup.jpg/500px-Lasagne_-_stonesoup.jpg",
-      "cat": "Italie, Pâtes, Plat"
+      "img": "https://leitesculinaria.com/wp-content/uploads/2012/12/lasagna-bolognese.jpg",
+      "cat": "Italie, Pâtes, Plat",
+      "t": "Lasagne alla bolognese, pâtes fraîches maison",
+      "serv": "6 personnes",
+      "min": 285,
+      "desc": "La version complète : ragù mijoté 3 h, pâtes fraîches et béchamel.\n\n📌 Recette Leite’s Culinaria, notée 4,9/5 sur 23 avis (décembre 2026), traduite en français.",
+      "ing": [
+        "Pour le ragù :",
+        "1/2 oignon",
+        "1 carotte",
+        "1 branche de céleri",
+        "45 g de beurre",
+        "2 c. à s. d'huile d'olive",
+        "340 g de bœuf haché",
+        "12 cl de vin blanc sec",
+        "12 cl de lait entier",
+        "1 pincée de muscade",
+        "480 g de tomates pelées en boîte avec leur jus",
+        "1 1/4 c. à c. de sel",
+        "Pour les pâtes :",
+        "280 g de farine",
+        "3 œufs",
+        "Pour la béchamel :",
+        "48 cl de lait entier",
+        "60 g de beurre",
+        "4 c. à s. de farine",
+        "1/2 c. à c. de sel",
+        "Pour finir :",
+        "75 g de parmesan râpé",
+        "15 g de beurre"
+      ],
+      "steps": [
+        "Hacher finement l'oignon, la carotte et le céleri. Les faire revenir environ 10 minutes dans le beurre et l'huile à feu moyen-vif.",
+        "Ajouter la viande en l'émiettant, puis le vin. Le laisser réduire de moitié. Ajouter le lait et la muscade et laisser réduire encore de moitié.",
+        "Ajouter les tomates hachées, leur jus et le sel. Laisser mijoter 3 heures à feu très doux, sans couvercle, en remuant de temps en temps. Ajouter de l'eau si besoin.",
+        "Pendant ce temps, former un puits de farine, y battre les œufs et incorporer la farine peu à peu. Pétrir 5 à 6 minutes jusqu'à ce que la pâte soit lisse. Filmer et laisser reposer au moins 15 minutes.",
+        "Diviser la pâte en 4 et l'étaler au laminoir, cran par cran, jusqu'au plus fin. Couper en feuilles.",
+        "Béchamel : fondre le beurre, ajouter la farine et cuire 1 minute sans colorer. Verser peu à peu le lait chaud en fouettant, saler et laisser épaissir 10 à 15 minutes.",
+        "Cuire les feuilles 1 minute à l'eau bouillante salée, les plonger dans l'eau glacée et les sécher sur un torchon.",
+        "Préchauffer le four à 220 °C. Étaler un peu de béchamel dans un plat de 20 x 29 cm. Mélanger le reste avec le ragù et 50 g de parmesan.",
+        "Alterner pâtes et garniture sur au moins 6 couches. Finir par le reste de parmesan et le beurre en morceaux.",
+        "Cuire 20 à 25 minutes, puis attendre 5 minutes avant de servir."
+      ],
+      "url": "https://leitesculinaria.com/83476/recipes-bolognese-lasagna.html"
     },
     {
       "id": "italie:022",
@@ -3365,7 +3522,38 @@
     },
     {
       "id": "maghreb:012",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mechoui.jpg/500px-Mechoui.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/-31XmgYRB1dQP-UbwROfoq5Xo3Y=/750x500/a9fe59c77c96419ea04fb5cfc600327d/ccmcms-jdf/39919350.jpg",
+      "t": "Méchoui (agneau entier à la broche)",
+      "serv": "30 personnes",
+      "min": 300,
+      "cat": "Maghreb, Plat",
+      "desc": "L’agneau farci de légumes, cuit lentement au-dessus des braises pour une grande tablée.\n\n📌 Recette Journal des Femmes.",
+      "ing": [
+        "1 agneau entier vidé",
+        "3 à 4 poireaux",
+        "6 oignons",
+        "8 tomates",
+        "1 céleri branche",
+        "4 poivrons",
+        "1 bouquet de thym",
+        "1 bouquet de laurier",
+        "1 boîte de 800 g de tomates pelées",
+        "1 boîte de 800 g de harissa",
+        "1 boîte de 800 g de concentré de tomates",
+        "Sel",
+        "3 l d'huile de tournesol",
+        "2 kg de beurre"
+      ],
+      "steps": [
+        "Creuser un foyer de 150 x 50 cm et de 10 à 15 cm de profondeur. Faire un bon feu pour obtenir des braises et installer les supports de la broche.",
+        "Couper les légumes en petits morceaux et les mélanger avec un quart de la harissa, 250 g de beurre, les tomates pelées et du sel.",
+        "Farcir l'agneau, le recoudre avec du fil de fer, l'embrocher et attacher les pattes à la broche. Le cuire en tournant lentement.",
+        "La première heure, l'arroser régulièrement d'eau salée avec un linge fixé au bout d'une longue baguette.",
+        "Remplacer ensuite l'eau salée par l'huile pendant 1 heure, puis ajouter 1 kg de beurre pendant 30 minutes. Entailler la viande pour que le beurre pénètre.",
+        "Après 3 h 30 de cuisson, badigeonner d'un mélange de 500 g de beurre, d'un quart de la harissa et d'un quart du concentré de tomates.",
+        "Remonter l'agneau et poursuivre jusqu'au service, en vérifiant la cuisson à cœur."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/325980-mechoui"
     },
     {
       "id": "maghreb:015",
@@ -3401,8 +3589,24 @@
     },
     {
       "id": "maghreb:020",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Seffa.jpg/500px-Seffa.jpg",
-      "cat": "Maghreb, Dessert, Biscuit"
+      "img": "https://img-3.journaldesfemmes.fr/jmpkUoLpzuJg3lkJj6pYo58aH0A=/750x500/4a7faf05d5a04b19abbdc9deaa6bbd6c/ccmcms-jdf/39897801.jpg",
+      "cat": "Maghreb, Dessert",
+      "t": "Seffa (couscous sucré à la cannelle)",
+      "serv": "4 personnes",
+      "min": 10,
+      "desc": "Un couscous fin au beurre, dressé en dôme et décoré de rubans de cannelle et de sucre glace.\n\n📌 Recette Journal des Femmes, notée 4,7/5 sur 20 avis (décembre 2026).",
+      "ing": [
+        "500 g de couscous fin prêt en 5 minutes",
+        "125 g de beurre",
+        "1 c. à s. de cannelle",
+        "50 g de sucre glace"
+      ],
+      "steps": [
+        "Préparer le couscous selon le paquet.",
+        "Incorporer le beurre et dresser en dôme sur un plat.",
+        "Dessiner des rubans de sucre glace et de cannelle, en partant du sommet."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/314684-couscous-sucre-a-la-cannelle-seffa"
     },
     {
       "id": "tmx:003",
@@ -3421,8 +3625,35 @@
     },
     {
       "id": "tmx:008",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/500px-Tiramisu_-_Raffaele_Diomede.jpg",
-      "cat": "Italie, Dessert, Thermomix, Tiramisu"
+      "img": "https://img-3.journaldesfemmes.fr/TioRE_a_qS6-I1SUsM_cSlbF5qk=/750x500/bbf0cf0f3fb74b1087a6bb1be0a6e12d/ccmcms-jdf/39707012.jpg",
+      "cat": "Italie, Dessert, Thermomix, Tiramisu",
+      "t": "Tiramisu au Thermomix",
+      "serv": "6 personnes",
+      "min": 20,
+      "desc": "Un tiramisu à l’amaretto, à préparer la veille. Contient des œufs crus et de l’alcool.\n\n📌 Recette Journal des Femmes.",
+      "ing": [
+        "500 g de mascarpone",
+        "4 jaunes d'œufs",
+        "4 blancs d'œufs",
+        "60 g de sucre",
+        "1 sachet de sucre vanillé",
+        "50 g d'amaretto (ou de rhum)",
+        "1 tasse de café fort",
+        "20 à 24 biscuits à la cuillère",
+        "40 g de cacao amer",
+        "1 pincée de sel"
+      ],
+      "steps": [
+        "Mélanger le café et l'amaretto.",
+        "Mixer le sucre et le sucre vanillé 10 sec / vitesse 9.",
+        "Ajouter les jaunes et le mascarpone et mixer 15 sec / vitesse 6. Transvaser dans un saladier et laver le bol.",
+        "Dans le bol propre, avec le fouet, monter les blancs avec le sel environ 3 min / vitesse 4. Les incorporer délicatement à la crème.",
+        "Tremper rapidement les biscuits dans le café et en tapisser le fond d'un plat.",
+        "Couvrir de crème, puis alterner biscuits et crème.",
+        "Filmer et laisser au moins 6 heures au réfrigérateur.",
+        "Saupoudrer de cacao avant de servir."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3121104-tiramisu-au-thermomix"
     },
     {
       "id": "dropbox:ba3ef86f-01c0-4035-b666-620966032201",
@@ -3576,7 +3807,8 @@
     {
       "id": "tmx:007",
       "img": "img/illus/tmx-007.jpg",
-      "cat": "Dessert, Thermomix, Crème dessert"
+      "cat": "Dessert, Thermomix, Crème dessert",
+      "from": "dropbox:1491359955"
     },
     {
       "id": "dropbox:399e4513-9951-4e2b-8450-004200361e34",
@@ -3885,7 +4117,28 @@
     },
     {
       "id": "tmx:005",
-      "cat": "Dessert, Thermomix, Crème dessert"
+      "cat": "Dessert, Crème dessert",
+      "t": "Œufs au lait de grand-mère",
+      "serv": "6 personnes",
+      "min": 200,
+      "desc": "Le dessert d’enfance, cuit au bain-marie. Le temps total comprend 2 h au frais.\n\n📌 Recette Recettes Parisiennes.",
+      "ing": [
+        "3 œufs",
+        "50 g de sucre",
+        "1 sachet de sucre vanillé",
+        "50 cl de lait entier",
+        "Beurre pour le plat"
+      ],
+      "steps": [
+        "Préchauffer le four à 160 °C et beurrer légèrement un plat à gratin.",
+        "Fouetter les œufs, le sucre et le sucre vanillé.",
+        "Tiédir le lait sans le faire bouillir, puis l'ajouter peu à peu en fouettant.",
+        "Verser dans le plat et le poser dans un plus grand plat rempli d'eau chaude.",
+        "Cuire 40 à 50 minutes : la crème doit être prise, encore un peu tremblotante au centre.",
+        "Laisser refroidir, puis garder au moins 2 heures au réfrigérateur."
+      ],
+      "url": "https://recettesparisiennes.com/oeufs-au-lait-recette-de-grand-mere/",
+      "img": "https://recettesparisiennes.com/wp-content/uploads/2024/09/Oeufs-au-Lait-Recette-de-Grand-Mere-Maison-225x225.webp"
     },
     {
       "id": "af:003",
@@ -4656,6 +4909,39 @@
     {
       "id": "dropbox:-1606532073",
       "img": "https://fr-chatelaine.mblycdn.com/uploads/frch/2019/10/RisottoChouFriseKaleCitron_615x500.jpg"
+    },
+    {
+      "id": "tmx:001",
+      "t": "Blanquette de veau au Thermomix",
+      "serv": "4 personnes",
+      "min": 95,
+      "cat": "Plat, Thermomix",
+      "desc": "Une blanquette aux champignons, liée au beurre et relevée de citron.\n\n📌 Recette Journal des Femmes.",
+      "ing": [
+        "1 kg de sauté de veau",
+        "200 g de champignons de Paris",
+        "2 carottes",
+        "1 oignon",
+        "1 gousse d'ail",
+        "4 clous de girofle",
+        "1 bouquet garni",
+        "500 g d'eau",
+        "30 g de farine",
+        "50 g de beurre doux",
+        "1 citron",
+        "Huile d'olive",
+        "Sel et poivre"
+      ],
+      "steps": [
+        "Émincer les champignons. Éplucher les carottes, l'oignon et l'ail, et couper les carottes en rondelles.",
+        "Mixer l'oignon et l'ail 5 sec / vitesse 5. Racler, ajouter un filet d'huile et cuire 5 min / 100 °C / vitesse 3.",
+        "Ajouter la viande, les carottes, les champignons, les clous de girofle, l'eau, le bouquet garni, du sel et du poivre. Cuire 1 h / 100 °C / sens inverse / vitesse 1.",
+        "Filtrer au-dessus d'un saladier et réserver la viande et les légumes au chaud.",
+        "Remettre le bouillon dans le bol avec la farine et le beurre. Cuire 10 min / 90 °C / vitesse 4.",
+        "Ajouter un peu de jus de citron, rectifier l'assaisonnement et servir avec du riz ou des pommes de terre."
+      ],
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3096243-blanquette-de-veau-au-thermomix",
+      "img": "https://img-3.journaldesfemmes.fr/I8J925eMVJZbfAo_F_JD66TPIF4=/750x500/227cf5366a574c2fa6d2588bbe86fea3/ccmcms-jdf/39686200.jpg"
     }
   ],
   "recipes": [
@@ -4742,20 +5028,29 @@
     },
     {
       "id": "af:013",
-      "t": "Pommes de Terre Paprika & Herbes à l'Air Fryer",
+      "t": "Pommes de terre au paprika à l'Air Fryer",
       "cat": "Airfryer, Légumes, Accompagnement",
-      "min": 25,
-      "serv": 3,
-      "desc": "Pommes de terre dorées au paprika doux et aux herbes de Provence — simple, rapide, parfumé.",
+      "min": 30,
+      "serv": "4 personnes",
+      "desc": "Des quartiers dorés et croustillants, à l’ail et au paprika.\n\n📌 Recette Feel Good Foodie, notée 5,0/5 sur 615 avis (décembre 2026), traduite en français.",
       "ing": [
-        "500 g de pommes de terre",
-        "1 c. à soupe d'huile d'olive",
-        "1 c. à café de paprika",
-        "1 c. à café d'herbes de Provence",
-        "Sel, poivre"
+        "700 g de pommes de terre à chair jaune, en quartiers",
+        "1 c. à s. d'huile d'olive",
+        "1 c. à c. de paprika",
+        "1/2 c. à c. d'ail en poudre",
+        "1/2 c. à c. de sel",
+        "1/4 c. à c. de poivre noir",
+        "Huile en spray"
       ],
-      "steps": "Couper les pommes de terre en dés ou en rondelles. Sécher soigneusement. Mélanger avec l'huile, le paprika, les herbes, le sel et le poivre. Préchauffer l'Air Fryer à 200°C. Disposer dans le panier en une seule couche. Cuire 18-20 min en secouant à mi-cuisson. Idéal en accompagnement d'une viande grillée.",
-      "img": "img/illus/af-013.jpg"
+      "steps": [
+        "Préchauffer l'air fryer à 190 °C.",
+        "Mélanger les pommes de terre avec l'huile, le paprika, l'ail, le sel et le poivre.",
+        "Les étaler en une seule couche dans le panier, en deux fournées si besoin.",
+        "Cuire 20 à 25 minutes en secouant le panier à mi-cuisson, jusqu'à ce que les bords soient dorés.",
+        "Rectifier le sel."
+      ],
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2023/12/Air-Fryer-Potatoes-TIMG.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/air-fryer-potatoes/"
     },
     {
       "id": "espagne:039",
@@ -4798,21 +5093,33 @@
     },
     {
       "id": "espagne:042",
-      "t": "Pescaíto Frito",
+      "t": "Pescaíto frito (friture de poissons andalouse)",
       "cat": "Espagne, Poisson, Plat",
       "area": "Andalousie",
-      "min": 20,
-      "serv": 4,
-      "desc": "Friture de petits poissons à l'andalouse — enrobés de farine de pois chiche et frits dans l'huile d'olive — la tapa de la côte.",
+      "min": 40,
+      "serv": "4 personnes",
+      "desc": "Calamars, cabillaud et anchois simplement farinés et frits à l’huile d’olive.\n\n📌 Recette Spain on a Fork, traduite en français.",
       "ing": [
-        "500 g de petits poissons variés (anchois, chipirones, puntillitas, merlan)",
-        "150 g de farine de pois chiche (ou farine ordinaire)",
-        "Sel",
-        "Huile d'olive pour frire",
-        "1 citron"
+        "2 tubes de calamar nettoyés",
+        "390 g de filet de cabillaud",
+        "450 g d'anchois frais",
+        "190 g de farine",
+        "Sel de mer",
+        "24 cl d'huile d'olive vierge",
+        "1 citron",
+        "Persil frais haché"
       ],
-      "steps": "Nettoyer les poissons. Les sécher soigneusement. Saler et enrober de farine en tapotant pour ôter l'excès. Chauffer l'huile à 180°C dans une friteuse ou une poêle profonde. Frire les poissons par petites quantités 2-3 min jusqu'à croûte dorée. Égoutter sur papier absorbant. Servir immédiatement avec des quartiers de citron.",
-      "img": "img/illus/espagne-042.jpg"
+      "steps": [
+        "Rincer et sécher les calamars, les couper en anneaux de 1 cm. Les enrober d'un tiers de la farine et de sel.",
+        "Sécher le cabillaud, le couper en cubes de 2,5 cm et l'enrober de même.",
+        "Vider les anchois, les rincer, les sécher et les enrober du reste de farine salée.",
+        "Chauffer l'huile 3 à 4 minutes à feu moyen-vif dans une grande poêle.",
+        "Frire les anchois en plusieurs fois, 90 secondes par face. Égoutter et garder au chaud.",
+        "Frire le cabillaud 4 minutes en remuant, puis les calamars 90 secondes par face.",
+        "Servir aussitôt avec du citron et du persil."
+      ],
+      "img": "img/illus/espagne-042.jpg",
+      "url": "https://spainonafork.com/spanish-fried-fish-tapas-pescaito-frito-recipe/"
     },
     {
       "id": "espagne:043",
@@ -7796,21 +8103,31 @@
     },
     {
       "id": "tomate:007",
-      "t": "Tomates Farcies au Thon Citronnées",
+      "t": "Tomates farcies au thon et petits-suisses",
       "cat": "Entrée, Été",
-      "min": 12,
-      "serv": 4,
-      "desc": "Thon, citron, persil et mayo — très fraîche et vive, la meilleure pour les journées chaudes.",
+      "min": 60,
+      "serv": "4 personnes",
+      "desc": "Des rillettes de thon fraîches et légères, au basilic et au citron. Le temps total comprend 45 min au frais.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "4 grosses tomates",
-        "1 boîte de thon au naturel",
-        "Jus et zeste d'1 citron",
-        "2 c. à soupe de persil haché",
-        "2 c. à soupe de mayonnaise",
-        "Sel, poivre"
+        "4 tomates",
+        "350 g de thon au naturel en boîte",
+        "Quelques feuilles de basilic",
+        "2 petits-suisses nature",
+        "2 c. à s. de crème fraîche épaisse",
+        "1 c. à c. de moutarde",
+        "Jus de citron",
+        "Paprika",
+        "Sel et poivre"
       ],
-      "steps": "Évider les tomates. Mélanger thon, jus et zeste de citron, persil et mayo.\nAssaisonner généreusement. Farcir. Servir très frais.\n\n💡 Le zeste de citron est la clé — bien plus parfumé que le jus seul.",
-      "img": "img/illus/tomate-007.jpg"
+      "steps": [
+        "Écraser le thon à la fourchette et bien l'égoutter dans une passoire.",
+        "Le mélanger avec les petits-suisses, la crème, la moutarde, un peu de jus de citron et le basilic. Saler et poivrer.",
+        "Filmer et laisser 45 minutes au réfrigérateur.",
+        "Couper les tomates en deux et les évider.",
+        "Les garnir, saupoudrer de paprika et décorer de basilic."
+      ],
+      "img": "https://img-3.journaldesfemmes.fr/DJr_Mw__ZKa-aHs10lvS1W3MRtw=/750x500/934329f07956401f913f41d4b85fc503/ccmcms-jdf/39872632.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/350698-tomates-farcies-au-thon"
     },
     {
       "id": "tomate:008",
@@ -7885,22 +8202,30 @@
     },
     {
       "id": "tomate:011",
-      "t": "Tomates Farcies Thon & Riz Complet",
-      "cat": "Entrée, Été",
-      "min": 20,
-      "serv": 4,
-      "desc": "Thon et riz complet — une farce rassasiante qui en fait un plat complet léger.",
+      "t": "Tomates farcies au riz et au thon, au four",
+      "cat": "Plat, Entrée, Été",
+      "min": 75,
+      "serv": "4 personnes",
+      "desc": "Un plat complet : riz, thon et champignons dans des tomates cuites au four.\n\n📌 Recette Plat et Recette.",
       "ing": [
-        "4 grosses tomates",
-        "1 boîte de thon au naturel",
-        "80 g de riz complet cuit",
-        "¼ d'oignon haché",
-        "2 c. à soupe de persil haché",
-        "Jus d'½ citron",
-        "Sel, poivre"
+        "8 tomates moyennes",
+        "200 g de thon au naturel égoutté",
+        "100 g de riz basmati",
+        "100 g de champignons de Paris",
+        "1 gousse d'ail",
+        "2 c. à s. d'huile d'olive",
+        "Sel et poivre"
       ],
-      "steps": "Cuire le riz complet à l'avance et refroidir.\nÉvider les tomates. Mélanger thon, riz, oignon, persil et jus de citron.\nAssaisonner. Farcir. Servir à température ambiante ou frais.\n\n💡 Remplacer le riz complet par du quinoa pour plus de protéines.",
-      "img": "img/illus/tomate-011.jpg"
+      "steps": [
+        "Couper le chapeau des tomates, les vider et garder la pulpe.",
+        "Cuire le riz selon l'emballage.",
+        "Faire revenir l'ail et la pulpe 15 minutes dans l'huile.",
+        "Cuire les champignons hachés 10 minutes.",
+        "Mélanger le riz, le thon, la pulpe et les champignons. Saler et poivrer.",
+        "Garnir les tomates, remettre les chapeaux et cuire 30 minutes à 200 °C."
+      ],
+      "img": "img/illus/tomate-011.jpg",
+      "url": "https://www.platetrecette.fr/tomates-farcies-au-riz-et-thon/"
     },
     {
       "id": "tomate:012",
@@ -7961,23 +8286,29 @@
     },
     {
       "id": "tomate:015",
-      "t": "Tomates Farcies Thon & Olives Noires",
-      "cat": "Entrée, Été",
-      "min": 12,
-      "serv": 4,
-      "desc": "Thon, olives noires, tomates séchées et origan — saveur intense et méditerranéenne, sans mayo.",
+      "t": "Tomates farcies froides au thon, maïs et olives",
+      "cat": "Entrée, Été, Sans cuisson",
+      "min": 20,
+      "serv": "6 personnes",
+      "desc": "Une entrée d’été sans cuisson, au basilic et au vinaigre de cidre.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "4 grosses tomates",
+        "6 tomates rondes",
+        "15 olives noires dénoyautées, en morceaux",
+        "1 boîte de maïs",
         "1 boîte de thon au naturel",
-        "10 olives noires dénoyautées et hachées",
-        "3 tomates séchées hachées",
-        "½ c. à café d'origan",
-        "2 c. à soupe d'huile d'olive",
-        "Persil",
-        "Sel, poivre"
+        "1 bouquet de basilic ciselé",
+        "2 c. à s. d'huile d'olive",
+        "2 c. à s. de vinaigre de cidre",
+        "Sel et poivre"
       ],
-      "steps": "Évider les tomates. Mélanger thon, olives, tomates séchées et origan.\nAssaisonner. Arroser d'huile d'olive.\nParsemer de persil. Farcir et servir.",
-      "img": "img/illus/tomate-015.jpg"
+      "steps": [
+        "Couper le haut des tomates pour former un chapeau. Vider le cœur dans un bol.",
+        "Mélanger les olives, le thon égoutté, le maïs égoutté et le cœur des tomates.",
+        "Ajouter l'huile, le vinaigre et le basilic, saler et poivrer.",
+        "Garnir les tomates et remettre les chapeaux."
+      ],
+      "img": "https://img-3.journaldesfemmes.fr/doGLNJ17PQWUq8gyML8c6tipoOI=/750x500/641a1655dd5543239e0d6e96bee73f5d/ccmcms-jdf/39709043.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3123332-tomates-farcies-froides-au-thon-mais-et-olives"
     },
     {
       "id": "tomate:016",
@@ -8192,22 +8523,43 @@
     },
     {
       "id": "empanada:011",
-      "t": "Empanadas Sucrées à la Pomme",
+      "t": "Empanadas aux pommes et à la cannelle",
       "cat": "Dessert, Empanada, Viennoiserie",
-      "min": 45,
-      "serv": 6,
-      "desc": "Pommes fondantes à la cannelle et cassonade — la version dessert des empanadas, façon chausson aux pommes.",
+      "min": 75,
+      "serv": "12 empanadas",
+      "desc": "Une pâte à l’huile d’olive et des pommes caramélisées, au four.\n\n📌 Recette The Mediterranean Dish, notée 5,0/5 sur 8 avis (décembre 2026), traduite en français.",
       "ing": [
-        "12 disques de pâte à empanadas",
-        "3 pommes pelées en petits dés",
-        "2 c. à soupe de cassonade",
-        "1 c. à café de cannelle",
-        "Jus d'½ citron",
-        "1 c. à soupe de beurre",
-        "Sucre glace pour servir"
+        "Pour la pâte :",
+        "360 g de farine",
+        "1 c. à c. de sucre",
+        "1/2 c. à c. de sel",
+        "12 cl d'huile d'olive vierge extra",
+        "12 cl d'eau tiède",
+        "Pour la garniture :",
+        "3 grosses pommes pelées, en dés (680 g)",
+        "1 c. à s. d'huile d'olive",
+        "2 c. à s. de sucre",
+        "1/2 c. à c. de cannelle moulue",
+        "2 c. à c. de jus de citron",
+        "1 c. à c. d'extrait de vanille",
+        "1/2 c. à c. de zeste de citron",
+        "Pour dorer :",
+        "1 œuf",
+        "1 c. à s. d'eau",
+        "Sucre"
       ],
-      "steps": "FARCE\nFaire revenir les pommes avec beurre, cassonade, cannelle et citron 5-7 min.\nLes pommes doivent être fondantes mais pas en purée. Refroidir.\n\nMONTAGE & CUISSON\nFarcir, sceller, dorer à l'œuf sucré.\nFour 190°C : 18-20 min jusqu'à dorure.\nSaupoudrer de sucre glace. Servir tiède.",
-      "img": "img/illus/empanada-011.jpg"
+      "steps": [
+        "Mixer la farine, le sucre et le sel. Verser l'huile en filet, puis l'eau en deux fois, jusqu'à ce que la pâte se rassemble.",
+        "Pétrir environ 30 secondes à la main et couvrir.",
+        "Chauffer l'huile dans une grande poêle à feu moyen-vif. Cuire les pommes avec le sucre et la cannelle 5 à 10 minutes, jusqu'à ce qu'elles caramélisent.",
+        "Hors du feu, ajouter le jus de citron, la vanille et le zeste. Laisser tiédir.",
+        "Préchauffer le four à 200 °C.",
+        "Diviser la pâte en 12 et étaler chaque morceau en un disque de 13 cm.",
+        "Garnir de 2 c. à s. de pommes, replier et souder en torsadant le bord ou à la fourchette.",
+        "Dorer à l'œuf battu avec l'eau et saupoudrer de sucre. Cuire 25 minutes."
+      ],
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2023/08/Mediterranean-Dish_Apple-Empanadas_LEAD_7.jpg",
+      "url": "https://www.themediterraneandish.com/apple-empanadas-spanish-apple-hand-pies/"
     },
     {
       "id": "empanada:012",
@@ -13150,34 +13502,37 @@
     },
     {
       "id": "arabe:003",
-      "t": "Maqluba (Riz Renversé aux Légumes)",
+      "t": "Maqluba au poulet (riz renversé)",
       "cat": "Monde arabe, Plat",
-      "desc": "«Renversé» en arabe : légumes frits, viande et riz cuits en couches dans une casserole, puis retournés spectaculairement.",
-      "min": 90,
-      "serv": "4 personnes",
+      "desc": "Tomates, aubergines, pommes de terre, poulet et riz cuits en couches, puis renversés sur le plat.\n\n📌 Recette Feel Good Foodie, notée 5,0/5 sur 31 avis (décembre 2026), traduite en français.",
+      "min": 120,
+      "serv": "8 personnes",
       "ing": [
-        "500 g de riz basmati",
-        "500 g de poulet ou d'agneau",
-        "2 aubergines",
-        "2 pommes de terre",
-        "2 tomates",
-        "1 oignon",
-        "3 gousses d'ail",
-        "1 cc de curcuma",
-        "1 cc de cannelle",
-        "1 cc de cumin",
-        "sel, poivre",
-        "huile pour friture",
-        "pignons de pin grillés"
+        "1 aubergine ferme en rondelles de 1 cm",
+        "900 g de pommes de terre en rondelles de 5 mm",
+        "2 grosses tomates en rondelles",
+        "900 g de hauts de cuisse de poulet désossés, sans peau",
+        "1 gros oignon émincé",
+        "4 c. à s. d'huile d'olive",
+        "4 c. à c. de mélange sept-épices",
+        "2 1/2 c. à c. de sel",
+        "1 1/2 c. à c. de poivre noir",
+        "400 g de riz basmati rincé",
+        "70 cl d'eau bouillante",
+        "Persil haché"
       ],
       "steps": [
-        "Frire aubergines et pommes de terre en tranches, réserver.",
-        "Cuire le poulet épicé, réserver.",
-        "Dans la casserole : couches de tomates, légumes frits, poulet, riz.",
-        "Verser le bouillon, cuire à couvert 30 min.",
-        "Retourner d'un geste sur un grand plat, garnir de pignons."
+        "Saler les rondelles d'aubergine avec 1/2 c. à c. de sel et les laisser dégorger 30 minutes sur du papier absorbant. Les éponger.",
+        "Préchauffer le four à 200 °C. Étaler l'aubergine et les pommes de terre sur deux plaques avec 1 c. à s. d'huile et 1/2 c. à c. de poivre chacune, et 1/2 c. à c. de sel sur les pommes de terre. Cuire 30 minutes en les retournant à mi-cuisson.",
+        "Mélanger le poulet avec 1 c. à s. d'huile, 3 c. à c. de sept-épices, 1 c. à c. de sel et 1/2 c. à c. de poivre.",
+        "Dans une grande marmite antiadhésive, cuire l'oignon 5 à 7 minutes dans 1 c. à s. d'huile. Ajouter le poulet et cuire 7 minutes, le retourner et cuire encore 5 à 7 minutes, jusqu'à ce qu'il soit cuit à cœur. Réserver.",
+        "Dans la même marmite, disposer en couches les tomates, l'aubergine, les pommes de terre, le poulet à l'oignon, puis le riz égoutté. Poser une assiette ronde dessus.",
+        "Mélanger l'eau bouillante, 1 c. à c. de sept-épices et 1/2 c. à c. de sel, et verser doucement sur l'assiette. Couvrir et cuire 15 minutes à feu doux.",
+        "Retirer l'assiette et cuire encore 10 minutes.",
+        "Laisser reposer 15 minutes, renverser sur un grand plat et parsemer de persil. Servir avec une sauce au yaourt."
       ],
-      "img": "img/illus/arabe-003.jpg"
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2023/12/Maqluba-TIMG.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/maqluba/"
     },
     {
       "id": "arabe:004",
@@ -13240,29 +13595,41 @@
     },
     {
       "id": "arabe:006",
-      "t": "Molokhia (Soupe aux Feuilles de Corète)",
-      "cat": "Monde arabe, Soupe, Entrée",
-      "desc": "Soupe nationale égyptienne aux feuilles de molokhia (corète), ail et coriandre, servie sur du riz avec poulet.",
-      "min": 60,
-      "serv": "4 personnes",
+      "t": "Molokhia au poulet",
+      "cat": "Monde arabe, Soupe, Plat",
+      "desc": "Des feuilles de corète mijotées dans un bouillon de poulet à la coriandre et au citron.\n\n📌 Recette Feel Good Foodie, notée 5,0/5 sur 443 avis (décembre 2026), traduite en français.",
+      "min": 105,
+      "serv": "8 personnes",
       "ing": [
-        "300 g de feuilles de molokhia fraîches ou surgelées",
-        "1 poulet",
-        "6 gousses d'ail",
-        "2 cs de coriandre moulue",
-        "1 cs de beurre ou de ghee",
-        "sel, poivre",
-        "riz cuit pour servir",
-        "citron"
+        "700 g de blancs ou de hauts de cuisse de poulet",
+        "1 oignon coupé en deux",
+        "2 feuilles de laurier",
+        "2 bâtons de cannelle",
+        "2 c. à c. de sel",
+        "1,9 l d'eau",
+        "85 à 115 g de molokhia (corète) séchée",
+        "3 oignons en gros morceaux",
+        "4 c. à s. d'huile d'olive",
+        "40 g de coriandre fraîche hachée",
+        "6 gousses d'ail hachées",
+        "1 c. à s. de mélange sept-épices",
+        "1 c. à s. de coriandre moulue",
+        "1/2 c. à c. de poivre noir",
+        "Le jus d'1 citron",
+        "1/2 citron en rondelles"
       ],
       "steps": [
-        "Cuire le poulet dans l'eau salée 45 min pour obtenir le bouillon.",
-        "Hacher finement la molokhia.",
-        "Faire revenir ail et coriandre dans le beurre.",
-        "Ajouter la molokhia et le bouillon chaud, mijoter 10 min.",
-        "Servir sur riz avec morceaux de poulet et quartiers de citron."
+        "Porter l'eau à ébullition. Y cuire le poulet 20 minutes avec le laurier, la cannelle, 1 c. à c. de sel et l'oignon coupé en deux. Réserver le poulet et filtrer le bouillon.",
+        "Rôtir les morceaux d'oignon environ 30 minutes à 200 °C avec 2 c. à s. d'huile, jusqu'à ce qu'ils brunissent.",
+        "Trier la molokhia, la faire tremper 15 minutes, la rincer plusieurs fois et bien la presser.",
+        "Dans la marmite, chauffer 2 c. à s. d'huile et faire revenir la coriandre fraîche et l'ail environ 1 minute.",
+        "Ajouter la molokhia, les épices et le reste de sel et cuire environ 5 minutes.",
+        "Verser le bouillon, couvrir et cuire 30 minutes à feu moyen.",
+        "Ajouter les oignons rôtis, le poulet effiloché, le jus et les rondelles de citron. Laisser mijoter 20 minutes.",
+        "Servir sur du riz."
       ],
-      "img": "img/illus/arabe-006.jpg"
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2020/09/Molokhia-10-1.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/molokhia/"
     },
     {
       "id": "arabe:007",
@@ -13296,26 +13663,39 @@
     },
     {
       "id": "arabe:008",
-      "t": "Kunafa (Feuilleté au Fromage et Sirop)",
-      "cat": "Monde arabe, Dessert, Biscuit",
-      "desc": "Dessert emblématique du Levant : pâte kataïfi croustillante fourrée de fromage fondu, nappée de sirop à l'eau de rose.",
-      "min": 60,
-      "serv": "8 personnes",
+      "t": "Kunafa à la crème et au fromage",
+      "cat": "Monde arabe, Dessert",
+      "desc": "Des cheveux d’ange (kataïfi) au beurre clarifié, fourrés de crème et de fromage doux, puis arrosés de sirop.\n\n📌 Recette Amira’s Pantry, notée 4,9/5 sur 61 avis (décembre 2026), traduite en français.",
+      "min": 85,
+      "serv": "15 parts",
       "ing": [
-        "400 g de pâte kataïfi (cheveux d'ange)",
-        "300 g de mozzarella fraîche ou fromage à pâte fraîche",
-        "150 g de beurre fondu",
-        "300 ml de sirop de sucre",
-        "2 cs d'eau de rose",
-        "pistaches concassées pour décorer"
+        "Pour le sirop :",
+        "400 g de sucre",
+        "30 cl d'eau",
+        "85 g de miel",
+        "1 c. à c. de jus de citron vert",
+        "1 c. à s. d'eau de fleur d'oranger (ou d'eau de rose)",
+        "Pour la crème :",
+        "48 cl de lait entier",
+        "3 à 4 c. à s. de maïzena",
+        "225 g de fromage doux dessalé, râpé (facultatif)",
+        "Pour la pâte :",
+        "450 g de kataïfi (cheveux d'ange) décongelé",
+        "225 g de ghee (beurre clarifié)"
       ],
       "steps": [
-        "Effilocher la kataïfi, mélanger avec le beurre fondu.",
-        "Tasser la moitié dans le moule, répartir le fromage, couvrir du reste.",
-        "Cuire au four 200°C 30-40 min jusqu'à dorure.",
-        "Napper immédiatement de sirop froid, décorer de pistaches, servir chaud."
+        "Porter à ébullition le sucre, l'eau, le miel et la fleur d'oranger. Ajouter le jus de citron et laisser frémir 10 minutes à feu doux. Laisser refroidir complètement.",
+        "Fouetter le lait froid et la maïzena, puis chauffer à feu moyen en remuant jusqu'à épaississement. Filmer au contact et laisser refroidir.",
+        "Hacher le kataïfi en deux fois au robot, sans le réduire en poudre.",
+        "Faire fondre le ghee. En verser les trois quarts sur le kataïfi et masser pour bien l'enrober.",
+        "Préchauffer le four à 175 °C et graisser un moule rond de 25 cm.",
+        "Tasser fermement la moitié du kataïfi sur le fond et les bords.",
+        "Étaler la crème et le fromage en laissant 1 cm au bord. Couvrir du reste de kataïfi, presser légèrement et arroser du reste de ghee.",
+        "Cuire 30 minutes au milieu du four, puis 10 à 15 minutes plus haut pour dorer le dessus.",
+        "Arroser aussitôt de sirop froid et laisser reposer 10 minutes. Retourner sur un plat et parsemer de pistaches si souhaité."
       ],
-      "img": "img/illus/arabe-008.jpg"
+      "img": "https://amiraspantry.com/wp-content/uploads/2020/11/kunafa-IG.jpg",
+      "url": "https://amiraspantry.com/knafeh/"
     },
     {
       "id": "arabe:009",
@@ -13452,21 +13832,23 @@
       "id": "tapas:003",
       "t": "Pimientos de Padrón",
       "cat": "Espagne, Tapas, Apéritif",
-      "desc": "Petits poivrons verts de Galice poêlés à l'huile et saupoudrés de gros sel — un sur dix est piquant !",
+      "desc": "Les petits piments verts de Galice, frits et salés. L’un d’eux pique parfois !\n\n📌 Recette Journal des Femmes.",
       "min": 10,
       "serv": "4 personnes",
       "ing": [
-        "300 g de pimientos de Padrón",
-        "3 cs d'huile d'olive vierge extra",
-        "gros sel de mer"
+        "500 g de pimientos de Padrón",
+        "1 l d'huile d'arachide pour la friture",
+        "Fleur de sel"
       ],
       "steps": [
-        "Chauffer l'huile à feu vif dans une grande poêle.",
-        "Ajouter les poivrons entiers, faire sauter 5-7 min en remuant.",
-        "Lorsque la peau commence à cloquer, retirer du feu.",
-        "Saler généreusement de gros sel, servir immédiatement."
+        "Laver les piments et les sécher très soigneusement.",
+        "Chauffer l'huile dans une friteuse.",
+        "Y plonger les piments en faisant attention aux éclats.",
+        "Cuire 2 à 5 minutes en remuant, jusqu'à ce que la peau dore et se décolle un peu.",
+        "Égoutter sur du papier absorbant, saler et servir chaud."
       ],
-      "img": "img/illus/tapas-003.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/knDM-n__dIAlC02-s_LZwFDGJis=/750x500/6eae93c83e444edea6370827be2de68f/ccmcms-jdf/39691015.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3102459-pimientos-de-padron-a-la-fleur-de-sel-de-camargue"
     },
     {
       "id": "tapas:004",
@@ -13515,26 +13897,30 @@
     },
     {
       "id": "tapas:006",
-      "t": "Boquerones en Vinagre",
+      "t": "Boquerones en vinagre (anchois marinés)",
       "cat": "Espagne, Tapas, Apéritif",
-      "desc": "Anchois frais marinés dans le vinaigre puis conservés dans l'huile d'olive, servis froids.",
+      "desc": "Des anchois frais « cuits » au vinaigre. À lire avant : le poisson doit d’abord être congelé 7 jours, car le vinaigre ne tue pas les parasites (anisakis).\n\n📌 Recette The Mediterranean Dish, traduite en français.",
       "min": 30,
-      "serv": "4 personnes",
+      "serv": "8 personnes",
       "ing": [
-        "500 g d'anchois frais",
-        "200 ml de vinaigre de vin blanc",
-        "100 ml d'huile d'olive",
-        "3 gousses d'ail émincées",
-        "persil haché",
-        "sel"
+        "450 g d'anchois frais vidés, sans arête, ouverts en portefeuille et congelés 7 jours",
+        "30 cl de vinaigre de vin blanc",
+        "12 cl d'eau froide",
+        "4 c. à s. d'huile d'olive vierge extra",
+        "3 gousses d'ail hachées",
+        "1 c. à s. de persil frais haché",
+        "Fleur de sel"
       ],
       "steps": [
-        "Nettoyer les anchois (retirer arêtes et têtes), rincer.",
-        "Disposer en couche, couvrir de vinaigre. Mariner 3 h au frais.",
-        "Rincer, égoutter. Arroser d'huile d'olive.",
-        "Ajouter ail et persil. Mariner encore 30 min. Servir frais."
+        "Décongeler les anchois au réfrigérateur.",
+        "Mélanger le vinaigre et l'eau. Y immerger complètement les anchois dans un plat en verre, couvrir et laisser au réfrigérateur au moins 4 heures, 12 heures au plus.",
+        "Égoutter, rincer plusieurs fois à l'eau froide et sécher.",
+        "Mélanger l'huile, l'ail et le persil, et en couvrir les anchois.",
+        "Parsemer de fleur de sel et servir, par exemple sur du pan con tomate.",
+        "Se gardent une semaine au réfrigérateur, bien couverts d'huile."
       ],
-      "img": "img/illus/tapas-006.jpg"
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2025/06/Mediterranean-Dish-Boquerones-LEAD-9.jpg",
+      "url": "https://www.themediterraneandish.com/boquerones/"
     },
     {
       "id": "tapas:007",
@@ -14217,29 +14603,39 @@
     },
     {
       "id": "hongrie:005",
-      "t": "Lángos (Pain Frit Hongrois)",
+      "t": "Lángos (pains frits hongrois)",
       "cat": "Hongrie, Plat",
-      "desc": "Pain frit dans l'huile, garni de crème fraîche aillée et fromage râpé, street food adorée des marchés hongrois.",
-      "min": 45,
-      "serv": "4 personnes",
+      "desc": "Des galettes de pâte levée à la pomme de terre, frites et tartinées de crème au fromage.\n\n📌 Recette Journal des Femmes.",
+      "min": 130,
+      "serv": "8 personnes",
       "ing": [
-        "300 g de farine",
-        "1 sachet de levure sèche",
-        "200 ml de lait tiède",
-        "1 cc de sel",
-        "huile de friture",
-        "200 ml de crème fraîche",
-        "1 gousse d'ail écrasée",
-        "100 g de fromage râpé"
+        "Pour la pâte :",
+        "500 g de farine",
+        "25 cl de lait",
+        "18 g de levure fraîche",
+        "1 c. à s. de sucre",
+        "1 pomme de terre",
+        "Sel",
+        "Huile de tournesol pour la friture",
+        "Pour la crème :",
+        "250 g de fromage salé ou de feta",
+        "100 g de crème fraîche épaisse",
+        "2 c. à s. d'aneth",
+        "1/2 c. à c. de cumin en poudre",
+        "1 échalote",
+        "Poivre"
       ],
       "steps": [
-        "Mélanger farine, levure, sel et lait tiède. Pétrir 10 min.",
-        "Laisser lever 30 min couvert.",
-        "Étirer des portions en galettes minces.",
-        "Frire 3-4 min de chaque côté dans l'huile chaude.",
-        "Tartiner de crème fraîche aillée, saupoudrer de fromage râpé."
+        "Mélanger les ingrédients de la crème et la réserver.",
+        "Cuire la pomme de terre à l'eau environ 20 minutes, la peler et l'écraser.",
+        "Délayer la levure dans le lait tiède. Mélanger avec la farine, la pomme de terre, le sucre et du sel, puis pétrir.",
+        "Couvrir d'un torchon humide et laisser lever 45 minutes.",
+        "Dégazer, former une dizaine de boules et les étaler sur 10 cm de diamètre et 1 cm d'épaisseur. Laisser reposer 30 minutes.",
+        "Frire les galettes une par une dans l'huile chaude, jusqu'à ce qu'elles soient dorées sur les deux faces.",
+        "Égoutter et tartiner de crème au fromage."
       ],
-      "img": "img/illus/hongrie-005.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/i8QRpOOCFk07Mawc8t7i68nHTU0=/750x500/a5e0fc06cf8b4f26b0828df61126004f/ccmcms-jdf/39686386.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3096441-langos-pains-frits-hongrois"
     },
     {
       "id": "hongrie:006",
@@ -14341,54 +14737,57 @@
     },
     {
       "id": "roumanie:002",
-      "t": "Mămăligă (Polenta Roumaine)",
+      "t": "Mămăligă (polenta roumaine)",
       "cat": "Roumanie, Accompagnement",
-      "desc": "Polenta épaisse à base de farine de maïs, accompagnement incontournable servi avec fromage téléméa et crème fraîche.",
-      "min": 30,
+      "desc": "La polenta ferme qui accompagne les plats roumains. Pour une version crémeuse, prendre de la semoule moyenne et 1,4 l d’eau, et cuire environ un quart d’heure.\n\n📌 Recette Where Is My Spoon, notée 4,8/5 sur 22 avis (décembre 2026), traduite en français.",
+      "min": 45,
       "serv": "4 personnes",
       "ing": [
-        "500 g de farine de maïs",
-        "1,5 L d'eau",
-        "1 cc de sel",
-        "50 g de beurre",
-        "200 g de fromage roumain (téléméa) ou féta",
-        "200 ml de crème fraîche"
+        "250 g de semoule de maïs à gros grains",
+        "1 l d'eau",
+        "1 1/4 c. à c. de sel fin"
       ],
       "steps": [
-        "Porter l'eau salée à ébullition.",
-        "Verser la farine de maïs en pluie en fouettant.",
-        "Cuire à feu moyen 20-25 min en remuant sans cesse.",
-        "Incorporer le beurre.",
-        "Servir avec fromage émietté et crème fraîche. Peut aussi être grillée."
+        "Chauffer l'eau sans la faire bouillir et la saler.",
+        "Verser la semoule en pluie en fouettant sans arrêt. Baisser le feu si de grosses bulles éclatent : elles brûlent.",
+        "Fouetter encore un peu pour éviter les grumeaux, puis baisser le feu et couvrir en laissant une ouverture.",
+        "Cuire 40 minutes environ (voir le paquet) en remuant toutes les 3 minutes.",
+        "Servir aussitôt, ou laisser figer pour la couper en tranches."
       ],
-      "img": "img/illus/roumanie-002.jpg"
+      "img": "https://whereismyspoon.co/wp-content/uploads/2019/03/creamy-polenta-how-to-683x1024.jpg",
+      "url": "https://whereismyspoon.co/how-to-cook-basic-polenta-mamaliga/"
     },
     {
       "id": "roumanie:003",
-      "t": "Mici / Mititei (Saucisses Grillées Roumaines)",
+      "t": "Mititei (mici, saucisses grillées roumaines)",
       "cat": "Roumanie, Plat",
-      "desc": "Petites saucisses sans boyau de bœuf et porc aux épices, grillées à la braise, accompagnées de moutarde.",
-      "min": 35,
-      "serv": "4 personnes",
+      "desc": "De petites saucisses sans boyau, légères grâce au bicarbonate. Le temps total comprend 5 h de repos.\n\n📌 Recette Journal des Femmes.",
+      "min": 330,
+      "serv": "6 personnes",
       "ing": [
-        "500 g de bœuf haché",
-        "300 g de porc haché",
-        "1 cs d'ail haché",
-        "1 cc de bicarbonate de soude",
-        "1 cc de cumin moulu",
-        "1 cc de coriandre moulue",
-        "thym séché",
-        "sel, poivre noir",
-        "moutarde pour servir"
+        "1 kg de paleron de bœuf",
+        "500 g d'échine de porc",
+        "250 g d'agneau ou de mouton",
+        "2 c. à c. de sel",
+        "1 c. à c. de bicarbonate de soude",
+        "3 c. à c. d'ail haché finement",
+        "Quelques pincées de girofle en poudre",
+        "Quelques pincées de thym séché",
+        "Poivre noir",
+        "8 c. à s. de bouillon de bœuf (ou d'eau)",
+        "Huile"
       ],
       "steps": [
-        "Mélanger les viandes et épices, malaxer 10 min.",
-        "Incorporer bicarbonate dilué dans un peu d'eau.",
-        "Réfrigérer la pâte 2 h.",
-        "Former des rouleaux de 8 cm.",
-        "Griller sur braise vive 10-15 min. Servir avec moutarde forte."
+        "Hacher les viandes deux fois, très finement.",
+        "Mélanger à la main avec l'ail, le bicarbonate, le girofle, le thym, le sel et le poivre.",
+        "Verser le bouillon et battre jusqu'à ce que le mélange soit lisse et mousseux. Laisser reposer au réfrigérateur au moins 4 heures.",
+        "Les mains mouillées, former des boudins de 10 cm sur 3 cm et les laisser reposer 1 heure au frais.",
+        "Chauffer le gril du four au maximum et huiler une grille posée sur une lèchefrite.",
+        "Griller environ 8 minutes à 7 cm de la chaleur en retournant souvent, jusqu'à ce que les saucisses soient dorées et cuites à cœur.",
+        "Servir aussitôt, avec des poivrons à l'huile par exemple."
       ],
-      "img": "img/illus/roumanie-003.jpg"
+      "img": "img/illus/roumanie-003.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/307235-mititei"
     },
     {
       "id": "roumanie:004",
@@ -14485,31 +14884,35 @@
     },
     {
       "id": "roumanie:007",
-      "t": "Papanași (Beignets au Fromage Blanc)",
+      "t": "Papanași (beignets roumains au fromage frais)",
       "cat": "Roumanie, Dessert, Viennoiserie",
-      "desc": "Beignets moelleux au fromage blanc frits dans l'huile, nappés de crème fraîche et confiture de cerises.",
-      "min": 35,
-      "serv": "4 personnes",
+      "desc": "Un anneau, une petite boule posée dessus, de la crème et de la confiture.\n\n📌 Recette Journal des Femmes.",
+      "min": 40,
+      "serv": "4 beignets",
       "ing": [
-        "400 g de fromage blanc bien égoutté",
-        "2 œufs",
-        "150 g de farine",
-        "50 g de semoule fine",
-        "1 sachet de levure chimique",
-        "zeste de citron",
-        "vanille",
-        "huile de friture",
-        "200 ml de crème fraîche",
-        "confiture de cerises griottes"
+        "350 g de fromage frais très sec, type cottage égoutté",
+        "1 jaune d'œuf",
+        "2 blancs d'œufs",
+        "Le zeste d'1 citron",
+        "2 sachets de sucre vanillé",
+        "1 pincée de sel",
+        "1 c. à c. de levure chimique",
+        "80 g de farine",
+        "Huile de friture",
+        "Crème fraîche",
+        "Confiture"
       ],
       "steps": [
-        "Mélanger fromage, œufs, farine, semoule, levure, zeste, vanille.",
-        "Former des boulettes légèrement aplaties avec un trou au centre.",
-        "Frire 4-5 min de chaque côté dans l'huile chaude.",
-        "Égoutter sur papier absorbant.",
-        "Servir chauds couverts de crème fraîche et confiture."
+        "Mélanger le fromage, le jaune, le zeste, le sucre vanillé et le sel.",
+        "Ajouter la farine mélangée à la levure.",
+        "Incorporer délicatement les blancs en neige, en 3 fois.",
+        "Chauffer l'huile de friture. Diviser la pâte en 4 et se huiler les mains.",
+        "Prélever une noix de pâte sur chaque part et former une petite boule. Aplatir le reste en un rond de 7 à 8 cm et percer le centre d'un trou de 2 cm.",
+        "Dorer dans l'huile de tous les côtés et égoutter.",
+        "Servir avec la crème et la confiture, la petite boule sur la grande."
       ],
-      "img": "img/illus/roumanie-007.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/3NlgUzKS24s9nOHwCaZVbcgwwxU=/750x500/1b4f58e7ea57448d88211e7b50b15d2d/ccmcms-jdf/39692285.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3103717-beignets-roumains-au-fromage-frais-papanasi"
     },
     {
       "id": "paysbas:001",
@@ -14666,30 +15069,32 @@
     },
     {
       "id": "paysbas:006",
-      "t": "Oliebollen (Beignets du Réveillon)",
+      "t": "Oliebollen (beignets du réveillon)",
       "cat": "Pays-Bas, Dessert, Viennoiserie",
-      "desc": "Boules de pâte levée aux raisins et écorces d'orange confites, frits dans l'huile, incontournables du Nouvel An hollandais.",
-      "min": 60,
-      "serv": "20 beignets",
+      "desc": "Les beignets levés du Nouvel An néerlandais, poudrés de sucre glace.\n\n📌 Recette Leite’s Culinaria, notée 4,8/5 sur 33 avis (décembre 2026), traduite en français.",
+      "min": 105,
+      "serv": "48 à 60 beignets",
       "ing": [
-        "300 g de farine",
-        "1 sachet de levure sèche",
-        "300 ml de lait tiède",
-        "1 œuf",
-        "100 g de raisins secs",
-        "50 g d'écorces d'orange confites",
-        "pincée de sel",
-        "huile de friture",
-        "sucre glace"
+        "48 cl de lait tiède (ou un peu plus)",
+        "7 g de levure sèche active",
+        "3 c. à s. de sucre",
+        "500 g de farine",
+        "1 pincée de sel",
+        "1 gros œuf",
+        "2 l d'huile de friture",
+        "Sucre glace"
       ],
       "steps": [
-        "Mélanger farine, levure, sel, lait et œuf en pâte molle.",
-        "Incorporer raisins et écorces confites.",
-        "Laisser lever 1 h.",
-        "À l'aide de deux cuillères, former des boules et plonger dans l'huile à 180°C.",
-        "Frire 4-5 min en retournant. Saupoudrer de sucre glace."
+        "Mélanger le lait, la levure et le sucre et laisser reposer 10 minutes.",
+        "Mettre la farine et le sel dans un grand saladier. Ajouter l'œuf et la levure et battre au fouet électrique. La pâte doit être épaisse comme une pâte à gâteau : ajouter du lait si besoin.",
+        "Couvrir et laisser lever 1 heure au chaud.",
+        "Chauffer l'huile à 180 °C.",
+        "Avec 2 cuillères huilées, y glisser des boules de 5 cm au plus, 4 à 8 à la fois.",
+        "Cuire environ 6 minutes en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées et cuites au centre.",
+        "Égoutter et servir tiède, avec du sucre glace."
       ],
-      "img": "img/illus/paysbas-006.jpg"
+      "img": "https://leitesculinaria.com/wp-content/uploads/2021/11/oliebollen-dutch-donuts.jpg",
+      "url": "https://leitesculinaria.com/181644/recipes-oliebollen-dutch-doughnuts.html"
     },
     {
       "id": "paysbas:007",
@@ -17774,25 +18179,28 @@
     },
     {
       "id": "cocktail:exo03",
-      "t": "Cocktail Fraise Basilic Pétillant",
+      "t": "Eau pétillante à la fraise et au basilic",
       "cat": "Cocktail sans alcool",
-      "desc": "Cocktail frais et original aux fraises fraîches et basilic parfumé",
-      "min": 8,
-      "serv": 2,
+      "desc": "Des fraises et du basilic écrasés au pilon, allongés d’eau pétillante.\n\n📌 Recette Journal des Femmes.",
+      "min": 5,
+      "serv": "1 verre",
       "ing": [
-        "250 g fraises fraîches",
-        "quelques feuilles de basilic",
-        "150 ml eau pétillante",
-        "jus d'1 citron",
-        "glaçons"
+        "4 à 5 fraises",
+        "Le jus d'1/2 citron jaune ou vert",
+        "2 c. à s. de sirop de canne",
+        "4 à 5 feuilles de basilic",
+        "25 cl d'eau pétillante",
+        "Glaçons"
       ],
       "steps": [
-        "Écraser les fraises et les feuilles de basilic dans un shaker ou verre.",
-        "Ajouter le jus de citron et mélanger.",
-        "Filtrer si désiré, verser sur des glaçons.",
-        "Compléter avec l'eau pétillante. Garnir d'une fraise et basilic."
+        "Laver et équeuter les fraises. Laver le basilic.",
+        "Les écraser au pilon dans un shaker ou un grand verre.",
+        "Ajouter le jus de citron et le sirop de canne.",
+        "Verser l'eau pétillante et mélanger doucement, sans secouer le shaker fermé.",
+        "Servir aussitôt avec beaucoup de glaçons."
       ],
-      "img": "img/illus/cocktail-exo03.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/zTHDTWjgN-Q9CDvmXjoPd3vpBro=/750x500/14431e751df5421780188ad83c0560d3/ccmcms-jdf/39708690.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3122928-d-eau-petillante-a-la-fraise-et-basilic"
     },
     {
       "id": "cocktail:exo04",
@@ -17843,47 +18251,49 @@
     },
     {
       "id": "cocktail:exo06",
-      "t": "Cocktail Coco Ananas Pétillant",
+      "t": "Virgin colada (piña colada sans alcool)",
       "cat": "Cocktail sans alcool",
-      "desc": "Cocktail tropical crémeux ananas et lait de coco, façon piña colada sans alcool",
+      "desc": "Trois ingrédients et un blender, pour la version sans rhum du grand classique.\n\n📌 Recette Amira’s Pantry, traduite en français.",
       "min": 5,
-      "serv": 2,
+      "serv": "2 verres",
       "ing": [
-        "150 ml jus d'ananas",
-        "100 ml lait de coco",
-        "100 ml eau gazeuse",
-        "noix de coco râpée",
-        "glaçons"
+        "18 cl de jus d'ananas",
+        "9 cl de crème de coco sucrée",
+        "1 à 2 tasses de glace pilée",
+        "Cerises et quartiers d'ananas pour décorer"
       ],
       "steps": [
-        "Mélanger le jus d'ananas et le lait de coco.",
-        "Verser sur des glaçons dans un grand verre.",
-        "Ajouter l'eau gazeuse délicatement.",
-        "Saupoudrer de noix de coco râpée. Garnir d'un morceau d'ananas."
+        "Mettre le jus, la crème de coco et la glace dans un blender puissant.",
+        "Mixer 1 minute.",
+        "Servir avec une cerise et un quartier d'ananas."
       ],
-      "img": "img/illus/cocktail-exo06.jpg"
+      "img": "https://amiraspantry.com/wp-content/uploads/2024/03/virgin-pina-colada-card-featured.jpg",
+      "url": "https://amiraspantry.com/virgin-pina-colada/"
     },
     {
       "id": "cocktail:exo07",
-      "t": "Cocktail Pastèque Citronnée",
+      "t": "Citronnade à la pastèque",
       "cat": "Cocktail sans alcool",
-      "desc": "Cocktail estival désaltérant à la pastèque et citron frais",
-      "min": 8,
-      "serv": 2,
+      "desc": "Du jus de pastèque frais et du citron pressé, à servir très froid.\n\n📌 Recette Leite’s Culinaria, traduite en français.",
+      "min": 30,
+      "serv": "8 à 10 verres",
       "ing": [
-        "400 g pastèque épépinée",
-        "jus d'1 citron",
-        "150 ml eau pétillante",
-        "menthe fraîche",
-        "glaçons"
+        "24 cl d'eau",
+        "200 g de sucre",
+        "1/4 de pastèque bien froide, sans pépins, en morceaux (environ 1,4 kg)",
+        "24 cl de jus de citron frais (4 à 6 citrons)",
+        "1 pincée de sel",
+        "Glaçons"
       ],
       "steps": [
-        "Mixer la pastèque et filtrer le jus.",
-        "Ajouter le jus de citron.",
-        "Verser sur des glaçons et compléter avec l'eau pétillante.",
-        "Garnir d'une rondelle de citron et de menthe fraîche."
+        "Chauffer l'eau et le sucre à feu moyen-doux environ 5 minutes, jusqu'à dissolution.",
+        "Laisser refroidir complètement ce sirop.",
+        "Mixer la pastèque en plusieurs fois et la filtrer au tamis fin, pour obtenir 1 à 1,4 litre de jus.",
+        "Mélanger la moitié du sirop, le jus de pastèque, le jus de citron et le sel. Garder au frais.",
+        "Remuer, goûter et ajouter du sirop si besoin. Servir sur des glaçons."
       ],
-      "img": "img/illus/cocktail-exo07.jpg"
+      "img": "https://leitesculinaria.com/wp-content/uploads/2019/08/watermelon-lemonade.jpg",
+      "url": "https://leitesculinaria.com/236535/recipes-watermelon-lemonade.html"
     },
     {
       "id": "cocktail:exo08",
@@ -19083,26 +19493,27 @@
     },
     {
       "id": "mocktail:009",
-      "t": "Citronnade Concombre Menthe",
-      "cat": "Cocktail sans alcool",
-      "desc": "Citronnade fraîche et désaltérante au concombre et menthe, parfaite pour l'été",
-      "min": 10,
-      "serv": 4,
+      "t": "Citronnade à la menthe au Thermomix",
+      "cat": "Cocktail sans alcool, Thermomix",
+      "desc": "Des citrons entiers et de la menthe, mixés puis filtrés. Le temps total comprend 2 h au frais.\n\n📌 Recette Plat et Recette.",
+      "min": 135,
+      "serv": "6 verres",
       "ing": [
-        "3 citrons",
-        "1 concombre",
-        "menthe fraîche",
-        "3 c. à s. sirop de sucre",
-        "1 litre eau fraîche",
-        "glaçons"
+        "1 l d'eau",
+        "3 citrons bio",
+        "100 g de sucre",
+        "20 feuilles de menthe fraîche",
+        "2 c. à s. de sirop de sucre de canne (facultatif)"
       ],
       "steps": [
-        "Presser les citrons. Trancher le concombre finement.",
-        "Mélanger jus de citron, sirop de sucre et eau fraîche.",
-        "Ajouter le concombre et les feuilles de menthe.",
-        "Verser sur glaçons. Laisser infuser 10 min au frais avant de servir."
+        "Mettre le sucre et 50 cl d'eau dans le bol et chauffer 5 min / 100 °C / vitesse 3.",
+        "Ajouter la menthe et mixer 20 sec / vitesse 6.",
+        "Ajouter les citrons lavés en quartiers et donner une impulsion Turbo de 2 secondes.",
+        "Ajouter le reste d'eau et filtrer avec le panier de cuisson, puis au tamis fin.",
+        "Garder 2 heures au réfrigérateur avant de servir."
       ],
-      "img": "img/illus/mocktail-009.jpg"
+      "img": "img/illus/mocktail-009.jpg",
+      "url": "https://www.platetrecette.fr/citronnade-a-menthe-thermomix/"
     },
     {
       "id": "mocktail:010",
@@ -20485,28 +20896,39 @@
     },
     {
       "id": "crepe:025",
-      "t": "Crêpe Salée Ratatouille",
+      "t": "Crêpes à la ratatouille gratinées",
       "cat": "France, Crêpe salée, Plat",
-      "desc": "Crêpe provençale aux légumes du soleil façon ratatouille",
-      "min": 30,
-      "serv": 4,
+      "desc": "Des crêpes roulées à la ratatouille maison, nappées de béchamel.\n\n📌 Recette Journal des Femmes.",
+      "min": 100,
+      "serv": "6 personnes",
       "ing": [
-        "8 crêpes salées",
-        "1 courgette",
-        "1 aubergine",
-        "1 poivron rouge",
-        "2 tomates",
-        "herbes de Provence",
-        "huile d'olive",
-        "sel, poivre"
+        "Pâte à crêpes salée (environ 12 crêpes)",
+        "750 g de courgettes",
+        "500 g d'aubergines",
+        "400 g de poivrons",
+        "250 g de tomates",
+        "250 g d'oignons",
+        "3 gousses d'ail",
+        "1 bouquet garni",
+        "Huile d'olive",
+        "Feuilles de basilic",
+        "Pour la béchamel :",
+        "50 g de beurre",
+        "50 g de farine",
+        "50 cl de lait",
+        "Sel et poivre"
       ],
       "steps": [
-        "Couper tous les légumes en petits dés. Faire sauter 15 min dans l'huile d'olive avec herbes de Provence.",
-        "Assaisonner de sel et poivre.",
-        "Garnir les crêpes de ratatouille.",
-        "Plier et réchauffer 2 min à la poêle."
+        "Préparer la pâte à crêpes.",
+        "Faire revenir 10 minutes dans l'huile les oignons émincés, l'ail et le bouquet garni. Ajouter les tomates pelées et concassées et cuire 15 minutes.",
+        "Dans une autre poêle, dorer séparément les courgettes et les aubergines en dés, 15 minutes. Les ajouter aux tomates.",
+        "Griller les poivrons, les peler, les couper et les faire revenir 5 minutes. Les ajouter.",
+        "Ajouter le basilic, saler, poivrer et laisser mijoter 10 minutes.",
+        "Cuire les crêpes et préparer une béchamel avec le beurre, la farine et le lait.",
+        "Garnir les crêpes, les rouler dans un plat et napper de béchamel. Cuire 20 minutes à 180 °C."
       ],
-      "img": "img/illus/crepe-025.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/3LVcn5Gl0T3pMbqo7BNd9Pd0fec=/750x500/8522ed29f5ae4f84a87dd8d5be81de31/ccmcms-jdf/39906863.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/316828-crepes-a-la-ratatouille"
     },
     {
       "id": "belgique:001",
@@ -20630,28 +21052,30 @@
     },
     {
       "id": "moule:003",
-      "t": "Moules au Roquefort",
+      "t": "Moules au roquefort, vin blanc et échalotes",
       "cat": "Moules, Plat",
-      "desc": "Moules généreuses fondues dans une sauce au roquefort et à l'échalote, une association audacieuse",
+      "desc": "Une sauce au roquefort fondu dans la crème, versée sur des moules au vin blanc.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 46 avis (décembre 2026).",
       "min": 20,
-      "serv": 4,
+      "serv": "2 personnes",
       "ing": [
-        "2 kg de moules",
-        "100 g de roquefort",
-        "1 échalote",
-        "150 ml de crème fraîche",
+        "1 kg de moules",
+        "80 g de roquefort",
+        "2 échalotes",
+        "30 cl de vin blanc sec",
+        "30 g de beurre",
+        "1 bouquet de persil",
+        "30 cl de crème fraîche",
         "Poivre"
       ],
       "steps": [
-        "Nettoyer les moules.",
-        "Émincer l'échalote et la faire revenir dans un peu de beurre.",
-        "Ajouter un verre d'eau ou de bouillon, cuire les moules à feu vif 4-5 min à couvert.",
-        "Retirer les moules ouvertes. Filtrer le jus de cuisson.",
-        "Remettre le jus dans la casserole, ajouter la crème et le roquefort émietté.",
-        "Faire fondre à feu doux en fouettant jusqu'à sauce lisse.",
-        "Verser sur les moules et servir immédiatement avec du pain grillé."
+        "Gratter et nettoyer les moules sous l'eau courante, sans les faire tremper. Jeter celles qui ne se referment pas.",
+        "Émincer les échalotes et ciseler le persil. Émietter le roquefort dans la crème.",
+        "Faire revenir les échalotes dans le beurre à feu moyen, puis ajouter le vin et les moules. Couvrir et cuire 10 minutes en remuant de temps en temps.",
+        "Pendant ce temps, faire fondre à feu doux la crème au roquefort.",
+        "Quand les moules sont ouvertes, ajouter la crème et le persil, remuer et cuire encore 2 minutes. Jeter les moules restées fermées."
       ],
-      "img": "img/moules/05.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/CFsDHX0h1f6I7jGwpbU1l-6apT4=/750x500/93061c6ff9464bacbbaed83c1f21013b/ccmcms-jdf/39706484.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3120392-moules-au-roquefort-vin-blanc-et-echalotes"
     },
     {
       "id": "moule:004",
@@ -20926,30 +21350,34 @@
     },
     {
       "id": "moule:014",
-      "t": "Moules à la Tomate et au Basilic",
+      "t": "Moules au basilic et à la tomate",
       "cat": "Moules, Plat",
-      "desc": "Tomates cerises fondantes, ail et basilic frais.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Des moules aux légumes d’été, servies avec des pommes de terre rissolées.\n\n📌 Recette Journal des Femmes.",
+      "min": 30,
+      "serv": "2 personnes",
       "ing": [
         "2 kg de moules",
-        "300 g de tomates cerises",
-        "2 gousses d'ail",
-        "1 échalote",
+        "20 feuilles de basilic",
+        "1/2 oignon blanc",
+        "4 blancs d'oignons nouveaux",
+        "1 petite courgette",
+        "2 grosses tomates",
         "10 cl de vin blanc sec",
-        "2 c. à s. d'huile d'olive",
-        "1 bouquet de basilic",
-        "Poivre"
+        "2 grosses pommes de terre",
+        "Huile d'olive",
+        "Sel, poivre et fleur de sel"
       ],
       "steps": [
-        "Gratter et laver les moules, retirer les barbes et jeter celles qui sont cassées ou restent ouvertes.",
-        "Couper les tomates cerises en deux, émincer l'ail et l'échalote.",
-        "Dans une cocotte, faire revenir ail et échalote dans l'huile d'olive 2 min.",
-        "Ajouter les tomates et cuire 5 min jusqu'à ce qu'elles compotent.",
-        "Verser le vin blanc, ajouter les moules, couvrir et cuire 5 min à feu vif.",
-        "Poivrer, ajouter le basilic ciselé au dernier moment et servir."
+        "Cuire les pommes de terre 4 minutes au micro-ondes à couvert avec 1 c. à s. d'eau. Les couper en rondelles et les dorer à la poêle dans l'huile d'olive. Saler et garder au chaud.",
+        "Nettoyer les moules. Hacher les oignons, couper les tomates et la courgette en dés.",
+        "Faire revenir l'oignon blanc quelques minutes dans 2 c. à s. d'huile. Ajouter le vin et porter à ébullition.",
+        "Ajouter la courgette et les oignons nouveaux et cuire 2 minutes.",
+        "Ajouter les moules, couvrir et cuire 2 minutes à feu vif.",
+        "Ajouter les tomates, le basilic déchiré et un filet d'huile. Remuer et cuire encore 5 minutes à couvert, jusqu'à ce que les moules soient ouvertes. Jeter celles qui restent fermées.",
+        "Servir avec un peu de bouillon et les pommes de terre."
       ],
-      "img": "img/moules/04.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/-PfbKsLtg_xhACdooSsJKRABXGQ=/750x500/049dc45ca5254cccb2ae8c1ea87d8e9a/ccmcms-jdf/39719829.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3137436-moules-au-basilic-et-tomates"
     },
     {
       "id": "moule:015",
@@ -24050,30 +24478,33 @@
     },
     {
       "id": "pdt:003",
-      "t": "Pommes de Terre Écrasées Parmesan & Herbes",
+      "t": "Pommes de terre écrasées au parmesan",
       "cat": "Accompagnement, Légumes, Pommes de terre écrasées",
-      "desc": "Croûte dorée au parmesan, thym et romarin.",
-      "min": 55,
-      "serv": 4,
+      "desc": "Des grenailles cuites à l’eau, écrasées puis rôties jusqu’à ce qu’elles croustillent.\n\n📌 Recette Amira’s Pantry, traduite en français.",
+      "min": 80,
+      "serv": "6 personnes",
       "ing": [
-        "1 kg de petites pommes de terre (grenailles)",
+        "700 g de petites pommes de terre à chair jaune",
+        "2 c. à c. de sel pour l'eau",
         "3 c. à s. d'huile d'olive",
-        "Sel, poivre",
-        "80 g de parmesan râpé",
-        "1 c. à c. de thym",
-        "1 c. à c. de romarin haché",
-        "1 gousse d'ail"
+        "1/2 c. à c. d'ail en poudre",
+        "1/4 c. à c. de sel",
+        "1/4 c. à c. de poivre noir",
+        "25 g de parmesan râpé",
+        "3 c. à s. de persil haché"
       ],
       "steps": [
-        "Cuire les pommes de terre entières 20 min dans l'eau bouillante salée, jusqu'à ce qu'elles soient tendres. Égoutter et laisser sécher 5 min.",
-        "Préchauffer le four à 220 °C. Disposer les pommes de terre sur une plaque recouverte de papier cuisson.",
-        "Les écraser une à une avec le fond d'un verre ou un presse-purée, sur 1,5 cm d'épaisseur environ.",
-        "Mélanger l'huile avec l'ail haché, le thym et le romarin, et en badigeonner les pommes de terre.",
-        "Arroser d'huile d'olive, saler, poivrer et enfourner 20-25 min, jusqu'à ce que les bords soient bien croustillants.",
-        "Parsemer généreusement de parmesan et remettre 5-8 min au four, jusqu'à ce qu'il forme une croûte dorée.",
-        "Servir aussitôt."
+        "Couvrir les pommes de terre d'eau froide salée, porter à ébullition et cuire environ 20 minutes, jusqu'à ce qu'elles soient tendres.",
+        "Préchauffer le four à 230 °C.",
+        "Égoutter et laisser tiédir.",
+        "Les poser sur une grande plaque et les écraser à la fourchette sans les défaire.",
+        "Arroser de la moitié de l'huile et parsemer de la moitié du sel, de l'ail et du poivre.",
+        "Cuire 10 à 15 minutes, jusqu'à ce que le dessous soit croustillant.",
+        "Les retourner, ajouter le reste d'huile et d'assaisonnement et cuire encore 10 minutes.",
+        "Parsemer de parmesan et remettre au four le temps qu'il fonde. Ajouter le persil."
       ],
-      "img": "img/pdt/03.jpg"
+      "img": "https://amiraspantry.com/wp-content/uploads/2024/10/smashed-parmesan-potatoes-card.jpg",
+      "url": "https://amiraspantry.com/parmesan-smashed-potatoes/"
     },
     {
       "id": "pdt:004",
@@ -24179,28 +24610,27 @@
     },
     {
       "id": "oeufmousse:001",
-      "t": "Œufs Farcis à la Mousse de Thon",
+      "t": "Œufs farcis au thon et aux olives",
       "cat": "Apéritif, Entrée, Préparation Oeuf, Œufs farcis",
-      "desc": "Œufs durs garnis d'une mousse thon pochée en rosace, pour l'apéritif.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Des œufs durs garnis de thon, mayonnaise et olives noires.\n\n📌 Recette Journal des Femmes, notée 4,3/5 sur 10 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
-        "6 œufs",
-        "80 g de thon au naturel égoutté",
+        "4 œufs",
+        "1 petite boîte de thon au naturel",
         "2 c. à s. de mayonnaise",
-        "1 c. à c. de moutarde",
-        "1 c. à c. de jus de citron",
-        "Ciboulette",
-        "Sel, poivre"
+        "8 olives noires à la grecque",
+        "Quelques tomates cerises"
       ],
       "steps": [
-        "Cuire les œufs 10 min dans l'eau bouillante, les refroidir dans l'eau glacée puis les écaler.",
-        "Couper les œufs en deux dans la longueur et retirer les jaunes.",
-        "Mixer les jaunes avec le thon, la mayonnaise, la moutarde et le jus de citron jusqu'à obtenir une mousse bien lisse. Saler, poivrer.",
-        "Remplir une poche munie d'une douille cannelée et garnir les blancs en rosaces.",
-        "Parsemer de ciboulette ciselée. Réserver 30 min au frais avant de servir."
+        "Cuire les œufs 10 minutes à l'eau bouillante. Les refroidir à l'eau froide et les écaler.",
+        "Les couper en deux et mettre les jaunes dans une terrine.",
+        "Mélanger les jaunes avec le thon égoutté et la mayonnaise.",
+        "Garnir les blancs, poser une olive dessus et décorer de tomates cerises.",
+        "Garder au frais jusqu'au repas."
       ],
-      "img": "img/oeufs/01.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/eIwXZWxzJa1Aw8pYWKrcUEKb0X8=/750x500/49217fc55b6a4a678e15e0150765af3d/ccmcms-jdf/39813809.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/259899-oeufs-au-thon"
     },
     {
       "id": "oeufmousse:002",
@@ -24230,27 +24660,28 @@
     },
     {
       "id": "oeufmousse:003",
-      "t": "Œufs Farcis à la Mousse d'Avocat",
+      "t": "Œufs farcis à l'avocat et au citron vert",
       "cat": "Apéritif, Entrée, Préparation Oeuf, Œufs farcis",
-      "desc": "Œufs durs garnis d'une mousse avocat pochée en rosace, pour l'apéritif.",
-      "min": 25,
-      "serv": 4,
+      "desc": "L’avocat remplace la mayonnaise, avec coriandre et citron vert.\n\n📌 Recette Feel Good Foodie, notée 4,8/5 sur 17 avis (décembre 2026), traduite en français.",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
         "6 œufs",
-        "1 avocat bien mûr",
-        "40 g de fromage frais",
-        "Le jus d'½ citron",
-        "Ciboulette",
-        "Sel, poivre"
+        "1/2 avocat",
+        "2 c. à s. de jus de citron vert",
+        "1 à 2 c. à s. de coriandre hachée finement",
+        "1/2 c. à c. de sel",
+        "1/4 de tomate olivette hachée finement",
+        "Piment en poudre doux (chili powder)"
       ],
       "steps": [
-        "Cuire les œufs 10 min dans l'eau bouillante, les refroidir dans l'eau glacée puis les écaler.",
-        "Couper les œufs en deux dans la longueur et retirer les jaunes.",
-        "Mixer les jaunes avec la chair d'avocat, le fromage frais et le jus de citron jusqu'à obtenir une mousse bien lisse. Saler, poivrer.",
-        "Remplir une poche munie d'une douille cannelée et garnir les blancs en rosaces.",
-        "Parsemer de ciboulette. Réserver 30 min au frais avant de servir."
+        "Couvrir les œufs d'eau et porter à ébullition. Retirer du feu, couvrir et attendre 10 minutes. Les sortir et les laisser refroidir complètement.",
+        "Écaler les œufs et les couper en deux. Écraser les jaunes avec l'avocat et le jus de citron vert.",
+        "Ajouter la coriandre et le sel.",
+        "Garnir les blancs à la poche. Parsemer de tomate et d'un peu de piment."
       ],
-      "img": "img/oeufs/03.jpg"
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2022/03/Avocado-Deviled-Eggs-09-1.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/avocado-deviled-eggs/"
     },
     {
       "id": "oeufmousse:004",
@@ -24331,27 +24762,26 @@
     },
     {
       "id": "oeufmousse:007",
-      "t": "Œufs Farcis à la Mousse de Betterave",
+      "t": "Œufs mimosa à la betterave, sans mayonnaise",
       "cat": "Apéritif, Entrée, Préparation Oeuf, Œufs farcis",
-      "desc": "Œufs durs garnis d'une mousse betterave pochée en rosace, pour l'apéritif.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Une garniture rose à la betterave et au fromage frais.\n\n📌 Recette Journal des Femmes.",
+      "min": 20,
+      "serv": "4 personnes",
       "ing": [
-        "6 œufs",
-        "1 petite betterave cuite (80 g)",
-        "50 g de fromage frais",
-        "1 c. à c. de jus de citron",
-        "Ciboulette",
-        "Sel, poivre"
+        "4 œufs",
+        "40 g de betterave rouge cuite",
+        "80 g de fromage frais",
+        "Sel et poivre",
+        "Aneth"
       ],
       "steps": [
-        "Cuire les œufs 10 min dans l'eau bouillante, les refroidir dans l'eau glacée puis les écaler.",
-        "Couper les œufs en deux dans la longueur et retirer les jaunes.",
-        "Mixer les jaunes avec la betterave, le fromage frais et le jus de citron jusqu'à obtenir une mousse bien lisse. Saler, poivrer.",
-        "Remplir une poche munie d'une douille cannelée et garnir les blancs en rosaces.",
-        "Parsemer de ciboulette. Réserver 30 min au frais avant de servir."
+        "Cuire les œufs 10 minutes à l'eau bouillante, puis les plonger dans l'eau froide. Les écaler.",
+        "Les couper en deux et retirer les jaunes.",
+        "Mixer les jaunes, la betterave en dés, le fromage frais, du sel et du poivre.",
+        "Garnir les blancs et servir frais, parsemé d'aneth."
       ],
-      "img": "img/oeufs/07.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/iYp9u9-dibP6NcjG1SgL0uIFHTQ=/750x500/286bf735486e4fa98e8a371d3506d184/ccmcms-jdf/39693916.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3091129-oeuf-mimosa-a-la-betterave"
     },
     {
       "id": "oeufmousse:008",
@@ -24429,27 +24859,30 @@
     },
     {
       "id": "oeufmousse:011",
-      "t": "Œufs Farcis à la Mousse de Poulet",
+      "t": "Œufs farcis au poulet",
       "cat": "Apéritif, Entrée, Préparation Oeuf, Œufs farcis",
-      "desc": "Œufs durs garnis d'une mousse poulet pochée en rosace, pour l'apéritif.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Du poulet poché haché très fin, mêlé aux jaunes et à la mayonnaise.\n\n📌 Recette Journal des Femmes.",
+      "min": 30,
+      "serv": "4 personnes",
       "ing": [
-        "6 œufs",
-        "80 g de poulet cuit",
-        "2 c. à s. de mayonnaise",
-        "1 c. à c. de moutarde",
-        "Persil",
-        "Sel, poivre"
+        "1 blanc de poulet",
+        "8 œufs durs",
+        "6 c. à s. de mayonnaise",
+        "4 c. à s. de persil haché",
+        "1 feuille de laurier",
+        "1 petit oignon",
+        "1 salade",
+        "Sel et poivre"
       ],
       "steps": [
-        "Cuire les œufs 10 min dans l'eau bouillante, les refroidir dans l'eau glacée puis les écaler.",
-        "Couper les œufs en deux dans la longueur et retirer les jaunes.",
-        "Mixer les jaunes avec le poulet, la mayonnaise et la moutarde jusqu'à obtenir une mousse bien lisse. Saler, poivrer.",
-        "Remplir une poche munie d'une douille cannelée et garnir les blancs en rosaces.",
-        "Décorer de persil. Réserver 30 min au frais avant de servir."
+        "Porter à ébullition de l'eau salée avec l'oignon entier et le laurier. Y cuire le poulet 10 à 15 minutes, jusqu'à ce qu'il soit cuit à cœur.",
+        "L'égoutter et le hacher très finement.",
+        "Couper les œufs en deux dans la longueur. Mélanger les jaunes avec le poulet.",
+        "Ajouter la mayonnaise, le persil, du sel et du poivre.",
+        "Garnir les blancs et servir avec la salade."
       ],
-      "img": "img/oeufs/11.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/QJ0SvH0S5zFEb8bAS-9Zzv90Qwc=/750x500/2727c1169116477a8367f7386368d613/ccmcms-jdf/39810387.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/304651-oeufs-farcis-au-poulet"
     },
     {
       "id": "oeufmousse:012",
@@ -24670,29 +25103,26 @@
     },
     {
       "id": "painmaroc:006",
-      "t": "Pain Marocain aux Graines",
+      "t": "Pain marocain aux graines de pavot",
       "cat": "Maghreb, Boulangerie, Pain",
-      "desc": "Khobz garni de graines de sésame, de nigelle et de lin.",
-      "min": 120,
-      "serv": 8,
+      "desc": "Un pain rond, parsemé de pavot. L’eau indiquée par l’auteur est faible pour cette quantité de farine : en ajouter peu à peu jusqu’à obtenir une pâte souple.\n\n📌 Recette Journal des Femmes.",
+      "min": 50,
+      "serv": "6 personnes",
       "ing": [
-        "500 g de farine",
-        "7 g de levure boulangère sèche",
-        "1,5 c. à c. de sel",
-        "1 c. à c. de sucre",
-        "320 ml d'eau tiède",
-        "2 c. à s. d'huile d'olive",
-        "40 g de graines (sésame, nigelle, lin, tournesol)",
-        "1 jaune d'œuf"
+        "18 cl d'eau (ou plus)",
+        "2 c. à c. de sel",
+        "750 g de farine",
+        "2 sachets de levure de boulanger",
+        "1 c. à s. de graines de pavot"
       ],
       "steps": [
-        "Mélanger farine, levure, sel, sucre et la moitié des graines. Ajouter l'huile et l'eau.",
-        "Pétrir 10 min, couvrir et laisser lever 1 h.",
-        "Façonner une grande galette ronde, la poser sur une plaque.",
-        "Badigeonner de jaune d'œuf et parsemer du reste des graines. Laisser lever 30 min.",
-        "Cuire 25 min à 200 °C."
+        "Mélanger tous les ingrédients sauf le pavot, puis pétrir 10 à 15 minutes, jusqu'à ce que la pâte soit élastique. Former une boule.",
+        "Huiler et fariner la plaque du four. Y aplatir la boule du bout des doigts.",
+        "Piquer toute la surface à la fourchette et parsemer de pavot. Couvrir d'un torchon et laisser reposer 45 minutes, jusqu'à ce que la pâte double.",
+        "Cuire 25 à 30 minutes à 220 °C en surveillant."
       ],
-      "img": "img/pains/06.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/K5P3ASAE7NHw0nnJttXwXKOer5g=/750x500/6a63251890f54e8094d24100ada995c4/ccmcms-jdf/39900424.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/338259-pain-marocain-aux-graines-de-pavot"
     },
     {
       "id": "roule:001",
@@ -24868,26 +25298,25 @@
     },
     {
       "id": "roule:008",
-      "t": "Roulés Jambon Parmesan",
-      "cat": "Apéritif, Roulés de tortillas",
-      "desc": "Roulés de tortillas au fromage frais, tranchés en bouchées pour l'apéritif.",
-      "min": 15,
-      "serv": 6,
+      "t": "Roulés feuilletés jambon-fromage",
+      "cat": "Apéritif, Bouchée",
+      "desc": "Façon palmiers, avec trois ingrédients. Le temps total comprend 1 h au frais.\n\n📌 Recette Journal des Femmes, notée 4,4/5 sur 237 avis (décembre 2026).",
+      "min": 85,
+      "serv": "6 personnes",
       "ing": [
-        "4 tortillas",
-        "4 tranches de jambon",
-        "60 g de parmesan râpé",
-        "150 g de fromage frais",
-        "Persil"
+        "1 pâte feuilletée",
+        "100 g de fromage râpé",
+        "3 tranches de jambon"
       ],
       "steps": [
-        "Mélanger le fromage frais avec le parmesan et le persil.",
-        "Tartiner chaque tortilla d'une fine couche, en laissant 1 cm libre sur un bord.",
-        "Répartir la garniture puis rouler bien serré.",
-        "Filmer les rouleaux et réserver 1 h au frais.",
-        "Couper en rondelles de 2 cm et servir piqués de cure-dents."
+        "Étaler la pâte, la parsemer de fromage et répartir le jambon.",
+        "Rouler un côté jusqu'au milieu, puis l'autre côté, comme pour des palmiers.",
+        "Laisser au moins 1 heure au frais.",
+        "Couper en tranches de 5 mm et les poser sur une plaque couverte de papier sulfurisé.",
+        "Cuire 15 minutes à 180 °C, jusqu'à ce que les roulés soient bien dorés."
       ],
-      "img": "img/roules/08.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/m-Qmq3unI063qDZWBU3-gwtb_m0=/750x500/f90cfd9c8d664c4eae3ae94edb1a0165/ccmcms-jdf/39915915.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/326617-roules-jambon-fromage"
     },
     {
       "id": "roule:009",
@@ -25266,29 +25695,32 @@
     },
     {
       "id": "sousvide:004",
-      "t": "Short ribs de bœuf 48 h",
+      "t": "Plat de côtes de bœuf sous vide 72 h, fumé",
       "cat": "Sous vide, Plat, Viande, Bœuf",
       "area": "",
-      "min": 2900,
-      "serv": "4 personnes",
-      "desc": "Les plats de côtes cuits deux jours : texture de filet, goût de braisé. Une des recettes sous vide les plus recherchées.\n\n📷 Photo : Marcelo Teson from Los Angeles, CA, USA — CC BY 2.0, Wikimedia Commons",
+      "min": 4470,
+      "serv": "8 personnes",
+      "desc": "72 h à 58 °C, puis 2 à 3 h au fumoir : la tendreté d’un braisé avec la tenue d’un barbecue.\n\n📌 Recette Taste of Artisan, traduite en français.",
       "ing": [
-        "1,5 kg de short ribs (plat de côtes) de bœuf",
-        "sel, poivre",
-        "1 c. à café de paprika fumé",
-        "1 c. à café d'ail en poudre",
-        "Sauce : 10 cl de sauce barbecue, 2 c. à soupe de sauce soja, 1 c. à soupe de miel"
+        "1 train de plat de côtes de bœuf de 4 os (environ 2,7 kg)",
+        "2 c. à s. de sauce piquante",
+        "3 c. à s. de gros sel de cuisine",
+        "3 c. à s. de poivre noir concassé",
+        "2 c. à s. d'ail en poudre",
+        "1 c. à s. d'oignon en poudre"
       ],
       "steps": [
-        "Préchauffer le bain à 57°C (rosé, texture steak) ou 68°C (fondant, effiloché).",
-        "Frotter la viande avec sel, poivre, paprika et ail. Mettre sous vide, os protégés.",
-        "Cuire 48 h (couvrir le bac de film ou de balles pour limiter l'évaporation, compléter l'eau si besoin).",
-        "Récupérer le jus du sachet, le réduire en casserole avec la sauce barbecue, la soja et le miel.",
-        "Sortir du sachet, éponger soigneusement au papier absorbant (indispensable pour bien colorer). Laquer et passer 5 min sous le gril du four très chaud ou au barbecue.",
-        "Servir avec purée ou coleslaw."
+        "Chauffer le bain sous vide à 58 °C.",
+        "Retirer la membrane et l'excès de gras. Saler la viande et la mettre sous vide, en deux morceaux si besoin.",
+        "Cuire 72 heures à 58 °C, bien immergé. Couvrir le bain et rajouter de l'eau régulièrement.",
+        "Sortir la viande et la laisser refroidir 30 minutes. La sécher.",
+        "Préchauffer le fumoir à 95-105 °C avec un bac d'eau.",
+        "Mélanger le poivre, l'ail et l'oignon. Badigeonner la viande de sauce piquante et l'enrober du mélange.",
+        "Fumer 2 à 3 heures, côté viande vers le haut.",
+        "Laisser reposer 30 minutes, trancher et servir avec des pickles."
       ],
-      "img": "img/sousvide/04.jpg",
-      "url": "",
+      "img": "https://tasteofartisan.com/wp-content/uploads/2020/02/Sous-vide-beef-short-ribs-2.jpg",
+      "url": "https://tasteofartisan.com/sous-vide-beef-short-ribs/",
       "vid": ""
     },
     {
@@ -25653,28 +26085,30 @@
     },
     {
       "id": "sousvide:018",
-      "t": "Saumon fondant sous vide",
+      "t": "Saumon sous vide, saisi sur la peau",
       "cat": "Sous vide, Plat, Poisson, Saumon",
       "area": "",
-      "min": 50,
-      "serv": "4 personnes",
-      "desc": "Texture nacrée incomparable, entre le cru et le cuit. Une des recettes stars de la cuisson sous vide.\n\n📷 Photo : Famartin — CC BY-SA 4.0, Wikimedia Commons",
+      "min": 75,
+      "serv": "2 à 4 personnes",
+      "desc": "Saumuré 30 minutes, cuit 1 h à 50 °C, puis saisi. À cette température le poisson reste mi-cuit : choisir un saumon prévu pour être mangé cru ou déjà congelé.\n\n📌 Recette Taste of Artisan, traduite en français.",
       "ing": [
-        "4 pavés de saumon sans peau",
-        "sel",
-        "zeste d'un citron",
-        "4 brins d'aneth",
-        "2 c. à soupe d'huile d'olive"
+        "700 g de filet de saumon écaillé, en 4 morceaux",
+        "48 cl d'eau glacée",
+        "4 c. à s. d'huile d'olive",
+        "2 c. à s. de gros sel de cuisine",
+        "Aneth et ciboulette frais hachés",
+        "Quartiers de citron"
       ],
       "steps": [
-        "Préchauffer le bain à 50°C (fondant, translucide) ou 54°C (plus ferme, opaque).",
-        "Saler les pavés 10 min avant (raffermit la chair), les mettre sous vide avec huile, zeste et aneth.",
-        "Cuire 30 à 45 min.",
-        "Sortir délicatement (chair fragile). Servir tel quel ou poêler la peau à part pour une chips croustillante.",
-        "⚠️ À 50°C le poisson n'est pas pasteurisé : utiliser du saumon très frais ou congelé au préalable (risque parasites) ; déconseillé aux personnes fragiles."
+        "Dissoudre le sel dans l'eau glacée. Verser dans un sachet avec 2 c. à s. d'huile.",
+        "Ajouter le saumon, chasser l'air, fermer et mettre au réfrigérateur 30 minutes.",
+        "Sécher les morceaux et les mettre dans un autre sachet avec 1 c. à s. d'huile. Mettre sous vide sans écraser le poisson.",
+        "Cuire 1 heure dans l'eau à 50 °C (ou plus chaud, selon la cuisson voulue).",
+        "Peu avant la fin, bien chauffer une grande poêle avec 1 c. à s. d'huile.",
+        "Saisir le saumon côté peau 45 secondes à feu vif. Parsemer d'herbes et servir aussitôt avec le citron."
       ],
-      "img": "img/sousvide/18.jpg",
-      "url": "",
+      "img": "https://tasteofartisan.com/wp-content/uploads/2019/01/Sous-Vide-Salmon-Seared-Skin-Tender-Moist-1.jpg",
+      "url": "https://tasteofartisan.com/sous-vide-salmon/",
       "vid": ""
     },
     {
@@ -26681,27 +27115,36 @@
     },
     {
       "id": "pinsa:008",
-      "t": "Pinsa Thon, Oignons Rouges, Maïs",
-      "cat": "Italie, Plat, Pinsa",
-      "desc": "La pinsa du placard : thon, maïs, oignon rouge et olives.",
-      "min": 15,
-      "serv": 2,
+      "t": "Pizza au thon, oignon rouge et olives",
+      "cat": "Plat, Pizza",
+      "desc": "Une sauce tomate mijotée, de la mozzarella et du thon à l’huile. Se prépare aussi sur une base de pinsa.\n\n📌 Recette The Mediterranean Dish, traduite en français.",
+      "min": 50,
+      "serv": "1 pizza de 35 cm, 4 personnes",
       "ing": [
-        "1 base de pinsa précuite",
-        "4 c. à soupe de sauce tomate",
-        "1 boîte de thon au naturel",
-        "1/2 oignon rouge",
-        "3 c. à soupe de maïs",
-        "Quelques olives",
-        "Huile d'olive"
+        "1 pâte à pizza de 35 cm",
+        "400 g de tomates concassées",
+        "2 c. à c. d'huile d'olive",
+        "1 gousse d'ail écrasée",
+        "1/2 c. à c. de sel",
+        "1 c. à c. de sucre",
+        "1 c. à c. d'herbes italiennes (facultatif)",
+        "225 g de mozzarella fraîche",
+        "1 petit oignon rouge",
+        "20 g d'olives noires",
+        "1 boîte de 140 g de thon à l'huile d'olive",
+        "Quelques feuilles de basilic"
       ],
       "steps": [
-        "Préchauffer le four à 220 °C. Poser la base de pinsa (précuite) sur une plaque.",
-        "Étaler la sauce tomate, émietter le thon, ajouter l'oignon rouge en fines rondelles, le maïs et les olives.",
-        "Enfourner 8 à 10 min, jusqu'à ce que la pâte soit bien dorée et croustillante.",
-        "Finir d'un filet d'huile d'olive avant de servir."
+        "Préchauffer le four à 230 °C.",
+        "Chauffer l'huile à feu moyen-doux et y faire revenir l'ail 30 secondes. Ajouter les tomates, le sel, le sucre, 2 ou 3 feuilles de basilic et les herbes.",
+        "Laisser mijoter 15 minutes sans couvercle.",
+        "Couper la mozzarella, émincer l'oignon et couper les olives en quartiers.",
+        "Étaler environ 35 cl de sauce sur la pâte, puis la mozzarella, le thon en gros morceaux, l'oignon et les olives.",
+        "Cuire 9 à 12 minutes, jusqu'à ce que la croûte soit dorée.",
+        "Finir avec un filet d'huile d'olive et du basilic."
       ],
-      "img": "img/pinsas/08.jpg"
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2024/07/Mediterranean-Dish_Pizza-Tonno-i-Cipolla_LEAD_2-Vertical.jpg",
+      "url": "https://www.themediterraneandish.com/tuna-pizza/"
     },
     {
       "id": "pinsa:009",
@@ -26830,28 +27273,33 @@
     },
     {
       "id": "boeuf:004",
-      "t": "Bœuf aux Oignons, Sauce Asiatique",
+      "t": "Bœuf aux oignons, sauce hoisin",
       "cat": "Bœuf, Plat, Viande, Asie",
-      "desc": "Lamelles de bœuf sautées au wok avec oignons, soja, miel et gingembre.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Un sauté au wok, mariné 20 minutes au gingembre et à la sauce hoisin.\n\n📌 Recette Journal des Femmes.",
+      "min": 11,
+      "serv": "4 personnes",
       "ing": [
-        "600 g de bœuf (rumsteck ou bavette)",
-        "3 oignons",
-        "4 c. à soupe de sauce soja",
-        "1 c. à soupe de miel",
-        "1 morceau de gingembre frais",
-        "1 c. à café de maïzena",
-        "Huile"
+        "600 g de macreuse de bœuf",
+        "2 oignons rouges",
+        "1 c. à c. de sucre roux",
+        "1/2 c. à c. de purée d'ail",
+        "7 g de gingembre frais râpé",
+        "2 c. à s. de mirin",
+        "1 c. à s. de sauce soja claire",
+        "2 c. à s. de sauce hoisin",
+        "1/2 c. à c. de glutamate (vetsin, facultatif)",
+        "Huile de sésame pour wok"
       ],
       "steps": [
-        "Couper le bœuf en fines lamelles, mélanger avec 2 c. à soupe de soja et la maïzena. Laisser reposer 10 min.",
-        "Émincer les oignons, râper le gingembre.",
-        "Saisir le bœuf 2 min au wok très chaud avec un peu d'huile, réserver.",
-        "Faire sauter les oignons 4 min, ajouter le gingembre, le reste du soja et le miel.",
-        "Remettre le bœuf 1 min pour l'enrober de sauce. Servir avec du riz."
+        "Mélanger le sucre, l'ail, le gingembre, le mirin, la sauce soja, le vetsin et la moitié de la sauce hoisin.",
+        "Couper la viande en lanières et la laisser mariner 20 minutes.",
+        "Couper les oignons en grosses lamelles et les saisir 3 minutes à feu vif dans un wok huilé. Réserver.",
+        "Égoutter la viande et la saisir 3 minutes.",
+        "Remettre les oignons, ajouter le reste de sauce hoisin et cuire 1 minute.",
+        "Verser la marinade et cuire encore 1 minute à gros bouillons. Servir avec du riz."
       ],
-      "img": "img/boeuf/04.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/VyH4dsBR-WdH53V7ogCf5cdbMXs=/750x500/3435428e6bd248b884fb8e0cf8dc670c/ccmcms-jdf/39715598.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3132082-boeuf-aux-oignons-sauce-hoisin"
     },
     {
       "id": "boeuf:005",
@@ -26949,27 +27397,35 @@
     },
     {
       "id": "boeuf:009",
-      "t": "Bœuf Mijoté, Ail et Vin Rouge",
+      "t": "Ragoût de bœuf au vin rouge et à l'ail",
       "cat": "Bœuf, Plat, Viande",
-      "desc": "Ragoût au vin rouge, ail et carottes, parfumé au bouquet garni.",
-      "min": 180,
-      "serv": 6,
+      "desc": "Douze gousses d’ail, du vin rouge et du romarin, à l’autocuiseur électrique.\n\n📌 Recette Leite’s Culinaria, traduite en français.",
+      "min": 105,
+      "serv": "6 personnes",
       "ing": [
-        "1,2 kg de bœuf à mijoter",
-        "50 cl de vin rouge",
-        "6 gousses d'ail",
-        "4 carottes",
-        "1 bouquet garni",
-        "1 c. à soupe de farine",
-        "Huile, sel, poivre"
+        "1,8 kg de paleron de bœuf en cubes de 4 cm",
+        "2 c. à s. d'huile d'olive",
+        "1 gros oignon émincé",
+        "12 gousses d'ail pelées et écrasées",
+        "48 cl de vin rouge sec",
+        "3 c. à s. de concentré de tomates",
+        "2 brins de romarin + 1 1/2 c. à c. haché",
+        "3 c. à s. de farine",
+        "Sel",
+        "2 c. à s. de poivre noir concassé"
       ],
       "steps": [
-        "Faire dorer le bœuf en cubes dans une cocotte huilée.",
-        "Saupoudrer de farine, mélanger 1 min, ajouter les gousses d'ail entières et les carottes en rondelles.",
-        "Verser le vin rouge et un verre d'eau, ajouter le bouquet garni, saler, poivrer.",
-        "Couvrir et mijoter 2 h 30 à feu doux. Servir avec pâtes, polenta ou purée."
+        "En mode « dorer », cuire l'oignon et l'ail dans l'huile 6 à 7 minutes.",
+        "Ajouter le vin et le faire réduire 12 à 15 minutes en grattant le fond, jusqu'à environ 12 cl.",
+        "Ajouter le concentré de tomates, les brins de romarin, 1 c. à s. de poivre, le bœuf et 2 c. à c. de sel.",
+        "Fermer et cuire 25 minutes sous haute pression. Laisser la pression retomber 15 minutes, puis évacuer la vapeur.",
+        "Si la viande n'est pas assez tendre, prolonger un peu sous pression.",
+        "Dégraisser le jus. Délayer la farine dans 6 c. à s. de jus et l'ajouter.",
+        "Laisser mijoter 6 à 8 minutes pour épaissir.",
+        "Ajouter le romarin haché et le reste de poivre, puis rectifier le sel."
       ],
-      "img": "img/boeuf/09.jpg"
+      "img": "https://leitesculinaria.com/wp-content/uploads/2023/01/beef-stew-red-wine.jpg",
+      "url": "https://leitesculinaria.com/293967/recipes-beef-stew-red-wine.html"
     },
     {
       "id": "boeuf:010",
@@ -27076,28 +27532,32 @@
     },
     {
       "id": "boeuf:014",
-      "t": "Joues de Bœuf Confites",
+      "t": "Joue de bœuf façon grand-mère",
       "cat": "Bœuf, Plat, Viande",
-      "desc": "Joues de bœuf confites au vin rouge, fondantes à la cuillère.",
-      "min": 240,
-      "serv": 4,
+      "desc": "Une joue de bœuf au vin rouge, carottes, olives et zeste d’orange, à l’autocuiseur.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 146 avis (décembre 2026).",
+      "min": 190,
+      "serv": "10 personnes",
       "ing": [
-        "4 joues de bœuf",
-        "75 cl de vin rouge",
-        "3 carottes",
-        "2 oignons",
-        "Thym",
-        "1 c. à soupe de farine",
-        "Huile, sel, poivre"
+        "2 kg de joue de bœuf",
+        "200 g de lardons",
+        "1 kg de carottes",
+        "1 kg d'oignons",
+        "3 gousses d'ail",
+        "1 l de vin rouge",
+        "Thym et laurier",
+        "Olives",
+        "Huile d'olive",
+        "Zeste d'orange"
       ],
       "steps": [
-        "Parer les joues, les saler, poivrer et les saisir sur toutes les faces en cocotte.",
-        "Ajouter oignons et carottes en morceaux, saupoudrer de farine.",
-        "Mouiller avec le vin rouge, ajouter le thym, couvrir.",
-        "Cuire 3 h 30 à feu très doux (ou au four à 150 °C) : les joues doivent se couper à la cuillère.",
-        "Réduire la sauce si besoin et servir avec une purée."
+        "Faire mariner la viande 1 heure dans le vin avec les oignons émincés, le thym, le laurier et le zeste d'orange.",
+        "Égoutter la viande. Dans un autocuiseur, faire revenir les lardons, les oignons et la viande dans l'huile d'olive.",
+        "Ajouter les carottes en tronçons, l'ail en chemise et les olives.",
+        "Couvrir la viande avec le vin et cuire 60 minutes sous pression.",
+        "Arrêter et laisser refroidir 30 minutes, puis cuire encore 20 minutes à feu très doux sans couvercle."
       ],
-      "img": "img/boeuf/14.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/XIOkqN_okqLeQeT1HwZnLNdcXFE=/750x500/b07aa11b95674646ad0d708b59f2cbf6/ccmcms-jdf/39989977.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/306153-daube-a-la-joue-de-boeuf"
     },
     {
       "id": "boeuf:015",
@@ -27224,27 +27684,40 @@
     },
     {
       "id": "flan:003",
-      "t": "Flan Chocolat-Vanille Marbré",
+      "t": "Flan pâtissier marbré chocolat-vanille",
       "cat": "Dessert, Flan, Chocolat",
-      "desc": "Deux appareils vanille et chocolat marbrés à la pointe du couteau.",
-      "min": 70,
-      "serv": 8,
+      "desc": "Deux crèmes pâtissières mélangées à la pointe du couteau, dans une pâte brisée maison. Le temps total comprend les repos.\n\n📌 Recette Journal des Femmes.",
+      "min": 420,
+      "serv": "8 personnes",
       "ing": [
-        "1 l de lait",
-        "6 œufs",
-        "130 g de sucre",
+        "Pour la pâte :",
+        "250 g de farine",
+        "180 g de beurre",
+        "50 g de lait",
+        "20 g de jaune d'œuf",
+        "4 g de sel",
+        "5 g de sucre",
+        "Pour la crème :",
+        "20 cl de crème liquide",
+        "80 cl de lait entier",
         "1 gousse de vanille",
-        "100 g de chocolat noir"
+        "100 g de jaunes d'œufs",
+        "180 g de sucre",
+        "100 g de maïzena",
+        "2 c. à s. de cacao non sucré"
       ],
       "steps": [
-        "Préchauffer le four à 160 °C.",
-        "Chauffer le lait vanillé. Fouetter œufs et sucre, verser le lait chaud.",
-        "Séparer en deux : faire fondre le chocolat dans une moitié.",
-        "Verser les deux appareils en alternance dans le moule, puis tracer des volutes avec un couteau.",
-        "Verser dans le moule, cuire au bain-marie 50 min à 1 h : le centre doit être pris mais encore légèrement tremblotant.",
-        "Laisser refroidir puis réfrigérer au moins 4 h. Passer une lame autour et démouler sur un plat."
+        "Mélanger au robot, à petite vitesse, la farine, le sucre, le sel et le beurre mou en morceaux, jusqu'à obtenir un sable. Ajouter le jaune et le lait et mélanger quelques secondes.",
+        "Étaler la pâte et en garnir un moule haut de 22 à 25 cm. Laisser 2 heures au congélateur.",
+        "Porter à ébullition le lait, la crème et la vanille fendue.",
+        "Fouetter les jaunes, le sucre et la maïzena. Verser le lait bouillant en fouettant, puis remettre sur feu moyen et fouetter jusqu'à épaississement.",
+        "Diviser en deux et ajouter le cacao dans une moitié. Filmer au contact et laisser refroidir.",
+        "Verser les deux crèmes en alternance dans la pâte et les marbrer à la pointe d'un couteau.",
+        "Cuire 50 minutes à 175 °C.",
+        "Laisser tiédir, démouler et garder 3 heures au réfrigérateur."
       ],
-      "img": "img/flans/03.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/siqYbv-iN5Rl_dlLmFlt55bslck=/750x500/b30edeae6ce24ab9acb489a524c1cae3/ccmcms-jdf/39711553.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3126498-flan-patissier-marbre-chocolat-et-vanille"
     },
     {
       "id": "flan:004",
@@ -27787,28 +28260,27 @@
     },
     {
       "id": "pdtfour:006",
-      "t": "Pomme de Terre au Four Raclette",
-      "cat": "Accompagnement, Légumes, Pommes de terre au four",
-      "desc": "Fromage à raclette fondu et jambon, l'esprit montagne.",
-      "min": 50,
-      "serv": 4,
+      "t": "Pommes de terre façon raclette, au lard",
+      "cat": "Plat, Légumes, Pommes de terre au four",
+      "desc": "Des pommes de terre en trois étages, garnies de raclette et enroulées dans du lard fumé.\n\n📌 Recette Journal des Femmes, notée 4,7/5 sur 32 avis (décembre 2026).",
+      "min": 20,
+      "serv": "5 personnes",
       "ing": [
-        "4 grosses pommes de terre (chair ferme)",
-        "Huile d'olive",
-        "4 tranches de fromage à raclette",
-        "4 tranches de jambon",
-        "4 c. à soupe de crème fraîche",
-        "Poivre"
+        "5 grosses pommes de terre à chair ferme",
+        "15 tranches de fromage à raclette",
+        "10 tranches fines de lard fumé",
+        "Thym",
+        "Gros sel"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C. Laver et sécher 4 grosses pommes de terre à chair ferme, les piquer à la fourchette.",
-        "Les frotter d'huile d'olive et de sel, les envelopper dans du papier aluminium et cuire 35 à 40 min (une lame doit s'enfoncer sans résistance).",
-        "Inciser en croix ou sur la longueur, écarter la chair et l'écraser légèrement à la fourchette.",
-        "Garnir de crème, glisser le jambon roulé dans l'entaille et couvrir d'une tranche de raclette. Poivrer.",
-        "Repasser 5 min sous le gril du four jusqu'à ce que ce soit doré et fondant.",
-        "Servir bien chaud."
+        "Peler les pommes de terre, les mettre dans l'eau froide et les cuire 40 minutes après l'ébullition.",
+        "Les égoutter et les laisser refroidir 20 minutes. Couper chacune en 3 tranches dans l'épaisseur.",
+        "Parsemer de thym et glisser le fromage entre les tranches. Reconstituer les pommes de terre et les enrouler de lard.",
+        "Les mettre dans un plat, poser une tranche de fromage sur chacune et parsemer de thym.",
+        "Passer sous le gril environ 20 minutes, jusqu'à ce que le fromage soit fondu et le lard croustillant."
       ],
-      "img": "img/pdtfour/06.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/ZbBBwdnrlX2UuT4RDaXverRfBDg=/750x500/543c2bd67a924ed99e61a37a3f6012c1/ccmcms-jdf/39905913.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/316944-pommes-de-terre-facon-raclette"
     },
     {
       "id": "pdtfour:007",
@@ -27922,49 +28394,63 @@
     },
     {
       "id": "burger:001",
-      "t": "Burger Classique au Bœuf et Cheddar",
+      "t": "Cheeseburger classique",
       "cat": "Plat, Burger",
-      "desc": "Le cheeseburger de base : bœuf, cheddar, salade, oignon rouge.",
-      "min": 25,
-      "serv": 4,
+      "desc": "Le vrai cheeseburger américain : une bonne viande, du sel, du poivre et du cheddar.\n\n📌 Recette Leite’s Culinaria, traduite en français.",
+      "min": 20,
+      "serv": "6 burgers",
       "ing": [
-        "4 pains burger",
-        "4 steaks hachés",
-        "4 tranches de cheddar",
-        "Salade",
-        "1 oignon rouge",
-        "1 tomate",
-        "Sauce burger"
+        "700 g de paleron de bœuf haché par le boucher",
+        "Gros sel et poivre du moulin",
+        "6 tranches de cheddar affiné",
+        "6 pains à burger",
+        "Condiments au choix",
+        "Cornichons",
+        "1 oignon rouge en fines rondelles"
       ],
       "steps": [
-        "Saler et poivrer les steaks hachés, les cuire 2 à 3 min par face dans une poêle très chaude. Poser le cheddar en fin de cuisson et couvrir pour le faire fondre.",
-        "Garnir : sauce, salade, steak au cheddar, tomate et oignon rouge en rondelles.",
-        "Toaster les pains côté mie, puis monter le burger et servir aussitôt."
+        "Former 6 steaks de 1 cm d'épaisseur sans trop tasser la viande. Saler et poivrer le dessus.",
+        "Chauffer le gril ou une poêle en fonte 3 minutes à feu moyen-vif.",
+        "Poser les steaks côté assaisonné vers le bas, saler et poivrer l'autre face, et cuire 1 à 2 minutes.",
+        "Retourner et cuire 2 minutes, puis retourner encore et cuire 1 minute.",
+        "Retourner une dernière fois, poser le cheddar et cuire 1 minute. La viande est alors rosée : prolonger à feu plus doux pour une cuisson à cœur, conseillée avec de la viande hachée.",
+        "Toaster les pains côté mie.",
+        "Garnir avec les condiments, les cornichons et l'oignon."
       ],
-      "img": "img/burgers/01.jpg"
+      "img": "https://leitesculinaria.com/wp-content/uploads/2020/02/classic-cheeseburger-1200.jpg",
+      "url": "https://leitesculinaria.com/81464/recipes-classic-cheeseburger.html"
     },
     {
       "id": "burger:002",
-      "t": "Burger Bacon Ultra Gourmand",
-      "cat": "Plat, Burger",
-      "desc": "Bacon croustillant, cheddar fondu et sauce burger.",
-      "min": 25,
-      "serv": 4,
+      "t": "Burgers au bacon farcis de cheddar",
+      "cat": "Plat, Burger, Sous vide",
+      "desc": "Un cœur de cheddar coulant. Les steaks sont cuits sous vide, puis saisis au gril.\n\n📌 Recette Journal des Femmes.",
+      "min": 65,
+      "serv": "4 burgers",
       "ing": [
-        "4 pains burger",
-        "4 steaks hachés",
-        "8 tranches de bacon",
-        "4 tranches de cheddar",
-        "Salade",
-        "Sauce burger"
+        "4 pains à burger",
+        "680 g de bœuf haché maigre",
+        "115 g de cheddar en bloc",
+        "2 tranches de bacon fumé, hachées",
+        "1 c. à s. d'assaisonnement pour steak",
+        "6 cl de mayonnaise",
+        "6 cl de sauce barbecue",
+        "4 c. à c. de moutarde",
+        "4 feuilles de laitue",
+        "4 rondelles d'oignon rouge",
+        "8 cornichons",
+        "4 tranches de tomate"
       ],
       "steps": [
-        "Griller le bacon à la poêle jusqu'à ce qu'il soit croustillant.",
-        "Saler et poivrer les steaks hachés, les cuire 2 à 3 min par face dans une poêle très chaude. Ajouter le cheddar en fin de cuisson.",
-        "Garnir : sauce, salade, steak, bacon.",
-        "Toaster les pains côté mie, puis monter le burger et servir aussitôt."
+        "Couper le cheddar en 4 gros cubes.",
+        "Mélanger le bœuf, le bacon et l'assaisonnement, et diviser en 4. Enfermer un cube de fromage dans chaque portion et former des steaks de 2 cm d'épaisseur.",
+        "Les mettre sous vide un par un et cuire 40 minutes dans l'eau à 85 °C.",
+        "Laisser reposer 5 minutes avant d'ouvrir les sachets.",
+        "Griller 1 à 2 minutes par face à feu vif.",
+        "Garnir les pains avec les sauces, la laitue, la tomate, l'oignon et les cornichons."
       ],
-      "img": "img/burgers/02.jpg"
+      "img": "https://img-3.journaldesfemmes.fr/ov4KgPZZXH6d3FuZdxRXm0mB4lM=/750x500/f4a3327eae0a4b3983a9c7ebb8e35f8d/ccmcms-jdf/39694685.jpg",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3091737-burgers-au-bacon-farcis-de-fromage"
     },
     {
       "id": "burger:003",
@@ -28299,27 +28785,41 @@
     },
     {
       "id": "burger:015",
-      "t": "Burger Healthy au Poulet et Crudités",
-      "cat": "Plat, Burger, Poulet, Santé, Viande",
-      "desc": "Poulet grillé, carottes râpées, concombre et sauce yaourt.",
+      "t": "Burger de poulet grillé au yaourt",
+      "cat": "Plat, Burger, Poulet, Viande",
+      "desc": "Des steaks de poulet mixé au yaourt grec, avec une sauce légère au relish.\n\n📌 Recette Feel Good Foodie, notée 5,0/5 sur 53 avis (décembre 2026), traduite en français.",
       "min": 25,
-      "serv": 4,
+      "serv": "4 burgers",
       "ing": [
-        "4 pains burger complets",
-        "4 filets de poulet",
-        "2 carottes râpées",
-        "1/2 concombre",
-        "Tomate",
-        "Salade",
-        "Sauce : 1 yaourt grec, citron, herbes"
+        "450 g de blancs de poulet en cubes",
+        "60 g de chapelure à l'italienne",
+        "60 g de yaourt grec",
+        "1 c. à s. de moutarde douce",
+        "1/4 d'oignon rouge haché grossièrement",
+        "1/2 c. à c. de paprika",
+        "1/2 c. à c. d'ail en poudre",
+        "1/2 c. à c. de sel",
+        "1/4 c. à c. de poivre noir",
+        "Huile d'avocat",
+        "4 pains à burger",
+        "Laitue, tomate et oignon rouge",
+        "Pour la sauce :",
+        "120 g de yaourt grec",
+        "60 g de ketchup",
+        "1 c. à s. de relish de cornichons",
+        "2 c. à c. de moutarde",
+        "1 c. à c. de poivre noir"
       ],
       "steps": [
-        "Griller les filets de poulet aplatis 4 à 5 min par face, saler, poivrer.",
-        "Mélanger le yaourt avec un filet de citron et des herbes ciselées.",
-        "Garnir : sauce, salade, poulet, carottes râpées, concombre et tomate en rondelles.",
-        "Toaster les pains côté mie, puis monter le burger et servir aussitôt."
+        "Mélanger les ingrédients de la sauce et réserver.",
+        "Mixer par à-coups le poulet, la chapelure, le yaourt, la moutarde, l'oignon et les épices, juste jusqu'à ce que la masse se tienne.",
+        "Préchauffer le gril à 190-200 °C et huiler la grille.",
+        "Former 4 steaks et creuser un peu le centre avec le pouce.",
+        "Griller environ 10 minutes en retournant à mi-cuisson, jusqu'à 74 °C à cœur.",
+        "Garnir les pains avec la sauce et les crudités."
       ],
-      "img": "img/burgers/15.jpg"
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2023/04/Grilled-Chicken-Yogurt-Burger-09.jpg",
+      "url": "https://feelgoodfoodie.net/recipe/grilled-chicken-burger/"
     },
     {
       "id": "burger:016",
@@ -32915,29 +33415,30 @@
     },
     {
       "id": "pain:012",
-      "t": "Pain à l'Huile d'Olive",
+      "t": "Pain plat à l'huile d'olive et au sésame",
       "cat": "Boulangerie, Pain",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_06.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 120,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/kmJ_4_CluYOTMRX2nrQtVh3gNPs=/750x500/2a714bb994144eb0a57d2d424bed5cb4/ccmcms-jdf/39901521.jpg",
+      "desc": "Un pain façon fougasse, doré au sésame.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "500 g de farine T55",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "300 ml d'eau tiède",
-        "50 ml d'huile d'olive",
-        "10 g de sel",
-        "Romarin ou herbes de Provence (facultatif)"
+        "250 g de farine",
+        "1 sachet de levure de boulanger",
+        "1 c. à c. de sucre",
+        "1 c. à c. de sel",
+        "1 verre d'eau tiède (environ 15 cl)",
+        "Huile d'olive",
+        "Graines de sésame blanc"
       ],
       "steps": [
-        "Mélanger la farine et le sel d'un côté ; délayer la levure dans l'eau (ou le liquide) tiède.",
-        "Verser le liquide sur la farine et mélanger, puis ajouter l'huile d'olive et pétrir 10 min.",
-        "Couvrir et laisser lever 1 h à 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
-        "Façonner en boule ou en pain ovale, badigeonner d'huile et parsemer d'herbes.",
-        "Couvrir et laisser lever encore 45 min.",
-        "Cuire 30 min à 220 °C."
+        "Délayer la levure dans un peu d'eau. Mélanger la farine, la levure, le sucre, le sel et le reste d'eau.",
+        "Quand la boule se forme, pétrir 2 minutes avec un peu de farine.",
+        "Étaler la pâte dans un petit moule à tarte et la laisser gonfler au tiède au moins 1 h 30.",
+        "Faire quelques trous avec le doigt, arroser d'huile d'olive et parsemer de sésame.",
+        "Laisser reposer 30 minutes.",
+        "Cuire 20 minutes à 180 °C."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/338095-pain-a-l-huile-d-olive",
       "vid": ""
     },
     {
@@ -33222,30 +33723,32 @@
     },
     {
       "id": "pain:025",
-      "t": "Pain Avoine et Graines",
+      "t": "Pain écossais à l'avoine",
       "cat": "Boulangerie, Pain",
-      "min": 180,
-      "serv": "1 pain",
-      "img": "img/new3/p30_20.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 205,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/60_Y6S0IGa-dN4nhRXn-KkidBiI=/750x500/cc66b95c10c64900b02490c0b0e97c68/ccmcms-jdf/39895947.jpg",
+      "desc": "Un pain moulé aux flocons d’avoine, à la mie dense et moelleuse.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "400 g de farine T65",
-        "100 g de flocons d'avoine + un peu pour le dessus",
-        "60 g de graines (lin, tournesol)",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "340 ml d'eau tiède",
-        "1 c. à soupe de miel",
-        "10 g de sel"
+        "200 g de farine de blé",
+        "150 g de farine semi-complète",
+        "120 g de flocons d'avoine + 2 c. à s. pour le dessus",
+        "12 g de levure fraîche",
+        "15 cl de lait tiède",
+        "10 cl d'eau tiède",
+        "2 c. à s. d'huile de tournesol",
+        "2 pincées de sel"
       ],
       "steps": [
-        "Mélanger la farine et le sel d'un côté ; délayer la levure dans l'eau (ou le liquide) tiède.",
-        "Verser le liquide sur la farine et mélanger, puis ajouter l'avoine et les graines, pétrir 10 min.",
-        "Couvrir et laisser lever 1 h à 1 h 30 dans un endroit tiède, jusqu'à ce que la pâte double de volume.",
-        "Façonner en boule, humidifier le dessus et le rouler dans les flocons d'avoine.",
-        "Couvrir et laisser lever encore 45 min.",
-        "Cuire 35 min à 210 °C."
+        "Délayer la levure dans l'eau tiède. Mélanger les farines et les flocons d'avoine.",
+        "Ajouter la levure, le lait, l'huile et le sel. Pétrir 8 à 10 minutes.",
+        "Mettre dans un plat huilé, couvrir et laisser reposer 60 minutes au tiède.",
+        "Plier plusieurs fois la pâte, former un boudin et le mettre dans un moule huilé. Couvrir et laisser reposer 90 minutes.",
+        "Préchauffer le four à 240 °C avec un bol d'eau dans le bas. Parsemer le pain de flocons d'avoine.",
+        "Cuire environ 35 minutes, en baissant à 175 °C après 10 minutes.",
+        "Démouler sur une grille."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/318161-pain-ecossais-a-l-avoine",
       "vid": ""
     },
     {
@@ -33338,27 +33841,27 @@
     },
     {
       "id": "pain:029",
-      "t": "Pain à la Poêle (sans four)",
+      "t": "Petits pains à la poêle, sans four ni repos",
       "cat": "Boulangerie, Pain",
-      "min": 90,
-      "serv": "6 pains",
-      "img": "img/new3/p30_24.jpg",
-      "desc": "Pain maison facile et moelleux, recette de la série « 30 pains maison ».",
+      "min": 15,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/ZKpZG5gDCYivgXkMXWBpwOyVSBA=/750x500/e97a5f98276f4e76b99ea71a5154d4be/ccmcms-jdf/39998411.jpg",
+      "desc": "Prêts en un quart d’heure : la solution quand il n’y a plus de pain.\n\n📌 Recette Journal des Femmes, notée 4,5/5 sur 234 avis (décembre 2026).",
       "ing": [
-        "300 g de farine",
-        "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-        "180 ml d'eau tiède",
-        "1 c. à soupe d'huile d'olive",
-        "5 g de sel"
+        "400 g de farine",
+        "1/2 sachet de levure chimique",
+        "22 cl d'eau tiède",
+        "1 c. à c. de sel",
+        "Huile pour la cuisson"
       ],
       "steps": [
-        "Mélanger la farine, le sel, la levure délayée dans l'eau tiède et l'huile.",
-        "Pétrir 5 min et laisser lever 1 h.",
-        "Diviser en 6 boules, les aplatir en galettes de 1 cm.",
-        "Laisser reposer 15 min.",
-        "Cuire à sec dans une poêle chaude à feu moyen, 4 à 5 min par face avec un couvercle, jusqu'à ce que les pains gonflent et dorent."
+        "Mélanger la farine, la levure et le sel.",
+        "Verser l'eau tiède et mélanger jusqu'à ce que la pâte soit souple. Ajuster avec un peu d'eau ou de farine.",
+        "Former des boules de la taille d'une mandarine et les aplatir.",
+        "Cuire environ 3 minutes à la poêle dans un peu d'huile, retourner et cuire encore 2 à 3 minutes.",
+        "Égoutter sur du papier absorbant et servir."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/341937-pains-poeles",
       "vid": ""
     },
     {
@@ -34113,7 +34616,8 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ch%C3%A2taignes_dans_leurs_bogues_sur_la_branche_d%27un_ch%C3%A2taignier.jpg/500px-Ch%C3%A2taignes_dans_leurs_bogues_sur_la_branche_d%27un_ch%C3%A2taignier.jpg",
       "url": "",
       "vid": "",
-      "pair": "corse:060"
+      "pair": "corse:060",
+      "from": "corse:060"
     },
     {
       "id": "af:034",
@@ -34143,7 +34647,8 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Churros_Madrid.jpg/500px-Churros_Madrid.jpg",
       "url": "",
       "vid": "",
-      "pair": "espagne:023"
+      "pair": "espagne:023",
+      "from": "espagne:023"
     },
     {
       "id": "af:035",
@@ -34198,7 +34703,8 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/A%C3%AFoli.jpg/500px-A%C3%AFoli.jpg",
       "url": "",
       "vid": "",
-      "pair": "sauce:002"
+      "pair": "sauce:002",
+      "from": "sauce:002"
     },
     {
       "id": "tmx:113",
@@ -34222,7 +34728,8 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Senf-Variationen.jpg/500px-Senf-Variationen.jpg",
       "url": "",
       "vid": "",
-      "pair": "sauce:004"
+      "pair": "sauce:004",
+      "from": "sauce:004"
     },
     {
       "id": "tmx:114",
@@ -34294,7 +34801,8 @@
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Capsicum_diverses.jpg/500px-Capsicum_diverses.jpg",
       "url": "",
       "vid": "",
-      "pair": "sauce:008"
+      "pair": "sauce:008",
+      "from": "sauce:008"
     },
     {
       "id": "empanada:021",
@@ -35564,31 +36072,32 @@
     },
     {
       "id": "potee:002",
-      "t": "Potée Champenoise",
+      "t": "Potée champenoise",
       "cat": "Plat, France, Viande, Porc, Potée",
-      "min": 180,
-      "serv": 6,
-      "img": "img/new4/pot2.jpg",
-      "desc": "Potée de Champagne au jambonneau demi-sel, saucisses de Troyes et légumes.",
+      "min": 640,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/-cdvW230j3bMD2xdpuDoXnSK05Q=/750x500/8a205b29a87f4a3aa5f301d9b20cf5d5/ccmcms-jdf/39956888.jpg",
+      "desc": "La potée des vendangeurs. Le temps total comprend une nuit de dessalage.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "1 jambonneau de porc demi-sel",
-        "4 saucisses de Troyes (ou fumées)",
-        "1 chou vert",
-        "6 pommes de terre",
-        "4 carottes",
-        "2 poireaux",
-        "1 oignon piqué de clous de girofle",
+        "400 g de porc demi-sel",
+        "2 saucisses de Morteau",
+        "100 g de lard fumé",
+        "500 g de pommes de terre",
+        "300 g de carottes",
+        "200 g de navets",
+        "1/2 chou",
+        "1 oignon",
         "1 bouquet garni",
-        "Sel, poivre"
+        "Poivre"
       ],
       "steps": [
-        "Dessaler le jambonneau 2 h dans l'eau froide, puis le placer dans un faitout avec l'oignon piqué et le bouquet garni. Couvrir d'eau froide, porter à frémissement, écumer et cuire 1 h 15.",
-        "Éplucher les carottes et les pommes de terre, nettoyer les poireaux et les couper en tronçons. Couper le chou en quartiers et le blanchir 5 min.",
-        "Ajouter le chou, les carottes et les poireaux, cuire 45 min.",
-        "Ajouter les pommes de terre et les saucisses, cuire encore 30 min. Poivrer, goûter avant de saler.",
-        "Servir bien chaud avec de la moutarde."
+        "La veille, faire tremper le porc demi-sel dans de l'eau froide toute une nuit.",
+        "Éplucher les légumes et les couper en morceaux.",
+        "Mettre les viandes égouttées dans une cocotte avec les légumes, sauf les pommes de terre. Ajouter le bouquet garni et le poivre, couvrir d'eau et porter à ébullition.",
+        "Laisser mijoter 1 h 30 à feu doux.",
+        "Ajouter les pommes de terre et cuire encore 45 minutes."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3170188-potee-champenoise",
       "vid": ""
     },
     {
@@ -35772,53 +36281,72 @@
     },
     {
       "id": "filetmignon:004",
-      "t": "Filet Mignon aux Pruneaux",
+      "t": "Filet mignon aux pruneaux d'Agen, sauce crémeuse",
       "cat": "Plat, Viande, Porc, Filet mignon",
-      "min": 45,
-      "serv": 4,
-      "img": "img/new4/fm4.jpg",
-      "desc": "Filet mignon braisé aux pruneaux, sauce sucrée-salée.",
+      "min": 115,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/goTp7JKLaK4Qks9MCSY0HL4d9gg=/750x500/77968e0ee67e4f5aab5847404182a599/ccmcms-jdf/39870745.jpg",
+      "desc": "Un filet mignon à la moutarde rôti avec tomates et pruneaux, et sa sauce crémeuse aux pruneaux. Le temps total comprend 1 h de repos.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "1 filet mignon de porc (600 g)",
-        "15 pruneaux dénoyautés",
-        "1 oignon",
-        "15 cl de vin blanc ou de bouillon",
-        "10 cl de crème (facultatif)",
-        "Sel, poivre"
+        "500 g de filet mignon de porc",
+        "1 1/2 c. à s. de moutarde",
+        "3 à 4 grosses tomates",
+        "150 g de pruneaux d'Agen",
+        "2 gousses d'ail",
+        "Thym",
+        "Beurre",
+        "Pour la sauce :",
+        "100 g de pruneaux",
+        "27,5 cl d'eau",
+        "1/2 cube de bouillon de volaille",
+        "1/2 oignon",
+        "100 g de crème fraîche",
+        "1 c. à s. de persil"
       ],
       "steps": [
-        "Saler et poivrer le filet mignon, puis le dorer sur toutes ses faces 5 min dans une cocotte avec un filet d'huile et une noix de beurre.",
-        "Ajouter l'oignon émincé et le faire fondre 3 min.",
-        "Verser le vin blanc, ajouter les pruneaux, couvrir et laisser mijoter 25 min à feu doux.",
-        "Ajouter la crème si désiré et laisser réduire 3 min.",
-        "Trancher le filet en médaillons et servir nappé de sauce."
+        "Badigeonner le filet de moutarde et le laisser reposer 1 heure.",
+        "Pour la sauce, faire revenir l'oignon émincé dans un peu d'huile. Mixer avec l'eau chaude, le bouillon, le persil et les pruneaux dénoyautés. Ajouter la crème et réserver dans une petite casserole.",
+        "Préchauffer le four à 200 °C.",
+        "Dorer le filet avec l'ail dans un peu de beurre à feu vif, 10 à 12 minutes, sur toutes les faces.",
+        "Le mettre dans un plat avec un peu de beurre et un fond d'eau. Ajouter les tomates en gros morceaux, les pruneaux dénoyautés et le thym.",
+        "Enfourner 30 minutes.",
+        "Réchauffer la sauce et en napper la viande. Servir avec du riz ou des pâtes."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/356070-filet-mignon-aux-pruneaux-d-agen-sauce-cremeuse",
       "vid": ""
     },
     {
       "id": "filetmignon:005",
-      "t": "Filet Mignon à la Crème de Chorizo",
-      "cat": "Plat, Viande, Porc, Filet mignon",
-      "min": 35,
-      "serv": 4,
+      "t": "Filet mignon sauce au chorizo au Thermomix",
+      "cat": "Plat, Viande, Porc, Filet mignon, Thermomix",
+      "min": 45,
+      "serv": "4 personnes",
       "img": "img/new4/fm5.jpg",
-      "desc": "Filet mignon dans une sauce crémeuse et relevée au chorizo doux.",
+      "desc": "Un filet mignon cuit à la vapeur au Varoma pendant que la sauce au chorizo mijote dans le bol.\n\n📌 Recette Plat et Recette.",
       "ing": [
-        "1 filet mignon de porc (600 g)",
-        "100 g de chorizo doux",
+        "1 filet mignon de porc (environ 600 g)",
+        "80 g de chorizo en rondelles",
+        "100 g de vin blanc",
+        "150 g de lait",
+        "1 gousse d'ail",
         "1 oignon",
-        "20 cl de crème fraîche",
-        "Poivre"
+        "1/2 cube de bouillon de bœuf",
+        "1 c. à c. de concentré de tomates",
+        "2 c. à c. de maïzena",
+        "200 g de crème fraîche",
+        "Beurre, sel et poivre"
       ],
       "steps": [
-        "Saler et poivrer le filet mignon, puis le dorer sur toutes ses faces 5 min dans une cocotte avec un filet d'huile et une noix de beurre. Réserver.",
-        "Dans la cocotte, faire revenir l'oignon émincé et le chorizo en dés 3 min.",
-        "Remettre le filet, couvrir et cuire 15 min à feu doux.",
-        "Ajouter la crème, laisser mijoter 5 min et poivrer (le chorizo sale déjà).",
-        "Trancher le filet en médaillons et servir nappé de sauce."
+        "Dorer le filet mignon 3 à 4 minutes à feu vif dans une noisette de beurre, sur toutes les faces.",
+        "Mixer l'oignon et l'ail 5 sec / vitesse 5.",
+        "Ajouter le chorizo et cuire 6 min / 100 °C / vitesse 2.",
+        "Ajouter le vin, le bouillon, le concentré de tomates, le lait et la maïzena, puis mélanger.",
+        "Mettre le filet salé et poivré dans le Varoma. Cuire 25 min / Varoma / vitesse 3.",
+        "Retirer le Varoma et laisser reposer la viande 5 minutes avant de la trancher.",
+        "Ajouter la crème dans le bol et cuire 5 min / 100 °C / vitesse 3, puis mixer 40 sec / vitesse 8.",
+        "Napper les tranches de sauce."
       ],
-      "url": "",
+      "url": "https://www.platetrecette.fr/filet-mignon-sauce-chorizo-thermomix/",
       "vid": ""
     },
     {
@@ -36032,28 +36560,26 @@
     },
     {
       "id": "veloute:008",
-      "t": "Velouté de Butternut et Châtaignes",
+      "t": "Velouté de butternut et châtaignes",
       "cat": "Soupe, Entrée, Velouté",
-      "min": 40,
-      "serv": 4,
-      "img": "img/new4/vel8.jpg",
-      "desc": "Velouté d'automne à la courge butternut et aux châtaignes.",
+      "min": 30,
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/sbpqrworW-g4-Lc0P0bANWhbcug=/750x500/0947d26d28a64ccba29cfd1e1c76943b/ccmcms-jdf/40058795.jpg",
+      "desc": "Cinq ingrédients pour un velouté d’automne, naturellement épais grâce aux châtaignes.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "1 courge butternut",
-        "200 g de châtaignes cuites",
+        "1/2 courge butternut",
+        "280 g de châtaignes cuites",
         "1 oignon",
-        "1 l de bouillon de légumes",
-        "10 cl de crème",
-        "1 filet d'huile d'olive",
-        "Sel, poivre"
+        "1 cube de bouillon de légumes",
+        "Eau"
       ],
       "steps": [
-        "Éplucher la butternut, l'épépiner et la couper en cubes. Émincer l'oignon.",
-        "Faire revenir l'oignon dans l'huile, ajouter la courge et les châtaignes (en garder quelques-unes pour le décor).",
-        "Couvrir de bouillon et cuire 25 min.",
-        "Ajouter la crème, mixer finement, saler, poivrer et servir avec les châtaignes réservées émiettées."
+        "Peler et épépiner la courge, puis la couper en dés. Égoutter et rincer les châtaignes. Émincer l'oignon.",
+        "Mettre les légumes et les châtaignes dans un faitout avec le cube de bouillon et couvrir d'eau.",
+        "Porter à ébullition, puis cuire à petits bouillons environ 20 minutes, jusqu'à ce que la courge soit tendre.",
+        "Mixer finement et servir chaud."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3107433-veloute-de-butternut-et-chataignes-la-recette-facile",
       "vid": ""
     },
     {
@@ -37570,31 +38096,34 @@
     },
     {
       "id": "calendrier:002",
-      "t": "Estouffade de bœuf aux carottes",
+      "t": "Estouffade de bœuf au vin blanc, carottes et céleri-rave",
       "cat": "Plat, Viande, Bœuf",
-      "min": 70,
-      "serv": "4 personnes",
-      "img": "img/photos/calendrier-002.jpg",
-      "desc": "Bœuf et lardons rissolés puis mijotés en cocotte avec carottes, oignons et bouquet garni. Préparation 10 min, cuisson 1 h.",
+      "min": 215,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/ZpHS_RnjKXIFutCM2pziDMbz2I8=/750x500/f24ae6e529ed4f45b9bf7f239f3f831d/ccmcms-jdf/39704847.jpg",
+      "desc": "Trois heures de cuisson douce pour un paleron fondant au sauvignon.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "800 g de bœuf à mijoter",
-        "70 g de lardons fumés",
-        "4 carottes",
+        "1,8 kg de paleron de bœuf",
+        "250 g de lard maigre",
+        "4 gousses d'ail",
         "2 oignons",
-        "3 gousses d'ail",
-        "1 c. à soupe de farine",
-        "1 bouquet garni",
-        "1 l d'eau",
-        "Sel, poivre"
+        "9 carottes",
+        "350 g de céleri-rave",
+        "6 pommes de terre (facultatif)",
+        "1 bouquet garni (laurier, thym, romarin, sauge)",
+        "75 cl de vin blanc (sauvignon)",
+        "4 c. à s. d'huile d'arachide",
+        "Sel et poivre"
       ],
       "steps": [
-        "Épluchez les carottes, puis coupez-les en larges tronçons. Réservez.",
-        "Faites rissoler les lardons et le bœuf coupé en gros dés dans une cocotte pendant 5 min.",
-        "Ajoutez les oignons pelés et hachés, l'ail en chemise, puis laissez colorer encore le tout pendant 5 min.",
-        "Saupoudrez de farine et mélangez vigoureusement, puis ajoutez les carottes et le bouquet garni. Versez 1 l d'eau, puis portez à ébullition.",
-        "Couvrez, abaissez le feu et laissez mijoter pendant 50 min. Salez et poivrez avant de déguster."
+        "Couper la viande en cubes de 2 à 3 cm et le lard en lardons. Émincer les oignons et l'ail.",
+        "Faire bouillir le vin quelques minutes pour en évaporer l'alcool.",
+        "Dorer la viande dans l'huile à feu vif, puis la retirer. Dorer les lardons et les retirer.",
+        "Mettre les oignons et l'ail avec 2 c. à s. d'eau, gratter les sucs et cuire 5 minutes à feu doux.",
+        "Remettre les viandes, ajouter le bouquet garni et le vin, saler et poivrer. Couvrir et laisser mijoter 2 heures.",
+        "Ajouter le céleri en morceaux, les carottes en rondelles et les pommes de terre. Cuire encore 1 heure à feu doux."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3118374-estouffade-de-paleron-de-boeuf-au-vin-blanc-carottes-et-celeri-rave",
       "vid": ""
     },
     {
@@ -37660,34 +38189,40 @@
     },
     {
       "id": "bucheglacee:002",
-      "t": "Bûche Glacée Vanille Framboises",
-      "cat": "Dessert, Noël, Glacé, Sans cuisson, Framboise",
-      "min": 30,
-      "serv": "1 bûche (8 pers.)",
-      "img": "img/noel/buche2.jpg",
-      "desc": "Bûche glacée vanille marbrée d'un coulis de framboises, sur base sablée, décorée de framboises fraîches.",
+      "t": "Bûche glacée vanille et framboise",
+      "cat": "Dessert, Noël, Glacé, Framboise",
+      "min": 600,
+      "serv": "10 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/VPtlwa6vqfnXHE_Z4bgVvCz2U0E=/750x500/a5a14a9f58c74034995a530a78ec4177/ccmcms-jdf/40102876.png",
+      "desc": "Une crème glacée vanille-mascarpone, un cœur de framboise et de la meringue. À préparer la veille. Contient des œufs crus.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "400 ml de crème liquide entière très froide",
-        "200 g de lait concentré sucré",
-        "1 gousse de vanille (ou 2 c. à café d'extrait)",
-        "250 g de framboises (fraîches ou surgelées)",
-        "40 g de sucre",
-        "150 g de biscuits sablés (type petit-beurre)",
-        "50 g de beurre fondu",
-        "Framboises fraîches et chocolat blanc râpé pour décorer"
+        "Pour le cœur :",
+        "250 g de framboises fraîches ou surgelées",
+        "100 g de sucre",
+        "10 cl d'eau",
+        "Pour la crème glacée :",
+        "250 g de mascarpone",
+        "20 cl de crème liquide entière bien froide",
+        "100 g de blancs d'œufs",
+        "60 g de sucre glace",
+        "1 grosse c. à s. d'extrait de vanille",
+        "1 pincée de sel",
+        "Quelques meringues émiettées",
+        "Pour le décor :",
+        "20 cl de crème liquide entière bien froide",
+        "20 g de sucre glace"
       ],
       "steps": [
-        "Chemiser un moule à cake ou à bûche (environ 25 cm) de film alimentaire en le laissant dépasser.",
-        "Coulis : cuire 200 g de framboises avec le sucre 5 min, mixer, filtrer et laisser refroidir complètement.",
-        "Mélanger le lait concentré avec les graines de vanille.",
-        "Fouetter la crème liquide entière très froide en chantilly ferme (bol et fouets passés 10 min au congélateur).",
-        "Incorporer délicatement la chantilly au lait concentré vanillé.",
-        "Verser la moitié dans le moule, ajouter la moitié du coulis et marbrer avec une pointe de couteau. Recommencer avec le reste.",
-        "Mixer les biscuits avec le beurre fondu et tasser sur la crème.",
-        "Filmer et laisser prendre au congélateur 6 h minimum (idéalement une nuit).",
-        "Avant de servir, sortir la bûche du congélateur quelques minutes, la démouler sur le plat de service à l'aide du film et retirer le film. Décorer de framboises fraîches, d'un filet de coulis et de chocolat blanc râpé."
+        "Cuire les framboises, le sucre et l'eau à feu doux environ 15 minutes. Mixer et passer au tamis.",
+        "Verser sur 1 cm d'épaisseur dans un petit moule à cake ou à insert. Mettre au congélateur 1 à 2 heures.",
+        "Monter les blancs en neige avec le sel. Fouetter la crème en chantilly avec le sucre glace et la vanille.",
+        "Détendre le mascarpone au batteur, ajouter la chantilly, puis les blancs à la spatule.",
+        "Chemiser un moule à bûche de 24 cm. Étaler une couche de crème, de la meringue émiettée, puis une couche de crème.",
+        "Poser le cœur de framboise au centre, couvrir de crème, ajouter de la meringue et finir par la crème.",
+        "Mettre au congélateur toute une nuit.",
+        "Fouetter la crème du décor avec le sucre glace. Démouler la bûche, la couvrir de chantilly et décorer de framboises ou de meringue."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/360139-buche-glacee-vanille-meringues-et-c-ur-de-framboise",
       "vid": ""
     },
     {
@@ -37938,29 +38473,27 @@
     },
     {
       "id": "canapenoel:001",
-      "t": "Canapés Saumon & Fromage Frais",
+      "t": "Canapés au saumon fumé et fromage frais",
       "cat": "Apéritif, Bouchée, Noël, Saumon, Sans cuisson",
       "min": 15,
-      "serv": "16 pièces",
+      "serv": "Environ 20 canapés",
       "img": "img/noel/canape1.jpg",
-      "desc": "Blinis ou petits toasts garnis de fromage frais aux herbes et de saumon fumé, à l'aneth.",
+      "desc": "Le classique des apéritifs de fête, prêt en un quart d’heure.\n\n📌 Recette Plat et Recette.",
       "ing": [
-        "16 blinis cocktail (ou petits toasts)",
-        "150 g de fromage frais (type Saint Môret)",
-        "1 c. à soupe de ciboulette ciselée",
-        "Le zeste de ½ citron",
-        "120 g de saumon fumé",
-        "Quelques brins d'aneth",
-        "Poivre"
+        "8 tranches de pain de mie ou de pain noir",
+        "200 g de saumon fumé",
+        "150 g de fromage frais",
+        "Ciboulette ou aneth frais",
+        "Le jus d'1/2 citron",
+        "Poivre noir"
       ],
       "steps": [
-        "Mélanger le fromage frais avec la ciboulette, le zeste de citron et un peu de poivre.",
-        "Toaster légèrement les blinis 1 à 2 min (facultatif) et laisser refroidir.",
-        "Déposer une noisette de fromage frais sur chaque blini (à la poche à douille pour un joli rendu).",
-        "Couper le saumon en lanières et en former de petites roses sur le fromage.",
-        "Décorer d'un brin d'aneth et d'un peu de zeste de citron. Réserver au frais jusqu'au service."
+        "Couper le pain en petits carrés ou en ronds. Le toaster légèrement si souhaité.",
+        "Mélanger le fromage frais, le jus de citron, le poivre et les herbes ciselées.",
+        "Tartiner le pain.",
+        "Ajouter une petite tranche de saumon pliée en rosace et un brin de ciboulette. Garder au réfrigérateur jusqu'au service."
       ],
-      "url": "",
+      "url": "https://www.platetrecette.fr/canapes-au-saumon-fume-et-fromage-frais/",
       "vid": ""
     },
     {
@@ -38062,56 +38595,53 @@
     },
     {
       "id": "canapenoel:006",
-      "t": "Mini Pizzas Sapin",
+      "t": "Mini-pizzas sapin",
       "cat": "Apéritif, Bouchée, Noël, Pizza",
-      "min": 25,
-      "serv": "12 pièces",
-      "img": "img/noel/canape6.jpg",
-      "desc": "Petites pizzas en forme de sapin découpées dans la pâte, garnies de tomate, mozzarella et olives.",
+      "min": 20,
+      "serv": "6 personnes",
+      "img": "https://cuisine-addict.com/wp-content/uploads/2025/12/recette-mini-pizza-sapin.jpg",
+      "desc": "Des sapins de pâte à pizza garnis de mozzarella, salami et poivrons. Les enfants peuvent aider.\n\n📌 Recette Cuisine Addict.",
       "ing": [
-        "1 pâte à pizza (ou pâte feuilletée)",
-        "4 c. à soupe de sauce tomate",
-        "1 c. à café d'origan",
-        "125 g de mozzarella râpée",
-        "10 olives noires",
-        "8 tomates cerises (facultatif)",
-        "1 c. à soupe d'huile d'olive"
+        "1 pâte à pizza rectangulaire et fine",
+        "1 petit pot de sauce tomate assaisonnée (ou de pesto)",
+        "50 g de mozzarella râpée",
+        "5 rondelles de salami",
+        "1 petit bocal de poivrons marinés"
       ],
       "steps": [
-        "Préchauffer le four à 220 °C.",
-        "Dérouler la pâte et y découper des sapins à l'emporte-pièce (ou des triangles au couteau).",
-        "Les disposer sur une plaque couverte de papier cuisson.",
-        "Tartiner de sauce tomate mélangée à l'origan, parsemer de mozzarella.",
-        "Décorer de rondelles d'olives et de morceaux de tomates cerises comme des boules de Noël.",
-        "Arroser d'un filet d'huile d'olive et cuire 10 à 12 min jusqu'à ce que la pâte soit dorée. Servir chaud."
+        "Dérouler la pâte et la découper avec un emporte-pièce en forme de sapin.",
+        "Tartiner de sauce tomate, puis garnir de mozzarella, de morceaux de salami et de poivrons.",
+        "Cuire 10 minutes à 180 °C."
       ],
-      "url": "",
+      "url": "https://cuisine-addict.com/mini-pizza-sapin-aperitif-de-noel-ludique-et-facile/",
       "vid": ""
     },
     {
       "id": "canapenoel:007",
-      "t": "Roulés Feuilletés Dinde & Fromage",
+      "t": "Roulés apéritifs dinde et fromage",
       "cat": "Apéritif, Bouchée, Noël, Dinde",
       "min": 30,
-      "serv": "20 pièces",
-      "img": "img/noel/canape7.jpg",
-      "desc": "Petits escargots feuilletés à la dinde, fromage fondu et moutarde, prêts en un clin d'œil.",
+      "serv": "4 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/juVbEuo4hlQ2aNMXqp3zRC02Kg0=/750x500/d05c2d93a0724ad1b3554e88300ba5f0/ccmcms-jdf/39710803.jpg",
+      "desc": "Des spirales feuilletées à la moutarde, dinde et gruyère.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "1 pâte feuilletée rectangulaire",
-        "1 c. à soupe de moutarde (ou fromage frais)",
-        "4 tranches de blanc de dinde",
-        "100 g d'emmental ou de comté râpé",
-        "1 jaune d'œuf"
+        "1 pâte feuilletée",
+        "50 g de fromage frais",
+        "50 g de gruyère râpé",
+        "2 c. à s. de moutarde",
+        "3 tranches de dinde",
+        "1 œuf",
+        "1 poignée de graines de sésame",
+        "Sel et poivre"
       ],
       "steps": [
-        "Préchauffer le four à 200 °C.",
-        "Dérouler la pâte et la tartiner finement de moutarde.",
-        "Couvrir des tranches de dinde puis parsemer de fromage râpé.",
-        "Rouler la pâte serrée en partant du grand côté. Placer le boudin 15 min au congélateur pour le raffermir.",
-        "Couper en rondelles d'1 cm et les disposer à plat sur une plaque couverte de papier cuisson.",
-        "Dorer au jaune d'œuf et cuire 15 à 18 min jusqu'à ce qu'elles soient bien dorées. Servir tiède."
+        "Étaler le fromage frais, puis la moutarde sur la pâte.",
+        "Ajouter la dinde et le gruyère, saler et poivrer.",
+        "Rouler en boudin et couper en tranches d'environ 1 cm.",
+        "Poser sur une plaque couverte de papier sulfurisé, dorer à l'œuf battu et parsemer de sésame.",
+        "Cuire 15 minutes à 200 °C."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3125538-roules-aperitifs-dinde-et-fromage",
       "vid": ""
     },
     {
@@ -38274,27 +38804,29 @@
     },
     {
       "id": "afmai:004",
-      "t": "Pommes de Terre Grenaille Croustillantes aux Herbes — Airfryer",
-      "cat": "Airfryer, Accompagnement, Pommes de terre, Végétarien",
-      "min": 30,
-      "serv": 4,
-      "img": "img/noel/mai-c4.jpg",
-      "desc": "Menu Airfryer 1er mai (version classique) : grenailles fondantes à cœur et croustillantes, à l'ail et aux herbes.",
+      "t": "Grenailles croustillantes à l'Airfryer",
+      "cat": "Airfryer, Accompagnement, Végétarien",
+      "min": 25,
+      "serv": "4 personnes",
+      "img": "https://feelgoodfoodie.net/wp-content/uploads/2024/09/Air-Fryer-Baby-Potatoes-07.jpg",
+      "desc": "Petites pommes de terre entières, dorées et croustillantes.\n\n📌 Recette Feel Good Foodie, traduite en français.",
       "ing": [
-        "800 g de pommes de terre grenaille",
-        "2 c. à soupe d'huile d'olive",
-        "2 gousses d'ail écrasées",
-        "1 c. à café de thym",
-        "1 c. à soupe de persil haché",
-        "Fleur de sel, poivre"
+        "700 g de pommes de terre grenaille",
+        "2 c. à c. d'huile d'olive",
+        "1 c. à c. de paprika",
+        "1/2 c. à c. d'oignon en poudre",
+        "1/2 c. à c. d'ail en poudre",
+        "1/2 c. à c. de sel",
+        "1/4 c. à c. de poivre noir"
       ],
       "steps": [
-        "Laver les grenailles et les couper en deux si elles sont grosses. Bien les sécher.",
-        "Les enrober d'huile, d'ail, de thym, de sel et de poivre.",
-        "Airfryer à 200 °C pendant 20 à 25 min en secouant le panier 2 ou 3 fois.",
-        "Parsemer de persil et de fleur de sel avant de servir."
+        "Préchauffer l'airfryer à 190 °C.",
+        "Mélanger les pommes de terre avec l'huile et les épices.",
+        "Les étaler en une seule couche dans le panier, sans les serrer.",
+        "Cuire 15 à 20 minutes en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées.",
+        "Attendre 5 minutes et servir avec une sauce au choix."
       ],
-      "url": "",
+      "url": "https://feelgoodfoodie.net/recipe/air-fryer-baby-potatoes/",
       "vid": ""
     },
     {
@@ -38376,30 +38908,31 @@
     },
     {
       "id": "afmai:008",
-      "t": "Saumon Citron & Aneth, Légumes Rôtis — Airfryer",
+      "t": "Saumon au citron et au paprika fumé à l'Airfryer",
       "cat": "Airfryer, Plat, Santé, Poisson, Saumon",
-      "min": 25,
-      "serv": 4,
-      "img": "img/noel/mai-d3.jpg",
-      "desc": "Menu Airfryer 1er mai (version diabétique) : pavés de saumon citron-aneth et légumes rôtis, cuisson unique au panier.",
+      "min": 15,
+      "serv": "4 personnes",
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2024/12/Air-Fryer-Salmon-Cropped-1.jpg",
+      "desc": "Des pavés de saumon marinés minute, prêts en moins d’un quart d’heure de cuisson.\n\n📌 Recette The Mediterranean Dish, notée 4,9/5 sur 8 avis (décembre 2026), traduite en français.",
       "ing": [
-        "4 pavés de saumon avec la peau",
-        "2 courgettes",
-        "200 g de tomates cerises",
-        "1 poivron rouge",
-        "2 c. à soupe d'huile d'olive",
-        "1 citron",
-        "2 c. à soupe d'aneth ciselé",
-        "Sel, poivre"
+        "4 pavés de saumon de 170 g avec la peau",
+        "1 1/2 c. à s. d'huile d'olive",
+        "1/2 c. à c. de zeste de citron",
+        "2 gousses d'ail râpées",
+        "1/2 c. à c. de paprika fumé",
+        "1/2 c. à c. de thym séché (ou de zaatar)",
+        "1/4 c. à c. de cumin moulu",
+        "Sel et poivre noir"
       ],
       "steps": [
-        "Couper les courgettes et le poivron en morceaux, les mélanger avec les tomates cerises, 1 c. à soupe d'huile, sel et poivre.",
-        "Airfryer les légumes à 190 °C pendant 8 min.",
-        "Badigeonner le saumon du reste d'huile, saler, poivrer, parsemer d'aneth et poser une rondelle de citron.",
-        "Ajouter les pavés sur les légumes et poursuivre 8 à 10 min à 190 °C.",
-        "Servir avec le jus du citron restant et de l'aneth frais."
+        "Préchauffer l'airfryer à 200 °C.",
+        "Mélanger l'huile, le zeste, l'ail, le paprika, le thym, le cumin, du sel et du poivre.",
+        "Sécher les pavés et les enrober du mélange.",
+        "Les poser dans le panier, peau vers le bas, en les espaçant.",
+        "Cuire 5 à 7 minutes pour des pavés fins, 8 à 10 minutes pour des pavés épais, jusqu'à 63 °C à cœur.",
+        "Attendre quelques minutes avant de servir."
       ],
-      "url": "",
+      "url": "https://www.themediterraneandish.com/air-fryer-salmon/",
       "vid": ""
     },
     {
@@ -38874,30 +39407,33 @@
     },
     {
       "id": "sablenoel:001",
-      "t": "Sablés de Noël Beurre Vanille",
+      "t": "Sablés de Noël à la vanille",
       "cat": "Dessert, Biscuit, Noël",
-      "min": 40,
-      "serv": "30 sablés",
-      "img": "img/noel/sable1.jpg",
-      "desc": "Sablés pur beurre à la vanille, découpés en étoiles et sapins, saupoudrés de sucre glace.",
+      "min": 30,
+      "serv": "6 personnes",
+      "img": "https://img-3.journaldesfemmes.fr/Ix5NJPMcYqpQHomHK8bOI52m29U=/750x500/08b957aab4294ec5b9091ef9a3d18756/ccmcms-jdf/39694816.jpg",
+      "desc": "De petits sablés aux amandes roulés dans le sucre glace vanillé.\n\n📌 Recette Journal des Femmes.",
       "ing": [
-        "250 g de farine",
-        "125 g de beurre mou",
-        "100 g de sucre",
-        "1 œuf",
-        "1 pincée de sel",
-        "1 gousse de vanille (ou 1 c. à café d'extrait)",
-        "Sucre glace"
+        "35 g de sucre",
+        "1 gousse de vanille",
+        "120 g de beurre pommade",
+        "140 g de farine T55",
+        "60 g d'amandes en poudre",
+        "1/2 c. à c. de vanille liquide",
+        "Pour l'enrobage :",
+        "60 g de sucre glace",
+        "2 sachets de sucre vanillé"
       ],
       "steps": [
-        "Travailler le beurre mou avec le sucre et les graines de vanille, puis ajouter l'œuf.",
-        "Incorporer la farine et le sel sans trop pétrir.",
-        "Former une boule, l'aplatir, filmer et laisser reposer 1 h au frais.",
-        "Préchauffer le four à 180 °C. Étaler la pâte sur 4 à 5 mm entre deux feuilles de papier cuisson et découper des formes à l'emporte-pièce (étoiles, sapins…).",
-        "Cuire 10 à 12 min sur une plaque couverte de papier cuisson : les bords doivent juste blondir. Laisser refroidir sur une grille.",
-        "Saupoudrer de sucre glace une fois refroidis."
+        "Préchauffer le four à 170 °C en chaleur tournante.",
+        "Mixer le sucre avec la gousse de vanille entière, puis passer au tamis.",
+        "Ajouter le beurre, la farine, les amandes et la vanille liquide. Mélanger, puis former une boule.",
+        "Diviser en 4 boudins d'environ 20 cm et les couper en tronçons de 2 cm. Poser sur une plaque couverte de papier cuisson.",
+        "Cuire 15 minutes et laisser refroidir complètement sur une grille.",
+        "Rouler les sablés dans le sucre glace mélangé au sucre vanillé.",
+        "Se conservent une semaine dans une boîte hermétique."
       ],
-      "url": "",
+      "url": "https://cuisine.journaldesfemmes.fr/recette/3106033-sables-de-noel-a-la-vanille",
       "vid": ""
     },
     {
@@ -40602,7 +41138,12 @@
         "burger:015",
         "burger:016"
       ],
-      "head": "Burger"
+      "head": "Burger",
+      "labels": {
+        "burger:001": "Classique au cheddar",
+        "burger:015": "Poulet grillé au yaourt",
+        "burger:002": "Bacon, farci au cheddar"
+      }
     },
     {
       "name": "Cakes salés",
@@ -40781,7 +41322,10 @@
         "empanada:022",
         "empanada:023"
       ],
-      "head": "Empanadas"
+      "head": "Empanadas",
+      "labels": {
+        "empanada:011": "Pomme et cannelle"
+      }
     },
     {
       "name": "Filet mignon",
@@ -40797,8 +41341,8 @@
         "filetmignon:001": "Miel et Romarin",
         "filetmignon:002": "Champignons-moutarde",
         "filetmignon:003": "Porc au maroilles",
-        "filetmignon:004": "Pruneaux",
-        "filetmignon:005": "Crème de Chorizo"
+        "filetmignon:004": "Pruneaux d'Agen",
+        "filetmignon:005": "Sauce au chorizo"
       }
     },
     {
@@ -40827,7 +41371,7 @@
       "labels": {
         "flan:001": "Aux œufs, caramel",
         "flan:002": "Pâtissier au chocolat",
-        "flan:003": "Chocolat-Vanille Marbré",
+        "flan:003": "Marbré chocolat-vanille",
         "flan:004": "Coco",
         "flan:005": "Chocolat-Menthe",
         "flan:006": "Vanille",
@@ -41057,7 +41601,13 @@
         "oeufmousse:014",
         "oeufmousse:015"
       ],
-      "head": "Œufs Farcis( à la Mousse)?"
+      "head": "Œufs Farcis( à la Mousse)?",
+      "labels": {
+        "oeufmousse:001": "Thon et olives",
+        "oeufmousse:007": "Betterave",
+        "oeufmousse:003": "Avocat et citron vert",
+        "oeufmousse:011": "Poulet"
+      }
     },
     {
       "name": "Pâte à crêpes",
@@ -41123,7 +41673,10 @@
         "pinsa:009",
         "pinsa:010"
       ],
-      "head": "Pinsa"
+      "head": "Pinsa",
+      "labels": {
+        "pinsa:008": "Thon, oignon rouge et olives"
+      }
     },
     {
       "name": "Pizzas italiennes",
@@ -41182,7 +41735,7 @@
         "pdtfour:003": "Ail et fines herbes",
         "pdtfour:004": "Beurre & Persil",
         "pdtfour:005": "Paprika et herbes",
-        "pdtfour:006": "Raclette",
+        "pdtfour:006": "Raclette et lard",
         "pdtfour:007": "Bleu et poulet Buffalo",
         "pdtfour:008": "Champignons & Crème",
         "pdtfour:009": "Cheddar & Oignons",
@@ -41199,7 +41752,10 @@
         "pdt:005",
         "pdt:006"
       ],
-      "head": "Pommes de Terre Écrasées"
+      "head": "Pommes de Terre Écrasées",
+      "labels": {
+        "pdt:003": "Parmesan"
+      }
     },
     {
       "name": "Pot-au-feu",
@@ -41249,7 +41805,6 @@
         "roule:004",
         "roule:006",
         "roule:007",
-        "roule:008",
         "roule:009",
         "roule:010",
         "roule:011",
@@ -41411,15 +41966,15 @@
         "tomate:004": "Thon & Œufs Durs",
         "tomate:005": "Thon et moutarde",
         "tomate:006": "Méditerranéennes",
-        "tomate:007": "Thon Citronnées",
+        "tomate:007": "Thon et petits-suisses",
         "tomate:008": "Thon & Fromage Frais",
         "tomate:009": "En panier farcies au thon",
         "tomate:010": "Concombre et tomates cerise farcies",
-        "tomate:011": "Thon & Riz Complet",
+        "tomate:011": "Riz et thon",
         "tomate:012": "Thon Deluxe",
         "tomate:013": "Thon & Ciboulette",
         "tomate:014": "Fraîcheur d'Été",
-        "tomate:015": "Thon & Olives Noires",
+        "tomate:015": "Thon, maïs et olives",
         "tomate:016": "Crémeuses au Thon & Yaourt"
       }
     },
@@ -41906,6 +42461,11 @@
     "asie:001": "asie:020",
     "italie:009": "italie:032",
     "moule:013": "moule:010",
-    "corse:019": "corse:076"
+    "corse:019": "corse:076",
+    "technique:002": "tech:017",
+    "roule:006": "wrap:006",
+    "roule:007": "wrap:007",
+    "roule:010": "wrap:010",
+    "roule:012": "wrap:012"
   }
 }
