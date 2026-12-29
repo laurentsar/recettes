@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.36';
+const APP_VERSION = '4.37';
 
 let ALL = [];
 let BASE = [];
@@ -523,6 +523,8 @@ function filtered(){
     scores.set(r, exact + sc + 0.1);
     return true;
   });
+  // Sans recherche ni autre tri, ce qui est de saison ce mois-ci passe en tête et le hors saison à la fin.
+  if (!q && !state.season && !rateSort && !stockSort){ const m = monthNow(); return list.sort((a, b) => seasonFit(b, m) - seasonFit(a, m)); }
   if (!q) return state.season ? list.sort((a, b) => backSeat(a) - backSeat(b) || seasonStars(b, state.season).length - seasonStars(a, state.season).length) : list;
   return list.map((r, i) => ({ r, i, s: scores.get(r) || 0 })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.r);
 }
@@ -764,7 +766,8 @@ function renderGrid(keep){
     + (_dietLabel ? ` ${_dietLabel}` : '')
     + (state.fav?' en favoris':'') + (state.season ? ` de saison ${enMois(state.season)}` : '')
     + (_gCov ? ` · ${_gCov.size} avec des produits en stock, en tête` : '')
-    + (rateSort ? ' · les mieux notées en tête' : '');
+    + (rateSort ? ' · les mieux notées en tête' : '')
+    + (!rateSort && !stockSort && !state.q && !state.season && _gList.some(r => inSeason(r, monthNow())) ? ' · 🌿 de saison en tête' : '');
   if(_gObs){ _gObs.disconnect(); _gObs=null; }
   const y = window.scrollY;
   elGrid.innerHTML = '';
@@ -3693,10 +3696,10 @@ function savePanierVegs(){ localStorage.setItem('panierVegs', JSON.stringify(pan
 function openPanier(){
   document.getElementById('panier').hidden = false;
   document.body.style.overflow = 'hidden';
+  panierMonth = monthNow(); panierShown = 40;
   renderPanierChips();
   renderPanierGrid();
-  const inp = document.getElementById('panier-input');
-  if (inp) setTimeout(()=> inp.focus(), 80);
+  document.getElementById('panier').scrollTop = 0;
 }
 function closePanier(){ document.getElementById('panier').hidden = true; document.body.style.overflow = ''; }
 
@@ -3727,80 +3730,71 @@ function removePanierVeg(idx){
   savePanierVegs(); updatePanierBtn(); renderPanierChips(); renderPanierGrid();
 }
 
+/* Les légumes du mois sont là d'office (calendrier de season.js) ; on peut en retirer, en ajouter,
+   ou regarder un autre mois. panierVegs = ce que j'ai ajouté moi-même ; panierOff = retirés, pour le mois en cours. */
+let panierMonth = monthNow(), panierShown = 40;
+let panierOff = JSON.parse(localStorage.getItem('panierOff') || '{}');   // { m: mois, l: [légumes retirés] }
+const panierOffList = () => panierOff.m === panierMonth ? panierOff.l : [];
+function setPanierOff(l){ panierOff = { m: panierMonth, l }; try { localStorage.setItem('panierOff', JSON.stringify(panierOff)); } catch(e){} }
+function panierAuto(){ const off = panierOffList(); return seasonVeg(panierMonth).filter(k => !off.includes(k) && !panierVegs.some(v => norm(v) === k)); }
 function renderPanierChips(){
-  const el = document.getElementById('panier-chips');
-  if (!el) return;
-  el.innerHTML = panierVegs.map((v, i)=>
-    `<button class="panier-chip" data-pidx="${i}">🥦 ${esc(v)} <span class="panier-chip-x">✕</span></button>`
-  ).join('');
-  el.querySelectorAll('.panier-chip').forEach(btn=>{
-    btn.addEventListener('click', ()=> removePanierVeg(parseInt(btn.dataset.pidx)));
-  });
-}
-
-const PANIER_SEASONS = {
-  '🌱 Printemps': ['asperge','artichaut','petit pois','épinard','radis','blette','laitue','fève','oignon nouveau'],
-  '🌞 Été':       ['tomate','courgette','aubergine','poivron','concombre','haricot vert','maïs','fenouil','betterave'],
-  '🍂 Automne':   ['courge','potiron','champignon','poireau','chou-fleur','brocoli','navet','panais','châtaigne'],
-  '❄️ Hiver':     ['carotte','pomme de terre','céleri','chou','endive','navet','topinambour','mâche','poireau'],
-};
-function addPanierSeason(label){
-  const veg = PANIER_SEASONS[label] || [];
-  let added = false;
-  for(const v of veg){ const n=norm(v); if(!panierVegs.some(x=>norm(x)===n)){ panierVegs.push(v); added=true; } }
-  if(added){ savePanierVegs(); updatePanierBtn(); renderPanierChips(); renderPanierGrid(); }
+  const el = document.getElementById('panier-chips'); if (!el) return;
+  const off = panierOffList().length;
+  document.getElementById('panier-month').innerHTML = MONTHS.map((x, i) => `<option value="${i + 1}"${panierMonth === i + 1 ? ' selected' : ''}>${cap(x)}</option>`).join('');
+  el.innerHTML = panierVegs.map((v, i)=> `<button class="panier-chip mine" data-pidx="${i}" aria-label="Retirer ${esc(v)}">🧺 ${esc(v)} <span class="panier-chip-x">✕</span></button>`).join('')
+    + panierAuto().map(k => `<button class="panier-chip" data-k="${esc(k)}" aria-label="Retirer ${esc(seasonName(k))}">${esc(cap(seasonName(k)))} <span class="panier-chip-x">✕</span></button>`).join('')
+    + (off ? `<button class="panier-chip back" id="panier-restore">↺ Remettre ${off > 1 ? `les ${off} retirés` : 'le légume retiré'}</button>` : '');
+  el.querySelectorAll('[data-pidx]').forEach(btn=> btn.addEventListener('click', ()=> removePanierVeg(parseInt(btn.dataset.pidx))));
+  const redo = l => { setPanierOff(l); renderPanierChips(); renderPanierGrid(); };
+  el.querySelectorAll('[data-k]').forEach(btn=> btn.addEventListener('click', ()=> redo([...panierOffList(), btn.dataset.k])));
+  const rs = el.querySelector('#panier-restore'); if (rs) rs.addEventListener('click', ()=> redo([]));
 }
 
 function vegWords(v){ return norm(v).split(/\s+/).filter(w=>w.length>=4); }
 
-function scorePanier(r, vegWordsList){
-  const corpus = norm((r.ing||[]).join(' ') + ' ' + (r.t||''));
-  const matched = panierVegs.filter((_,i)=> vegWordsList[i].some(w=> corpus.includes(w)));
-  return { matched, pct: matched.length / panierVegs.length };
+/* Mes légumes d'abord, puis les recettes qui utilisent le plus de légumes du mois. Une recette avec un
+   légume hors saison n'est proposée que si elle utilise un légume que j'ai ajouté. */
+function panierPicks(){
+  const auto = panierAuto(), words = panierVegs.map(vegWords), out = [];
+  for (const r of ALL){
+    if (/\b(guide|technique)\b/.test(norm(r.cat || ''))) continue;
+    const corpus = panierVegs.length ? norm((r.ing || []).join(' ')) : '';
+    const mine = panierVegs.filter((_, i) => words[i].some(w => corpus.includes(w)));
+    const f = freshOf(r), veg = auto.filter(k => f.includes(k)), main = veg.filter(k => !SEASON_BASIC.has(k));
+    const late = outOfSeason(r, panierMonth).length;
+    if (!mine.length && (!main.length || late)) continue;
+    out.push({ r, mine, veg, s: mine.length * 10 + Math.min(main.length, 4) * 1.5 + ratingScore(r) + (isRealPhoto(r) ? 0.5 : 0) - late - backSeat(r) * 3 });
+  }
+  return out.sort((a, b) => b.s - a.s);
 }
-
 function renderPanierGrid(){
   const el = document.getElementById('panier-grid');
   if (!el) return;
-  if (!panierVegs.length){
-    el.innerHTML = '<div class="panier-empty">Ajoute des légumes de ton panier ci-dessus pour voir les recettes adaptées.<br><br>🥕 carotte · 🥦 brocoli · 🍅 tomate …</div>';
+  const all = panierPicks();
+  if (!all.length){
+    el.innerHTML = '<div class="panier-empty">Aucune recette avec ces légumes.<br>Remets un légume ou choisis un autre mois.</div>';
     return;
   }
-  const vegWordsList = panierVegs.map(v=> vegWords(v));
-  const scored = ALL
-    .map(r=>{ const s = scorePanier(r, vegWordsList); return { r, ...s }; })
-    .filter(x=> x.matched.length > 0)
-    .sort((a,b)=> b.pct - a.pct || b.matched.length - a.matched.length);
-  if (!scored.length){
-    el.innerHTML = '<div class="panier-empty">Aucune recette trouvée avec ces légumes.<br>Essaie des noms plus génériques (ex : "tomate" plutôt que "tomates cerises").</div>';
-    return;
-  }
-  const tier = (pct)=> pct >= 0.5 ? 'high' : pct >= 0.25 ? 'mid' : 'low';
   el.innerHTML = `
-    <div class="panier-results-header">${scored.length} recette${scored.length>1?'s':''} trouvée${scored.length>1?'s':''}</div>
-    <div class="panier-rcards">${scored.map(({r, matched, pct})=>{
+    <div class="panier-results-header">${all.length} recette${all.length>1?'s':''} avec ${panierVegs.length ? 'tes légumes et ' : ''}les légumes de saison ${enMois(panierMonth)}</div>
+    <div class="panier-rcards">${all.slice(0, panierShown).map(({r, mine, veg})=>{
       const img = r.img
-        ? `<img class="thumb" src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.parentElement.innerHTML='<div class=ph>🍲</div>'">`
+        ? `<img class="thumb" src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=ph>🍲</div>'">`
         : `<div class="ph">🍲</div>`;
-      const t = tier(pct);
-      const pctPx = Math.round(pct*100);
-      const badges = matched.slice(0,4).map(m=> `<span class="panier-veg-badge">${esc(m)}</span>`).join('');
-      const more = matched.length > 4 ? `<span class="panier-veg-badge">+${matched.length-4}</span>` : '';
+      const names = [...mine.map(m => '🧺 ' + m), ...veg.map(k => '🌿 ' + seasonName(k))];
       return `<div class="panier-rcard" data-pid="${esc(String(r.id))}">
         ${img}
         <div class="info">
           <div class="rt">${esc(r.t)}</div>
-          <div class="panier-score">
-            <div class="panier-score-bar"><div class="panier-score-fill ${t}" style="width:${pctPx}%"></div></div>
-            <span class="panier-score-label ${t}">${matched.length}/${panierVegs.length} · ${pctPx}%</span>
-          </div>
-          <div class="panier-veg-badges">${badges}${more}</div>
+          <div class="panier-veg-badges">${names.slice(0,5).map(m=> `<span class="panier-veg-badge">${esc(m)}</span>`).join('')}${names.length > 5 ? `<span class="panier-veg-badge">+${names.length-5}</span>` : ''}</div>
         </div>
       </div>`;
-    }).join('')}</div>`;
+    }).join('')}</div>${all.length > panierShown ? '<button class="all-toggle" id="panier-more">Voir plus de recettes</button>' : ''}`;
   el.querySelectorAll('.panier-rcard').forEach(card=>{
     card.addEventListener('click', ()=>{ closePanier(); openDetail(card.dataset.pid); });
   });
+  const more = el.querySelector('#panier-more');
+  if (more) more.addEventListener('click', ()=>{ const p = document.getElementById('panier'), y = p.scrollTop; panierShown += 40; renderPanierGrid(); p.scrollTop = y; });
 }
 
 /* ---------- planning semaine ---------- */
@@ -4220,13 +4214,11 @@ async function init(){
   document.getElementById('inv-open').addEventListener('click', openInventory);
   document.getElementById('panier-back').addEventListener('click', closePanier);
   document.getElementById('panier-clear').addEventListener('click', ()=>{
-    panierVegs = []; savePanierVegs(); updatePanierBtn(); renderPanierChips(); renderPanierGrid();
+    panierVegs = []; setPanierOff([]); savePanierVegs(); updatePanierBtn(); renderPanierChips(); renderPanierGrid();
   });
   document.getElementById('panier-add').addEventListener('click', addPanierVeg);
   document.getElementById('panier-input').addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ e.preventDefault(); addPanierVeg(); } });
-  document.querySelectorAll('.panier-season-btn').forEach(btn=>{
-    btn.addEventListener('click', ()=> addPanierSeason(btn.dataset.season));
-  });
+  document.getElementById('panier-month').addEventListener('change', e=>{ panierMonth = +e.target.value; panierShown = 40; renderPanierChips(); renderPanierGrid(); });
   updatePanierBtn();
   document.getElementById('plan-back').addEventListener('click', closePlan);
   document.getElementById('plan-prev').addEventListener('click', ()=>{

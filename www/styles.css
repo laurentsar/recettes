@@ -478,11 +478,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .batch-sel-header{padding:8px 14px 2px;display:flex;align-items:center}
 .batch-sel-count{font-size:.85em;font-weight:700;color:var(--accent)}
 
-/* === panier : saisons === */
-.panier-seasons{flex:0 0 auto;display:flex;gap:6px;padding:6px 14px 10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.panier-seasons::-webkit-scrollbar{display:none}
-.panier-season-btn{flex:0 0 auto;padding:7px 13px;border-radius:999px;border:1px solid #4d8c25;background:rgba(124,179,66,.12);color:#cde8a6;font-size:.85em;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .15s}
-.panier-season-btn:active{background:rgba(124,179,66,.3)}
 
 /* === planning semaine === */
 .plan-panel{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column}
@@ -1128,3 +1123,10 @@ body:not([data-nav=home]):not([data-nav=recipes]) #hero,body:not([data-nav=home]
 .plan-pick-name small{display:block;font-weight:500;color:#a8cf7a;margin-top:2px}.plan-pick-name small.late{color:var(--muted)}
 .plan-fill{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px 4px}.plan-fill b{grid-column:1/-1;font-size:.9em}.plan-fill .plan-gaspi-btn{margin:0;min-height:46px}
 .plan-picker-grid{grid-auto-rows:max-content}.plan-pick-name{display:block;-webkit-line-clamp:none}.plan-picker-close{width:44px;height:44px}
+/* ===== v4.37 : légumes de saison automatiques ===== */
+.panier-month{display:flex;align-items:center;gap:8px;padding:12px 14px 0;font-weight:700}
+.panier-month select{min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.panier-chip{min-height:40px}.panier-chip.mine{background:rgba(224,122,63,.2);border-color:var(--accent);color:var(--text)}.panier-chip.back{background:none;border-style:dashed}
+.panier-panel{display:block;overflow-y:auto}.panier-panel .panier-head{position:sticky;top:0;z-index:2}.panier-panel .panier-scroll{overflow:visible}
+.panier-input-row{background:none;border:none}#panier-input{min-width:0}.panier-chips-row{gap:6px;padding:4px 14px 8px}.panier-chip{padding:6px 9px 6px 12px}
+#panier-more{width:calc(100% - 28px);margin:0 14px 24px;justify-content:center}

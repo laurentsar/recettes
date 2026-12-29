@@ -20,7 +20,7 @@ const _notFresh = /\b(boites?|conserves?|bocal|bocaux|surgele\w*|congele\w*|sec|
 const SEASON_BASIC = new Set(['oignon', 'ail', 'echalote', 'citron', 'carotte', 'champignon', 'salade', 'laitue']);
 // … et ceux-ci ne rendent jamais une recette « hors saison ».
 const SEASON_ALWAYS = new Set([...SEASON_BASIC, 'noix', 'noisette', 'chataigne', 'mais']);
-const SEASON_ALL = [...new Set(Object.values(SEASON).flat())].map(k => ({ k, re: new RegExp(
+const SEASON_ALL = [...new Set(Object.values(SEASON).flat())].map(k => ({ k, w: k.split(/[\s-]/)[0], re: new RegExp(
   k === 'chou' ? '\\bchoux?\\b(?![\\s-]*(?:fleur|rave))' :
   k === 'cerise' ? '(?<!tomates?[\\s-])\\bcerises?\\b' :
   k === 'orange' ? '(?<!(?:poivrons?|carottes?|cheddar)(?: \\S+)? )\\boranges?\\b' :
@@ -29,11 +29,14 @@ const SEASON_ALL = [...new Set(Object.values(SEASON).flat())].map(k => ({ k, re:
   '\\b' + k.split(/[\s-]+/).map(w => w + '[sx]?').join('[\\s-]+') + '\\b') }));
 const SEASON_NAMES = { epinard: 'épinard', chataigne: 'châtaigne', mache: 'mâche', feve: 'fève', peche: 'pêche', mais: 'maïs', mure: 'mûre', clementine: 'clémentine' };
 const seasonName = k => SEASON_NAMES[k] || k;
+// Tri rapide : la plupart des lignes (farine, beurre, viande…) ne citent aucun fruit ni légume.
+const _maybeFresh = new RegExp(SEASON_ALL.map(x => x.k.split(/[\s-]/)[0]).join('|'));
 function freshInText(txt){
-  const out = [];
+  const out = [], low = norm(txt);
+  if (!_maybeFresh.test(low)) return out;
   for (const p of splitIngLine(txt)){
     const t = stripPdt(norm(p).replace(/[’']/g, ' ')); if (_notFresh.test(t)) continue;
-    SEASON_ALL.forEach(x => { if (!out.includes(x.k) && x.re.test(t)) out.push(x.k); });
+    SEASON_ALL.forEach(x => { if (t.includes(x.w) && !out.includes(x.k) && x.re.test(t)) out.push(x.k); });
   }
   return out;
 }
@@ -95,3 +98,8 @@ function fillSeasonWeek(){
     picks.map(p => `${p.r.t} — ${seasonList(seasonStars(p.r, monthOfKey(p.dk)))}`),
     () => { mealPlan = JSON.parse(before); saveMealPlan(); renderPlanWeek(); toast('Planning restauré'); });
 }
+
+// Légumes du mois (sans les fruits, ni l'ail et l'oignon qui vont partout).
+const _notVeg = new Set(['oignon', 'ail', 'echalote', 'citron', 'pomme', 'poire', 'orange', 'clementine', 'mandarine', 'kiwi', 'rhubarbe', 'fraise', 'cerise', 'abricot', 'framboise', 'groseille', 'melon', 'peche',
+  'nectarine', 'cassis', 'myrtille', 'prune', 'mure', 'pasteque', 'figue', 'mirabelle', 'raisin', 'coing', 'chataigne', 'noix', 'noisette']);
+const seasonVeg = m => (SEASON[m] || []).filter(k => !_notVeg.has(k)).sort((a, b) => SEASON_BASIC.has(a) - SEASON_BASIC.has(b));
