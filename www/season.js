@@ -98,9 +98,11 @@ function seasonFeed(pool){
     .sort((a, b) => b.s - a.s).slice(0, 15).map(x => x.r);
 }
 /* Planning : dîners de saison pour les soirs libres, selon le mois de chaque soir. */
-function seasonDinners(days){
+// prior : plats déjà retenus (à varier) ; ban : plats déjà refusés.
+function seasonDinners(days, prior = [], ban = new Set()){
   const used = new Set(Object.values(mealPlan).flatMap(s => Object.values(s)).map(String)), fams = new Set(), seen = new Map(), out = [];
-  const pool = ALL.filter(r => homeEligible(r) && !PLAN_SKIP.test(norm(r.cat || '')) && catList(r).includes('Plat') && !catList(r).some(c => /^(Entrée|Apéritif|Accompagnement|Sauce|Petit-déjeuner|Dessert)$/.test(c)) && !/mimosa|tzatziki|houmous|\bdips?\b/.test(norm(r.t)) && !qkSweet(r) && !used.has(String(r.id)));
+  const pool = ALL.filter(r => homeEligible(r) && !PLAN_SKIP.test(norm(r.cat || '')) && catList(r).includes('Plat') && !catList(r).some(c => /^(Entrée|Apéritif|Accompagnement|Sauce|Petit-déjeuner|Dessert)$/.test(c)) && !/mimosa|tzatziki|houmous|\bdips?\b/.test(norm(r.t)) && !qkSweet(r) && !used.has(String(r.id)) && !ban.has(String(r.id)));
+  prior.forEach(r => { used.add(String(r.id)); const f = FAMS.get(String(r.id)); if (f) fams.add(f); seasonStars(r, monthOfKey(days[0])).forEach(k => seen.set(k, (seen.get(k) || 0) + 1)); });
   for (const dk of days){
     const m = monthOfKey(dk), wd = new Date(dk + 'T12:00').getDay(), max = wd === 0 || wd === 6 ? 180 : 60;
     let best = null, bs = -Infinity;

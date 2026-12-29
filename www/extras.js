@@ -972,9 +972,10 @@ function renderTri(){
           <div class="qi-meta">${[t ? '⏱️ ' + fmtMin(t) : '', (r.ing || []).length + ' ingr.', esc(catList(r).slice(0, 3).join(' · '))].filter(Boolean).join(' · ')}</div>
           ${marks.length ? `<div class="tri-marks">${marks.map(m => `<span>${m}</span>`).join('')}</div>` : ''}
           <div class="qi-hint">Touche la carte pour voir la recette</div></div></div>
-        <div class="tri-acts"><button class="tri-hide">🙈 Masquer</button><button class="tri-later">Plus tard</button><button class="tri-keep">👍 Garder</button></div>`
+        <div class="tri-acts"><button class="tri-hide">🙈 Masquer</button><button class="tri-later">Plus tard</button><button class="tri-keep">👍 Garder</button></div>
+        <button class="tri-swap">🔁 Remplacer par une recette avec source</button>`
       : `<div class="qi-empty">${tri.kind ? 'Plus rien à trier dans cette catégorie.' : '🎉 Tout est trié !'}</div>`) +
-      (tri.last ? `<button class="tri-undo">↩ Annuler : « ${esc(tri.last.r.t)} » ${tri.last.st === 'hidden' ? 'masquée' : 'gardée'}</button>` : '') +
+      (tri.last ? `<button class="tri-undo">↩ Annuler : « ${esc(tri.last.r.t)} » ${tri.last.by ? 'remplacée' : tri.last.st === 'hidden' ? 'masquée' : 'gardée'}</button>` : '') +
       `<div class="dup-help">Ces recettes sont dans l'appli sans page d'origine connue. Rien n'est effacé : une recette masquée se rétablit dans l'onglet « Masquées ».</div>`;
   } else {
     const list = by[tri.tab];
@@ -991,7 +992,8 @@ function renderTri(){
   const act = (st)=> { const r = tri.cur; triSet(r, st); tri.last = { r, st }; renderTri(); };
   on('.tri-hide', () => act('hidden'));
   on('.tri-keep', () => act('kept'));
+  on('.tri-swap', () => { const r = tri.cur; openReplace(r, (c, undo) => { tri.last = { r, st: 'hidden', by: c, undo }; toast(`🔁 Remplacée par « ${c.t} »`); renderTri(); }); });
   on('.tri-later', () => { tri.skip.add(String(tri.cur.id)); renderTri(); });
-  on('.tri-undo', () => { const r = tri.last.r; triSet(r, 'todo'); tri.last = null; tri.all = [r, ...tri.all.filter(x => x !== r)]; tri.skip.delete(String(r.id)); renderTri(); });
+  on('.tri-undo', () => { const r = tri.last.r; if (tri.last.undo) tri.last.undo(); triSet(r, 'todo'); tri.last = null; tri.all = [r, ...tri.all.filter(x => x !== r)]; tri.skip.delete(String(r.id)); renderTri(); });
   on('.tri-back', b => { const r = tri.all.find(x => String(x.id) === b.dataset.id); triSet(r, 'todo'); tri.last = null; toast(tri.tab === 'hidden' ? '↺ Recette rétablie' : '↺ De nouveau à trier'); renderTri(); });
 }

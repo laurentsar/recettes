@@ -59,6 +59,7 @@ function initNav(){
   on('home-stock', goWithStocks);
   on('home-batch', openBatch);
   on('home-panier', openPanier);
+  on('home-week', () => { planWeekOffset = 0; openWeek(); });
   on('quick-btn', () => openQuick());
   on('scroll-btn', openScroll);
   on('season-btn', () => { state.season = monthNow(); renderChips(); renderGrid(); });

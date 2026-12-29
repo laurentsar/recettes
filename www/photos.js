@@ -37,17 +37,24 @@ async function shrinkPhoto(blob, max = 900){
     return out && out.size < blob.size ? out : blob;
   } catch(e){ return null; }                 // pas une image lisible
 }
+// Photos que le site ne sert plus (404/410 ou page à la place de l'image) : url → date du constat.
+let photoBad = (() => { try { return JSON.parse(localStorage.getItem('photoBad') || '{}'); } catch(e){ return {}; } })();
+const savePhotoBad = () => { try { localStorage.setItem('photoBad', JSON.stringify(photoBad)); } catch(e){} };
+const badPhotos = () => ALL.filter(r => isRemoteImg(r.img) && photoBad[absUrl(r.img)]);
 async function fetchPhoto(url){
+  let gone = false;
   for (const u of new Set([url, _httpOrig.get(url)].filter(Boolean))){
     try {
       const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 20000);
       const res = await fetch(u, { signal: ctl.signal }); clearTimeout(to);
+      if (res.status === 404 || res.status === 410) gone = true;
       if (!res.ok) continue;
       const b = await res.blob(), img = b.size > 500 ? await shrinkPhoto(b) : null;
       if (img) return img;
+      if (/^text\/html/.test(res.headers.get('content-type') || '')) gone = true;
     } catch(e){}
   }
-  return null;
+  return gone ? 'gone' : null;
 }
 let _phRun = null;
 async function downloadPhotos(list, onStep){
@@ -62,7 +69,9 @@ async function downloadPhotos(list, onStep){
   const next = async () => {
     while (urls.length && !run.stop){
       const u = urls.shift(), b = await fetchPhoto(u);
-      if (b){
+      if (b === 'gone'){ photoBad[u] = Date.now(); st.ko++; }
+      else if (b){
+        delete photoBad[u];
         try { await cache.put(u, new Response(b, { headers: { 'Content-Type': b.type || 'image/jpeg' } })); st.ok++; }
         catch(e){ run.stop = true; st.full = true; }
       } else st.ko++;
@@ -70,8 +79,19 @@ async function downloadPhotos(list, onStep){
     }
   };
   await Promise.all([next(), next(), next(), next()]);
-  st.stopped = run.stop; _phRun = null; return st;
+  savePhotoBad(); st.stopped = run.stop; _phRun = null; return st;
 }
+/* Téléchargement automatique, au choix : seulement si Android dit « Wi-Fi », et on s'arrête si on le perd. */
+const autoPhotos = () => localStorage.getItem('photoAuto') === '1';
+const onWifi = () => !!navigator.connection && navigator.connection.type === 'wifi' && !navigator.connection.saveData;
+async function autoPhotoRun(){
+  if (!autoPhotos() || !onWifi() || _phRun || !('caches' in window)) return;
+  const week = Date.now() - 7 * 864e5;                       // une photo disparue n'est retentée qu'au bout d'une semaine
+  await downloadPhotos(ALL.filter(r => isRemoteImg(r.img) && !(photoBad[absUrl(r.img)] > week)), () => { if (_phRun && !onWifi()) _phRun.stop = true; });
+  if (!document.getElementById('settings').hidden) renderPhotoPanel();
+}
+setTimeout(autoPhotoRun, 20000);
+if (navigator.connection && navigator.connection.addEventListener) navigator.connection.addEventListener('change', () => setTimeout(autoPhotoRun, 5000));
 function plannedRecipes(){
   const today = dateKey(new Date());
   return Object.entries(mealPlan).filter(([d]) => d >= today).flatMap(([, s]) => [s.lunch, s.dinner]).filter(Boolean).map(recipeById).filter(Boolean);
@@ -81,15 +101,19 @@ async function renderPhotoPanel(msg){
   if (!('caches' in window)){ el.innerHTML = '<p class="settings-note">Non disponible sur cet appareil.</p>'; return; }
   const all = ALL.filter(r => isRemoteImg(r.img)), n = await photoCount();
   const mine = [...new Set([...ALL.filter(r => favs.has(r.id)), ...plannedRecipes()])].filter(r => isRemoteImg(r.img));
+  const bad = badPhotos();
   el.innerHTML = `<p class="settings-note"><strong>${n}</strong> photo${n > 1 ? 's' : ''} sur ${all.length} déjà sur ce téléphone.</p>
     ${mine.length ? `<button class="settings-check-update-btn" data-ph="mine">⬇️ Favoris et planning (${mine.length})</button>` : ''}
     <button class="settings-check-update-btn" data-ph="all">⬇️ Toutes les photos (≈ ${Math.max(1, Math.round((all.length - n) * 0.09))} Mo)</button>
+    <label class="ph-auto"><input type="checkbox" id="ph-auto"${autoPhotos() ? ' checked' : ''}> Compléter toute seule quand le téléphone est en Wi-Fi</label>
+    ${bad.length ? `<details class="ph-bad"><summary>⚠️ ${bad.length} photo${bad.length > 1 ? 's' : ''} disparue${bad.length > 1 ? 's' : ''} du site d’origine</summary><p class="settings-note">Touche une recette pour lui mettre ta photo ou en chercher une autre.</p>${bad.map(r => `<button data-bad="${esc(String(r.id))}">${esc(r.t)}</button>`).join('')}</details>` : ''}
     <button class="settings-check-update-btn" data-ph="stop" hidden>⏹ Arrêter</button>
     <div class="settings-note" id="photo-status" role="status">${msg || ''}</div>`;
   const status = el.querySelector('#photo-status'), stop = el.querySelector('[data-ph=stop]');
   const go = async (list) => {
     el.querySelectorAll('[data-ph]').forEach(b => b.hidden = b !== stop);
     stop.hidden = false;
+    if (_phRun){ _phRun.stop = true; status.textContent = 'Un instant…'; while (_phRun) await new Promise(ok => setTimeout(ok, 200)); }   // le téléchargement automatique laisse la place
     const st = await downloadPhotos(list, s => { status.textContent = s.total ? `Téléchargement… ${s.done} / ${s.total}` : 'Tout est déjà là ✓'; });
     if (!st) return;
     renderPhotoPanel(st.full ? 'Plus assez de place sur le téléphone : téléchargement arrêté.'
@@ -98,6 +122,8 @@ async function renderPhotoPanel(msg){
   };
   const m = el.querySelector('[data-ph=mine]'); if (m) m.onclick = () => go(mine);
   el.querySelector('[data-ph=all]').onclick = () => go(all);
+  el.querySelector('#ph-auto').onchange = e => { try { localStorage.setItem('photoAuto', e.target.checked ? '1' : '0'); } catch(x){} if (e.target.checked) autoPhotoRun(); };
+  el.querySelectorAll('[data-bad]').forEach(b => { b.onclick = () => { closeSettings(); openDetail(b.dataset.bad); }; });
   stop.onclick = () => { if (_phRun) _phRun.stop = true; };
 }
 

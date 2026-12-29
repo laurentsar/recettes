@@ -429,7 +429,27 @@
       "id": "espagne:017",
       "url": "https://www.themediterraneandish.com/spanish-garlic-chicken-pollo-al-ajillo/",
       "img": "img/photos/espagne-017.jpg",
-      "desc": "Poulet à l'ail en sauce dorée, plat populaire de toute l'Espagne.\n\n📷 Photo : Tamorlan — CC BY-SA 3.0, Wikimedia Commons"
+      "desc": "Poulet à l'ail en sauce dorée, plat populaire de toute l'Espagne.\n\n📌 Recette The Mediterranean Dish, traduite de l'anglais, notée 4,8/5 sur 10 avis (décembre 2026).\n\n📷 Photo : Tamorlan — CC BY-SA 3.0, Wikimedia Commons",
+      "min": 35,
+      "serv": "6 personnes",
+      "ing": [
+        "910 g de hauts de cuisse de poulet désossés, sans peau",
+        "1 c. à c. de sel",
+        "¼ c. à c. de poivre noir du moulin",
+        "60 g de farine",
+        "60 ml d'huile d'olive vierge extra",
+        "10 gousses d'ail pelées et finement émincées",
+        "240 ml de vin blanc sec",
+        "1 feuille de laurier",
+        "1 petit bouquet de thym frais",
+        "15 g de persil haché (¼ de tasse), pour servir"
+      ],
+      "steps": [
+        "Séchez le poulet, salez et poivrez-le de tous les côtés. Farinez légèrement les deux faces et secouez l'excédent.",
+        "Dans une grande poêle à fond épais, faites chauffer l'huile d'olive sur feu moyen-vif, sans la faire fumer. Faites dorer le poulet environ 4 minutes par face, en plusieurs fois si nécessaire.",
+        "Ajoutez l'ail et laissez cuire environ 1 minute. Versez le vin et grattez les sucs à la cuillère en bois. Ajoutez le laurier et le thym. Dès l'ébullition, baissez sur feu doux, couvrez et laissez cuire 10 minutes.",
+        "Découvrez, remontez sur feu moyen-vif et laissez réduire la sauce de moitié, environ 5 minutes. Hors du feu, retirez le laurier et le thym. Parsemez de persil et servez nappé de sauce."
+      ]
     },
     {
       "id": "espagne:023",
@@ -3986,7 +4006,34 @@
     },
     {
       "id": "dropbox:-856383941",
-      "t": "Caponata, la vraie !"
+      "t": "Caponata, la vraie !",
+      "steps": [
+        "Mettre à gonfler les raisins de Corinthe dans un peu d'eau très chaude",
+        "Monder les tomates comme indiqué en cliquant ici",
+        "Tailler les tomates en quartiers, à l'aide d'un petit couteau, ôter la partie centrale avec les pépins",
+        "Tailler la pulpe en petits dés, réserver",
+        "Ciseler les oignons (environ 1 cm de section), comme indiqué en cliquant ici",
+        "Tailler le céleri de la même taille que les oignons",
+        "Remarque : Mon céleri n'est pas très joli, c'est parce que j'en achète un pied de temps en temps que je portionne et que je conserve au congélateur",
+        "Sauter les oignons avec une partie de l'huile d'olive, jusqu'à coloration",
+        "Ajouter les tomates et le céleri branche",
+        "Ajouter le sucre semoule et les pignons",
+        "Ajouter les câpres et les olives",
+        "Ajouter le vinaigre",
+        "Egoutter et ajouter les raisins de Corinthe",
+        "Mélanger et cuire à feu très doux pendant 10 minutes environ en remuant fréquemment",
+        "Tailler les aubergines en tranches d'un cm d'épaisseur",
+        "Tailler les tranches en bâtonnets d'un cm de largeur",
+        "Puis tailler les bâtonnets en cubes d'un cm de section",
+        "Sauter les aubergines avec le restant d'huile d'olive, jusqu'à coloration",
+        "Les égoutter dans une passoire",
+        "Remarques : Dans la recette originale, les dés d'aubergine sont mis à dégorger avec du gros sel, c'est quelque chose que je ne fais jamais, je ne vois pas trop ce que cela peut apporter",
+        "Ce n'est pas spécifié d'égoutter les aubergines après cuisson mais je préfère car cela permet d'enlever un peu d'huile",
+        "Ici j'ai sauté les aubergines en deux fois, mais on peut aussi utiliser deux poêles simultanément",
+        "Ajouter les aubergines sautées à la préparation oignons, tomates, céleri... et mélanger",
+        "Cuire à feu très doux pendant 10 minutes environ en remuant fréquemment",
+        "Décorer avec le basilic et servir très chaud comme le conseille \"La cuillère\" ou bien froid"
+      ]
     },
     {
       "id": "dropbox:-556517079",
@@ -4708,7 +4755,25 @@
     {
       "id": "dropbox:c2e25678-f617-4e48-a88f-4f9d5da03080",
       "cat": "Plat, Poisson",
-      "serv": 4
+      "serv": "6 personnes",
+      "ing": [
+        "1 pâte brisée allégée",
+        "180 g de fromage frais 0 %",
+        "15 cl de crème fraîche à 4 % de MG",
+        "Tranches de saumon fumé",
+        "Paprika",
+        "Persil",
+        "Romarin",
+        "Thym séché",
+        "1 citron",
+        "Sel, poivre"
+      ],
+      "steps": [
+        "Piquez la pâte brisée avec une fourchette. Faites-la cuire 20 minutes à 200 °C sans préchauffer le four.",
+        "Mélangez le fromage frais, la crème, le poivre, le paprika et le persil. Écrasez la préparation à la fourchette.",
+        "Étalez la crème obtenue sur la pâte. Disposez les tranches de saumon par-dessus.",
+        "Saupoudrez d'un peu de romarin, puis déposez quelques quartiers de citron et quelques branches de thym séché."
+      ]
     },
     {
       "id": "dropbox:1670248608",
@@ -40483,6 +40548,1947 @@
       "img": "https://static.750g.com/images/1200-675/6fedec5148d2634c5fa0e84ab549658c/2018-10-29-2-.jpg",
       "url": "https://www.750g.com/rillettes-vegetariennes-aux-champignons-r204716.htm",
       "vid": ""
+    },
+    {
+      "id": "printemps:001",
+      "t": "Velouté d'asperges vertes maison",
+      "cat": "Soupe, Entrée, Velouté",
+      "desc": "📌 Recette 750g de Pauline, notée 4,8/5 sur 181 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "800 g d'asperges vertes",
+        "2 échalotes",
+        "50 cl de bouillon de légumes",
+        "2 c. à s. de crème épaisse",
+        "2 c. à s. d'huile d'olive",
+        "Noix de beurre",
+        "Noix de muscade rapée",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Couper les asperges en morceaux.",
+        "Conserver quelques pointes pour la décoration.",
+        "Peler puis émincer l'échalote.",
+        "La faire revenir dans une cocotte avec un filet d'huile d'olive.",
+        "Ajouter les morceaux d'asperges.",
+        "Faire revenir 2 à 3 minutes.",
+        "Verser le bouillon de légumes.",
+        "Laisser cuire une vingtaine de minutes à petits bouillons.",
+        "Mixer.",
+        "Ajouter la crème liquide.",
+        "Ajouter une pointe de noix de muscade.",
+        "Mixer.",
+        "Rectifier l'assaisonnement.",
+        "Verser dans des assiettes creuses.",
+        "Servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/befdeff2f6a2970785e5b79239615f12/veloute-d-asperges-vertes-maison.jpg",
+      "url": "https://www.750g.com/veloute-dasperges-vertes-r83474.htm"
+    },
+    {
+      "id": "printemps:002",
+      "t": "Velouté d'asperges vertes, chantilly au saumon fumé",
+      "cat": "Soupe, Entrée, Velouté",
+      "desc": "📌 Recette 750g de Le gars astronomique, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 115,
+      "serv": "4 personnes",
+      "ing": [
+        "2 noix de beurre",
+        "2 échalotes",
+        "20 cl. de crème fraîche liquide",
+        "50 cl. de bouillon de volaille",
+        "25 asperges vertes",
+        "Sel",
+        "Poivre du moulin",
+        "quelques brins de ciboulette",
+        "4 tranches de saumon fumé",
+        "15 cl. de crème fraîche liquide bien fraîche"
+      ],
+      "steps": [
+        "Préparation du velouté froid : Couper la partie dure de la base des asperges. Déposer les asperges dans une casserole d'eau bouillante salée, puis les laisser blanchir pendant5 minutes environ. Égoutter les asperges, puis réserver. Couper les tiges de 17 asperges en tronçons de 1 cm. environ. Réserver 8 asperges pour la présentation. Dans une sauteuse faire fondre le beurre et faire revenir sans coloration pendant 2 à 3 minutes les échalotes hachées. Ajouter les tronçons d'asperges, puis les faire revenir dans le beurre 2 à 3 minutes en mélangeant de temps en temps. Verser le bouillon de volaille et cuire 10 à 15 minutes jusqu'à ce que les asperges soient tendres. Mixer le tout finement, puis ajouter la crème fraîche liquide. Mixer à nouveau et vérifier l'assaisonnement. Passer le contenu au chinois pour retirer les éventuels fibres d'asperges. Laisser refroidir, puis réserver pendant 2 heures 00 au frais.",
+        "Chantilly au saumon fumé : Monter la crème liquide entière bien froide en chantilly dans un récipient lui-même très froid. Ajouter la ciboulette ciselée et le poivre. Découper le saumon fumé en en petits morceaux (garder quelques lanières pour la décoration), puis ajouter dans la crème Chantilly. Saler, puis réserver au froid.",
+        "Dressage : Répartir le velouté d'asperge froid dans 4 coupes transparentes. Disposer deux pointes d'asperges réservées de part et autre de chaque coupe. Déposer une quenelle de chantilly au saumon fumé sur le velouté d'asperges. Décorer les coupes en déposant une lanière de saumon fumé et une pointe de ciboulette. Servir aussitôt."
+      ],
+      "img": "https://static.750g.com/images/1200-675/3ed9a9bc4a133db707783efe20af6dde/veloute-dasperges-vertes-and-chantilly-au-saumon-fume.png",
+      "url": "https://www.750g.com/veloute-dasperges-vertes-chantilly-au-saumon-fume-r43744.htm"
+    },
+    {
+      "id": "printemps:003",
+      "t": "Risotto aux asperges blanches",
+      "cat": "Plat, Riz & risotto",
+      "desc": "📌 Recette 750g de Chef Damien, notée 4,4/5 sur 50 avis (décembre 2026).",
+      "min": 30,
+      "serv": "2 personnes",
+      "ing": [
+        "200 g de riz",
+        "½ botte d'asperge",
+        "40 g de parmesan râpé",
+        "20 g de parmesan (copeaux)",
+        "1 oignon (petit)",
+        "1 filet d'huile d'olive",
+        "1 l de bouillon de légumes ou de volaille",
+        "10 cl de vin blanc sec",
+        "1 pincée de safran ou de curcuma",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Épluchez l'oignon.",
+        "Coupez-le en petits cubes.",
+        "Faites revenir à feu doux l'oignon dans un filet d'huile d'olive.",
+        "Épluchez les asperges et découpez les queues en fines lamelles.",
+        "Ajoutez les queues aux oignons avec le safran.",
+        "Laissez revenir quelques minutes.",
+        "Ajoutez le riz.",
+        "Faites-le revenir quelques minutes pour le nacrer.",
+        "Déglacez avec le vin blanc sec.",
+        "Laissez-le réduire de moitié.",
+        "Ajoutez progressivement le bouillon chaud en remuant de temps en temps.",
+        "Assaisonnez.",
+        "Lorsque le risotto est cuit 'al dente', ajoutez le parmesan.",
+        "Remuez énergiquement pour le rendre moelleux.",
+        "Sautez les pointes d'asperges avec un filet d'huile d'olive en les assaisonnant.",
+        "Dressez le risotto dans vos assiettes avec les pointes d'asperges dessus et quelques copeaux de parmesan."
+      ],
+      "img": "https://static.750g.com/images/1200-675/cf5817671ff300e5a44b08d7ba3f7e4b/risotto-aux-asperges-blanches.jpeg",
+      "url": "https://www.750g.com/risotto-aux-asperges-r72159.htm"
+    },
+    {
+      "id": "printemps:004",
+      "t": "Risotto aux asperges vertes et parmesan",
+      "cat": "Plat, Riz & risotto",
+      "desc": "📌 Recette 750g de Pascale Weeks, notée 5/5 sur 7 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "400 g de riz à risotto",
+        "1 oignon",
+        "2 bottes d'asperges vertes",
+        "15 cl de vin blanc sec",
+        "1,5 l de bouillon",
+        "50 g de parmesan râpé",
+        "40 g de copeaux de parmesan",
+        "25 g de beurre",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre du moulin"
+      ],
+      "steps": [
+        "Pelez puis ciselez l'oignon.",
+        "Retirez les écailles des asperges puis l'extrémité fibreuse.",
+        "Réservez les pointes et coupez le reste de la tige en rondelles d'1,5 cm.",
+        "Faites chauffer le bouillon.",
+        "Dans une sauteuse, faites chauffer 2 cuillères à soupe d’huile d’olive.",
+        "Ajoutez l’oignon.",
+        "Faites-le revenir pendant 8 minutes sur feu doux.",
+        "Ajoutez le riz, mélangez et faites cuire pendant quelques minutes, jusqu’à ce qu’il devienne translucide.",
+        "Ajoutez le vin blanc, mélangez et faites cuire jusqu’à ce qu’il soit absorbé.",
+        "Versez une louche de bouillon et mélangez.",
+        "Ajoutez les tronçons d'asperges.",
+        "Ajouter une seconde louche de bouillon.",
+        "Versez ainsi le bouillon petit à petit, jusqu’à ce que le riz soit cuit.",
+        "5 minutes avant la fin de la cuisson, faites chauffer une poêle avec une cuillère à soupe d'huile d'olive.",
+        "Faites sauter les pointes d'asperges en les gardant croquantes.",
+        "Ajoutez au risotto le beurre et le Parmesan râpé, salez, poivrez, et mélangez délicatement.",
+        "Couvrez.",
+        "Laissez reposer 2 minutes hors du feu.",
+        "Mélangez à nouveau.",
+        "Servez avec les copeaux de parmesan et les pointes d'asperges."
+      ],
+      "img": "https://static.750g.com/images/1200-675/215c50e854c6c5d3f3e6a30da86dae7f/adobestock-268923801.jpeg",
+      "url": "https://www.750g.com/risotto-aux-asperges-vertes-et-parmesan-r207486.htm"
+    },
+    {
+      "id": "printemps:005",
+      "t": "Risotto aux asperges vertes",
+      "cat": "Plat, Riz & risotto",
+      "desc": "📌 Recette 750g de Elisah du blog Aux plaisirs Culin'air de Marie, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 35,
+      "serv": "5 personnes",
+      "ing": [
+        "450 g de riz à risotto",
+        "125 g de mozzarella",
+        "50 g de parmesan",
+        "1 botte d'asperge verte",
+        "1 oignon rouge",
+        "100 cl de bouillon de boeuf ou bouillon de volaille",
+        "20 cl de jus de cuisson",
+        "10 cl de vin blanc"
+      ],
+      "steps": [
+        "Émincer l'oignon et le faire suer dans un filet d'huile d'olive. Couper 50g de queues d'asperges en rondelles puis les cuire avec l'oignon pendant 5 min à feu doux. Cuire le reste des asperges à la vapeur.",
+        "Ajouter le riz qui doit devenir translucide puis verser le vin blanc et le jus de cuisson des asperges. Lorsque le liquide est absorbé, verser 3 louches de bouillon, remuer et laisser absorber. Répéter l'opération jusqu'à la cuisson totale du riz.",
+        "Compléter alors avec le parmesan et la mozzarella coupés en petits morceaux (les fromages doivent fondre et rendre le riz onctueux).",
+        "Décorer avec les asperges entières. Déguster chaud."
+      ],
+      "img": "https://static.750g.com/images/1200-675/2bd57b0f9aa3b2392a9965069b0bdfd5/risotto-aux-asperges-vertes.jpg",
+      "url": "https://www.750g.com/risotto-aux-asperges-vertes-r51908.htm"
+    },
+    {
+      "id": "printemps:006",
+      "t": "Quiche aux asperges vertes",
+      "cat": "Plat, Tarte salée & quiche",
+      "desc": "📌 Recette 750g de Joly, notée 4,4/5 sur 8 avis (décembre 2026).",
+      "min": 50,
+      "serv": "6 personnes",
+      "ing": [
+        "5 œufs",
+        "100 g de fromage râpé",
+        "1/2 botte de ciboulette",
+        "300 ml de crème liquide entière",
+        "Sel",
+        "Poivre",
+        "50 gr de beurre",
+        "1 cuillère de muscade en poudre",
+        "750 gr d'asperges vertes"
+      ],
+      "steps": [
+        "Faire chauffer le four, th7 ou 210°",
+        "Déposer les asperges dans une passoire.",
+        "Les passer sous l'eau.",
+        "Les couper les en 3.",
+        "Les faire revenir dans une poêle avec 50 grammes de beurre pendant 5 min.",
+        "Ajouter le citron, sel, poivre, et la muscade.",
+        "Dans le bol, ajouter les œufs et la crème, la ciboulette et le fromage.",
+        "Prendre le moule a manqué rond.",
+        "Déposer les asperges.",
+        "Versez la pâte.",
+        "Faire cuire dans le four pendant 35 min.",
+        "Servez chaud ou tiède."
+      ],
+      "img": "https://static.750g.com/images/1200-675/8fb291dffc9065ca8c10d42d1a3256ed/quiche-aux-asperges-vertes.jpeg",
+      "url": "https://www.750g.com/quiche-aux-asperges-vertes-r43181.htm"
+    },
+    {
+      "id": "printemps:007",
+      "t": "Pâtes crémeuses aux asperges vertes et petits pois",
+      "cat": "Plat, Pâtes",
+      "desc": "📌 Recette 750g de Grana Padano, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 25,
+      "serv": "4 personnes",
+      "ing": [
+        "1 botte d'asperge verte",
+        "150 g de petits pois frais ou surgelés",
+        "1 gousse d'ail",
+        "4 c. à s. d'huile d'olive",
+        "200 g de fromage Grana Padano AOP",
+        "3 cl de crème liquide",
+        "2 pincées de sel ou sel fin",
+        "1 c. à s. de poivre noir du moulin",
+        "2 louches d'eau de cuisson des pâtes",
+        "320 g de penne Rigate",
+        "4 pincées de poivre noir du moulin"
+      ],
+      "steps": [
+        "Lavez les asperges, ôtez la partie dure, grattez-les. Blanchissez-les 2 minutes en les plongeant dans de l'eau bouillante. Egouttez-les et plongez-les dans un saladier rempli d'eau froide et de glaçons pour stopper la cuisson et garder les asperges bien vertes.",
+        "Faites cuire les petits pois dans de l'eau bouillante pendant 7 minutes. Egouttez-les et plongez-les dans de l'eau froide avec des glaçons pour stopper la cuisson et garder leur couleur verte. Egouttez et réservez.",
+        "Coupez les pointes des asperges, réservez-les. Coupez les tiges en morceaux. Hachez l'ail, faites-le revenir dans une sauteuse ou une grande poêle avec l'huile d'olive. Ajoutez les petits pois et les morceaux de tiges d'asperges. Salez, poivrez faites revenir 3 minutes. A la dernière minute, ajoutez aussi les pointes des asperges. Une fois la cuisson terminée, ôtez du feu et réservez.",
+        "Râpez le Grana Padano avec une râpe Microplane, au dessus d'un grand saladier. Poivrez et mélangez.",
+        "Portez à ébullition un grand volume d’eau dans une casserole haute. Dès l'ébullition salez l’eau et ajoutez les pâtes. Mélangez-les rapidement avec une cuillère en bois, puis laissez-les cuire pendant le temps indiqué sur le paquet (généralement les pennes cuisent en 10 minutes).",
+        "A mi-cuisson, récupérez les louches d’eau de cuisson des pâtes en les versant dans un bol. Puis versez-les dans le saladier avec le Grana Padano râpé et le poivre. Mélangez pour bien faire fondre le Grana Padano. Ajoutez la crème liquide froide. Mélangez à nouveau, jusqu'à l'obtention d'une crème.",
+        "Dès que les pâtes sont cuites égouttez-les “al dente” dans une passoire et versez-les dans le saladier avec la crème de Grana Padano. Mélangez.",
+        "Versez les pâtes avec la crème de Grana Padano dans la poêle avec les légumes, rallumez le feu et faites revenir 1 minute en remuant, jusqu'à ce que la crème de Grana Padano soit bien fondante.",
+        "Ajoutez un généreux tour de poivre du moulin et servez les pâtes aussitôt, bien chaudes."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e1d7f0e0e040c286a860385bd2c828c4/338268.jpg",
+      "url": "https://www.750g.com/pates-a-la-creme-de-grana-padano-aop-asperges-vertes-et-petits-pois-r207475.htm"
+    },
+    {
+      "id": "printemps:008",
+      "t": "Asperges blanches, chorizo et vieux balsamique",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Chef Damien, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 25,
+      "serv": "4 personnes",
+      "ing": [
+        "20 asperges blanches",
+        "12 tranches de chorizo Pierre Oteiza",
+        "20 g de beurre",
+        "4 c. à c. de vinaigre balsamique de Modène",
+        "2 c. à s. d'huile d'olive",
+        "Gros sel de mer"
+      ],
+      "steps": [
+        "Commencez par éplucher vos asperges. Cuisez 5 minutes vos asperges dans de l'eau bouillante salée. Égouttez les asperges. Chauffez un poêle avec l'huile d'olive et le beurre.",
+        "Colorez-les tranches de chorizo et réservez les dans une assiette. Caramélisez légèrement vos asperges dans la même poêle. Dressez harmonieusement les assiettes. Ajoutez quelques gouttes de vieux balsamique sur les asperges. Dégustez aussitôt."
+      ],
+      "img": "https://static.750g.com/images/1200-675/a1d8765754c5a724a8a973f516133ae4/asperges-blanches-chorizo-et-vieux-balsamique.png",
+      "url": "https://www.750g.com/asperges-blanches-chorizo-et-vieux-balsamique-r52943.htm"
+    },
+    {
+      "id": "printemps:009",
+      "t": "Asperges au jambon et au parmesan",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Chef Damien, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "250 g d'asperges",
+        "8 tranches de jambon serrano",
+        "40 g de parmesan",
+        "3 cl d'huile d'olive",
+        "Poivre du moulin"
+      ],
+      "steps": [
+        "Rouler le coeur des asperges dans le jambon en serrant bien. Verser un filet d'huile d'olive dans une poêle et faire revenir les asperges enrobées à la poêle 2 minutes sur chaque face.",
+        "En fin de cuisson, saupoudrer de parmesan et de poivre."
+      ],
+      "img": "https://static.750g.com/images/1200-675/01b231f347bc1a1d43c7761798fc9d1a/asperges.jpg",
+      "url": "https://www.750g.com/asperges-au-jambon-et-au-parmesan-r203989.htm"
+    },
+    {
+      "id": "printemps:010",
+      "t": "Asperges vertes grillées au four",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g, notée 4,5/5 sur 6 avis (décembre 2026).",
+      "min": 25,
+      "serv": "2 personnes",
+      "ing": [
+        "Vinaigre balsamique",
+        "Poivre du moulin",
+        "Huile d'olive",
+        "Parmesan râpé",
+        "1 botte d'asperge verte"
+      ],
+      "steps": [
+        "Bien rincer les asperges sous l'eau.",
+        "Coupez le bout dur sur 2 cm.",
+        "Séchez les asperges avec un papier absorbant.",
+        "Disposez les asperges l'une à côté de l'autre dans un plat à gratin.",
+        "Badigeonnez-les sur toutes les faces avec un peu d'huile d'olive.",
+        "Saupoudrez les asperges avec le parmesan râpé.",
+        "Placez le plat au four à 200°C pendant environ 15 minutes.",
+        "Vérifiez la cuisson avec un petit couteau, il doit s'enfoncer facilement dans les asperges.",
+        "Servez immédiatement avec quelques gouttes de vinaigre balsamique et un peu de poivre."
+      ],
+      "img": "https://static.750g.com/images/1200-675/91af911c980734b0706db95ec55ace50/adobestock-83466426.jpeg",
+      "url": "https://www.750g.com/asperges-vertes-grillees-au-parmesan-r94617.htm"
+    },
+    {
+      "id": "printemps:011",
+      "t": "Cake aux noisettes et asperges",
+      "cat": "Entrée, Cake salé",
+      "desc": "📌 Recette 750g de ISIO 4, notée 5/5 sur 11 avis (décembre 2026).",
+      "min": 45,
+      "serv": "6 personnes",
+      "ing": [
+        "80 g d'huile ISIO 4",
+        "150 g de farine semi-complète",
+        "100 g de copeaux de parmesan",
+        "100 g de noisettes grillées",
+        "3 oeufs",
+        "1 sachet de levure",
+        "9 asperges vertes",
+        "1 pincée de sel ou sel fin"
+      ],
+      "steps": [
+        "Découpez les asperges en tronçons et séparez les têtes du reste des asperges.",
+        "Dans un saladier, mélangez la farine semi-complète, les oeufs, la levure et l’huile ISIO 4.",
+        "Ajoutez les tronçons d’asperges, les copeaux de parmesan et la moitié des noisettes grillées.",
+        "Versez la préparation dans un moule à cake et disposez les pointes d’asperges et les noisettes restantes sur le dessus.",
+        "Enfournez 40 minutes dans un four préchauffé à 170 °C.",
+        "Une fois le cake cuit, démoulez-le sur une grille et laissez-le refroidir avant de le déguster."
+      ],
+      "img": "https://static.750g.com/images/1200-675/8e32b5fdea2a7eecb7a6570955f5b59b/h-cake-isio4-site-img-3240.jpg",
+      "url": "https://www.750g.com/cake-leger-aux-noisettes-asperges-r209424.htm"
+    },
+    {
+      "id": "printemps:012",
+      "t": "Asperges poêlées, œuf mollet et pancetta grillée",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Alexandra du blog Delices latins, notée 4,3/5 sur 6 avis (décembre 2026).",
+      "min": 45,
+      "serv": "3 personnes",
+      "ing": [
+        "25 cl de crème entière liquide",
+        "Salade (celle que vous voulez) et tomates cerises",
+        "5 grosses tranches de pain de campagne",
+        "70g de parmesan râpé",
+        "Copeaux de parmesan",
+        "3 œufs",
+        "10 tranches de pancetta",
+        "1 botte d'asperges"
+      ],
+      "steps": [
+        "Commencer par laver et éplucher les asperges puis couper le bout qui est dur. Faire cuire 5 minutes les asperges. Ensuite, les faire revenir dans une poêle avec le l'huile d'olive 2 minutes.",
+        "Faire griller les tranches de pancetta au four à 200 ° pendant 2-3 minutes. Puis faire chauffer la crème entière avec 20 g de parmesan râpé jusqu'à ce que le parmesan soit bien fondu.",
+        "Enfin préparer la salade : Faire griller 5 minutes les tranches de pain de campagne parsemées du reste du parmesan râpé afin de faire des croûtons de pain au parmesan. Une fois bien grillées, couper les tranches en petits cubes comme des croûton. Dans un saladier, mélanger les tomates cerises, la salade, les croûtons, 8 tranches de pancetta grillée coupées en morceaux et quelques copeaux de parmesan. Assaisonner avec huile d'olive, vinaigre balsamique et saler légèrement.",
+        "Pour le dressage : Dans une grande assiette, disposer les asperges poêlées, suivis d'une tranche de pancetta grillée et un oeuf mollet (pour obtenir un oeuf mollet : faire cuire les oeufs comme pour des oeufs dur mais les sortir au bout de 6 minutes). Verser la crème de parmesan dans une verrine et disposer la salade dans une coupelle. Il ne reste plus qu'à casser l'oeuf et à déguster avec la crème de parmesan dessus !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/047ba16f76cdda9bbc9eca47d7f35aca/asperges-poelees-oeuf-mollet-sur-pancetta-grillee-sauce-et-salade-parmesan.png",
+      "url": "https://www.750g.com/asperges-poelees-oeuf-mollet-sur-pancetta-grillee-sauce-et-salade-parmesan-r53970.htm"
+    },
+    {
+      "id": "printemps:013",
+      "t": "Houmous aux asperges, radis et roquette",
+      "cat": "Entrée, Apéritif",
+      "desc": "📌 Recette 750g de Les Fruits et Légumes AOP IGP, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "300 g d'asperge des sables des Landes",
+        "300 g de pois chiches en conserve",
+        "3 c. à s. de crème de sésame Tahiné",
+        "1 citron (jus)",
+        "2 gousses d'ail",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "2 asperge des sables des Landes",
+        "10 radis en rondelles",
+        "80 g de roquette",
+        "20 g de graines de sésame"
+      ],
+      "steps": [
+        "Lavez les asperges, ôtez le talon et épluchez-les.",
+        "Puis coupez-les en 2 dans le sens de la longueur.",
+        "Disposez-les sur une plaque recouverte de papier sulfurisé. Arrosez les asperges d'un filet d'huile d'olive.",
+        "Salez et poivrez, puis enfournez les asperges dans un four préchauffé à 150°C. Laissez-les cuire pendant 20 minutes. Après cuisson, coupez les asperges en morceaux.",
+        "Égouttez les pois chiches disposez-les dans le bol d'un blender, ajoutez la crème de sésame et l’ail. Mixez.",
+        "Ajoutez les morceaux d'asperges cuites et mixez encore une fois.",
+        "Ajoutez le jus de citron, transvasez le houmous dans un bol et mélangez. Si vous trouvez que le houmous est un peu épais, vous pouvez mettre un peu d’eau pour le rendre souple.",
+        "Servez le houmous dans une grande assiette, disposez sur les côtés des lamelles d'asperges crues, les rondelles de radis et de la roquette. Arrosez d’huile d’olive et saupoudrez de graines de sésame."
+      ],
+      "img": "https://static.750g.com/images/1200-675/59a9eb5eebba0ea33e063a7ea1aa328d/334416.jpg",
+      "url": "https://www.750g.com/houmous-aux-asperges-des-sables-des-landes-igp-radis-et-roquette-r203602.htm"
+    },
+    {
+      "id": "printemps:014",
+      "t": "Artichauts au Parmesan",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 50,
+      "serv": "4 personnes",
+      "ing": [
+        "Sel",
+        "Poivre",
+        "Huile d'olive",
+        "20 cl de vin blanc sec",
+        "3 ou 4 branches de persil plat",
+        "1 tranche de pain trempée dans le lait",
+        "30g de Parmesan",
+        "1 à 2 gousses d'ail",
+        "5 à 6 petits artichauts"
+      ],
+      "steps": [
+        "Couper les artichauts à mi-hauteur, enlever le foin avec une petite cuillère affutée ou la pointe d'un couteau.",
+        "Tremper au fur et à mesure les artichauts dans un saladier d'eau citronnée pour éviter qu'ils noircissent. Hacher le persil, l'ail, râper le parmesan.",
+        "Essorer la tranche de pain (enlever la croûte) en ôtant le maximum de lait. Emietter le pain, mélanger avec l'ail le persil et le parmesan râpé, saler et poivrer.",
+        "Farcir les artichauts avec ce mélange. Caler bien les artichauts dans une petite casserole, farce vers le haut, de manière à ce qu'ils ne puissent pas se retourner (la farce s'en irait à la cuisson). Au besoin, caler avec des bouts de pain.",
+        "Verser le vin blanc. Les artichauts doivent baigner jusqu'à mi-hauteur, pas plus. Au besoin, ajouter un peu de vin supplémentaire. Ajouter un filet d'huile d'olive. Porter à ébullition, et faites cuire à petit bouillon, à couvert, pendant 30mn.",
+        "Vérifier que les artichauts soient bien cuits : une fourchette doit pouvoir les traverser sans résistance. Server chaud, tiède ou froid."
+      ],
+      "img": "https://static.750g.com/images/1200-675/a4e8ef2f589a2d15749feb3d498e971b/artichauts-au-parmesan.png",
+      "url": "https://www.750g.com/artichauts-au-parmesan-r62545.htm"
+    },
+    {
+      "id": "printemps:015",
+      "t": "Artichauts crus, vinaigrette aux anchois",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Malikele du blog 'Un demi siècle de recettes', notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 15,
+      "serv": "2 personnes",
+      "ing": [
+        "Huile d'olive",
+        "Sel",
+        "Poivre",
+        "5 brins de persil",
+        "Jus de citron",
+        "2 filets d'anchois",
+        "1 gousse d'ail",
+        "2 cm carrés de zeste de citron",
+        "3 petits artichauts qui piquent"
+      ],
+      "steps": [
+        "Enlever les parties extérieures de l'artichaut avec un couteau en parant de la queue vers le sommet.",
+        "Les déposer dans de l'eau citronnée.",
+        "Pour la vinaigrette mettre tous les ingrédients dans un bol et mixer.",
+        "Dresser sur l'assiette."
+      ],
+      "img": "https://static.750g.com/images/1200-675/487e17967f2a859406d406bbf6756e77/artichauts-crus-vinaigrette-aux-anchois.jpeg",
+      "url": "https://www.750g.com/artichauts-crus-vinaigrette-aux-anchois-r71129.htm"
+    },
+    {
+      "id": "printemps:016",
+      "t": "Artichauts farcis aux œufs pochés",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Henriette Cubilier, notée 4,7/5 sur 15 avis (décembre 2026).",
+      "min": 75,
+      "serv": "2 personnes",
+      "ing": [
+        "Sel",
+        "Poivre",
+        "2 œufs",
+        "2 c à s de ciboulette hachée",
+        "1 petite tomate coupée en petits cubes (la chair seulement) 1citron",
+        "60g de jambon blanc haché",
+        "3 c à s de crème fraîche (épaisse)",
+        "2 artichauts"
+      ],
+      "steps": [
+        "Faire cuire les artichauts à grande eau bouillante salée pendant 45 mn à feu doux. Les égoutter Couper ensuite les feuilles aux deux tiers de leur hauteur et retirer le foin. Saler, poivrer et ajouter une c à c de jus de citron au fond de chaque artichaut.",
+        "Dans un saladier, mélanger le jambon haché, la tomate coupée en petits cubes, 3 c à s de crème fraiche ,1c à s de ciboulette hachée, le jus d'un demi citron, saler et poivrer .Les farcir de ce mélange",
+        "Pocher les œufs. Porter à ébullition de l'eau salée avec du vinaigre dans une casserole Casser chaque œuf séparément dans l'eau bouillante et laisser pocher 3 minutes. Egoutter les œufs pochés 1 minute.",
+        "Disposer sur chaque assiette un lit de salade et un artichaut farci. Déposer l'œuf poché sur le tout. Saupoudrer de ciboulette hachée."
+      ],
+      "img": "https://static.750g.com/images/1200-675/72bd18ec76d8b31e78429ab62f4edbd3/artichauts-farcis-aux-oeufs-poches-faciles.jpeg",
+      "url": "https://www.750g.com/artichauts-farcis-aux-oeufs-poches-r91173.htm"
+    },
+    {
+      "id": "printemps:017",
+      "t": "Artichauts poivrade à la feta",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Paul T, notée 4,7/5 sur 15 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "huile d'olive",
+        "vinaigre balsamique",
+        "Sel",
+        "Poivre",
+        "basilic frais",
+        "thym frais",
+        "100 g de feta",
+        "10 olives noires",
+        "le jus d'un demi citron",
+        "6 artichauts poivrade"
+      ],
+      "steps": [
+        "Préparez les artichauts : Coupez les tiges, enlevez les feuilles dures, puis à l'aide d'un couteau, faites le tour du cœur pour enlever les feuilles. Faites cuire dans de l'eau citronnée 15 à 20 minutes. Coupez-les en deux.",
+        "Émiettez la feta. Dans un bol, déposez les artichauts, la feta, les olives et mélangez. Arrosez d'une vinaigrette à base d'huile d'olive, de citron et de vinaigre balsamique. Parsemez de thym et de basilic frais. Réservez au frais."
+      ],
+      "img": "https://static.750g.com/images/1200-675/564ca9159a2b109d8d0772cd8439c242/artichauts-poivrade-et-sa-feta.png",
+      "url": "https://www.750g.com/artichauts-poivrade-et-sa-feta-r38915.htm"
+    },
+    {
+      "id": "printemps:018",
+      "t": "Artichaut au Cookeo",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de Nadia Paprikas, notée 4,6/5 sur 5 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "4 artichauts",
+        "30 cl d'eau",
+        "1 c. à s. de moutarde",
+        "2 c. à s. d'huile d'olive",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Nettoyez et lavez vos artichauts.",
+        "Coupez un peu les pieds des artichauts s’ils sont trop longs.",
+        "Dans la cuve du Cookeo, mettez l’eau.",
+        "Ajoutez le panier vapeur, déposez les artichauts puis programmez 35 minutes en cuisson en mode « Sous pression ».",
+        "Dans un bol, mélangez la moutarde, l’huile d’olive, le sel et le poivre.",
+        "Egouttez vos artichauts et servez-les avec la vinaigrette à la moutarde."
+      ],
+      "img": "https://static.750g.com/images/1200-675/da075c58d3cf7f63eb65e26920b57542/adobestock-271859292.jpeg",
+      "url": "https://www.750g.com/artichaut-au-cookeo-r208836.htm"
+    },
+    {
+      "id": "printemps:019",
+      "t": "La tarte à la rhubarbe de grand-mère",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g, notée 4,9/5 sur 80 avis (décembre 2026).",
+      "min": 70,
+      "serv": "4 personnes",
+      "ing": [
+        "250 g de farine",
+        "100 g de beurre",
+        "80 g d'eau",
+        "1 pincée de sel ou sel fin",
+        "100 g de beurre",
+        "100 g de sucre de canne blond",
+        "2 oeufs",
+        "100 g de poudre d'amandes",
+        "750 g de rhubarbe",
+        "4 c. à s. de sucre de canne blond"
+      ],
+      "steps": [
+        "Délayez le sel dans l’eau froide.",
+        "Versez la farine dans un bol, ajoutez le beurre et incorporez-le du bout des doigts pour avoir une texture sableuse. Le beurre ne doit pas être trop froid ni trop mou.",
+        "Ajoutez l’eau salée et mélangez à la main, juste assez pour former une boule sans trop travailler la pâte.",
+        "Étalez la pâte de suite sur une surface farinée en la tournant d’1/4 de tour régulièrement.",
+        "Garnissez un moule avec la pâte puis retirez l’excédent de pâte.",
+        "Mélangez le beurre pommade avec le sucre pour avoir un mélange bien crémeux.",
+        "Ajoutez la poudre d’amandes, les œufs et mélangez à la spatule pour avoir un mélange homogène.",
+        "Piquez le fond de tarte de quelques coups de fourchette.",
+        "Garnissez la tarte avec la crème d’amandes puis lissez.",
+        "Retirez les extrémités des branches de rhubarbe puis coupez-les en tronçons.",
+        "Ajoutez-les sur la crème d’amandes de façon géométrique.",
+        "Saupoudrez toute la surface de sucre.",
+        "Enfournez pendant 45 à 50 minutes à 170°C.",
+        "Dégustez !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/d1f53dfd61957eda936ea2946e5322c2/photo-horizontale-tarte-rhubarbe-1-.jpg",
+      "url": "https://www.750g.com/la-meilleure-facon-de-faire-une-tarte-a-la-rhubarbe-r207546.htm"
+    },
+    {
+      "id": "printemps:020",
+      "t": "Gâteau moelleux à la rhubarbe et fraises",
+      "cat": "Dessert, Gâteau",
+      "desc": "📌 Recette 750g de Ponpon, notée 4,8/5 sur 18 avis (décembre 2026).",
+      "min": 50,
+      "serv": "8 personnes",
+      "ing": [
+        "250 g de rhubarbe",
+        "50 g de sucre",
+        "4 fraises",
+        "5 blancs d’oeufs",
+        "35 g de farine",
+        "35 g de fécule de maïs",
+        "1 c. à c. de levure chimique",
+        "90 g de sucre",
+        "100 g de poudre d'amandes",
+        "100 g de beurre"
+      ],
+      "steps": [
+        "Nettoyer la rhubarbe et la couper en dés grâce à la mandoline, c'est plus facile. Débarrasser dans un bol, ajouter le sucre fin et laisser dégorger pendant 30min. Récupérer la rhubarbe. Réserver.",
+        "Nettoyer les fraises, les équeuter et les couper en tranches. Réserver. Dans un saladier, mélanger la farine, la maïzena, la levure et la poudre d'amande. Ajouter le beurre fondu et mélanger.",
+        "Battre les blancs d'oeufs en neige ferme et les ajouter délicatement au mélange précédent à l'aide d'une maryse.",
+        "Dans un moule (22cm de diamètre), verser la moitié de la pâte. Répartir les fraises sur toute la surface.",
+        "Verser la rhubarbe par dessus et terminer par la 2° moitié de pâte.",
+        "Enfourner dans un four préchauffé à 180°C pendant 35 min. Laisser refroidir sur une grille. Saupoudrer un peu de sucre glace."
+      ],
+      "img": "https://static.750g.com/images/1200-675/c4e5db62db14c7d69b7e5b58b69bca6a/gateau-moelleux-rhubarbe-et-fraise-16-.jpg",
+      "url": "https://www.750g.com/gateau-moelleux-a-la-rhubarbe-et-fraises-r206537.htm"
+    },
+    {
+      "id": "printemps:021",
+      "t": "Tarte à la rhubarbe moelleuse",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g de Michelle du blog Les plaisirs de la maison, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 45,
+      "serv": "6 personnes",
+      "ing": [
+        "40g de Maïzena",
+        "60g de sucre en poudre",
+        "2 œufs entiers",
+        "60g de crème fraîche entière liquide ou épaisse",
+        "3 belles tiges de rhubarbe",
+        "1 pâte brisée achetée ou faite maison (250 g environ)"
+      ],
+      "steps": [
+        "Faire une pâte brisée maison ou en prendre une, toute prête. Garnir un plat à tarte avec cette pâte.",
+        "Disposer dans le moule à tarte des tronçons de rhubarbe de 2 à 3 cm de longueur .",
+        "Mélanger la crème fraîche entière, avec la maïzena, le sucre en poudre et les deux oeufs entiers battus en omelette. Verser ce mélange sur les morceaux de rhubarbe.",
+        "Préchauffer le four à 170°C (thermostat 5 /2).",
+        "Faire cuire dans le four chaud pendant 25 à 30 minutes. Surveiller la cuisson.",
+        "Sortir la tarte à la rhubarbe du four, la laisser refroidir avant de la déguster. Saupoudrer avec du sucre glace à volonté juste avant le service."
+      ],
+      "img": "https://static.750g.com/images/1200-675/3be4868fd5dbf659eed43c3ae67cb311/tarte-a-la-rhubarbe.png",
+      "url": "https://www.750g.com/tarte-a-la-rhubarbe-r51918.htm"
+    },
+    {
+      "id": "printemps:022",
+      "t": "Tarte à la rhubarbe meringuée",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g de cendrine62, notée 4,3/5 sur 20 avis (décembre 2026).",
+      "min": 53,
+      "serv": "8 personnes",
+      "ing": [
+        "300g de farine",
+        "180g de beurre",
+        "20g de sucre",
+        "3 c à s d eau",
+        "1 pincée de sel",
+        "2 oeufs",
+        "150g de sucre",
+        "2 c à s de crème fraîche",
+        "3 c à s de farine",
+        "1 dizaine de tiges de rhubarbe"
+      ],
+      "steps": [
+        "Préparez les tiges de rhubarbe : laver les soigneusement essuyer les et couper les en fins tronçons poudrer de sucre et garder en attente. Préparer votre pâte en incorporant les divers ingrédients cités si dessus et la laissez reposer 1/2h.",
+        "Battre la crème fraîche avec la farine et 75g de sucre, ajouter 1 œuf entier plus 1 jaune.",
+        "Étaler la pâte en garnir un moule a tarte, égoutter la rhubarbe et l incorporer dans la préparation. Étaler l'ensemble sur fond de tarte.",
+        "Enfourner au milieu a 220°C faire cuire 45mn.",
+        "Sortir la tarte du four laisser le four allumé mettre a 240°C. Battre le blanc d œuf restant en neige y ajouter 25g de sucre, et en couvrir la tarte avec cette meringue et passer a four très chaud pendant 3mn."
+      ],
+      "img": "https://static.750g.com/images/1200-675/ab12c293ef5e94ea54e26baf0a6f81a9/tarte-a-la-rhubarbe-meringuee-facile.png",
+      "url": "https://www.750g.com/tarte-a-la-rhubarbe-meringuee-r50996.htm"
+    },
+    {
+      "id": "printemps:023",
+      "t": "Tarte rhubarbe et spéculoos",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g de Isabelle, notée 4,8/5 sur 15 avis (décembre 2026).",
+      "min": 0,
+      "serv": "6 personnes",
+      "ing": [
+        "1 œuf",
+        "20g de sucre",
+        "1 pincée de sel",
+        "100g de spéculoos réduits en poudre",
+        "140g de farine",
+        "115g de beurre mou",
+        "4 spéculoos broyés",
+        "1 c à s de sucre vanillé",
+        "20cl de crème",
+        "60g de sucre",
+        "1kg de rhubarbe coupée en tronçons"
+      ],
+      "steps": [
+        "Mélanger ensemble tout les ingrédients de la pâte jusqu'à l'obtention d'une masse homogène. Étaler entre deux feuilles de papier cuisson. Laissez reposer minimum 1 heure au frais.",
+        "Poêler la rhubarbe avec le sucre, feu vif à découvert, pour qu'elle élimine son eau, cuise et caramélise légèrement - plus ou moins 15minutes - on doit obtenir une compote épaisse. Laisser refroidir.",
+        "Préchauffer le four à 180°. Garnir le moule à tarte avec la pâte et lester avec des billes, enfourner pour 20min. Sortir du four, enlevez les billes et la feuille de papier sulfurisé, remettre la pâte au four 8min pour la dorer. Laisser refroidir.",
+        "Monter en chantilly la crème avec le sucre vanillé.",
+        "Étaler la compote sur le fond de tarte, lisser puis garnir avec la chantilly vanillée et les 4 spéculoos broyés. Réserver au frais"
+      ],
+      "img": "https://static.750g.com/images/1200-675/9a38a7c8ac51599e3d8d807687ade882/tarte-rhubarbespeculoos.png",
+      "url": "https://www.750g.com/tarte-rhubarbe-speculoos-r51379.htm"
+    },
+    {
+      "id": "printemps:024",
+      "t": "Crumble à la rhubarbe",
+      "cat": "Dessert, Crumble",
+      "desc": "📌 Recette 750g de Sandrine, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 30,
+      "serv": "4 personnes",
+      "ing": [
+        "500 à 700g de rhubarbe (moi c'est de la rhubarbe surgelée)",
+        "200g de farine",
+        "150g de sucre ou cassonade selon les goûts",
+        "120g de beurre",
+        "1 à 2 sachets de sucre vanillé"
+      ],
+      "steps": [
+        "Déposer la rhubarbe décongelée ou non (j'aurais une petite préférence quand c'est décongelé, ça donne un effet plus compote) dans le fond du plat à gratin, saupoudrer avec le sucre vanillé.",
+        "Préparer la pâte à crumble, mélanger la farine et le sucre et malaxer avec le beurre sorti du frigo à l'avance mais pas trop quand même !",
+        "Verser la poudre de crumble sur la rhubarbe et passer au four à 180°C-200°C au moins 20 minutes. Adapter la cuisson au plat et au four. La cuisson est bonne quand le crumble est doré et le fruit frémit."
+      ],
+      "img": "https://static.750g.com/images/1200-675/96559fe04290648dffe0c6de7f30c362/crumble-rhubarbe.jpeg",
+      "url": "https://www.750g.com/crumble-rhubarbe-r72016.htm"
+    },
+    {
+      "id": "printemps:025",
+      "t": "Crumble fraise-rhubarbe",
+      "cat": "Dessert, Crumble",
+      "desc": "📌 Recette 750g de Delphine, notée 4,8/5 sur 15 avis (décembre 2026).",
+      "min": 55,
+      "serv": "8 personnes",
+      "ing": [
+        "500 g de rhubarbe",
+        "150 g de sucre",
+        "500 g de fraises",
+        "150 g de sucre de canne roux ou cassonade",
+        "Poudre d'amandes",
+        "100 g de beurre",
+        "125 g de farine"
+      ],
+      "steps": [
+        "Préchauffer votre four à 200°C. Faire compoter la rhubarbe avec les 150g de sucre, y ajouter les fraises et laisser cuire quelques minutes.",
+        "Pendant ce temps, mélangez du bout des doigts la cassonade, la farine, la poudre d'amandes et le beurre ramolli jusquà l'obtention d'une pâte sableuse. Mettre les fruits au fond d'un plat et recouvrir de la pâte. Faire cuire 20 minutes à 25 minutes."
+      ],
+      "img": "https://static.750g.com/images/1200-675/ea1d7ffb37a1892e34c1b6ec344c0d7a/crumble-fraise-rhubarbe.png",
+      "url": "https://www.750g.com/crumble-fraise-rhubarbe-r45589.htm"
+    },
+    {
+      "id": "printemps:026",
+      "t": "Compote pomme-rhubarbe",
+      "cat": "Dessert, Compote",
+      "desc": "📌 Recette 750g de Amélia, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "5 pommes",
+        "8 branches de rhubarbe",
+        "2 c. à s. de sirop d'agave"
+      ],
+      "steps": [
+        "Épluchez la rhubarbe et faites-la cuire dans une casserole avec un petit peu d'eau.",
+        "Épluchez les pommes, coupez les et faites-les fondre à feu doux.",
+        "Une fois que tout est cuit, mixez le tout et ajoutez le sirop d'agave."
+      ],
+      "img": "https://static.750g.com/images/1200-675/b303f25594bc7045c91df6fee2494778/img-20200628-112021.jpg",
+      "url": "https://www.750g.com/compote-pomme-rhubarbe-r207087.htm"
+    },
+    {
+      "id": "printemps:027",
+      "t": "Compote fraises-rhubarbe",
+      "cat": "Dessert, Compote",
+      "desc": "📌 Recette 750g, notée 4,7/5 sur 15 avis (décembre 2026).",
+      "min": 40,
+      "serv": "",
+      "ing": [
+        "3 c. à s. de sucre",
+        "2 fruits de la passion",
+        "2 pommes",
+        "2 tiges de rhubarbe",
+        "250 g de fraises"
+      ],
+      "steps": [
+        "Nettoyer les fruits. Peler les pommes et la rhubarbe puis ôter les feuilles des fraises.",
+        "Mettre le tout dans une casserole avec 1 cuillère à soupe d'eau et 2 cuillères à coupe de sucre. Laisser cuire à feu doux en remuant pendant la suite de la préparation.",
+        "Faire revenir la pulpe des fruits de la passion avec 1 cuillère à soupe de sucre dans une autre casserole, à feu vif pendant 2 minutes. Passer au chinois le concentré de fruits de la passion.",
+        "Mélanger aux autres fruits. Laisser cuire à feu doux pendant 15 minutes en remuant de temps à autre."
+      ],
+      "img": "https://static.750g.com/images/1200-675/bca2eff7cba13b0ac67b4356df01206f/compote-fraises-rhubarbe.png",
+      "url": "https://www.750g.com/compote-fraises-rhubarbe-r52394.htm"
+    },
+    {
+      "id": "printemps:028",
+      "t": "Compote rhubarbe-framboises",
+      "cat": "Dessert, Compote",
+      "desc": "📌 Recette 750g de Nanoud du blog On dine chez Nanou, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 25,
+      "serv": "4 personnes",
+      "ing": [
+        "100 g de sucre",
+        "1 orange",
+        "150 g de framboises surgelées",
+        "2 bottes de rhubarbe"
+      ],
+      "steps": [
+        "Épluchez les tiges de rhubarbe et coupez la en tronçons. Dans une sauteuse, mettez la rhubarbe, le sucre et le jus d'1/2 orange. Couvrez et portez à ébullition pendant 2 minutes. Retirez le couvercle et laissez mijoter encore quelques minutes pour obtenir une compote épaisse.",
+        "Arrêtez le feu et ajoutez les framboises surgelées. Remuez délicatement pour ne pas écraser les framboises. Couvrez 10 minutes pour que les framboises soient bien incorporées à la compote. Laissez refroidir, servez frais."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e0e429be30574ef07188f332e102fb60/compote-rhubarbe-framboises.png",
+      "url": "https://www.750g.com/compote-rhubarbe-framboises-r36202.htm"
+    },
+    {
+      "id": "printemps:029",
+      "t": "Compotée de rhubarbe, fraises et chantilly",
+      "cat": "Dessert",
+      "desc": "📌 Recette 750g de liliz, notée 4,8/5 sur 15 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "8 tronçons de rhubarbe",
+        "Sucre cassonade",
+        "Sucre",
+        "Etoile de badiane",
+        "24 fraises",
+        "25 cl de crème fraiche liquide entière",
+        "6 palmiers au caramel Saint Michel",
+        "4 feuilles de menthe"
+      ],
+      "steps": [
+        "Éplucher et couper les tronçons de rhubarbe en dés. Les compoter avec du sucre cassonade et une étoile de badiane pendant environ 10 minutes.",
+        "Égoutter et récupérer le jus de rhubarbe. Rajouter un peu de sucre au jus et refaire bouillir pour obtenir un sirop. Mettre la compotée égouttée et le sirop au frais.",
+        "Laver les fraises. En couper 8 en petits dés, et les autres en deux. En garder 4 belles entières.",
+        "Monter la chantilly avec quelques gouttes de sirop de rhubarbe et du sucre.",
+        "Montage: Émietter un 1/2 palmier dans le fond de chaque verrine. Déposer la compotée, puis les fraises coupées en dés. Mettre au-dessus la chantilly. Déposer les demies fraises en cercle. Rajouter un peu de chantilly au milieu et la feuille de menthe. Sur une assiette, poser la verrine, un palmier une fraise entière et une cuillère à café de sirop de rhubarbe. Déguster..."
+      ],
+      "img": "https://static.750g.com/images/1200-675/6d8664e647aceeaacfe4f2a17e2a41fb/dsc-0265.jpg",
+      "url": "https://www.750g.com/compotee-de-rhubarbe-fraises-chantilly-r200643.htm"
+    },
+    {
+      "id": "printemps:030",
+      "t": "Omelette aux petits pois",
+      "cat": "Plat, Omelette",
+      "desc": "📌 Recette 750g de Ponpon, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 20,
+      "serv": "2 personnes",
+      "ing": [
+        "50g de petits pois non écossés",
+        "4 cébettes",
+        "1 tige de menthe",
+        "4 oeufs frais",
+        "10g de beurre",
+        "fleur de sel au piment d'Espelette",
+        "Huile"
+      ],
+      "steps": [
+        "Préparation des petits pois et cébettes : Écosser les petits pois. Faire bouillir de l’eau légèrement salée et remplir un saladier d'eau avec des glaçons. Plonger les petits pois dans l’eau bouillante pendant 3 min. Les retirer et les déposer tout de suite dans l’eau glacée. Les égoutter et les réserver. Éplucher les cébettes et couper le haut du vert, trop dur. Les émincer en fines rondelles.",
+        "Préparation de l'omelette : Rincer, sécher et effeuiller la menthe. Mettre les feuilles dans un bol et les hacher grossièrement avec une paire de ciseaux. Casser les œufs dans une jatte, ajouter la menthe et battre le tout avec une fourchette. Saler légèrement. Chauffer une poêle antiadhésive avec une goutte d’huile d’olive et le beurre. Y déposer les petits pois et, à feu moyen, les faire revenir pendant 2 min. Ajouter les cébettes et faire cuire encore pendant 1 min. Les débarrasser dans un saladier.",
+        "Laver et essuyer la poêle et la remettre sur le feu avec 1 cs d’huile d’olive. Verser les œufs battus et faire cuire l’omelette plus ou moins baveuse, selon le goût désiré. Déposer les petits pois et les cébettes au milieu, 1 min avant la fin de la cuisson. Rouler l’omelette sur un plat et servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/a85a3b06da2af0bdac81f4e76dba97b2/omelette-aducasse-6-.jpg",
+      "url": "https://www.750g.com/omelette-aux-petits-pois-r205453.htm"
+    },
+    {
+      "id": "printemps:031",
+      "t": "Blancs de volaille, petits pois et carottes",
+      "cat": "Plat",
+      "desc": "📌 Recette 750g de Vincent sur son blog « Cuisinez... passion », notée 4,4/5 sur 47 avis (décembre 2026).",
+      "min": 65,
+      "serv": "2 personnes",
+      "ing": [
+        "de l'huile d'olive",
+        "2 échalotes",
+        "1 gousse d'ail",
+        "10 gr de beurre",
+        "5 cl de fond de volaille",
+        "600 gr de petits pois frais (encore en cosse)",
+        "2 carottes",
+        "1 tranche de jambon fumée",
+        "2 blancs de volaille"
+      ],
+      "steps": [
+        "Ecosser les petits pois et les plonger dans une casserole d'eau bouillante, les cuire pendant cinq à six minutes, les égoutter puis les mettres dans de l'eau froide pour stoper la cuisson, égoutter à nouveau puis enlever la péllicule qui les entoure, réserver.",
+        "Eplucher les carottes, les couper en rondelles, les plonger également dans une casserole d'eau bouillante, les égoutter et écraser en purée avec une noix de beurre ou un cordon de crème liquide (comme vous souhaitez), saler et poivrer.",
+        "Mettre le four en route à 100°C.",
+        "Rôtir doucement les blancs de volaille dans une poêle avec un peu de beurre (de préférence clarifié), ajouter une échalote et la gousse d'ail fendues en deux pour aromatiser, une fois cuits les emballer dans l'aluminium, placer au four et l'éteindre dans la foulée, juste pour les garder au chaud.",
+        "Décoller les sucs de la poêle avec un peu d'eau, faire réduire (pour augmenter la quantité de sauce vous pouvez utiliser une tablette de jus de rôti).",
+        "Couper la tranche de jambon fumé en petits morceaux, ciseler l'échalote restante, porter à ébullition le fond de volaille, ajouter les 10 gr de beurre, laisser à petits bouillons une minute, y jeter l'échalote, le jambon et les petits pois pour les réchauffer, verser à la fin un petit filet d'huile d'olive. Réchauffer également la purée de carotte. Sevir les blancs de volaille accompagnés des \"petits pois-carottes\" et d'un cordon de sauce.",
+        "Tatez les cosses de petits pois quand vous les achetez pour vérifier qu'elles soient pleines."
+      ],
+      "img": "https://static.750g.com/images/1200-675/d73df118b6f027c586fbc73e459f9675/blancs-de-volaille-petits-pois-carottes.jpg",
+      "url": "https://www.750g.com/blancs-de-volaille-petits-pois-carottes-r14502.htm"
+    },
+    {
+      "id": "printemps:032",
+      "t": "Salade tiède de fèves fraîches",
+      "cat": "Entrée, Salade",
+      "desc": "📌 Recette 750g de Monique sur son blog La Cuisine de Monique, notée 4,8/5 sur 15 avis (décembre 2026).",
+      "min": 50,
+      "serv": "4 personnes",
+      "ing": [
+        "1 pincée de piment d'espelette",
+        "sel",
+        "1/2 cuillère à café de cumin",
+        "4 cuillères à soupe d'huile d'olive",
+        "1 citron",
+        "1 gousse d'ail",
+        "500 g de fèves vertes écossées"
+      ],
+      "steps": [
+        "Faire cuire les fèves 15 à 20 minutes dans l'eau bouillante et non salée, les égoutter et les laisser refroidir. Enlever la pellicule autour, les remettre dans de l'eau chaude et faire bouillir quelques minutes juste pour les réchauffer. Presser le citron, mélanger avec l'huile d'olive, l'ail dégermé et écrasé, le cumin, le sel; égoutter les fèves et les dresser dans un plat creux, verser dessus la sauce, remuer délicatement, saupoudrer de piment d'espelette et servir sans attendre. On peut servir ce plat dans le mezzé libanais."
+      ],
+      "img": "https://static.750g.com/images/1200-675/047027c6d609e55d6784688cd8b7b194/salade-tiede-de-feves-fraiches.png",
+      "url": "https://www.750g.com/salade-tiede-de-feves-fraiches-r28814.htm"
+    },
+    {
+      "id": "printemps:033",
+      "t": "Navarin d'agneau facile",
+      "cat": "Plat, Plat mijoté",
+      "desc": "📌 Recette 750g de Isabelle du blog \"La soupe à la citrouille\", notée 4,5/5 sur 119 avis (décembre 2026).",
+      "min": 90,
+      "serv": "6 personnes",
+      "ing": [
+        "18 morceaux de collier d'agneau",
+        "1 oignon (gros)",
+        "6 navets",
+        "12 carottes petites",
+        "2 gousses d'ail",
+        "300 g d'haricots verts",
+        "2 c. à s. d'huile",
+        "1 c. à s. de farine",
+        "3 c. à s. de concentré de tomates",
+        "1 c. à c. de gros sel",
+        "10 brins de persil",
+        "1 feuille de laurier",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Épluchez les carottes et coupez-les en tronçons de 3 cm.",
+        "Épluchez et émincez l'oignon et les navets.",
+        "Dans une cocotte, faites dorer la viande dans l'huile. Réservez.",
+        "Mettez les carottes et les oignons.",
+        "Faites dorer 3 minutes en remuant avec une cuillère en bois.",
+        "Remettez la viande dans la cocotte.",
+        "Saupoudrez de farine, remuez sans laisser roussir.",
+        "Couvrez le tout d'eau.",
+        "Ajoutez le concentré de tomates avec les queues de persil et une feuille de laurier.",
+        "Epluchez l'ail et écrasez-le avec le plat d'un grand couteau.",
+        "Dès que l'eau bout, mettre l'ail, 1 cuillère à café de gros sel et 8 tours de moulin à poivre.",
+        "Remuez et ajoutez les navets.",
+        "Faites cuire à feu doux pendant 1 heure, cocotte ouverte.",
+        "Ensuite, faites cuire les haricots verts 10 minutes à l'eau bouillante.",
+        "10 minutes avant la fin de la cuisson, ajoutez-les dans la cocotte."
+      ],
+      "img": "https://static.750g.com/images/1200-675/4a7c0e41c14be21448759c98794a4ab7/stockfood-11356726-hires-pichelstein-stew-with-lamb-and-beef.jpg",
+      "url": "https://www.750g.com/navarin-dagneau-r45542.htm"
+    },
+    {
+      "id": "printemps:034",
+      "t": "Navarin d'agneau léger",
+      "cat": "Plat, Plat mijoté",
+      "desc": "📌 Recette 750g de Laura, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 90,
+      "serv": "6 personnes",
+      "ing": [
+        "1 c. à s. d'huile d'olive",
+        "3 c. à s. de concentré de tomates",
+        "1 c. à c. de gros sel",
+        "Sel ou sel fin",
+        "Poivre",
+        "2 gousses d'ail",
+        "1 feuille de laurier",
+        "6 navets",
+        "1 oignon (gros)",
+        "12 carottes petites",
+        "10 brins de persil",
+        "1 kg d'épaule d'agneau"
+      ],
+      "steps": [
+        "Dégraisser votre épaule d'agneau et la coupé en petits morceaux. Faire chauffer l'huile et faire revenir la viande. Eplucher les carottes et les couper en tronçons de 3 cm. Eplucher et émincer l'oignon. Epluchez et coupez en 4 les navets.",
+        "Retirer la viande et la maintenir au chaud. Dans la même cocotte, mettre les carottes et les oignons, et faire dorer 3 minutes en remuant.",
+        "Remettre la viande dans la cocotte, couvrir d'eau. Ajouter le concentré de tomates avec le persil et une feuille de laurier. Eplucher l'ail, l'écraser et le rajouter dans la cocotte. Dés que l'eau bout avec 1 c à c de gros sel et quelques tours de moulin à poivre. Remuer et ajouter les navets.",
+        "Laissez cuire à feu doux pendant 1 heure."
+      ],
+      "img": "https://static.750g.com/images/1200-675/f6506d3713b721380a0715029dbc120d/navarin-d-agneau-leger.png",
+      "url": "https://www.750g.com/navarin-dagneau-leger-r92072.htm"
+    },
+    {
+      "id": "printemps:035",
+      "t": "Soupe de navets et carottes",
+      "cat": "Soupe, Entrée",
+      "desc": "📌 Recette 750g de Ohmacuisine du Blog Ohmacuisine, notée 4,5/5 sur 120 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "6 navets",
+        "6 carottes",
+        "Lait",
+        "25 g de beurre",
+        "1 cube de bouillon"
+      ],
+      "steps": [
+        "Peler puis couper les légumes en morceaux.",
+        "Les faire revenir au beurre pendant quelques minutes.",
+        "Les recouvrir avec de l'eau.",
+        "Ajouter le cube de bouillon et un peu de sel.",
+        "Porter à ébullition.",
+        "Baisser le feu.",
+        "Faire cuire à frémissements pendant une trentaine de minutes à feu doux.",
+        "Mixer avec un peu de lait.",
+        "Servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/baae36f5cecac59c600bdd1632d1d99e/adobestock-306035508-1-1-.jpeg",
+      "url": "https://www.750g.com/soupe-de-navets-et-carottes-r49922.htm"
+    },
+    {
+      "id": "printemps:036",
+      "t": "Crème de navets caramélisés au porto",
+      "cat": "Soupe, Entrée",
+      "desc": "📌 Recette 750g de Miss Bonbon, notée 4,5/5 sur 70 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "500g de petits navets identiques ou coupés en gros dés",
+        "20g de beurre",
+        "15g de sucre",
+        "5 cl de Porto",
+        "50 cl de bouillon de légumes (2 Kub'or)",
+        "15 cl de crème liquide (ou mi crème mi lait)",
+        "1 c à c de thym séché"
+      ],
+      "steps": [
+        "Dans une sauteuse, faire fondre le beurre",
+        "Quand il mousse, mettre les navets.",
+        "Les saupoudrer de sucre.",
+        "Les faire bien dorer sur toutes les faces de 5 à 10 minutes.",
+        "Verser le porto.",
+        "Le faire entièrement évaporer.",
+        "Verser le bouillon.",
+        "Couvrir.",
+        "Faire cuire à feu moyen pendant 20 minutes.",
+        "Ajouter la crème, le thym, un peu de poivre.",
+        "Mixer.",
+        "Verser dans des assiettes creuses.",
+        "Servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/3ed71033a9fd445c4083ea183b9e9eac/adobestock-23730018-1-.jpeg",
+      "url": "https://www.750g.com/creme-de-navets-caramelises-au-porto-r15403.htm"
+    },
+    {
+      "id": "printemps:037",
+      "t": "Gratin de blettes au jambon, blanc et vert",
+      "cat": "Plat, Gratin",
+      "desc": "📌 Recette 750g de Afleur, notée 4,8/5 sur 18 avis (décembre 2026).",
+      "min": 0,
+      "serv": "4 personnes",
+      "ing": [
+        "1 botte de blette ou Bette avec de belles feuilles",
+        "4 tranches de jambon",
+        "Persil plat",
+        "Huile d'olive",
+        "Jus de citron",
+        "Fromage râpé",
+        "Noix de muscade",
+        "50 cl de lait entier (de préférence)",
+        "2 échalotes",
+        "½ gousse d'ail",
+        "35 g de farine",
+        "35 g de beurre + un morceau pour la cuisson",
+        "5 mélange 5 baies",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Faire bouillir une casserole d'eau salée. Séparer les côtes des feuilles. Effilandrer les côtes et laver le tout. Ajouter un peu d'huile d'olive et de jus de citron à l'eau bouillante et y plonger les côtes en morceaux pour 15 minutes.",
+        "Emincer les échalotes, écraser l'ail. Faire revenir les échalotes 1 minute dans du beurre puis y ajouter les feuilles de blette et l'ail. Cuire à feu doux et à couvert pendant environ 8 minutes et mélanger de temps en temps pendant la cuisson. Mixer le tout après la cuisson en y ajoutant le persil.",
+        "Pour la béchamel, faire fondre 35 g de beurre puis ajouter la farine et mélanger. Laisser cuire 3 minutes à feu doux tout en mélangeant au fouet. Verser le lait petit à petit tout en fouettant pour diluer le mélange. Saler, poivrer et ajouter une bonne pincée de muscade. Arrêter la cuisson une fois que le mélange s'est épaissi et qu'il est bien lisse. Y ajouter les feuilles mixées et mélanger.",
+        "Dans un plat à gratin ou des ramequins individuels, rouler les côtes de blettes (bien égouttées) dans une tranche de jambon. Napper de béchamel verte et couvrir de fromage râpé. Enfourner pour 15 minutes au four th.7. Servir accompagné d'une salade."
+      ],
+      "img": "https://static.750g.com/images/1200-675/4aba877fa451c8f30740dbaf75ca5323/adobestock-348477537-1-1-.jpeg",
+      "url": "https://www.750g.com/gratin-au-blanc-et-vert-de-blette-au-jambon-r84516.htm"
+    },
+    {
+      "id": "printemps:038",
+      "t": "Gratin de blettes entières",
+      "cat": "Plat, Gratin",
+      "desc": "📌 Recette 750g, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 45,
+      "serv": "6 personnes",
+      "ing": [
+        "2 c. à s. d'huile d'olive",
+        "Noix de muscade",
+        "Sel ou sel fin",
+        "Poivre",
+        "30 g de beurre",
+        "2 c. à s. de farine",
+        "50 cl de lait",
+        "100 g de gruyère râpé",
+        "1 botte de blette ou Bette"
+      ],
+      "steps": [
+        "Préchauffez le four à 200°.",
+        "Lavez les blettes et les couper en morceaux (feuilles et côtes). Faites les fondre 10min dans une sauteuse avec l'huile d'olive. Disposez-les dans votre plat à gratin.",
+        "Dans une casserole, faire fondre le beurre à feu doux. Ajouter la farine et faire cuire le mélange mousseux obtenu 1 min. Ajouter le lait et mélangez bien jusqu'à obtenir une sauce onctueuse. Ne pas faire bouillir la béchamel.",
+        "Ajoutez la muscade. Salez et poivrez.",
+        "Versez la sauce sur les blettes. Saupoudrez de gruyère râpé et enfournez pendant 15 min."
+      ],
+      "img": "https://static.750g.com/images/1200-675/807cbf488369cb42e0ca21a9959633be/gratin-de-blettes-entieres.png",
+      "url": "https://www.750g.com/gratin-de-blettes-entieres-r49264.htm"
+    },
+    {
+      "id": "printemps:039",
+      "t": "Gratin de blettes au boulgour",
+      "cat": "Plat, Gratin",
+      "desc": "📌 Recette 750g de Sandrah, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 50,
+      "serv": "4 personnes",
+      "ing": [
+        "2 c. à s. de chapelure",
+        "1 c. à s. d'huile d'olive",
+        "150 g de boulgour",
+        "2 c. à s. de farine",
+        "25 cl de lait",
+        "1 oignon",
+        "2 gousses d'ail écrasées",
+        "1 grosse botte de blette ou Bette"
+      ],
+      "steps": [
+        "Eplucher et émincer finement l'oignon.",
+        "Laver les blettes, séparer le vert des côtes.",
+        "Faire blanchir les cotes dans l'eau bouillante pendant 5 à 10 min (jusqu'à ce qu'elles deviennent translucides), égoutter les et réserver.",
+        "Faire blanchir ensuite dans la même eau le vert des blettes pendant 3 min, égoutter et réserver.",
+        "Dans un saladier mélanger le lait, l'ail et la farine.",
+        "Faire suer l'oignon émincé dans une sauteuse avec l'huile pendant 5 min, ajouter les cotes, puis le vert. Remuer le tout pendant 5 min, puis ajouter le mélange lait-farine, remuer encore pendant 5 min.",
+        "Pendant ce temps faire cuire le boulgour selon le temps indiqué.",
+        "Dans un plat à gratin disposer la graine, puis les blettes, parsemer de chapelure. Enfourner 20 min à 180°."
+      ],
+      "img": "https://static.750g.com/images/1200-675/32b6a6eb95409e301becd66fec3a8839/gratin-de-blettes-au-boulgour.png",
+      "url": "https://www.750g.com/gratin-de-blettes-au-boulgour-r41946.htm"
+    },
+    {
+      "id": "printemps:040",
+      "t": "Gratin de blettes au chèvre",
+      "cat": "Plat, Gratin",
+      "desc": "📌 Recette 750g de Elen, notée 4,3/5 sur 14 avis (décembre 2026).",
+      "min": 60,
+      "serv": "4 personnes",
+      "ing": [
+        "10 feuilles de blette ou Bette",
+        "2 gousses d'ail",
+        "2 oeufs",
+        "100 g de bûchettes de chèvre",
+        "50 g de beurre",
+        "20 cl de crème fraîche",
+        "40 g de chapelure",
+        "50 g de gruyère"
+      ],
+      "steps": [
+        "Couper en petits dés les côtes de blettes, les faire cuire 20 mn dans de l'eau salée, entailler les feuilles et les faire roussir dans une cocotte avec un peu de beurre, et l'ail pendant 15 mn.",
+        "Mélanger les œufs, la crème fraîche, sel poivre, muscade. Prendre un plat à gratin, y déposer une couche de côtes, gruyère quelques rondelles de fromage de chèvre et intercaler avec les feuilles de blettes. Gruyére, chèvre. Saler, poivrer et ajouter un peu de noix muscade.",
+        "Au dernier moment ajouter la crème, et passer au four 40 mn à four moyen (Th.6), ajouter chapelure pour dorer et faire gratiner. Servir bien chaud."
+      ],
+      "img": "https://static.750g.com/images/1200-675/3baa759d67b98a452d5195fe8588bbfd/gratin-de-blettes-au-chevre.png",
+      "url": "https://www.750g.com/gratin-de-blettes-au-chevre-r34973.htm"
+    },
+    {
+      "id": "printemps:041",
+      "t": "Gratin de côtes de blettes à la bolognaise",
+      "cat": "Plat, Gratin",
+      "desc": "📌 Recette 750g de espritdefamille, notée 4,4/5 sur 32 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "1 botte de blette ou Bette",
+        "300 g de viande hachée",
+        "1 sauce tomate",
+        "50 cl de béchamel",
+        "20 g de fromage râpé",
+        "3 tomates",
+        "4 gousses d'ail",
+        "3 carottes",
+        "2 oignons",
+        "Huile d'olive"
+      ],
+      "steps": [
+        "Préparation Faire bouillir une cocotte d'eau salée. Coupez les légumes, retirez le vert des blettes, épluchez-les (elles seront plus tendres). Pelez et coupez les carottes en petits dès. Émincez les oignons. Pelez et coupez en dès les tomates, hachez une gousse d'ail.",
+        "L'eau bout, faire blanchir les blettes durant 10 min.",
+        "Dans une grande sauteuse faire revenir dans un peu d'huile d'olive les oignons puis les carottes et l'ail haché. Ensuite y mettre la viande hachée et les tomates. Laisser revenir 5 min.",
+        "Ajoutez la sauce tomate. Laissez mijoter 10 min. Moi pour plus de rapidité je prends une sauce toute prête.",
+        "Ajoutez les blettes après les avoir égouttées et cuire encore 5 min a feu doux.",
+        "Versez le tout dans un plat à gratin.",
+        "Ajouter 5O cl de béchamel et du fromage râpé.",
+        "Enfournez a 180°C pendant 20min. Bonne appétit !"
+      ],
+      "img": "https://static.750g.com/images/1200-675/8750f5ba0c3fb074baee3c2802c87cd9/adobestock-270247184.jpeg",
+      "url": "https://www.750g.com/gratin-de-cotes-de-blettes-a-la-bolognaise-r67355.htm"
+    },
+    {
+      "id": "printemps:042",
+      "t": "Pâtes aux épinards, pétoncles et tomates confites",
+      "cat": "Plat, Pâtes",
+      "desc": "📌 Recette 750g de Épicétout, notée 4,7/5 sur 15 avis (décembre 2026).",
+      "min": 35,
+      "serv": "4 personnes",
+      "ing": [
+        "400 g de tagliatelles fraiches",
+        "300 g d'epinards",
+        "20 g de beurre",
+        "20 cl de crème fraîche",
+        "Sel ou sel fin",
+        "Poivre",
+        "500 g de pétoncles",
+        "16 pétales de tomates confites",
+        "1 c. à s. d'huile d'olive",
+        "4 tranches de lard (fines)",
+        "Copeau de tomate séchée",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Les pâtes : Faites cuire les pâtes à l’eau bouillante salée, égouttez. Lavez et équeutez les épinards, essorez les. Jetez-les dans le beurre chaud et laissez cuire quelques minutes sur feu moyen. Ajoutez la crème, salez, poivrez et mixez. Mélangez les épinards à la crème avec les pâtes. Réservez au chaud.",
+        "La garniture : Saisissez les pétoncles dans l’huile d’olive. Ajoutez le lard coupé en lanières et les pétales de tomate. Mélangez et laissez sur feu moyen quelques minutes en remuant. Salez légèrement et poivrez. Répartissez les pâtes dans les assiettes, ajoutez la garniture et saupoudrez de copeaux de tomates séchées."
+      ],
+      "img": "https://static.750g.com/images/1200-675/51c8a47cb48d48f34d2cc4fd813a0ec4/ob-192eee-mg-7849-jpg.jpg",
+      "url": "https://www.750g.com/pates-fraiches-aux-epinards-petoncles-et-tomates-confites-r205827.htm"
+    },
+    {
+      "id": "printemps:043",
+      "t": "Tarte aux fraises à la crème pâtissière",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g de Jeanne la malice du Blog La cuisine de la petite Jeanne, notée 4,3/5 sur 475 avis (décembre 2026).",
+      "min": 45,
+      "serv": "6 personnes",
+      "ing": [
+        "250 g de farine",
+        "120 g de beurre mou",
+        "1 oeuf",
+        "1 sachet de sucre vanillé",
+        "½ c. à c. de sel ou sel fin",
+        "50 cl de lait",
+        "120 g de sucre en poudre ou sucre semoule",
+        "4 jaunes d'oeuf",
+        "40 g de fécule de maïs",
+        "1 gousse de vanille",
+        "500 g de fraises"
+      ],
+      "steps": [
+        "Versez la farine dans un saladier.",
+        "Creusez un puit.",
+        "Ajoutez le sucre et le sel.",
+        "Coupez le beurre en dés.",
+        "Incorporez-le du bout des doigts pour obtenir une texture sableuse.",
+        "Creusez à nouveau un petit puit.",
+        "Au centre de la pâte, cassez-y l'œuf.",
+        "Pétrissez le tout pour amalgamer la pâte.",
+        "Formez une boule.",
+        "Aplatissez-la en un rectangle.",
+        "Emballez dans du film étirable.",
+        "Laissez reposer pendant 1 heure au réfrigérateur.",
+        "Coupez une gousse de vanille en deux.",
+        "Faites chauffer le lait avec une gousse de vanille.",
+        "Mélangez les jaunes d'oeufs avec le sucre.",
+        "Ajoutez la maïzena.",
+        "Fouettez.",
+        "Versez la moitié du lait bien chaud sur la préparation, tout en fouettant.",
+        "Farinez légèrement le plan de travail.",
+        "Étalez la pâte avec un rouleau à pâtisserie sur une épaisseur d'environ 4 millimètres.",
+        "Versez le mélange dans la casserole sur feu doux.",
+        "Fouettez jusqu'à épaississement de la crème.",
+        "Laissez bouillir pendant 40 secondes.",
+        "Retirez la gousse de vanille.",
+        "Laissez tiédir.",
+        "Garnissez le moule avec la pâte.",
+        "Retirez l'excédent en passant le rouleau sur le rebord du moule.",
+        "Piquez le fond avec une fourchette.",
+        "Préchauffez le four à 180°C (th.6).",
+        "Découpez un cercle dans le papier sulfurisé à la taille du moule.",
+        "Posez-le sur le fond.",
+        "Recouvrez de haricots secs.",
+        "Enfournez pour 15 minutes.",
+        "Sortez la tarte du four.",
+        "Retirez les légumes secs et le papier sulfurisé.",
+        "Laissez refroidir.",
+        "Étalez la crème pâtissière dans le fond de tarte.",
+        "Équeutez et coupez en deux les fraises.",
+        "Disposez-les sur la crème.",
+        "Badigeonnez la tarte avec de la gelée aux fruits ou du nappage."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e4cdc6fa5561d13b5c283f17b50bd01b/tarte-aux-fraises.jpg",
+      "url": "https://www.750g.com/tarte-aux-fraises-et-creme-r50481.htm"
+    },
+    {
+      "id": "printemps:044",
+      "t": "Tarte amandine aux fraises",
+      "cat": "Dessert, Tarte sucrée",
+      "desc": "📌 Recette 750g de Lunetoiles, notée 4,3/5 sur 31 avis (décembre 2026).",
+      "min": 60,
+      "serv": "8 personnes",
+      "ing": [
+        "240 g de farine",
+        "200 g de fraises lavées, équeutées et coupées en deux",
+        "150 g de beurre",
+        "120 g de poudre d'amandes",
+        "100 g de sucre",
+        "90 g de sucre",
+        "30 g de poudre d'amandes",
+        "20 cl de crème liquide entière ( 30% de MG )",
+        "2 oeufs",
+        "2 c. à s. bombée(s) de confiture de fraises",
+        "Amande effilée",
+        "1 jaune d'oeuf",
+        "1 pincée de sel ou sel fin",
+        "1 sachet de sucre vanillé"
+      ],
+      "steps": [
+        "La pâte sablée : Dans le bol du blender ou robot mettre la farine, le sucre, le sucre vanillé et le sel. Ajoutez le beurre coupé en dés et mélangez avec le batteur K jusqu'à l'obtention d'un mélange sablé. Ajoutez le jaune d'œuf et la poudre d'amande et battre jusqu'à l'obtention d'une pâte qui se détache des parois du bol, et qui est non collante. Laissez reposer. Étaler la pâte avec le rouleau entre 2 feuilles de papier cuisson. Foncer un cercle à tarte de 24 cm de diamètre. Piquez le fond de pâte à la fourchette et mettre au frais le temps de préparer la garniture.",
+        "La crème amandine : Dans le bol du batteur cette fois-ci équipée du fouet, battre les oeufs avec le sucre. Quand le mélange est mousseux ajoutez la poudre d'amande et la crème. Battre de nouveau. Disposer les fraises sur le fond de tarte puis couvrir de crème d'amande.",
+        "Mettez au four 30 min à 180°C (th.6). Puis parsemer d'amandes effilées 15 minutes avant la fin de la cuisson. Sortir la tarte du four. Chauffer la confiture et badigeonnez toute la surface de la tarte avec un pinceau. Laissez refroidir. Démoulez et présentez sur un plat de service. Laisser reposer 1 heure au frais avant de déguster."
+      ],
+      "img": "https://static.750g.com/images/1200-675/ef2166e80f6c1baa6444aa544be70869/tarte-amandine-aux-fraises.png",
+      "url": "https://www.750g.com/tarte-amandine-aux-fraises-r53118.htm"
+    },
+    {
+      "id": "printemps:045",
+      "t": "Tiramisu fraises-spéculoos",
+      "cat": "Dessert, Tiramisu",
+      "desc": "📌 Recette 750g de Pauline, notée 4,3/5 sur 57 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "250 g de fraises Gariguette",
+        "150 g de spéculoos",
+        "1 citron",
+        "250 g de mascarpone",
+        "200 g de fromage blanc",
+        "40 g de sucre de canne"
+      ],
+      "steps": [
+        "Fouetter le mascarpone avec le fromage blanc, le sucre et le jus de citron.",
+        "Couper les fraises en lamelles dans le sens de la longueur.",
+        "Ecraser les spéculoos.",
+        "Disposer la moitié des spéculoos au fond d'une verrine.",
+        "Napper avec la moitié du mélange de mascarpone.",
+        "Recouvrir avec la moitié des fraises.",
+        "Napper avec le reste du mélange de mascarpone.",
+        "Recouvrir avec le reste de fraises.",
+        "Finir en rajoutant le reste de spéculoos.",
+        "Si vous préférez que les spéculoos soient croquants, servez la verrine immédiatement. Si vous les préférez fondants, placer la verrine une heure au réfrigérateur avant de servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/a4286c248f2eb3fcb15a27ec170fe0f1/tiramisu-fraises-speculoos.jpg",
+      "url": "https://www.750g.com/tiramisu-fraises-speculoos-r71332.htm"
+    },
+    {
+      "id": "printemps:046",
+      "t": "Soupe de fraises au basilic et vinaigre balsamique",
+      "cat": "Dessert",
+      "desc": "📌 Recette 750g, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 10,
+      "serv": "4 personnes",
+      "ing": [
+        "500 g de fraises",
+        "Feuille de basilic",
+        "1 c. à s. de vinaigre balsamique",
+        "1 c. à s. de sucre en poudre ou sucre semoule"
+      ],
+      "steps": [
+        "Rincez les fraises à l'eau froide. Équeutez-les puis coupez-les en quatre. Versez dans un grand bol, ajoutez le sucre et le vinaigre. Ciselez les feuilles de basilic et ajoutez-les. Mélangez puis laissez reposer une heure, afin que les fraises rendent du jus et que les saveurs se mélangent bien."
+      ],
+      "img": "https://static.750g.com/images/1200-675/19c6cc7a1e2fc4e0c0cd5d0193ebe891/soupe-de-fraises.jpg",
+      "url": "https://www.750g.com/soupe-de-fraises-r98487.htm"
+    },
+    {
+      "id": "printemps:047",
+      "t": "Crumble aux fraises",
+      "cat": "Dessert, Crumble",
+      "desc": "📌 Recette 750g de tortle, notée 4,7/5 sur 18 avis (décembre 2026).",
+      "min": 35,
+      "serv": "6 personnes",
+      "ing": [
+        "250 g de fraises",
+        "150 g de farine",
+        "100 g de sucre",
+        "100 g de beurre",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Laver et équeuter les fraises, puis les couper en deux dans la longueur. Beurrer un plat a gratin, disposer les fraises dans le fond. Préchauffer le four à 180°C.",
+        "Dans un grand bol, mélanger la farine et le sucre. Ajouter le beurre et l'incorporer du bout des doigts. Lorsque le mélange est granuleux, le disposer sur les fraises. Enfourner pour 20 mn puis passer sous le grill 3 mn si vous voulez colorer cette préparation."
+      ],
+      "img": "https://static.750g.com/images/1200-675/5eeefd56df4dc8f1bd3358bbab3f4386/crumble-aux-fraises.jpeg",
+      "url": "https://www.750g.com/crumble-aux-fraises-r16092.htm"
+    },
+    {
+      "id": "printemps:048",
+      "t": "Pavlova aux fraises",
+      "cat": "Dessert",
+      "desc": "📌 Recette 750g de Ratatoi du blog Ratatouillette, notée 4,4/5 sur 41 avis (décembre 2026).",
+      "min": 90,
+      "serv": "4 personnes",
+      "ing": [
+        "2 blancs d’oeufs",
+        "70 g de sucre en poudre ou sucre semoule",
+        "50 g de sucre glace",
+        "1 c. à c. de vinaigre blanc ou vinaigre d'alcool",
+        "1 c. à c. de fécule de maïs Maïzena",
+        "400 g de fraises",
+        "20 g de sucre glace",
+        "17 cl de crème liquide bien froide",
+        "1 c. à s. de gelée de groseilles"
+      ],
+      "steps": [
+        "La meringue Préchauffer le four à 100°C. Dans le bol d'un robot électrique, fouetter les blancs en neige. Lorsqu'ils sont déjà assez fermes, ajouter le sucre en poudre, puis le sucre glace, la Maïzena et le vinaigre sans cesser de fouetter. Sur une plaque recouverte de papier sulfurisé, déposer l'appareil en formant un disque épais en vous aidant d'une cuillère. Creuser le centre du disque, afin de laisser de la place pour la garniture. Enfourner pour une heure. Au bout d'une heure , stopper la cuisson et laisser la meringue refroidir dans le four éteint, porte entrouverte. Réserver la meringue sur un plat de service.",
+        "La garniture Rincer et équeuter les fraises. Les déposer sur un papier absorbant ; elles doivent être bien sèches. Les couper en deux dans le sens de la longueur. Fouetter la crème bien froide jusqu'à ce qu'elle soit ferme. Ajouter le sucre glace et fouetter encore 1 minute. Faire chauffer légèrement la gelée de groseilles au micro-ondes ou dans une petite casserole. Garnir le centre de la meringue de crème chantilly. Ajouter les fraises et napper de gelée de groseille."
+      ],
+      "img": "https://static.750g.com/images/1200-675/88aa29ca4b8c27aaa1fc5616d18a1f22/pavlova-aux-fraises-traditionnelle.jpeg",
+      "url": "https://www.750g.com/pavlova-aux-fraises-r70591.htm"
+    },
+    {
+      "id": "printemps:049",
+      "t": "Clafoutis aux cerises noires",
+      "cat": "Dessert, Clafoutis",
+      "desc": "📌 Recette 750g de Cidil / Cercle Culinaire de Rennes, notée 4,7/5 sur 302 avis (décembre 2026).",
+      "min": 65,
+      "serv": "4 personnes",
+      "ing": [
+        "500 g de cerises noires",
+        "3 oeufs",
+        "30 cl de crème liquide",
+        "75 g de sucre",
+        "60 g de farine",
+        "10 cl de lait",
+        "70 g de beurre salé"
+      ],
+      "steps": [
+        "Laver les cerises.",
+        "Préchauffer le four à 180°C (th.6).",
+        "Dans une casserole, verser le lait.",
+        "Le porter à ébullition.",
+        "Dans une autre casserole, faire fondre 50g de beurre.",
+        "Dans un saladier, mélanger la farine, le sucre, les œufs et la crème liquide.",
+        "Ajouter progressivement le lait bouillant en remuant sans cesse.",
+        "Ajouter le beurre fondu.",
+        "Beurrer un plat à four.",
+        "Répartir les cerises.",
+        "Verser la pâte dessus.",
+        "Enfourner le clafoutis 30 à 35 minutes."
+      ],
+      "img": "https://static.750g.com/images/1200-675/34de6f51454bd504eb4250787569879a/clafoutis-aux-cerises-noires-traditionnel.jpg",
+      "url": "https://www.750g.com/clafoutis-aux-cerises-r8877.htm"
+    },
+    {
+      "id": "printemps:050",
+      "t": "Compote rhubarbe-cerise",
+      "cat": "Dessert, Compote",
+      "desc": "📌 Recette 750g de Florine du blog Croquez Craquez, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 30,
+      "serv": "8 personnes",
+      "ing": [
+        "Jus de citron : 1/2 citron",
+        "Gousse de vanille: 1",
+        "Clous de girofle : 2",
+        "Sucre à confiture (à défaut sucre semoule) : 80g",
+        "Cerises dénoyautées : 100g",
+        "Tiges de rhubarbe : 500g"
+      ],
+      "steps": [
+        "Versez la rhubarbe (épluchée et coupée en morceaux) dans une casserole avec le sucre. Ajoutez les cerises dénoyautées, les clous de girofle, la gousse de vanille grattée et le jus de citron.",
+        "Faites cuire sur feu moyen pendant 15 minutes environ en remuant de temps en temps.",
+        "Mixez le tout une fois la compote cuite. Laissez refroidir et placez au réfrigérateur 1 heure (sauf si vous la préférez chaude)."
+      ],
+      "img": "https://static.750g.com/images/1200-675/f88d393be36df3d76401417368730e64/compote-rhubarbe-cerise.png",
+      "url": "https://www.750g.com/compote-rhubarbe-cerise-r75469.htm"
+    },
+    {
+      "id": "printemps:051",
+      "t": "Salade de radis, concombre et aneth au yaourt grec",
+      "cat": "Entrée, Salade",
+      "desc": "📌 Recette 750g de Pascale Weeks, notée 5/5 sur 5 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "1 concombre",
+        "½ botte de radis",
+        "½ botte d'aneth",
+        "250 g de yaourt grec",
+        "1 oignon nouveau ou Cébette",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Lavez le concombre et les radis. Coupez le concombre en rondelles, mettez-les sur une passoire posée sur un bol, ajoutez un peu de sel, mélangez et laissez dégorger.",
+        "Pendant ce temps, coupez les radis en rondelles. Aidez-vous d'une mandoline, vous allez gagner beaucoup de temps. Ciselez l'oignon nouveau, versez-le dans un bol avec les radis. Ciselez l'aneth, ajoutez la moitié dans le bol avec les radis et mélangez le reste avec les yaourts grecs, du sel et du poivre du moulin.",
+        "Egouttez les rondelles de concombre, mettez-les dans le bol avec les radis, ajoutez 3 cuillères à soupe d'huile d'olive et mélangez. Servez avec le yaourt grec."
+      ],
+      "img": "https://static.750g.com/images/1200-675/7da72e39d16be9c10745de963d14a3c5/adobestock-206243634.jpeg",
+      "url": "https://www.750g.com/salade-de-radis-au-concombre-et-aneth-sauce-au-yaourt-grec-r207451.htm"
+    },
+    {
+      "id": "printemps:052",
+      "t": "Salade de concombre et radis à la japonaise",
+      "cat": "Entrée, Salade",
+      "desc": "📌 Recette 750g de Pascale Weeks, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "1 c. à s. de mirin",
+        "2 c. à s. de jus de citron",
+        "1 c. à s. d'huile de sésame",
+        "1 c. à c. de gingembre frais pelé râpé",
+        "1 c. à s. de vinaigre de riz ou vinaigre japonais",
+        "1 c. à s. de sauce soja",
+        "10 radis",
+        "2 petites poignées de graines germées",
+        "Vinaigrette",
+        "1 concombre"
+      ],
+      "steps": [
+        "Lavez le concombre, retirez les extrémités puis détaillez-le en tranches très fines. L'idéal est d'utiliser une mandoline. Faites de même avec les radis Dans un petit bol, mélangez tous les ingrédients de la vinaigrette. Goutez et rectifiez éventuellement l'assaisonnement (j'ai ajouté un peu plus de jus de citron par rapport à la recette de Julie).",
+        "Mettez les rondelles de concombre et de radis dans un bol, ajoutez la vinaigrette et mélangez. Servez avec les graines germées. N'hésitez pas à ajouter quelques feuilles de salade ou des jeunes pousses à cette salade, c'est délicieux."
+      ],
+      "img": "https://static.750g.com/images/1200-675/5b9a2c9245a95a99557702280f6e7932/salade-de-concombre-radis-vinaigrette-a-la-japonaise-et-graines-germees.png",
+      "url": "https://www.750g.com/salade-de-concombre-radis-vinaigrette-a-la-japonaise-et-graines-germees-r41933.htm"
+    },
+    {
+      "id": "printemps:053",
+      "t": "Gaspacho de concombre à la feta",
+      "cat": "Entrée, Soupe",
+      "desc": "📌 Recette 750g de Cooking Chef, notée 4,5/5 sur 111 avis (décembre 2026).",
+      "min": 10,
+      "serv": "4 personnes",
+      "ing": [
+        "100 g de feta",
+        "2 concombres",
+        "2 gousses d'ail",
+        "1 oignon nouveau ou Cébette",
+        "1 yaourt nature",
+        "1 filet d'huile d'olive",
+        "6 feuilles de menthe"
+      ],
+      "steps": [
+        "Eplucher les concombres, l'ail et l'oignon.",
+        "Dégermer l'ail.",
+        "Couper grossièrement l'oignon.",
+        "Couper les concombres en dés.",
+        "Mettre le yaourt et la feta dans le blender.",
+        "Ajouter ensuite les morceaux d'oignon, de concombre et l'ail degermé.",
+        "Mixer 1 min en réglant la vitesse au maximum.",
+        "Laisser reposer au frigidaire pendant une heure.",
+        "Saupoudrer avec de la menthe.",
+        "Arroser d'un filet d'huile d'olive.",
+        "Servir bien frais."
+      ],
+      "img": "https://static.750g.com/images/1200-675/e129209d26bf030e5893089d47f4ba5a/gaspacho-de-concombre-a-la-feta.jpg",
+      "url": "https://www.750g.com/gaspacho-de-concombre-a-la-feta-r71151.htm"
+    },
+    {
+      "id": "printemps:054",
+      "t": "Gaspacho de concombre au yaourt grec et à la menthe",
+      "cat": "Entrée, Soupe",
+      "desc": "📌 Recette 750g de Danone, notée 4,8/5 sur 18 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "1 concombre",
+        "2 yaourt grec straggisto Danone du Monde",
+        "½ bouquet de menthe",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre du moulin"
+      ],
+      "steps": [
+        "Lavez le concombre puis pelez-le en gardant une bande sur deux. Fendez-le, retirez les graines à l’aide d’une petite cuillère puis coupez les ¾ du concombre en gros morceaux. Coupez le reste en petites dés et réservez. Mettez les gros morceaux de concombre dans le bol d’un blender avec les yaourts, un peu de sel, quelques tours de moulin à poivre et 10 feuilles de menthe.",
+        "Mixez en un mélange lisse, goûtez et rectifiez l'assaisonnement si besoin. Répartissez dans des petits verres, ajoutez les dés de concombre réservés et décorez avec quelques feuilles de menthe."
+      ],
+      "img": "https://static.750g.com/images/1200-675/504103b246141fda1bb63833c1bdfdc5/adobestock-150210684.jpeg",
+      "url": "https://www.750g.com/soupe-froide-de-concombre-au-yaourt-et-a-la-menthe-r206379.htm"
+    },
+    {
+      "id": "printemps:055",
+      "t": "Salade de concombre à l'asiatique",
+      "cat": "Entrée, Salade",
+      "desc": "📌 Recette 750g de Tomates et Concombres de France, notée 4,8/5 sur 17 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "3 c. à s. d'huile d'arachide",
+        "1 c. à s. de sauce soja",
+        "1 c. à s. d'huile de sésame",
+        "Sel ou sel fin",
+        "Poivre du moulin",
+        "1 pincée de piment",
+        "1 c. à s. de miel",
+        "4 c. à s. de graines germées",
+        "2 pommes",
+        "2 carottes petites",
+        "2 oignons nouveaux ou Cébettes",
+        "4 brins de menthe",
+        "4 brins de coriandre",
+        "1 concombre (petit)"
+      ],
+      "steps": [
+        "Mélangez le miel, la sauce soja, l'huile d'arachide et l'huile de sésame. Salez modérément et poivrez. Ajoutez le piment (facultatif).",
+        "Lavez le concombre et coupez-le en rondelles fines. Lavez les pommes et coupez-les en bâtonnets fins. Epluchez les carottes et râpez-les. Emincez les oignons nouveaux. Hachez la menthe et la coriandre. Rassemblez tous les ingrédients dans un saladier, ajoutez la vinaigrette et mélangez. Décorez avec les graines germées."
+      ],
+      "img": "https://static.750g.com/images/1200-675/11b9fad813876da85dc8bbb47e60abde/salade-de-concombre-a-l-asiatique.png",
+      "url": "https://www.750g.com/salade-de-concombre-a-lasiatique-r35532.htm"
+    },
+    {
+      "id": "printemps:056",
+      "t": "Concombre mariné à la japonaise",
+      "cat": "Entrée",
+      "desc": "📌 Recette 750g de Frenchbento, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "Arachide pilée ou graines de sésame",
+        "Huile de sésame",
+        "Du vinaigre à sushi déjà préparé",
+        "De la sauce soja",
+        "1 concombre"
+      ],
+      "steps": [
+        "Peler et découper le concombre. On peut le découper en rondelles fines ou en petits tronçons. Le placer dans une jatte.",
+        "Ajouter 2 c à s de sauce soja, 4 c à s de vinaigre à sushi, 1/2 à 1 c à s d'huile de sésame selon votre goût. Bien remuer et laisser reposer 15 minutes.",
+        "Avec un mortier ou le fond d'un verre, piler 3 c à s d'arachides. Les faire torréfier quelques minutes dans une poêle sans matière grasse. On peut les remplacer par du sésame à faire également torréfier.",
+        "Au moment de servir, saupoudrer les arachides ou les graines de sésame.",
+        "Déguster ! Parfait dans une lunchbox ou un bento."
+      ],
+      "img": "https://static.750g.com/images/1200-675/231dfa8dc7e8618091391a8724e6329b/concombre-marine-a-la-japonaise.png",
+      "url": "https://www.750g.com/concombre-marine-a-la-japonaise-r44975.htm"
+    },
+    {
+      "id": "printemps:057",
+      "t": "Salade de concombre et crevettes",
+      "cat": "Entrée, Salade",
+      "desc": "📌 Recette 750g, notée 4,8/5 sur 16 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "20 crevettes roses cuites et décortiquées",
+        "Un peut de sel et de poivre",
+        "12 brins de ciboulette",
+        "1 yaourt brassé nature",
+        "1 demi-citron",
+        "1 gros concombre"
+      ],
+      "steps": [
+        "Couper les 2 bouts du concombre. Peler-le avec un couteau économe. Trancher-le en fine rondelles.",
+        "Presser le demi-citron dans un grand bol, mélanger le jus de citron avec le yaourt. Ajouter un peu de sel et de poivre. Mélanger encore. Goûter pour voir s'il faut en ajouter. Verser les rondelles de concombre dans ce bol et mélanger -les avec la sauce au yaourt.",
+        "Couper finement la ciboulette avec des ciseaux. Étaler le concombre à la cuillère dans 4 assiettes et poser les crevettes dessus. Enfin, parsemer de brins de ciboulette avant de servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/6b9cac5363eecb5075a543f206693dd6/salade-de-concombre-et-crevettes.png",
+      "url": "https://www.750g.com/salade-de-concombre-et-crevettes-r68412.htm"
+    },
+    {
+      "id": "printemps:058",
+      "t": "Soupe de cresson",
+      "cat": "Soupe, Entrée",
+      "desc": "📌 Recette 750g de Chef Damien, notée 4,7/5 sur 13 avis (décembre 2026).",
+      "min": 30,
+      "serv": "3 personnes",
+      "ing": [
+        "1,5 l de bouillon",
+        "2 bottes de cresson",
+        "150 g de pommes de terre",
+        "100 g de crème fraîche liquide",
+        "1 oignon",
+        "25 g de beurre",
+        "Poivre",
+        "Sel ou sel fin",
+        "4 tranches de pain de campagne"
+      ],
+      "steps": [
+        "Faites chauffer une cocotte sur feu doux, déposez-y un peu de beurre et l'oignon ciselé. Laissez mijoter à feu doux.",
+        "Lavez les bottes de cresson et coupez environ 1 cm de tige pour retirer la base des tiges qui sont souvent dures et sales. Coupez les feuilles de cresson que vous mettez de côté.",
+        "Ajoutez les tiges de cresson dans la cocotte en les coupant avec un ciseau en morceaux de 2 cm de long environ.",
+        "Faites bien revenir les oignons et les tiges de cresson sur feu moyen. Versez à hauteur le bouillon sur la préparation. Salez et laissez cuire.",
+        "Epluchez une pomme de terre, lavez-la et coupez en des rondelles de 3 à 4 mm d'épaisseur. La pomme de terre va permettre de lier la soupe grâce à sa concentration en amidon. Rajoutez les rondelles de pommes de terre à la préparation au cresson. Couvrez et laissez cuire une dizaine de minutes, le temps que les pommes de terre soient cuites. Pendant ce temps, coupez le pain en cubes, ajoutez de l'huile d'olive et faites-les griller à 180°C, jusqu'à ce qu'ils soient bien dorés.",
+        "Ajoutez les feuilles de cresson dans la cocotte et faites cuire 2 minutes, pour conserver la couleur verte de la soupe.",
+        "Ajoutez à la préparation la crème fraîche et mixez le tout à l'aide d'un mixeur plongeant ou d'un blender. Il faut mixer longtemps pour ne plus avoir de morceaux dans la soupe. Salez, poivrez."
+      ],
+      "img": "https://static.750g.com/images/1200-675/a17e0c471b23791e2372c6d24c09aa3a/adobestock-498964720.jpeg",
+      "url": "https://www.750g.com/soupe-de-cresson-r99631.htm"
+    },
+    {
+      "id": "printemps:059",
+      "t": "Fricassée de radis roses",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de Chez_Dodie du blog Chez Dodie, notée 4/5 sur 71 avis (décembre 2026).",
+      "min": 10,
+      "serv": "4 personnes",
+      "ing": [
+        "1 botte de radis rose",
+        "Beurre"
+      ],
+      "steps": [
+        "Nettoyer et équeuter les radis. Les couper en tronçons et les mettre à cuire 10 minutes à la vapeur.",
+        "Dans une poêle chaude, faire fondre du beurre. Faire revenir les radis dans la poêle. Servir."
+      ],
+      "img": "https://static.750g.com/images/1200-675/0a558fe07ef1e729a609f80568e00e35/fricassee-de-radis-roses.png",
+      "url": "https://www.750g.com/fricassee-de-radis-roses-r36671.htm"
+    },
+    {
+      "id": "printemps:060",
+      "t": "Petits pois et carottes maison",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de Babouchka du blog Croquant, fondant... gourmand, notée 4/5 sur 82 avis (décembre 2026).",
+      "min": 40,
+      "serv": "6 personnes",
+      "ing": [
+        "700 g de cosse de petits pois",
+        "500 g de carottes",
+        "100 g de lardons fumés allumettes",
+        "2 gousses d'ail",
+        "1 branche de thym",
+        "1 oignon",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre du moulin"
+      ],
+      "steps": [
+        "Peler et émincer finement ail et oignons. Peler et laver les carottes, les couper en dés.",
+        "Faire suer dans un filet d'huile d'olive les oignons pendant quelques minutes. Ajouter l'ail et les allumettes de lardons.",
+        "Lorsque le lard commence à dorer, ajouter les dés de carottes. Remuer et laisser revenir quelques minutes pour que les carottes s'enrobent de gras.",
+        "Ajouter les petits pois (encore gelés) et remuer. Incorporer alors ½ verre d'eau, le thym, du sel et du poivre.",
+        "Laisser cuire pendant 25 minutes environ (le jus doit être presque évaporé). Servir bien chaud en accompagnement d'une viande grillée, ou rôtie."
+      ],
+      "img": "https://static.750g.com/images/1200-675/9bed953d7b5988376edcf98f786e4f8c/petits-pois-carottes-r48299.png",
+      "url": "https://www.750g.com/petits-pois-carottes-r48299.htm"
+    },
+    {
+      "id": "printemps:061",
+      "t": "Purée de pommes de terre et petits pois",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de Mathilde, notée 4,1/5 sur 99 avis (décembre 2026).",
+      "min": 40,
+      "serv": "4 personnes",
+      "ing": [
+        "500 g de pommes de terre",
+        "150 g de petits pois",
+        "30 g de beurre",
+        "10 cl de lait",
+        "2 c. à s. de crème",
+        "1 c. à c. de sel ou sel fin",
+        "2 pincées de poivre"
+      ],
+      "steps": [
+        "Pelez vos pommes de terre, les laver, les couper en morceaux, les laver de nouveau.",
+        "Mettez une grande casserole d'eau froide à chauffer, ajoutez le sel, ajoutez les pommes de terre et faire cuire 20 minutes.",
+        "Dans une seconde casserole, mettez vos petits pois écossés frais, à cuire dans une grande casserole d'eau. Faire cuire 20 minutes.",
+        "Passez vos pommes de terre au presse-purée, les mettre dans un saladier. Ajouter le beurre bien mélanger. Ajouter le lait, jusqu'à une belle consistance. Mixez les petits pois égouttés au mixeur, les ajoutez à la purée de pommes de terre et mélangez. Ajoutez la crème et poivrez légèrement."
+      ],
+      "img": "https://static.750g.com/images/1200-675/39fedb9822dac221a922a4d4e2d20af0/puree-pommes-de-terre-et-petits-pois.jpg",
+      "url": "https://www.750g.com/puree-pommes-de-terre-et-petits-pois-r97874.htm"
+    },
+    {
+      "id": "printemps:062",
+      "t": "Fèves à l'orientale",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de soogourmande du blog Chez mme Gourmandise, notée 4/5 sur 12 avis (décembre 2026).",
+      "min": 0,
+      "serv": "2 personnes",
+      "ing": [
+        "Sel",
+        "Poivre",
+        "1 c à s de cumin moulu",
+        "2 bonnes cas de vinaigre",
+        "2 gousses d'ail écrasées",
+        "1 c à s d'huile",
+        "500g de fèves à écosser"
+      ],
+      "steps": [
+        "Ecosser les feves puis les laver. Les faire cuire a la vapeur jusqu'a que ça soit bien mou à l'interieur",
+        "Dans une poele, faire revenir l'ail dans la cas d'huile puis rajouter les fèves, saler, poivrer, rajouter la cas de cumin, puis les cas de vinaigre, couvrir pour quelques minutes le temps que le vinaigre s'évapore."
+      ],
+      "img": "https://static.750g.com/images/1200-675/fb7d8473c5660f9ab336e5a387161559/feves-a-l-orientale.png",
+      "url": "https://www.750g.com/feves-a-lorientale-r55549.htm"
+    },
+    {
+      "id": "printemps:063",
+      "t": "Risotto aux petits pois maison",
+      "cat": "Plat, Riz & risotto",
+      "desc": "📌 Recette 750g de Les gourmandises de clelia, notée 4,2/5 sur 10 avis (décembre 2026).",
+      "min": 35,
+      "serv": "6 personnes",
+      "ing": [
+        "400 g de riz à risotto Arborio",
+        "1,5 l de bouillon de poule dégraissé",
+        "1 oignon",
+        "100 g de parmesan râpé",
+        "200 g de petits pois",
+        "Huile d'olive",
+        "Beurre"
+      ],
+      "steps": [
+        "Préparer le bouillon de volaille en faisant fondre 3 cubes de bouillon de volaille dans 1,5 l d'eau. Le conserver au chaud sur feu doux. Dans une casserole d'eau bouillante, faire cuire les petits pois pendant 5 à 10 minutes. Une fois cuits, les plonger dans l'eau glacée pour stopper la cuisson et conserver leur couleur.",
+        "Dans une sauteuse, faire fondre une noix de beurre additionnée d'une cuillère à soupe d'huile d'olive pour éviter que le beurre noircisse. Ciseler l'oignon finement. Le faire revenir sans coloration. Ajouter le riz et remuer pendant 3 minutes. Progressivement, ajouter le bouillon. Ajouter une louche de bouillon et attendre qu'elle soit totalement absorbée avant d'en ajouter une autre.",
+        "Le riz doit être fondant à l'extérieur et encore un peu craquant à l'intérieur. Une fois le riz cuit, hors du feu ajouter le parmesan râpé et remuer délicatement. Servir tout de suite."
+      ],
+      "img": "https://static.750g.com/images/1200-675/251e77fc49ae9e51267bba80285217d8/risotto-aux-petits-pois-maison.jpeg",
+      "url": "https://www.750g.com/risotto-aux-petits-pois-r72291.htm"
+    },
+    {
+      "id": "printemps:064",
+      "t": "Petits pois à la française",
+      "cat": "Accompagnement",
+      "desc": "📌 Recette 750g de Chef Damien, notée 4,2/5 sur 46 avis (décembre 2026).",
+      "min": 15,
+      "serv": "4 personnes",
+      "ing": [
+        "1 kg de petit pois",
+        "50 g de lardons fumés",
+        "1 oignon blanc",
+        "Feuille de laitue (quelques)",
+        "1 beurre",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Commencez par écosser les petits pois en famille sans en mettre par terre.",
+        "Chauffez doucement le beure dans une cocotte en fonte et ajoutez l'oignon découpé en lamelles.",
+        "Faites revenir 5 minutes à feu doux et ajoutez les lardons.",
+        "5 minutes de plus et ajoutez la salade découpée grossièrement ainsi que les petits pois et le bouillon de cube. Poivrez.",
+        "Ajoutez l'eau. Lorsqu'elle frémit, mettez le couvercle et laissez cuire jusqu'à ce qu'il reste peu d'eau."
+      ],
+      "img": "https://static.750g.com/images/1200-675/709159eb7f51978adb4ecf7d552d11b5/petits-pois-a-la-francaise.png",
+      "url": "https://www.750g.com/petits-pois-a-la-francaise-r52519.htm"
+    },
+    {
+      "id": "printemps:065",
+      "t": "Salade de petits pois, radis et menthe",
+      "cat": "Entrée, Salade, Végétarien",
+      "desc": "Petits pois juste cuits, radis croquants, menthe, ciboulette et feta.\n\n📌 Recette The Mediterranean Dish, traduite de l'anglais, notée 4,9/5 sur 14 avis (décembre 2026).",
+      "min": 20,
+      "serv": "4 personnes",
+      "ing": [
+        "450 g de petits pois frais ou surgelés",
+        "1,5 c. à c. de sel",
+        "2 c. à s. d'huile d'olive",
+        "2 c. à s. d'oignon jaune finement haché (environ ¼ de petit oignon)",
+        "¼ c. à c. de piment d'Alep",
+        "1 c. à c. de vinaigre de vin blanc",
+        "2 à 3 radis en fines rondelles",
+        "10 g de feuilles de menthe hachées (¼ de tasse)",
+        "10 g de ciboulette ciselée (¼ de tasse)",
+        "55 g de feta (ou de copeaux de parmesan)"
+      ],
+      "steps": [
+        "Portez une petite casserole d'eau à ébullition. Ajoutez le sel et les petits pois. Laissez cuire environ 5 minutes : ils doivent rester bien verts et un peu fermes, pas ramollis.",
+        "Hors du feu, égouttez les petits pois.",
+        "Dans une poêle, sur feu moyen, faites revenir l'oignon et le piment d'Alep dans l'huile d'olive environ 5 minutes, jusqu'à ce que l'oignon soit tendre. Ajoutez le vinaigre et retirez du feu.",
+        "Ajoutez les radis et les petits pois, puis la menthe et la ciboulette. Émiettez la feta dessus. Goûtez et rectifiez en sel et en poivre.",
+        "Versez dans un plat. Servez chaud, à température ambiante ou froid."
+      ],
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2023/04/Spring-Pea-with-Radishes-Mint-13-1.jpg",
+      "url": "https://www.themediterraneandish.com/pea-salad/"
+    },
+    {
+      "id": "printemps:066",
+      "t": "Risotto d'orzo aux asperges, épinards et petits pois",
+      "cat": "Plat, Pâtes",
+      "desc": "Des petites pâtes cuites comme un risotto, avec asperges, épinards, petits pois et chèvre frais.\n\n📌 Recette The Mediterranean Dish, traduite de l'anglais, notée 4,6/5 sur 16 avis (décembre 2026).",
+      "min": 30,
+      "serv": "4 personnes",
+      "ing": [
+        "1 c. à s. d'huile d'olive vierge extra",
+        "1 poireau (blanc et vert clair), en fines rondelles",
+        "Sel",
+        "2 gousses d'ail hachées",
+        "200 g d'orzo (1 tasse)",
+        "600 ml de bouillon de volaille ou de légumes",
+        "450 g d'asperges parées, en tronçons de 2,5 cm",
+        "170 g de pousses d'épinards grossièrement hachées",
+        "110 g de petits pois surgelés (¾ de tasse)",
+        "55 g de chèvre frais émietté",
+        "1 c. à c. de zeste de citron",
+        "Poivre noir du moulin",
+        "30 g de persil haché (½ tasse)",
+        "15 g de menthe hachée (¼ de tasse)",
+        "Parmesan pour servir (facultatif)"
+      ],
+      "steps": [
+        "Faites chauffer l'huile d'olive dans une grande casserole sur feu moyen. Ajoutez le poireau et une bonne pincée de sel. Laissez cuire environ 5 minutes en remuant, jusqu'à ce qu'il soit tendre. Ajoutez l'ail et poursuivez environ 2 minutes.",
+        "Versez l'orzo et remuez à la cuillère en bois environ 2 minutes, jusqu'à ce que les bords soient translucides. Ajoutez le bouillon et portez à ébullition sur feu vif. Couvrez à moitié et laissez frémir 2 minutes de plus sur feu moyen-doux, en remuant de temps en temps.",
+        "Ajoutez les asperges et ramenez à frémissement. Couvrez et laissez cuire 2 minutes, jusqu'à ce qu'elles soient bien vertes.",
+        "Incorporez les épinards en trois fois, en attendant à chaque fois qu'ils tombent. Ajoutez les petits pois et poursuivez 3 à 5 minutes, jusqu'à ce que les légumes soient juste tendres. Ils continuent de cuire hors du feu : ne les laissez pas trop longtemps.",
+        "Hors du feu, incorporez le chèvre et le zeste de citron jusqu'à obtenir une texture crémeuse. Si c'est trop épais, ajoutez quelques cuillères à soupe d'eau. Goûtez, salez et poivrez.",
+        "Répartissez dans des bols et parsemez de persil, de menthe et de parmesan râpé si vous le souhaitez."
+      ],
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2025/03/Mediterranean-Dish-Orzo-Risotto-LEAD-9.jpg",
+      "url": "https://www.themediterraneandish.com/orzo-risotto-with-spring-vegetables/"
+    },
+    {
+      "id": "printemps:067",
+      "t": "Salade de printemps au chèvre, asperges et petits pois",
+      "cat": "Entrée, Salade, Végétarien",
+      "desc": "Asperges, pois gourmands et petits pois croquants, sucrine, menthe et chèvre, vinaigrette au citron.\n\n📌 Recette RecipeTin Eats, traduite de l'anglais, notée 5/5 sur 17 avis (décembre 2026).",
+      "min": 0,
+      "serv": "4 personnes",
+      "ing": [
+        "3 bottes d'asperges (24 asperges), bouts durs retirés",
+        "120 g de pois gourmands parés, fil retiré",
+        "1 sucrine ou 1 cœur de romaine, lavé (16 feuilles)",
+        "300 g de petits pois frais ou surgelés (2 tasses)",
+        "90 g de fromage de chèvre",
+        "1 tasse de feuilles de menthe fraîche, grossièrement déchirées",
+        "Vinaigrette : 1 c. à c. de zeste de citron",
+        "Vinaigrette : 30 ml de jus de citron",
+        "Vinaigrette : 90 ml d'huile d'olive vierge extra",
+        "Vinaigrette : ¼ c. à c. de sel et ¼ c. à c. de poivre"
+      ],
+      "steps": [
+        "Portez une grande casserole d'eau à ébullition.",
+        "Plongez-y les pois gourmands 1 minute 30, puis ajoutez les asperges et laissez bouillir encore 1 minute 30.",
+        "Ajoutez les petits pois et poursuivez 30 secondes, ou jusqu'à ce que l'eau frémisse à nouveau et que les petits pois soient bien verts.",
+        "Égouttez aussitôt et rafraîchissez sous l'eau froide pour arrêter la cuisson.",
+        "Séchez les asperges et les pois gourmands avec du papier absorbant. Laissez les petits pois s'égoutter dans la passoire en les remuant : des légumes mouillés dilueraient la vinaigrette.",
+        "Coupez les grandes feuilles de salade en deux dans la longueur et gardez les petites entières. Coupez les asperges en deux, légèrement en biais.",
+        "Secouez les ingrédients de la vinaigrette dans un bocal. Mélangez-la aux légumes dans un saladier.",
+        "Disposez la salade sur un plat, ajoutez le chèvre en petits morceaux et servez aussitôt."
+      ],
+      "img": "https://www.recipetineats.com/tachyon/2020/11/Spring-Salad-peas-asparagus-snow-peas-lettuce_5-SQ.jpg",
+      "url": "https://www.recipetineats.com/spring-salad/"
+    },
+    {
+      "id": "printemps:068",
+      "t": "Soupe d'asperges et petits pois au citron",
+      "cat": "Soupe, Entrée",
+      "desc": "Une soupe verte sans crème : asperges, petits pois, poireau et un trait de citron.\n\n📌 Recette The Mediterranean Dish, traduite de l'anglais, notée 4,8/5 sur 13 avis (décembre 2026).",
+      "min": 60,
+      "serv": "6 personnes",
+      "ing": [
+        "2 c. à s. d'huile d'olive vierge extra, et un filet pour servir",
+        "1 oignon finement haché",
+        "4 gousses d'ail pressées ou hachées",
+        "2 branches de céleri finement hachées",
+        "1 gros poireau finement haché (blanc et vert tendre)",
+        "1,4 l de bouillon de légumes peu salé",
+        "700 g d'asperges, bouts durs retirés, pointes réservées, tiges coupées grossièrement",
+        "600 g de petits pois surgelés (4 tasses)",
+        "1 feuille de laurier",
+        "Sel",
+        "Poivre du moulin",
+        "Jus de citron frais",
+        "Ciboulette finement ciselée"
+      ],
+      "steps": [
+        "Faites chauffer l'huile d'olive dans un grand faitout sur feu moyen. Faites-y dorer l'oignon environ 10 minutes. Ajoutez l'ail et le laurier et remuez environ 1 minute. Ajoutez le céleri et le poireau et laissez cuire environ 5 minutes, jusqu'à ce qu'ils soient tendres.",
+        "Versez le bouillon et portez à ébullition, puis baissez le feu. Ajoutez les tiges d'asperges et les petits pois et laissez mijoter environ 20 minutes, jusqu'à ce qu'ils soient tendres.",
+        "Retirez le laurier et mixez la soupe jusqu'à ce qu'elle soit lisse. Salez, poivrez, ajoutez du jus de citron et goûtez. Ajoutez les pointes d'asperges réservées et laissez cuire 3 à 5 minutes, jusqu'à ce qu'elles soient tendres.",
+        "Servez dans des bols avec un filet d'huile d'olive et de la ciboulette, accompagné de pain croustillant."
+      ],
+      "img": "https://www.themediterraneandish.com/wp-content/uploads/2024/03/Asparagus-Soup-Edited-3.jpg",
+      "url": "https://www.themediterraneandish.com/asparagus-soup/"
     }
   ],
   "official": {

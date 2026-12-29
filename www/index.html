@@ -7,6 +7,7 @@
 <title>Recettes</title>
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="img/icon-192.png" />
+<script src="theme.js"></script>
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-nav="home">
@@ -41,6 +42,7 @@
         <button class="chip" id="quick-btn">🔎 Recherche express</button>
         <button class="chip" id="scroll-btn">📱 Mode Scroll</button>
         <button class="chip" id="qi-dice-btn">🎲 Surprise</button>
+        <button class="chip" id="home-week">✨ Ma semaine</button>
         <button class="chip" id="home-panier">🥕 Produits de saison</button>
         <span id="home-shortcuts"></span>
       </div>
@@ -262,6 +264,8 @@
         <p class="settings-note">Version installée : <strong id="settings-version"></strong></p>
         <button id="check-update-btn" class="settings-check-update-btn">Vérifier les mises à jour</button>
         <div id="check-update-status" class="settings-note" style="min-height:1.2em"></div>
+        <div class="settings-section-title">🎨 Apparence</div>
+        <div id="theme-panel"></div>
         <div class="settings-section-title">📚 Gérer mes recettes</div>
         <div class="manage-list">
           <button id="import-btn">⬇️ Importer une recette</button>
@@ -290,6 +294,7 @@
   <script src="nav.js"></script>
   <script src="fiche.js"></script>
   <script src="season.js"></script>
+  <script src="week.js"></script>
   <script src="app.js"></script>
   <script>window.UPDATE_REPO='laurentsar/recettes';window.APP_VERSION=APP_VERSION;</script>
   <script src="update-check.js" defer></script>

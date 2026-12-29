@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.38';
+const APP_VERSION = '4.39';
 
 let ALL = [];
 let BASE = [];
@@ -806,7 +806,8 @@ function splitSteps(txt){
   if (Array.isArray(txt)) return txt.map(s=>s.trim()).filter(Boolean);
   let parts = (txt||'').split(/\r?\n+/).map(s=>s.trim()).filter(Boolean);
   if (parts.length<2){
-    parts = (txt||'').split(/(?<=[.!?])\s+(?=[A-ZÀ-ÝÉÈ0-9])/).map(s=>s.trim()).filter(Boolean);
+    // Étapes d'un seul bloc : puces « - » ou « * », phrases, et phrases collées (« …sauteuse.Ajouter »).
+    parts = (txt||'').split(/(?<=[.!?])\s+(?:[-*•]\s*)?(?=[A-ZÀ-Ý0-9])|\s+[-*•]\s+(?=[A-ZÀ-Ý][^\s]*\s+[a-zà-ÿ])|(?<=[a-zà-ÿ)]{2}\.)(?=[A-ZÀ-Ý][a-zà-ÿ’' ])/).map(s=>s.replace(/^[-*•.]\s*(?=[A-ZÀ-Ý])/, '').trim()).filter(s=>/[A-Za-zÀ-ÿ]/.test(s));
   }
   return parts;
 }
@@ -818,7 +819,7 @@ function stepItems(txt){
   const out = []; let last = '';
   const head = h => { h = cap(lowerIfCaps(h.replace(/\s*:\s*$/, '').trim())); if (h && h !== last) out.push({ head: h }); last = h; };
   // « …feuille de cuisson., Coller… » : la virgule saute et la suite passe à la ligne.
-  txt = String(txt || '').replace(/\.[ \t]*,[ \t]*/g, '.\n');
+  txt = (Array.isArray(txt) ? txt.join('\n') : String(txt || '')).replace(/\.[ \t]*,[ \t]*/g, '.\n');
   for (const p of splitSteps(txt)){
     const letters = p.replace(/[^A-Za-zÀ-ÿ]/g, '');
     if (/^(étape|etape|step)\s*\d+\s*:?$/i.test(p)) continue;
@@ -2419,7 +2420,7 @@ function switchFrigoTab(tab){
 }
 
 function openSettings(){
-  renderPhotoPanel(); renderInfoPanel();
+  renderPhotoPanel(); renderInfoPanel(); renderThemePanel();
   document.getElementById('settings').hidden = false;
   const vEl = document.getElementById('settings-version');
   if (vEl) vEl.textContent = 'v' + APP_VERSION;
@@ -3491,7 +3492,7 @@ function setScanState(state, data){
   if (state === 'error'){
     if (titleEl) titleEl.textContent = '⚠ Problème';
     body.innerHTML = `
-      <p class="frigo-note" style="color:#f0a090">${esc(data.message)}</p>
+      <p class="frigo-note" style="color:var(--red)">${esc(data.message)}</p>
       <div class="scan-or">Saisir manuellement :</div>
       <div class="frigo-manual-row">
         <input id="scan-manual-inp" class="frigo-manual-input" type="text" placeholder="Nom du produit…" autocomplete="off" autocapitalize="sentences" />
@@ -3643,7 +3644,7 @@ async function handleFrigoCapture(e){
     renderFrigoIngs(tab);
     renderFrigoSuggestions();
   } catch(err){
-    if (statusEl) statusEl.innerHTML = `<p class="frigo-note" style="color:#f0a090">Erreur : ${esc(err.message)}</p>`;
+    if (statusEl) statusEl.innerHTML = `<p class="frigo-note" style="color:var(--red)">Erreur : ${esc(err.message)}</p>`;
   }
   e.target.value = '';
 }
@@ -3852,7 +3853,7 @@ function renderPlanWeek(){
   const fmt = d => d.toLocaleDateString('fr-FR', {day:'numeric', month:'short'});
   document.getElementById('plan-week-label').textContent = `${fmt(mon)} – ${fmt(end)}`;
   const todayKey = dateKey(new Date());
-  let html = `<div class="plan-fill"><b>Remplir les soirs libres</b><button class="plan-gaspi-btn" id="plan-season-btn">🌿 De saison</button><button class="plan-gaspi-btn" id="plan-gaspi-btn">♻️ Avec mes stocks</button></div><div class="plan-grid">`;
+  let html = `<div class="plan-fill"><button class="wk-open" id="plan-week-btn">✨ Proposer ma semaine</button><b>Ou remplir directement les soirs libres</b><button class="plan-gaspi-btn" id="plan-season-btn">🌿 De saison</button><button class="plan-gaspi-btn" id="plan-gaspi-btn">♻️ Avec mes stocks</button></div><div class="plan-grid">`;
   for (let i = 0; i < 7; i++){
     const d = new Date(mon); d.setDate(mon.getDate() + i);
     const dk = dateKey(d);
@@ -3868,6 +3869,7 @@ function renderPlanWeek(){
   html += '</div>';
   pane.innerHTML = html;
   pane.querySelector('#plan-gaspi-btn').addEventListener('click', fillAntiGaspiWeek);
+  pane.querySelector('#plan-week-btn').addEventListener('click', openWeek);
   pane.querySelector('#plan-season-btn').addEventListener('click', fillSeasonWeek);
   pane.querySelectorAll('.plan-add-btn').forEach(btn=>{
     btn.addEventListener('click', ()=> openPlanPicker(btn.dataset.date, btn.dataset.meal));
@@ -4943,6 +4945,7 @@ function setupAndroidBack(){
     ['tl-panel',     closeTimeline],
     ['menu-panel',   ()=>{ if (mn.tab !== 'menu'){ mn.tab = 'menu'; renderMenu(); } else closeMenu(); }],
     ['qi-panel',     closeQuickIdea],
+    ['replace-sheet',()=>{ document.getElementById('replace-sheet').hidden = true; }],
     ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
     ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],
     ['dup-panel',    closeDupPanel],
@@ -4963,6 +4966,7 @@ function setupAndroidBack(){
     ['batch',        closeBatch],
     ['panier',       closePanier],
     ['detail',       closeDetail],
+    ['week-panel',   closeWeek],
     ['tri-panel',    closeTri],
     ['scroll',       closeScroll],
     ['nav-back',     ()=> navTo('home')],
