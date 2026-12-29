@@ -230,6 +230,11 @@ async function importBatch(urls){
 function handleShared(p){
   if (!p) return;
   if (p.action === 'quick'){ openQuickIdea(); return; }
+  if (p.action === 'open'){
+    if (!recipeById(p.id)){ toast('Recette introuvable dans cette version'); return; }
+    if (p.fav && !favs.has(p.id)){ favs.add(p.id); saveFavs(); toast('❤️ Ajoutée aux favoris'); }
+    openDetail(p.id); return;
+  }
   const text = [p.subject, p.text].filter(Boolean).join('\n').trim();
   if (p.image){
     openImport(); selectImportTab('file');
@@ -257,7 +262,7 @@ function initShareTarget(){
   const SP = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.SharePlugin;
   if (!SP) return;
   try { SP.addListener('shared', handleShared); } catch(e){}
-  try { SP.getPending().then(p => { if (p && (p.text || p.image)) setTimeout(() => handleShared(p), 600); }).catch(() => {}); } catch(e){}
+  try { SP.getPending().then(p => { if (p && (p.action || p.text || p.image)) setTimeout(() => handleShared(p), 600); }).catch(() => {}); } catch(e){}
 }
 
 /* ---------- presse-papier ---------- */

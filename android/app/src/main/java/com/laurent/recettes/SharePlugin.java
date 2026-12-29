@@ -97,6 +97,19 @@ public class SharePlugin extends Plugin {
             intent.setAction(Intent.ACTION_MAIN);
             return q;
         }
+        // Lien direct recettes://fiche?id=<id>[&fav=1] (message Telegram, page web).
+        if (Intent.ACTION_VIEW.equals(intent.getAction())) {
+            Uri link = intent.getData();
+            intent.setAction(Intent.ACTION_MAIN);
+            if (link == null || !"recettes".equals(link.getScheme()) || !"fiche".equals(link.getHost())) return null;
+            String id = link.getQueryParameter("id");
+            if (id == null || id.isEmpty()) return null;
+            JSObject d = new JSObject();
+            d.put("action", "open");
+            d.put("id", id);
+            d.put("fav", "1".equals(link.getQueryParameter("fav")));
+            return d;
+        }
         if (!Intent.ACTION_SEND.equals(intent.getAction())) return null;
         JSObject data = new JSObject();
         String type = intent.getType() == null ? "" : intent.getType();

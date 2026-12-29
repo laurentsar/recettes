@@ -24,6 +24,14 @@
             </intent-filter>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
 
+            <!-- Lien direct vers une fiche : recettes://fiche?id=<id>[&fav=1] -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="recettes" android:host="fiche" />
+            </intent-filter>
+
             <!-- Partager → Recettes (liens, texte, photos de recettes) -->
             <intent-filter android:label="Ajouter aux recettes">
                 <action android:name="android.intent.action.SEND" />
