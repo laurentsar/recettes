@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.39';
+const APP_VERSION = '4.40';
 
 let ALL = [];
 let BASE = [];
@@ -85,6 +85,44 @@ function indexAll(){
 const recipeById = (id) => BYID.get(String(id));
 function refreshAll(){ ALL = mergeEdits(); indexAll(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderChips(); renderGrid(true); }
 
+/* ---------- modifications devenues inutiles ----------
+   L'écran « Modifier » enregistrait toute la fiche, même les champs non touchés : cette copie
+   cachait ensuite les corrections de l'appli (texte, photo). On ne garde que ce que tu as changé. */
+let RAW = new Map();                                          // fiches telles que livrées à l'origine
+function keepRaw(list){ RAW = new Map(list.filter(r => edits[r.id]).map(r => [String(r.id), Object.assign({}, r)])); }
+const _flat = v => norm(Array.isArray(v) ? v.join(' ') : String(v == null ? '' : v)).replace(/[^a-z0-9]+/g, '');
+const _imgKey = u => { u = String(u || ''); if (!/wikimedia\.org/.test(u)) return u.replace(/^http:/, 'https:'); const m = u.match(/\/([^/]+)\/([^/]+)\/([^/]+)(?:\/[^/]*)?$/); const p = u.replace(/^.*\/commons\/(thumb\/)?/, '').split('/'); return m && p[2] ? 'wm:' + p[2] : u; };
+function sameField(k, v, r){
+  if (!r) return false;
+  if (k === 'img') return _imgKey(v) === _imgKey(r.img);
+  if (k === 'serv' || k === 'min') return (parseInt(v, 10) || 0) === (parseInt(r[k], 10) || 0);
+  return _flat(v) === _flat(r[k]);
+}
+function slimEdit(e, refs){                                   // retire les champs identiques à l'une des références
+  const same = k => refs.some(r => sameField(k, e[k], r)), out = Object.assign({}, e);
+  const mine = ['ing', 'steps'].some(k => _flat(e[k]) && !same(k));   // recette retouchée : on garde le texte entier, sans mélange
+  for (const k of ['img', 'url', 'vid']) if (!e[k] || same(k)) delete out[k];
+  if (!mine) for (const k of ['t', 'desc', 'min', 'serv', 'ing', 'steps']) if (k in out && (!_flat(e[k]) || same(k))) delete out[k];
+  // Catégories : on garde les tiennes ; celles posées par le classement automatique se recalculent.
+  const cs = r => (r.cat || '').split(',').map(c => norm(c.trim())).filter(Boolean), rs = refs.filter(Boolean), mineC = cs(e);
+  const auto = new Set(rs.flatMap(r => [...cs(r), ...cs(tidyRecipe(r))]));
+  if (!e.catManual && (!mineC.length || (mineC.every(c => auto.has(c)) && rs.some(r => cs(r).every(c => mineC.includes(c)))))){ delete out.cat; delete out.catManual; }
+  return out;
+}
+function dropStaleEdits(){
+  const base = new Map(BASE.map(r => [String(r.id), r])), before = JSON.stringify(edits); let n = 0;
+  for (const id of Object.keys(edits)){
+    const e = edits[id], cur = base.get(id), raw = RAW.get(id);
+    if (!cur || !('ing' in e && 'steps' in e && 'cat' in e)) continue;     // seules les copies entières sont concernées
+    const s = slimEdit(e, [raw, cur]);
+    if (Object.keys(s).length === Object.keys(e).length) continue;
+    n++; if (Object.keys(s).length) edits[id] = s; else delete edits[id];
+  }
+  if (!n) return;
+  try { if (!localStorage.getItem('recetteEditsAvant')) localStorage.setItem('recetteEditsAvant', before); } catch(e){}   // copie de sécurité
+  try { saveEdits(); } catch(e){}
+}
+
 /* ---------- extra : suppressions + surcharges + recettes custom ---------- */
 function applyExtra(recipes, extra){
   const del = new Set((extra.delete || []).map(String));
@@ -123,7 +161,7 @@ async function syncRemote(manual){
   let d; try{ d=JSON.parse(txt); }catch(e){ if(manual) toast('Source invalide'); return; }
   if(!d.recipes || !d.recipes.length){ if(manual) toast('Source vide'); return; }
   localStorage.setItem('recipesData', txt);
-  BASE = applyExtra(d.recipes, EXTRA); refreshAll();
+  keepRaw(d.recipes); BASE = applyExtra(d.recipes, EXTRA); dropStaleEdits(); refreshAll();
   toast(`Recettes synchronisées (${BASE.length}) ✓`);
 }
 
@@ -1553,7 +1591,7 @@ function openEdit(id){
       <div class="ef-row">${field('Source (URL)', `<input id="e-url" value="${v(r.url)}">`)}${field('Vidéo (URL)', `<input id="e-vid" value="${v(r.vid)}">`)}</div>
       ${field('Description', `<textarea id="e-desc" rows="2">${v(r.desc)}</textarea>`)}
       ${field('Ingrédients (un par ligne)', `<textarea id="e-ing" rows="9">${v((r.ing||[]).join('\n'))}</textarea>`)}
-      ${field('Préparation', `<textarea id="e-steps" rows="10">${v(r.steps)}</textarea>`)}
+      ${field('Préparation', `<textarea id="e-steps" rows="10">${v(Array.isArray(r.steps) ? r.steps.join('\n') : r.steps)}</textarea>`)}
       ${edits[id] ? `<button class="e-reset">↺ Rétablir la version d'origine</button>` : ''}
       <button class="e-delete" id="e-delete-btn">🗑️ Supprimer cette recette</button>
     </div>`;
@@ -1612,12 +1650,15 @@ function saveEdit(id){
   // Catégories touchées à la main : le classement automatique ne les complète plus.
   const before = recipeById(id), old = new Set(before ? catList(before) : []);
   const manual = !!(before && before.catManual) || catsOut.length !== old.size || catsOut.some(c => !old.has(c));
-  edits[id] = {
+  const full = {
     t: ev('e-t').trim(), cat: catsOut.join(', '), catManual: manual,
     min: parseInt(ev('e-min'),10)||0, serv: /^\s*\d+\s*$/.test(ev('e-serv')) ? parseInt(ev('e-serv'),10) : ev('e-serv').trim(),
     img: (ev('e-img-data').trim() || ev('e-img').trim()), url: ev('e-url').trim(), vid: ev('e-vid').trim(),
     desc: ev('e-desc').trim(), ing, steps: ev('e-steps').trim(),
   };
+  const ref = BASE.find(r => String(r.id) === String(id));       // recette de l'appli : seulement ce qui a changé
+  const s = ref ? slimEdit(full, [ref, tidyRecipe(ref)]) : full;
+  if (Object.keys(s).length) edits[id] = s; else delete edits[id];
   saveEdits(); refreshAll();
   elEdit.hidden = true; openDetail(id);
 }
@@ -4190,7 +4231,9 @@ async function init(){
   let dataObj = bundled;
   const cachedTxt = localStorage.getItem('recipesData');
   if (cachedTxt){ try{ const c=JSON.parse(cachedTxt); if(c.recipes && c.recipes.length) dataObj=c; }catch(e){} }
+  keepRaw(dataObj.recipes || []);
   BASE = applyExtra(dataObj.recipes || [], EXTRA);
+  dropStaleEdits();
   fixLocalSeafoodCats();
   fixLocalCourseCats();
   ALL = mergeEdits(); indexAll();
