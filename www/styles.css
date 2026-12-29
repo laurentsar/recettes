@@ -1168,3 +1168,7 @@ body:not([data-nav=home]):not([data-nav=recipes]) #hero,body:not([data-nav=home]
 .ph-bad{margin:8px 0}.ph-bad summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700;font-size:.92em}.ph-bad button{display:block;width:100%;text-align:left;padding:10px 12px;margin-bottom:6px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.88em;cursor:pointer}
 :root[data-theme=light] #qi-home-btn{background:linear-gradient(135deg,var(--accent),var(--accent2))}
 .edit-head .wk-close,.edit-head .tri-close,.edit-head .dup-close{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700}
+/* v4.42 : signaler une erreur */
+.rep-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.rep-kinds .chip{min-height:42px}.rep-kinds .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.rep-save,.rep-del{width:100%;min-height:48px;margin-top:10px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-weight:800;cursor:pointer}.rep-save:disabled{opacity:.45}
+.rep-del{background:none;color:var(--text);border-color:var(--line);font-weight:600}.rep-list{max-height:45vh;overflow:auto}.rep-list .rep-see{cursor:pointer}.rep-list button{min-width:44px;min-height:44px}

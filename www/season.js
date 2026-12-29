@@ -100,9 +100,10 @@ function seasonFeed(pool){
 /* Planning : dîners de saison pour les soirs libres, selon le mois de chaque soir. */
 // prior : plats déjà retenus (à varier) ; ban : plats déjà refusés.
 function seasonDinners(days, prior = [], ban = new Set()){
-  const used = new Set(Object.values(mealPlan).flatMap(s => Object.values(s)).map(String)), fams = new Set(), seen = new Map(), out = [];
+  const used = plannedLately(), fams = new Set(), seen = new Map(), out = [];
   const pool = ALL.filter(r => homeEligible(r) && !PLAN_SKIP.test(norm(r.cat || '')) && catList(r).includes('Plat') && !catList(r).some(c => /^(Entrée|Apéritif|Accompagnement|Sauce|Petit-déjeuner|Dessert)$/.test(c)) && !/mimosa|tzatziki|houmous|\bdips?\b/.test(norm(r.t)) && !qkSweet(r) && !used.has(String(r.id)) && !ban.has(String(r.id)));
-  prior.forEach(r => { used.add(String(r.id)); const f = FAMS.get(String(r.id)); if (f) fams.add(f); seasonStars(r, monthOfKey(days[0])).forEach(k => seen.set(k, (seen.get(k) || 0) + 1)); });
+  const kinds = new Map(), addKind = r => mainKinds(r).forEach(k => kinds.set(k, (kinds.get(k) || 0) + 1));
+  prior.forEach(r => { addKind(r); used.add(String(r.id)); const f = FAMS.get(String(r.id)); if (f) fams.add(f); seasonStars(r, monthOfKey(days[0])).forEach(k => seen.set(k, (seen.get(k) || 0) + 1)); });
   for (const dk of days){
     const m = monthOfKey(dk), wd = new Date(dk + 'T12:00').getDay(), max = wd === 0 || wd === 6 ? 180 : 60;
     let best = null, bs = -Infinity;
@@ -110,12 +111,13 @@ function seasonDinners(days, prior = [], ban = new Set()){
       const f = FAMS.get(String(r.id)), t = totalMinutes(r);
       if (used.has(String(r.id)) || (f && fams.has(f)) || !t || t > max || !inSeason(r, m)) continue;
       const st = seasonStars(r, m);
-      const s = Math.max(ratingScore(r), 3.6) + Math.min(st.length, 3) * 0.3 + (sourceInfo(r).ok ? 0.3 : 0) - backSeat(r) * 3
+      const s = Math.max(ratingScore(r), 3.6) + Math.min(st.length, 3) * 0.3 + (sourceInfo(r).ok ? 0.3 : 0) - backSeat(r) * 3 - wkTired(r)
+        - mainKinds(r).reduce((a, k) => a + (kinds.get(k) || 0), 0) * 0.5
         - st.reduce((a, k) => a + (seen.get(k) || 0), 0) * 0.8 + Math.random() * 1.2;       // varier les légumes d'un soir à l'autre
       if (s > bs){ bs = s; best = r; }
     }
     if (!best) continue;
-    out.push({ dk, r: best }); used.add(String(best.id));
+    out.push({ dk, r: best }); used.add(String(best.id)); addKind(best);
     const f = FAMS.get(String(best.id)); if (f) fams.add(f);
     seasonStars(best, m).forEach(k => seen.set(k, (seen.get(k) || 0) + 1));
   }

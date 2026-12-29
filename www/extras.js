@@ -763,9 +763,13 @@ async function shareRecipe(r, asImage){
     }
     if (img){ const a = document.createElement('a'); a.href = img; a.download = (r.t || 'recette').replace(/[^\w\- ]+/g, '') + '.jpg'; a.click(); toast('Image enregistrée'); return; }
   }
-  if (sp && sp.shareText){ try { await sp.shareText({ text, title: r.t }); return; } catch(e){} }
-  if (navigator.share){ try { await navigator.share({ text, title: r.t }); return; } catch(e){ if (e && e.name === 'AbortError') return; } }
-  try { await navigator.clipboard.writeText(text); toast('Recette copiée, prête à coller ✓'); } catch(e){ toast('Partage impossible'); }
+  await shareTextOut(text, r.t, 'Recette copiée, prête à coller ✓');
+}
+async function shareTextOut(text, title, copied = 'Copié, prêt à coller ✓'){          // vrai si le texte est parti (ou copié)
+  const sp = SHP();
+  if (sp && sp.shareText){ try { await sp.shareText({ text, title }); return true; } catch(e){} }
+  if (navigator.share){ try { await navigator.share({ text, title }); return true; } catch(e){ if (e && e.name === 'AbortError') return false; } }
+  try { await navigator.clipboard.writeText(text); toast(copied); return true; } catch(e){ toast('Partage impossible'); return false; }
 }
 function openShareSheet(r){
   let el = document.getElementById('share-sheet');

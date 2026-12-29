@@ -63,7 +63,9 @@ function openFicheMenu(r){
     <button class="f-edit">✏️ Modifier la recette</button>
     <button class="d-cats">🏷️ Changer les catégories</button>
     <button class="d-photo-btn">📷 Mettre ma photo</button>
-    <button class="d-share-btn">📤 Partager</button></div>`);
+    <button class="d-share-btn">📤 Partager</button>
+    <button class="d-report">🚩 ${reportOf(r.id) ? 'Erreur signalée : modifier' : 'Signaler une erreur'}</button></div>`);
+  el.querySelector('.d-report').onclick = () => { el.hidden = true; openReport(r); };
   const on = (s, fn) => { el.querySelector(s).onclick = () => { el.hidden = true; fn(); }; };
   on('.f-edit', () => openEdit(r.id)); on('.d-cats', () => openCatPick(r.id));
   on('.d-photo-btn', () => pickMyPhoto(r)); on('.d-share-btn', () => openShareSheet(r));

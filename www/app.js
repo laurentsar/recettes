@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.41';
+const APP_VERSION = '4.42';
 
 let ALL = [];
 let BASE = [];
@@ -124,6 +124,7 @@ function dropStaleEdits(){
 }
 
 /* ---------- extra : suppressions + surcharges + recettes custom ---------- */
+let PHOTO_LOCK = {};
 function applyExtra(recipes, extra){
   const del = new Set((extra.delete || []).map(String));
   let result = recipes.filter(r => !del.has(String(r.id)));
@@ -135,6 +136,8 @@ function applyExtra(recipes, extra){
   for (const nr of (extra.recipes || [])){
     if (!existingIds.has(String(nr.id))) result.push(nr);
   }
+  // Photos verrouillées (scripts/photos_lock.py) : une synchronisation ne les remplace pas.
+  for (const r of result){ const u = PHOTO_LOCK[String(r.id)]; if (u) r.img = u; }
   return result;
 }
 
@@ -2461,7 +2464,7 @@ function switchFrigoTab(tab){
 }
 
 function openSettings(){
-  renderPhotoPanel(); renderInfoPanel(); renderThemePanel();
+  renderPhotoPanel(); renderInfoPanel(); renderThemePanel(); renderReportBtn();
   document.getElementById('settings').hidden = false;
   const vEl = document.getElementById('settings-version');
   if (vEl) vEl.textContent = 'v' + APP_VERSION;
@@ -4223,11 +4226,12 @@ function renderBatchCuisson(){
 /* ---------- init ---------- */
 let searchTimer;
 async function init(){
-  const [bundled, extraData] = await Promise.all([
+  const [bundled, extraData, photoLock] = await Promise.all([
     fetch('data/recipes.json').then(r=>r.json()),
     fetch('data/recipes-extra.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
+    fetch('data/photos-lock.json').then(r=>r.ok?r.json():{}).catch(()=>({})),
   ]);
-  EXTRA = extraData;
+  EXTRA = extraData; PHOTO_LOCK = photoLock;
   let dataObj = bundled;
   const cachedTxt = localStorage.getItem('recipesData');
   if (cachedTxt){ try{ const c=JSON.parse(cachedTxt); if(c.recipes && c.recipes.length) dataObj=c; }catch(e){} }
@@ -4257,6 +4261,7 @@ async function init(){
   document.getElementById('menu-home-btn').addEventListener('click', openMenu);
   document.getElementById('qi-dice-btn').addEventListener('click', ()=> openQuickIdea(true));
   document.getElementById('tri-menu-btn').addEventListener('click', ()=> openTri());
+  document.getElementById('reports-btn').addEventListener('click', openReports);
   document.getElementById('dup-menu-btn').addEventListener('click', ()=> openDupPanel());
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
   document.getElementById('wz-prev').addEventListener('click', wizardPrev);
@@ -4988,6 +4993,8 @@ function setupAndroidBack(){
     ['tl-panel',     closeTimeline],
     ['menu-panel',   ()=>{ if (mn.tab !== 'menu'){ mn.tab = 'menu'; renderMenu(); } else closeMenu(); }],
     ['qi-panel',     closeQuickIdea],
+    ['report-sheet', ()=>{ document.getElementById('report-sheet').hidden = true; }],
+    ['reports-sheet',()=>{ document.getElementById('reports-sheet').hidden = true; }],
     ['replace-sheet',()=>{ document.getElementById('replace-sheet').hidden = true; }],
     ['share-sheet',  ()=>{ document.getElementById('share-sheet').hidden = true; }],
     ['cooked-sheet', ()=>{ document.getElementById('cooked-sheet').hidden = true; }],

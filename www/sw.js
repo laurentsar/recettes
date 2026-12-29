@@ -1,8 +1,8 @@
-const CACHE = 'recettes-app-v4.41';
+const CACHE = 'recettes-app-v4.42';
 const PHOTOS = 'recettes-photos';   // gardé d'une version à l'autre
 const SHELL = [
   './', './index.html', './styles.css', './categories.js', './extras.js', './import-plus.js', './photos.js', './menu.js', './nav.js', './fiche.js', './season.js', './week.js', './theme.js', './app.js', './update-check.js', './autobackup.js',
-  './data/recipes.json', './data/recipes-extra.json', './manifest.webmanifest',
+  './data/recipes.json', './data/recipes-extra.json', './data/photos-lock.json', './manifest.webmanifest',
   './img/icon-192.png', './img/icon-512.png',
 ];
 self.addEventListener('install', (e)=> e.waitUntil(
