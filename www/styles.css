@@ -125,8 +125,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .feed-cat{color:var(--muted);font-size:.7em;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* fiche détaillée */
-.ing li.season .box{border-color:#7cb342;background:#7cb342}
-.ing li.season span:not(.box){color:#c7e6a0}
 .ing li .leaf{margin-left:auto;font-size:.95em}
 .detail{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:hidden}
 .detail[hidden]{display:none}
@@ -148,8 +146,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
   border-radius:10px;padding:10px 12px;font-size:.95em;font-family:inherit;resize:vertical}
 .ef-row{display:flex;gap:10px}.ef-row .ef{flex:1}
 .e-reset{width:100%;margin-top:6px;background:var(--card);border:1px solid var(--line);color:#f6a96b;border-radius:10px;padding:11px;font-weight:700;cursor:pointer}
-.d-edit{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:62px;width:42px;height:42px;border-radius:50%;
-  border:none;background:rgba(0,0,0,.55);color:#fff;font-size:1.05em;cursor:pointer;backdrop-filter:blur(4px);z-index:2}
 .d-hero{position:relative}
 .d-hero img{width:100%;max-height:46vh;object-fit:cover;display:block}
 .d-hero .ph{width:100%;height:38vh;display:flex;align-items:center;justify-content:center;font-size:4em;background:linear-gradient(135deg,#3a281c,#241811)}
@@ -384,10 +380,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .cook-step-qty{color:var(--accent);font-size:.72em;font-weight:700;white-space:nowrap;vertical-align:.1em}
 
 /* === fiche recette : bouton Ingrédients + Réaliser côte à côte === */
-.d-cook-row{display:flex;gap:10px;margin:22px 0 6px}
-.d-ing-btn{flex:0 0 auto;padding:17px 16px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:14px;font-size:1em;font-weight:700;cursor:pointer;white-space:nowrap}
-.d-ing-btn:active{opacity:.85;transform:scale(.98)}
-.d-cook-row .d-cook-btn{flex:1;display:block;width:auto;margin:0}
 
 /* suppression de recette */
 .e-delete{width:100%;margin-top:14px;background:rgba(192,57,43,.12);border:1px solid rgba(192,57,43,.35);color:#f0a090;border-radius:10px;padding:11px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s}
@@ -899,8 +891,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .imp-batch-l{font-size:.86em;padding:5px 0;border-bottom:1px solid var(--line)}
 
 /* ===== v4.23 ===== */
-.d-share{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:112px;width:42px;height:42px;border-radius:50%;border:none;background:rgba(0,0,0,.5);color:#fff;font-size:1.1em;z-index:3;cursor:pointer;backdrop-filter:blur(6px)}
-.d-photo{position:absolute;top:calc(env(safe-area-inset-top) + 270px);right:12px;width:42px;height:42px;border-radius:50%;border:none;background:rgba(0,0,0,.5);color:#fff;font-size:1.1em;z-index:3;cursor:pointer;backdrop-filter:blur(6px)}
 .ck-photo{display:block;margin-top:10px;padding:11px;border-radius:12px;border:1px dashed var(--line);text-align:center;font-weight:700;cursor:pointer}
 .ck-photo-prev img{width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-top:8px}
 .sh-opts{display:flex;flex-direction:column;gap:10px;margin:8px 0}
@@ -926,7 +916,6 @@ body{background:var(--bg);color:var(--text);min-height:100vh;
 .dup-hidden{margin-top:20px}
 .dup-hrow{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88em}
 .dup-hrow span{flex:1}.dup-hrow button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:8px;padding:5px 9px;font-weight:700}
-.d-hero .d-photo{top:auto;bottom:12px}
 /* ===== v4.25 : ⚡ Vite, une idée ! ===== */
 .qi-home{display:flex;gap:8px;margin:4px 0 12px}.qi-home.off{display:none}
 .qi-home-btn{flex:1;text-align:left;padding:14px 16px;border:none;border-radius:16px;background:linear-gradient(135deg,#e8823f,#c9552a);color:#fff;font-weight:800;font-size:1.12em;box-shadow:0 4px 14px rgba(224,122,63,.3);cursor:pointer}
@@ -1088,3 +1077,46 @@ body:not([data-nav=home]):not([data-nav=recipes]) #hero,body:not([data-nav=home]
 .manage-list button{min-height:50px;padding:0 16px;border:none;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;font-weight:600;text-align:left;cursor:pointer}
 .manage-list button:first-child{border-top:none}
 .manage-list .spin{animation:none!important;opacity:.6}
+
+/* ===== v4.36 : fiche en onglets, barre d'action, « je l'ai » ===== */
+.d-scroll{bottom:calc(76px + env(safe-area-inset-bottom))}.detail.off .d-scroll{bottom:0}.detail.off .d-actions{display:none}
+.detail .d-back,.detail .d-fav,.detail .d-more{width:46px;height:46px;z-index:4}
+.detail .d-fav{right:66px}
+.d-more{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:12px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:1.4em;font-weight:800;line-height:1;cursor:pointer;backdrop-filter:blur(4px)}
+.d-bar{position:absolute;top:0;left:0;right:0;z-index:3;height:calc(66px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 124px 0 70px;display:flex;align-items:center;background:var(--bg);visibility:hidden}
+.d-bar span{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stuck .d-bar{visibility:visible}
+.detail .d-hero img,.detail .d-hero .ph{height:34vh;max-height:none}
+.detail .d-body{padding-top:12px;padding-bottom:24px}
+.d-line{color:var(--muted);margin-bottom:12px;line-height:1.45}
+.d-tabs{position:sticky;top:calc(66px + env(safe-area-inset-top));z-index:2;display:flex;margin:0 -16px 12px;padding:0 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+.d-tab{flex:1;min-height:50px;border:none;border-bottom:3px solid transparent;background:none;color:var(--muted);font:inherit;font-weight:700;cursor:pointer}
+.d-tab.on{color:var(--accent);border-color:var(--accent)}
+.d-pane{min-height:40vh}
+.d-hint{color:var(--muted);font-size:.82em;margin:0 0 4px}
+.serv-btn{width:44px;height:44px}
+.ing li .leaf{margin:0;font-size:.85em}
+.d-ings li{align-items:center;padding:11px 2px}
+.d-ings li .box{width:24px;height:24px;margin:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:.95em}
+.d-ings li.done .box::after{content:'✓'}
+.d-ings li.done span{opacity:1;text-decoration:none}
+.d-ings li.done>span:nth-child(2){color:var(--muted)}
+.d-actions{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;gap:10px;padding:8px max(12px,calc(50vw - 370px)) calc(8px + env(safe-area-inset-bottom));background:var(--bg2);border-top:1px solid var(--line)}
+.d-actions button{height:60px;margin:0;border-radius:14px;cursor:pointer}
+.d-plan-btn,.d-shop-btn{flex:0 0 84px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.78em;font-weight:600;padding:0}
+.d-plan-btn span,.d-shop-btn span{display:block;font-size:1.5em;line-height:1.3}
+.d-actions .on{border-color:#7cb342;color:#cde8a6}
+.d-actions .d-cook-btn{flex:1;width:auto;padding:0}
+#detail:not([hidden])~.toast,#detail:not([hidden])~#undo-bar,#detail:not([hidden])~#timers-bar{bottom:calc(env(safe-area-inset-bottom) + 88px)}
+.ck-sheet{max-height:88vh;overflow-y:auto}
+.ps-list{max-height:56vh;overflow-y:auto}
+.ps-day{display:grid;grid-template-columns:94px 1fr 1fr;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.ps-day b{font-size:.88em}
+.ps-slot{min-height:46px;min-width:0;padding:4px 6px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:.88em;font-weight:700;cursor:pointer}
+.ps-slot small{display:block;font-weight:500;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ps-slot.on{border-color:#7cb342;color:#cde8a6}
+.shop-extra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--muted);font-size:.85em;margin:0 0 12px}
+.shop-extra .chip{min-height:40px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:350px){.d-plan-btn,.d-shop-btn{flex-basis:72px;font-size:.7em}.ps-day{grid-template-columns:78px 1fr 1fr}}
+#cocktail-detail .d-edit{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:62px;width:42px;height:42px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:1.05em;cursor:pointer;backdrop-filter:blur(4px);z-index:2}
+#cocktail-detail .d-scroll{bottom:0}

@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.35';
+const APP_VERSION = '4.36';
 
 let ALL = [];
 let BASE = [];
@@ -956,22 +956,19 @@ function openDetail(id){
     ..._dietTags,
     sourceTag(r),
   ].join('');
-  const sk = SEASON[monthNow()] || [];
-  const ing = r.ing.length ? `<div class="d-sec">Ingrédients</div>${servCtlHtml(r)}${stockSummaryHtml(r)}<ul class="ing">${
+  const sk = SEASON[monthNow()] || [], _have = haveOf(r);
+  const ing = r.ing.length ? `${servCtlHtml(r)}${stockSummaryHtml(r)}<p class="d-hint">Coche ce que tu as déjà : le reste ira dans les courses.</p><ul class="ing d-ings">${
     ingDisplayItems(r).map((it,k)=>{
       if (it.head) return `<li class="ing-head">${esc(it.head)}</li>`;
-      const s = seasonHitsInText(it.text, sk).length > 0;
-      return `<li data-k="${k}" class="${s?'season':''}"><span class="box"></span><span>${esc(it.text)}</span>${s?'<span class="leaf">🌿</span>':''}${stockBadgeHtml(stockHitsForLine(it.text))}</li>`;
+      const s = seasonHitsInText(it.text, sk).length > 0, hits = stockHitsForLine(it.text), ok = hasIt(_have, k, hits);
+      return `<li data-k="${k}" role="checkbox" aria-checked="${ok}" class="${ok?'done':''}"><span class="box"></span><span>${esc(it.text)}${s?'&nbsp;<span class="leaf" title="De saison">🌿</span>':''}</span>${stockBadgeHtml(hits)}</li>`;
     }).join('')}</ul>` : '';
   const stepIt = stepItems(r.steps);
   const steps = stepIt.filter(it => it.text);
-  const stepsHtml = steps.length ? `<div class="d-sec">Préparation</div><ol class="steps">${
+  const stepsHtml = steps.length ? `<ol class="steps">${
     stepIt.map(it=> it.head ? `<li class="step-head">${esc(it.head)}</li>` : `<li>${timerize(esc(it.text), r.t)}</li>`).join('')}</ol>` : '';
   const hasIng = (r.ing||[]).length > 0;
-  const cookBtn = (steps.length || hasIng) ? `<div class="d-cook-row">
-    ${hasIng ? `<button class="d-ing-btn">📋 Ingrédients</button>` : ''}
-    ${steps.length ? `<button class="d-cook-btn">🍳 Réaliser</button>` : ''}
-  </div>${hasIng ? `<button class="d-done-btn">✅ Je l'ai faite</button>` : ''}` : '';
+  const doneBtn = hasIng ? `<button class="d-done-btn">✅ Je l'ai faite</button>` : '';
   const links = [
     r.url?(r.gone?`<a class="src" href="${esc(archiveUrl(r.url))}" target="_blank" rel="noopener">🗄️ Page d'origine disparue · chercher une copie archivée</a>`:`<a class="src" href="${esc(r.url)}" target="_blank" rel="noopener">🔗 Source</a>`):'',
     r.vid?`<a href="${esc(r.vid)}" target="_blank" rel="noopener">▶️ Vidéo</a>`:'',
@@ -1002,33 +999,37 @@ function openDetail(id){
   const variantTabs = tabList.length > 1 ? `<div class="d-variant-tabs">
   ${tabList.map((t,k)=>`<button class="d-variant-tab${t.id===r.id?' active':''}${t.off?' off':''}" data-k="${k}">${t.label}</button>`).join('\n  ')}
 </div>` : '';
+  const meta = [r.min ? `⏱️ ${r.minEst ? '≈ ' : ''}${fmtMin(totalMinutes(r))}` : '', (()=>{ const d = difficulty(r); return `${d.ico} ${d.lbl}`; })(),
+    (()=>{ const x = recipeRating(r); return x ? `⭐ ${fmtRate(x.v)}` : ''; })(), (()=>{ const s = sourceInfo(r); return s.ok ? `✅ ${esc(s.name)}` : ''; })()].filter(Boolean).join(' · ');
+  const panes = [['ing', 'Ingrédients', ing], ['prep', 'Préparation', stepsHtml && stepsHtml + doneBtn],
+    ['info', 'Infos', `${cookedBlockHtml(r)}${r.desc?`<div class="desc">${esc(r.desc)}</div>`:''}${timesHtml(r)}<div class="d-meta">${tags}</div>
+        ${stepsHtml ? '' : doneBtn}${links?`<div class="d-links">${links}</div>`:''}${mergedOff}`]].filter(p => p[2]);
+  const _same = elDetail.dataset.id === String(r.id) && !elDetail.hidden;
+  const _keepScroll = _same ? (elDetail.querySelector('.d-scroll') || {}).scrollTop : 0;
   elDetail.innerHTML = `
+    <div class="d-bar"><span>${esc(r.t)}</span></div>
     <button class="d-back" aria-label="Retour">←</button>
-    <button class="d-edit" aria-label="Éditer">✏️</button>
     <button class="d-fav" aria-label="Favori">${isFav?'❤️':'🤍'}</button>
-    <button class="d-share" aria-label="Partager">📤</button>
-    <button class="d-photo" aria-label="Ma photo">📷</button>
+    <button class="d-more" aria-label="Modifier, partager…">⋯</button>
     <div class="d-scroll">
       <div class="d-hero">${hero}</div>
       <div class="d-body">
+        <div class="d-title">${esc(r.t)}</div>
+        <div class="d-line">${meta}</div>
         ${famRow}
         ${variantTabs}
-        <div class="d-title">${esc(r.t)}</div>
-        <div class="d-meta">${tags}</div>
-        ${timesHtml(r)}
-        ${r.desc?`<div class="desc">${esc(r.desc)}</div>`:''}
-        ${cookedBlockHtml(r)}
         <div class="d-main">
-        ${ing}${stepsHtml}${cookBtn}
-        ${links?`<div class="d-links">${links}</div>`:''}
-        ${mergedOff}
+          <div class="d-tabs" role="tablist">${panes.map(([k, l]) => `<button class="d-tab" role="tab" data-t="${k}">${l}</button>`).join('')}</div>
+          ${panes.map(([k, , h]) => `<div class="d-pane" role="tabpanel" data-t="${k}" hidden>${h}</div>`).join('')}
         </div>
         <div class="d-official" hidden></div>
       </div>
-    </div>`;
-  const _keepScroll = elDetail.dataset.id === String(r.id) && !elDetail.hidden ? (elDetail.querySelector('.d-scroll') || {}).scrollTop : 0;
+    </div>
+    <div class="d-actions"><button class="d-plan-btn"></button><button class="d-shop-btn"></button>${steps.length || hasIng ? '<button class="d-cook-btn">🍳 Cuisiner</button>' : ''}</div>`;
   elDetail.dataset.id = String(r.id);
   elDetail.hidden = false;
+  bindFicheTabs(r, _same ? elDetail.dataset.tab : 'ing');
+  elDetail.classList.remove('off');
   if (_keepScroll) elDetail.querySelector('.d-scroll').scrollTop = _keepScroll;
   if (window._wlAcquire) window._wlAcquire();
   document.body.style.overflow='hidden';
@@ -1038,20 +1039,13 @@ function openDetail(id){
   autoServ(r);
   elDetail.querySelector('.d-back').addEventListener('click', closeDetail);
   const cookBtnEl = elDetail.querySelector('.d-cook-btn');
-  if (cookBtnEl) cookBtnEl.addEventListener('click', ()=> openCook(r.id));
+  if (cookBtnEl) cookBtnEl.addEventListener('click', ()=> openCook(r.id, steps.length ? 'steps' : 'ings'));
   const doneBtnEl = elDetail.querySelector('.d-done-btn');
   if (doneBtnEl) doneBtnEl.addEventListener('click', ()=> markCooked(r));
-  const ingBtnEl = elDetail.querySelector('.d-ing-btn');
-  if (ingBtnEl) ingBtnEl.addEventListener('click', ()=> openCook(r.id, 'ings'));
   elDetail.querySelector('.d-fav').addEventListener('click', (e)=>{
     if (favs.has(r.id)) favs.delete(r.id); else favs.add(r.id);
     saveFavs(); e.currentTarget.textContent = favs.has(r.id)?'❤️':'🤍';
   });
-  elDetail.querySelector('.d-edit').addEventListener('click', ()=> openEdit(r.id));
-  elDetail.querySelector('.d-share').addEventListener('click', ()=> openShareSheet(r));
-  elDetail.querySelector('.d-photo').addEventListener('click', ()=> pickMyPhoto(r));
-  { const h = elDetail.querySelector('.d-hero'), pb = elDetail.querySelector('.d-photo'); if (h && pb) h.appendChild(pb); }
-  elDetail.querySelectorAll('.d-main .ing li:not(.ing-head)').forEach(li=> li.addEventListener('click',()=> li.classList.toggle('done')));
   elDetail.querySelector('.tag-cat-btn').addEventListener('click', ()=> openCatPick(r.id));
   { const f = elDetail.querySelector('.tag-from'), n = elDetail.querySelector('.tag-nosrc');
     if (f) f.addEventListener('click', ()=> openDetail(f.dataset.id));
@@ -1072,14 +1066,14 @@ function openDetail(id){
         box.innerHTML = officialHtml(t.off, false);
         box.querySelectorAll('.ing li').forEach(li=> li.addEventListener('click',()=> li.classList.toggle('done')));
       }).catch(()=>{});
-      box.hidden = false; elDetail.querySelector('.d-main').hidden = true;
+      box.hidden = false; elDetail.querySelector('.d-main').hidden = true; elDetail.classList.add('off');
       elDetail.querySelector('.d-body').classList.add('show-off');
       box.querySelectorAll('.ing li').forEach(li=> li.addEventListener('click',()=> li.classList.toggle('done')));
     });
   });
   function showMain(){
     elDetail.querySelectorAll('.d-variant-tab').forEach(b=> b.classList.toggle('active', tabList[+b.dataset.k].id === r.id));
-    elDetail.querySelector('.d-official').hidden = true; elDetail.querySelector('.d-main').hidden = false;
+    elDetail.querySelector('.d-official').hidden = true; elDetail.querySelector('.d-main').hidden = false; elDetail.classList.remove('off');
     elDetail.querySelector('.d-body').classList.remove('show-off');
   }
 }
@@ -3837,6 +3831,16 @@ function renderPanierGrid(){
 /* ---------- planning semaine ---------- */
 let mealPlan = JSON.parse(localStorage.getItem('mealPlan') || '{}');
 let planChecked = JSON.parse(localStorage.getItem('planChecked') || '{}');
+// Avant la 4.36, les jours étaient notés en heure universelle : en France, la veille. On les recale une fois.
+if (!localStorage.getItem('planLocalDates')){
+  const next = k => { const [y, m, d] = k.split('-').map(Number), x = new Date(y, m - 1, d + 1); return [x.getFullYear(), String(x.getMonth() + 1).padStart(2, '0'), String(x.getDate()).padStart(2, '0')].join('-'); };
+  if (new Date().getTimezoneOffset() < 0){
+    mealPlan = Object.fromEntries(Object.entries(mealPlan).map(([k, v]) => [next(k), v]));
+    planChecked = Object.fromEntries(Object.entries(planChecked).map(([k, v]) => { const [w, d] = k.split('_'); return [d ? w + '_' + next(d) : k, v]; }));
+    localStorage.setItem('mealPlan', JSON.stringify(mealPlan)); localStorage.setItem('planChecked', JSON.stringify(planChecked));
+  }
+  localStorage.setItem('planLocalDates', '1');
+}
 let planWeekOffset = 0;
 let planPickerSlot = null;
 let _planTab = 'week';
@@ -3849,7 +3853,8 @@ function getMondayOfWeek(offset){
   const diff = (day === 0 ? -6 : 1 - day);
   return new Date(now.getFullYear(), now.getMonth(), now.getDate() + diff + offset * 7);
 }
-function dateKey(d){ return d.toISOString().slice(0,10); }
+const _ymd = d => [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
+function dateKey(d){ return _ymd(d); }
 
 function openPlan(){ navTo('plan'); }
 function closePlan(){ if (navTab === 'plan' || navTab === 'courses') navTo('home'); }
@@ -3943,14 +3948,17 @@ function renderPlanCourses(){
       }
     }
   }
+  const nPlan = assigned.length;
+  if (planWeekOffset === 0) shopExtra.map(recipeById).filter(r => r && !assigned.some(a => a.r === r)).forEach(r => assigned.push({ r, tag: r.t, extra: true }));
+  const extras = assigned.slice(nPlan);
   if (!assigned.length){
-    pane.innerHTML = '<div class="plan-empty">Choisis des recettes dans 📅 Planning : leurs ingrédients s\'ajouteront ici.</div>';
+    pane.innerHTML = '<div class="plan-empty">Choisis des recettes dans 📅 Planning, ou touche 🛒 Courses sur une recette : leurs ingrédients s\'ajouteront ici.</div>';
     return;
   }
   const weekKey = `w${planWeekOffset}_${dateKey(mon)}`;
   const checked = planChecked[weekKey] || {};
   const byAisle = localStorage.getItem('planCoursesMode') !== 'recipe';
-  const modeBar = `<div class="plan-mode"><button class="pm-btn${byAisle?' on':''}" data-m="aisle">🧺 Par rayon</button><button class="pm-btn${byAisle?'':' on'}" data-m="recipe">📖 Par recette</button></div>`;
+  const modeBar = `<div class="plan-mode"><button class="pm-btn${byAisle?' on':''}" data-m="aisle">🧺 Par rayon</button><button class="pm-btn${byAisle?'':' on'}" data-m="recipe">📖 Par recette</button></div>${extras.length ? `<div class="shop-extra">Ajoutées depuis leur fiche : ${extras.map(a => `<button class="chip" data-x="${esc(String(a.r.id))}" aria-label="Retirer ${esc(a.r.t)} des courses">${esc(a.r.t)} ✕</button>`).join('')}</div>` : ''}`;
   if (byAisle){
     const groups = aggregateShopping(assigned);
     const n = groups.filter(([g]) => !/Déjà en stock/.test(g)).reduce((a, [, l]) => a + l.length, 0);
@@ -3959,7 +3967,7 @@ function renderPlanCourses(){
         <button class="plan-copy-btn" id="plan-copy-btn">📋 Copier</button>
         <button class="plan-uncheck-btn" id="plan-uncheck-btn">↺ Tout décocher</button>
       </div>
-      <div class="shop-sum">${n} article${n>1?'s':''} pour ${assigned.length} repas · quantités cumulées, portions choisies</div>
+      <div class="shop-sum">${n} article${n>1?'s':''} pour ${assigned.length} recette${assigned.length>1?'s':''} · quantités cumulées, portions choisies</div>
       ${groups.map(([g, list]) => `<div class="plan-ing-section${/Déjà en stock/.test(g)?' shop-stock':''}">
         <div class="plan-ing-title">${esc(g)} <span class="feed-count">${list.length}</span></div>
         <ul class="plan-ing-list">${list.map(it => {
@@ -3969,14 +3977,14 @@ function renderPlanCourses(){
         }).join('')}</ul></div>`).join('')}
     </div>`;
   } else {
-  const byRecipe = assigned.map(({r, day, meal})=>{
+  const byRecipe = assigned.map(({r, day, meal, extra})=>{
     const icon = meal === 'lunch' ? '🍽️' : '🌙';
-    const ings = scaledIngs(r).map((ing, i)=>{
-      const ck = `${r.id}_${i}`;
+    const ings = shopLines(r).map(({k, text: ing})=>{
+      const ck = `${r.id}_${k}`;
       return `<li class="plan-ing-item${checked[ck]?' done':''}" data-ck="${esc(ck)}"><span class="plan-ing-check"></span><span>${esc(ing)}</span></li>`;
     }).join('');
     return `<div class="plan-ing-section">
-      <div class="plan-ing-title">${icon} ${esc(day)} — ${esc(r.t)}</div>
+      <div class="plan-ing-title">${extra ? '🛒' : `${icon} ${esc(day)} —`} ${esc(r.t)}</div>
       <ul class="plan-ing-list">${ings}</ul>
     </div>`;
   }).join('');
@@ -3988,6 +3996,7 @@ function renderPlanCourses(){
     ${byRecipe}
   </div>`;
   }
+  pane.querySelectorAll('.shop-extra [data-x]').forEach(b => b.addEventListener('click', ()=>{ removeShopExtra(b.dataset.x); renderPlanCourses(); toast('Retirée des courses'); }));
   pane.querySelectorAll('.pm-btn').forEach(b => b.addEventListener('click', ()=>{
     try { localStorage.setItem('planCoursesMode', b.dataset.m); } catch(e){}
     renderPlanCourses();
@@ -4007,10 +4016,10 @@ function renderPlanCourses(){
       navigator.clipboard.writeText('🛒 Courses de la semaine\n\n' + shoppingText(aggregateShopping(assigned))).then(()=> toast('Liste copiée ✓')).catch(()=> toast('Copie impossible'));
       return;
     }
-    const text = assigned.map(({r, day, meal})=>{
+    const text = assigned.map(({r, day, meal, extra})=>{
       const label = meal === 'lunch' ? 'Midi' : 'Soir';
-      const ings = scaledIngs(r).map(i=> `  - ${i}`).join('\n');
-      return `${day} ${label} — ${r.t}\n${ings}`;
+      const ings = shopLines(r).map(i=> `  - ${i.text}`).join('\n');
+      return `${extra ? '' : `${day} ${label} — `}${r.t}\n${ings}`;
     }).join('\n\n');
     navigator.clipboard.writeText(text).then(()=> toast('Liste copiée ✓')).catch(()=> toast('Copie impossible'));
   });
@@ -4950,6 +4959,8 @@ function scRefreshFavs(){
 function setupAndroidBack(){
   // Du plus prioritaire (modale au-dessus) au moins prioritaire (fiche).
   const CLOSERS = [
+    ['fiche-menu',   ()=>{ document.getElementById('fiche-menu').hidden = true; }],
+    ['plan-sheet',   ()=>{ document.getElementById('plan-sheet').hidden = true; }],
     ['tl-panel',     closeTimeline],
     ['menu-panel',   ()=>{ if (mn.tab !== 'menu'){ mn.tab = 'menu'; renderMenu(); } else closeMenu(); }],
     ['qi-panel',     closeQuickIdea],

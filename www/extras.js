@@ -565,12 +565,13 @@ function fmtShopQty(q, unit){
 function aggregateShopping(assigned){
   const items = new Map();
   for (const { r, day, meal, tag: lbl } of assigned){
-    for (const line of scaledIngs(r)){
+    for (const { text: line, buy } of shopLines(r)){
       const p = parseShopLine(line); if (!p) continue;
       const it = items.get(p.key) || { key: p.key, name: p.name, qty: new Map(), noQty: false, from: [], raw: p.raw };
       if (p.q != null && isFinite(p.q)) it.qty.set(p.unit, (it.qty.get(p.unit) || 0) + p.q); else it.noQty = true;
       const tag = lbl || `${day}${meal === 'lunch' ? ' midi' : ' soir'} · ${r.t}`;
       if (!it.from.includes(tag)) it.from.push(tag);
+      if (buy) it.buy = true;
       if (p.name.length < it.name.length) it.name = p.name;
       items.set(p.key, it);
     }
@@ -578,7 +579,7 @@ function aggregateShopping(assigned){
   const groups = new Map();
   for (const it of items.values()){
     const staple = STAPLE_RE.test(norm(it.name));
-    const stock = staple ? [] : stockHitsForLine(it.raw);
+    const stock = staple || it.buy ? [] : stockHitsForLine(it.raw);
     const g = staple ? '🧂 Basiques à vérifier' : stock.length ? '✅ Déjà en stock' : rayonOf(it.name);
     it.stock = stock;
     it.qtyTxt = [...it.qty].map(([u, q]) => fmtShopQty(q, u)).join(' + ');
