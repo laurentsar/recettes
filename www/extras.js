@@ -367,11 +367,6 @@ function renderHomeFeeds(){
 
 /* ---------- tri « mieux notées » ---------- */
 let rateSort = localStorage.getItem('rateSort') === '1';
-function toggleRateSort(){
-  rateSort = !rateSort;
-  try { localStorage.setItem('rateSort', rateSort ? '1' : '0'); } catch(e){}
-  renderChips(); renderGrid();
-}
 function sortByRating(list){
   return list.map((r, i) => ({ r, i, s: ratingScore(r) })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.r);
 }

@@ -288,7 +288,11 @@ function _chipsHtml(s, sel, count){
   }).join('') || '<div class="fs-none">Rien de plus avec les filtres choisis.</div>';
 }
 function openFilters(){
-  if (appMode !== 'recipes') switchMode('recipes');
+  if (appMode !== 'recipes'){                       // la rubrique ouverte devient un filtre, sans perdre la sélection
+    const cats = state.cats, diet = state.diet;
+    switchMode('recipes'); state.cats = cats; state.diet = diet;
+  }
+  if (navTab !== 'recipes') navTo('recipes');
   const el = document.getElementById('filter-sheet');
   state.cats.forEach(c => { const s = SECTION_OF[c]; if (s) _fsOpen.add(s.k); });
   el.hidden = false; document.body.style.overflow = 'hidden';
@@ -299,7 +303,7 @@ function renderFilters(){
   const el = document.getElementById('filter-sheet');
   const scroll = el.querySelector('.fs-body') ? el.querySelector('.fs-body').scrollTop : 0;
   const total = collapseVariants(filtered()).length;
-  const all = state.cats, any = all.length || state.fav || state.ing;
+  const all = state.cats, any = all.length || state.fav || state.ing || state.diet;
   const secHtml = FILTER_SECTIONS.map(s => {
     const mine = all.filter(c => SECTION_OF[c] === s), open = _fsOpen.has(s.k);
     let body = '';
@@ -323,7 +327,7 @@ function renderFilters(){
   el.onclick = (e) => { if (e.target === el) applyFilters(); };
   el.querySelector('.fs-x').onclick = applyFilters;
   el.querySelector('.fs-go').onclick = applyFilters;
-  const cl = el.querySelector('.fs-clear'); if (cl) cl.onclick = () => { state.cats = []; state.fav = false; state.ing = null; renderFilters(); };
+  const cl = el.querySelector('.fs-clear'); if (cl) cl.onclick = () => { state.cats = []; state.fav = false; state.ing = null; state.diet = null; renderFilters(); };
   el.querySelector('#fs-fav').onclick = () => { state.fav = !state.fav; renderFilters(); };
   el.querySelector('#fs-ing').onclick = () => { if (state.ing){ state.ing = null; renderFilters(); } else { closeFilters(); openIngPick(); } };
   el.querySelectorAll('.fs-head').forEach(b => b.onclick = () => { const k = b.dataset.s; _fsOpen.has(k) ? _fsOpen.delete(k) : _fsOpen.add(k); renderFilters(); });

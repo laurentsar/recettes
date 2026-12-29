@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.34';
+const APP_VERSION = '4.35';
 
 let ALL = [];
 let BASE = [];
@@ -83,7 +83,7 @@ function indexAll(){
   mergedInto.forEach((k, a) => { if (BYID.has(k)) BYID.set(a, BYID.get(k)); });
 }
 const recipeById = (id) => BYID.get(String(id));
-function refreshAll(){ ALL = mergeEdits(); indexAll(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderGrid(); }
+function refreshAll(){ ALL = mergeEdits(); indexAll(); buildFamilies(); buildIngredientIndex(); buildCats(); renderDaily(); renderCellarHome(); renderHomeFeeds(); renderChips(); renderGrid(true); }
 
 /* ---------- extra : suppressions + surcharges + recettes custom ---------- */
 function applyExtra(recipes, extra){
@@ -569,45 +569,37 @@ function buildCats(){
   renderChips();
 }
 function renderChips(){
-  const ingLabel = state.ing ? `🥕 ${cap(state.ing)} ✕` : '🥕 Ingrédient';
-  const nSel = state.cats.length;
-  elCats.innerHTML = `
-    <button class="chip quick-chip" id="quick-btn">🔎 Express</button>
-    <button class="chip quick-chip" id="scroll-btn">📱 Scroll</button>
-    ${state.ing ? `<button class="chip ing-chip active" id="ing-filter-btn">${esc(ingLabel)}</button>` : ''}
-    ${stockSort ? `<button class="chip active" id="stock-sort-btn" title="Arrêter le tri par stocks">🧺 Mes stocks ✕</button>` : ''}
-    ${rateSort ? `<button class="chip active" id="rate-sort-btn" title="Arrêter le tri par note">⭐ Mieux notées ✕</button>` : ''}
-    <button class="chip quick-chip" id="cat-btn">🏷️ Filtres${nSel ? ` (${nSel})` : ''}</button>
-    ${state.fav ? `<button class="chip active" id="fav-chip" title="Retirer ce filtre">❤️ Favoris ✕</button>` : ''}
-    ${state.cats.map(c => `<button class="chip active cat-on" data-c="${esc(c)}" title="Retirer ce filtre">${esc(catShown(c))} ✕</button>`).join('')}
-    ${gridFoldable() ? `<div class="shortcuts">${QK_SHORTCUTS.map((x, i) => `<button class="chip shortcut" data-i="${i}">${x.label}</button>`).join('')}</div>` : ''}`;
-  const cb = document.getElementById('cat-btn'); if (cb) cb.addEventListener('click', openFilters);
-  const fc = document.getElementById('fav-chip'); if (fc) fc.addEventListener('click', () => { state.fav = false; renderChips(); renderGrid(); });
-  elCats.querySelectorAll('.cat-on').forEach(b => b.addEventListener('click', () => { state.cats = state.cats.filter(c => c !== b.dataset.c); renderChips(); renderGrid(); }));
-  // Ingrédient et tri par stocks sont dans le menu ⋯ ; ici seulement quand ils sont actifs (✕ pour retirer).
-  const ib = document.getElementById('ing-filter-btn');
-  if (ib) ib.addEventListener('click', ()=>{ state.ing=null; renderChips(); renderGrid(); });
-  const sm = document.getElementById('stock-menu-btn');
-  if (sm) sm.textContent = stockSort ? '🧺 Arrêter le tri par stocks' : '🧺 Trier par mes stocks';
-  const rm = document.getElementById('rate-menu-btn');
-  if (rm) rm.textContent = rateSort ? '⭐ Arrêter le tri par note' : '⭐ Trier par note (mieux notées)';
-  const rb = document.getElementById('rate-sort-btn');
-  if (rb) rb.addEventListener('click', toggleRateSort);
-  const sb = document.getElementById('stock-sort-btn');
-  if (sb) sb.addEventListener('click', toggleStockSort);
-  document.getElementById('quick-btn').addEventListener('click', () => openQuick());
-  document.getElementById('scroll-btn').addEventListener('click', openScroll);
-  elCats.querySelectorAll('.shortcut').forEach(b => b.addEventListener('click', () => openQuick(QK_SHORTCUTS[+b.dataset.i])));
-}
-function toggleStockSort(){
-  if (!stockSort && !getAllStorageIngs().length){
-    toast('🧺 Ajoute d\'abord ce que tu as au frigo, au congélo ou au cellier');
-    openFrigo();
-    return;
-  }
-  stockSort = !stockSort;
-  try { localStorage.setItem('stockSort', stockSort ? '1' : '0'); } catch(e){}
-  renderChips(); renderGrid();
+  const n = state.cats.length + (state.ing ? 1 : 0), inMode = appMode !== 'recipes';
+  const tab = inMode && document.querySelector(`.mode-tab[data-mode="${appMode}"]`);
+  const on = [
+    tab ? `<button class="chip active" id="mode-chip" title="Revenir à toutes les recettes">${tab.innerHTML} ✕</button>` : '',
+    !inMode && state.diet ? `<button class="chip active" id="diet-chip" title="Retirer ce filtre">${SUB_TAB_LABELS[state.diet]} ✕</button>` : '',
+    state.ing ? `<button class="chip active" id="ing-filter-btn" title="Retirer ce filtre">🥕 ${esc(cap(state.ing))} ✕</button>` : '',
+    ...(inMode ? [] : state.cats.map(c => `<button class="chip active cat-on" data-c="${esc(c)}" title="Retirer ce filtre">${esc(catShown(c))} ✕</button>`)),
+  ].filter(Boolean);
+  const nf = inMode ? 0 : n;
+  elCats.innerHTML = (appMode === 'cocktails' ? '' : `<div class="ctl">
+    <button class="chip" id="cat-btn">🎚️ Filtres${nf ? ` (${nf})` : ''}</button>
+    <button class="chip${state.fav ? ' active' : ''}" id="fav-chip" aria-pressed="${state.fav}">❤️ Favoris</button>
+    <label class="chip sort-chip${stockSort || rateSort ? ' active' : ''}">⇅ <select id="sort-sel" aria-label="Trier">
+      <option value="">Trier</option><option value="rate"${rateSort ? ' selected' : ''}>Mieux notées</option><option value="stock"${stockSort ? ' selected' : ''}>Mes stocks</option></select></label></div>`)
+    + (on.length ? `<div class="ctl-on">${on.join('')}${on.length > 1 ? '<button class="chip chip-clear">Tout effacer</button>' : ''}</div>` : '');
+  // Rubriques proposées tant que rien n'est choisi ; ensuite, place aux résultats.
+  document.getElementById('mode-tabs').hidden = !!(on.length || state.fav || state.q);
+  const click = (id, fn) => { const b = document.getElementById(id); if (b) b.addEventListener('click', fn); };
+  const redo = () => { renderChips(); renderGrid(); };
+  click('cat-btn', openFilters);
+  click('fav-chip', () => { state.fav = !state.fav; redo(); });
+  click('mode-chip', () => switchMode('recipes'));
+  click('diet-chip', () => { state.diet = null; redo(); });
+  click('ing-filter-btn', () => { state.ing = null; redo(); });
+  const cl = elCats.querySelector('.chip-clear'); if (cl) cl.addEventListener('click', () => { state.ing = null; state.fav = false; switchMode('recipes'); });
+  elCats.querySelectorAll('.cat-on').forEach(b => b.addEventListener('click', () => { state.cats = state.cats.filter(c => c !== b.dataset.c); redo(); }));
+  const sel = document.getElementById('sort-sel');
+  if (sel) sel.addEventListener('change', () => {
+    if (sel.value === 'stock' && !getAllStorageIngs().length){ sel.value = rateSort ? 'rate' : ''; toast('🧺 Ajoute d\'abord ce que tu as au frigo, au congélo ou au cellier'); navTo('stocks'); }
+    else setSort(sel.value);
+  });
 }
 /* ---------- sélecteur d'ingrédient ---------- */
 function openIngPick(){
@@ -742,7 +734,7 @@ function card(r, cov, famN){
     : `<div class="ph">🍽️</div>`;
   const _d = difficulty(r);
   const meta = [r.min? '⏱️ '+fmtMin(totalMinutes(r)):'', _d.ico+' '+_d.lbl, r.serv? '🍽️ '+r.serv : '', catList(r).join(', ')].filter(Boolean).slice(0,2).join(' · ');
-  const _ck = cookedInfo(r);
+  const _ck = cookedInfo(r), _rt = recipeRating(r);
   const miss = cov ? cov.total - cov.covered : 0;
   const stock = cov ? `<div class="stock-cov ${miss?'':'ok'}">🧺 ${cov.covered}/${cov.total} en stock · ${miss ? `manque ${miss}` : 'tout y est'}</div>` : '';
   const vars = variantBadges(r);
@@ -750,7 +742,7 @@ function card(r, cov, famN){
   const title = f ? f.name : r.t;
   const fam = f ? `<div class="fbadge">🔀 ${famN} déclinaisons</div>` : '';
   return `<div class="rcard ${fav}" data-id="${esc(r.id)}"><div class="thumb-wrap">${img}${ratingBadge(r)}${_ck ? `<span class="ck-badge">✅${_ck.n > 1 ? ' ×'+_ck.n : ''}</span>` : ''}</div>
-    <div class="info"><div class="rt">${esc(title)}</div>${fam}${vars}<div class="meta">${esc(meta)}</div>${stock}</div></div>`;
+    <div class="info"><div class="rt">${esc(title)}</div>${fam}${vars}<div class="meta">${esc(meta)}${_rt ? `<span class="rc-rate">⭐ ${fmtRate(_rt.v)}</span>` : ''}</div>${stock}</div><button class="rc-fav" aria-label="Favori" aria-pressed="${favs.has(r.id)}">${favs.has(r.id) ? '❤️' : '🤍'}</button></div>`;
 }
 const GRID_PG = 48;
 let _gList = [], _gPage = 0, _gObs = null, _gCov = null, _gFam = new Map();
@@ -778,8 +770,10 @@ function sortByStock(list){
   return scored.map(x => x.r);
 }
 
-function renderGrid(){
+// keep : même liste redessinée (retour d'une fiche) → on garde la position et les pages déjà affichées.
+function renderGrid(keep){
   if(appMode === 'cocktails') return;
+  const pages = keep === true ? _gPage : 1;
   // Catégorie choisie (onglet Crêpes salées, Wraps…) : on montre chaque déclinaison.
   _gList = collapseVariants(filtered()); _gFam = new Map();
   if (!state.cats.length) [_gList, _gFam] = collapseFamilies(_gList);
@@ -795,44 +789,28 @@ function renderGrid(){
     + (_gCov ? ` · ${_gCov.size} avec des produits en stock, en tête` : '')
     + (rateSort ? ' · les mieux notées en tête' : '');
   if(_gObs){ _gObs.disconnect(); _gObs=null; }
+  const y = window.scrollY;
   elGrid.innerHTML = '';
-  updateGridFold();
-  if(!elGrid.hidden) _gridAppendPage();
-  window.scrollTo({top:0});
+  document.getElementById('all-toggle').innerHTML = `📚 Toutes les recettes <span class="all-count">${ALL.length}</span><span class="all-chev">›</span>`;
+  if (navTab === 'home') return;               // la liste se remplit à l'ouverture de l'écran Recettes
+  for (let i = 0; i < Math.max(1, pages); i++) _gridAppendPage();
+  if (keep === true) window.scrollTo(0, y);
+  else { _navY.recipes = 0; if (navTab === 'recipes') window.scrollTo({top:0}); }
 }
-/* Accueil sans recherche ni filtre : la liste complète est repliée derrière
-   « Toutes les recettes » (fermée à chaque ouverture de l'app). Dès qu'on
-   cherche ou filtre, ou dans les autres onglets, les résultats s'affichent. */
-let gridOpen = false;
-function gridFoldable(){
-  return appMode === 'recipes' && !state.q && !state.cats.length && !state.fav && !state.ing && !state.diet && !stockSort && !rateSort;
-}
-function updateGridFold(){
-  const btn = document.getElementById('all-toggle');
-  const fold = gridFoldable();
-  const sc = document.querySelector('#cats .shortcuts'); if (sc) sc.hidden = !fold;
-  const hf = document.getElementById('home-feeds'); if (hf) hf.classList.toggle('off', !fold);
-  const qh = document.getElementById('qi-home'); if (qh) qh.classList.toggle('off', !fold);
-  ['daily', 'cellar-home'].forEach(id => { const x = document.getElementById(id); if (x) x.classList.toggle('off', !fold); });
-  btn.hidden = !fold;
-  elStatus.hidden = fold;
-  elGrid.hidden = fold && !gridOpen;
-  if (fold){
-    btn.innerHTML = `📚 Toutes les recettes <span class="all-count">${_gList.length}</span><span class="all-chev">${gridOpen ? '▴' : '▾'}</span>`;
-    btn.setAttribute('aria-expanded', String(gridOpen));
-  }
-}
-function toggleAllRecipes(){
-  gridOpen = !gridOpen;
-  updateGridFold();
-  if (gridOpen && !elGrid.children.length) _gridAppendPage();
+function toggleCardFav(c){
+  const r = recipeById(c.dataset.id), b = c.querySelector('.rc-fav');
+  if (favs.has(r.id)) favs.delete(r.id); else favs.add(r.id);
+  saveFavs(); const on = favs.has(r.id);
+  b.textContent = on ? '❤️' : '🤍'; b.setAttribute('aria-pressed', on); c.classList.toggle('fav-badge', on);
+  if (state.fav && !on) renderGrid(true);
 }
 function _gridAppendPage(){
   if(_gObs){ _gObs.disconnect(); _gObs=null; }
+  const old = document.getElementById('grid-sentinel'); if (old) old.remove();
   const slice = _gList.slice(_gPage*GRID_PG, (_gPage+1)*GRID_PG);
   if(!slice.length) return;
   const frag = document.createDocumentFragment();
-  slice.forEach(r=>{ const d=document.createElement('div'); d.innerHTML=card(r, _gCov && _gCov.get(r), _gFam.get(r)); const c=d.firstElementChild; c.addEventListener('click',()=>openDetail(c.dataset.id)); frag.appendChild(c); });
+  slice.forEach(r=>{ const d=document.createElement('div'); d.innerHTML=card(r, _gCov && _gCov.get(r), _gFam.get(r)); const c=d.firstElementChild; c.addEventListener('click',(e)=>{ if (e.target.closest('.rc-fav')) return toggleCardFav(c); openDetail(c.dataset.id); }); frag.appendChild(c); });
   elGrid.appendChild(frag);
   _gPage++;
   if(_gPage*GRID_PG < _gList.length){
@@ -1105,7 +1083,7 @@ function openDetail(id){
     elDetail.querySelector('.d-body').classList.remove('show-off');
   }
 }
-function closeDetail(){ elDetail.hidden=true; scRefreshFavs(); document.body.style.overflow=''; renderChips(); renderGrid(); if(window._wlDrop) window._wlDrop(); }
+function closeDetail(){ elDetail.hidden=true; scRefreshFavs(); document.body.style.overflow=''; renderChips(); renderGrid(true); if(window._wlDrop) window._wlDrop(); }
 
 /* ---------- mode cuisine pas-à-pas ---------- */
 let cookRecipe = null;
@@ -2137,49 +2115,16 @@ function showSubTabs(group){
   el.querySelectorAll('.sub-tab').forEach(b => b.addEventListener('click', ()=> switchSubMode(group, b.dataset.sub)));
 }
 
-let searchOpen = false;
-function openSearch(){
-  searchOpen = true; elSearch.hidden = false; elSearch.focus();
-}
 function applyLeafMode(leaf){
   const isCocktails = leaf === 'cocktails';
-  const isDiet = SANTE_SUBS.has(leaf);
-  if (!isDiet) state.diet = null;
   elCocktailGrid.hidden = !isCocktails;
-  document.getElementById('grid').hidden = isCocktails;
-  document.getElementById('status').hidden = isCocktails;
-  if (isCocktails){
-    document.getElementById('all-toggle').hidden = true;
-    elSearch.hidden = true;
-    document.getElementById('cats').hidden = true;
-    document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
-    loadCocktails();
-  } else if (isDiet){
-    state.cats = [];
-    state.diet = leaf;
-    document.getElementById('cats').hidden = true;
-    document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
-    elSearch.hidden = false;
-    renderGrid();
-  } else if (MODE_CAT[leaf]){
-    state.cats = [MODE_CAT[leaf]];
-    document.getElementById('cats').hidden = true;
-    document.getElementById('daily').hidden = true;
-    document.getElementById('cellar-home').hidden = true; document.getElementById('home-feeds').hidden = true; document.getElementById('qi-home').hidden = true;
-    elSearch.hidden = false;
-    renderGrid();
-  } else if (leaf === 'recipes'){
-    state.cats = [];
-    document.getElementById('cats').hidden = false;
-    document.getElementById('daily').hidden = false;
-    document.getElementById('cellar-home').hidden = false; document.getElementById('home-feeds').hidden = false; document.getElementById('qi-home').hidden = false;
-    elSearch.hidden = !(searchOpen || elSearch.value);   // accueil épuré : la recherche s'ouvre depuis le menu ⋯
-    renderGrid();
-  } else {
-    renderGrid();
-  }
+  elGrid.hidden = isCocktails;
+  elStatus.hidden = isCocktails;
+  elSearch.hidden = isCocktails && navTab === 'recipes';
+  state.diet = SANTE_SUBS.has(leaf) ? leaf : null;
+  state.cats = MODE_CAT[leaf] ? [MODE_CAT[leaf]] : [];
+  renderChips();
+  if (isCocktails) loadCocktails(); else renderGrid();
 }
 
 function switchSubMode(group, sub){
@@ -2272,7 +2217,7 @@ function openCocktailDetail(id){
   elCocktailDetail.hidden = false;
   document.body.style.overflow = 'hidden';
   elCocktailDetail.querySelector('.d-back').addEventListener('click', closeCocktailDetail);
-  elCocktailDetail.querySelector('.d-home').addEventListener('click', ()=>{ closeCocktailDetail(); switchMode('recipes'); });
+  elCocktailDetail.querySelector('.d-home').addEventListener('click', ()=>{ closeCocktailDetail(); switchMode('recipes'); navTo('home'); });
   elCocktailDetail.querySelector('.d-edit').addEventListener('click', ()=> openCocktailEdit(id));
 }
 function openCocktailEdit(id){
@@ -2311,7 +2256,7 @@ function openCocktailEdit(id){
   const rb = elEdit.querySelector('.e-reset');
   if (rb) rb.addEventListener('click', () => { delete cocktailEdits[id]; saveCocktailEdits(); done(); toast('Version d\'origine rétablie'); });
 }
-function closeCocktailDetail(){ elCocktailDetail.hidden=true; document.body.style.overflow=''; window.scrollTo({top:0}); }
+function closeCocktailDetail(){ elCocktailDetail.hidden=true; document.body.style.overflow=''; }
 
 /* ---------- frigo / congélateur / cellier : analyse photo → suggestions ---------- */
 const FTABS = ['frigo', 'congelateur', 'cellier'];
@@ -2473,7 +2418,8 @@ function pickStockPhoto(name){
 }
 
 
-function openFrigo(){
+function openFrigo(){ if (navTab === 'stocks') return; document.getElementById('frigo').classList.remove('tabbed'); showFrigo(); }
+function showFrigo(){
   const el = document.getElementById('frigo');
   el.hidden = false;
   const keyField = document.getElementById('frigo-api-key');
@@ -2484,7 +2430,10 @@ function openFrigo(){
   renderFrigoSuggestions();
 }
 
-function closeFrigo(){ document.getElementById('frigo').hidden = true; renderCellarHome(); if (stockSort) renderGrid(); }
+function closeFrigo(){
+  if (navTab === 'stocks'){ navTo('home'); return; }
+  document.getElementById('frigo').hidden = true; renderCellarHome(); if (stockSort) renderGrid(true);
+}
 
 function switchFrigoTab(tab){
   activeFTab = tab;
@@ -2848,7 +2797,7 @@ function renderFrigoSuggestions(){
   }));
   el.querySelectorAll('.rcard').forEach(card => {
     card.addEventListener('click', ()=>{
-      closeFrigo();
+      if (navTab !== 'stocks') closeFrigo();
       openDetail(card.dataset.id);
     });
   });
@@ -3783,7 +3732,7 @@ function openPanier(){
 function closePanier(){ document.getElementById('panier').hidden = true; document.body.style.overflow = ''; }
 
 function updatePanierBtn(){
-  const btn = document.getElementById('panier-btn');
+  const btn = document.getElementById('home-panier');
   if (btn) btn.classList.toggle('has-veg', panierVegs.length > 0);
 }
 
@@ -3902,13 +3851,8 @@ function getMondayOfWeek(offset){
 }
 function dateKey(d){ return d.toISOString().slice(0,10); }
 
-function openPlan(){
-  planWeekOffset = 0;
-  _planTab = 'week';
-  document.getElementById('plan').hidden = false;
-  switchPlanTab('week');
-}
-function closePlan(){ document.getElementById('plan').hidden = true; }
+function openPlan(){ navTo('plan'); }
+function closePlan(){ if (navTab === 'plan' || navTab === 'courses') navTo('home'); }
 
 function switchPlanTab(tab){
   _planTab = tab;
@@ -3958,7 +3902,7 @@ function renderPlanWeek(){
     });
   });
   pane.querySelectorAll('.plan-slot-recipe').forEach(card=>{
-    card.addEventListener('click', ()=>{ closePlan(); openDetail(card.dataset.rid); });
+    card.addEventListener('click', ()=> openDetail(card.dataset.rid));
   });
 }
 
@@ -4000,7 +3944,7 @@ function renderPlanCourses(){
     }
   }
   if (!assigned.length){
-    pane.innerHTML = '<div class="plan-empty">Assigne des recettes dans l\'onglet 📅 Semaine pour voir la liste de courses.</div>';
+    pane.innerHTML = '<div class="plan-empty">Choisis des recettes dans 📅 Planning : leurs ingrédients s\'ajouteront ici.</div>';
     return;
   }
   const weekKey = `w${planWeekOffset}_${dateKey(mon)}`;
@@ -4142,7 +4086,7 @@ function switchBatchTab(tab){
 }
 
 function updateBatchBtn(){
-  const btn = document.getElementById('batch-btn');
+  const btn = document.getElementById('home-batch');
   if (btn) btn.classList.toggle('has-sel', batchSel.size > 0);
 }
 
@@ -4274,34 +4218,16 @@ async function init(){
   document.getElementById('sync-btn').addEventListener('click', ()=> syncRemote(true));
   document.getElementById('import-btn').addEventListener('click', openImport);
   document.getElementById('photos-btn').addEventListener('click', fillFromSources);
-  // More menu
-  const moreBtn = document.getElementById('more-btn');
-  const moreMenu = document.getElementById('more-menu');
-  if(moreBtn && moreMenu){
-    moreBtn.addEventListener('click', (e)=>{ e.stopPropagation(); moreMenu.hidden = !moreMenu.hidden; });
-    document.addEventListener('click', ()=>{ if(moreMenu) moreMenu.hidden=true; });
-    moreMenu.addEventListener('click', ()=>{ moreMenu.hidden=true; });
-  }
-  document.getElementById('wizard-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openQuick(); });
-  document.getElementById('ing-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openIngPick(); });
-  document.getElementById('search-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; if (appMode !== 'recipes') switchMode('recipes'); openSearch(); });
-  document.getElementById('cat-menu-btn').addEventListener('click', (e)=>{ e.stopPropagation(); document.getElementById('more-menu').hidden=true; openFilters(); });
-  document.getElementById('stock-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleStockSort(); });
-  document.getElementById('rate-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; toggleRateSort(); });
   document.getElementById('qi-home-btn').addEventListener('click', ()=> openQuickIdea());
   document.getElementById('menu-home-btn').addEventListener('click', openMenu);
-  document.getElementById('menu-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openMenu(); });
   document.getElementById('qi-dice-btn').addEventListener('click', ()=> openQuickIdea(true));
-  document.getElementById('tri-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openTri(); });
-  document.getElementById('dup-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openDupPanel(); });
-  document.getElementById('scroll-menu-btn').addEventListener('click', ()=>{ document.getElementById('more-menu').hidden=true; openScroll(); });
+  document.getElementById('tri-menu-btn').addEventListener('click', ()=> openTri());
+  document.getElementById('dup-menu-btn').addEventListener('click', ()=> openDupPanel());
   document.getElementById('wizard-close-btn').addEventListener('click', closeWizard);
   document.getElementById('wz-prev').addEventListener('click', wizardPrev);
   document.getElementById('wz-next').addEventListener('click', wizardNext);
-  document.getElementById('frigo-btn').addEventListener('click', openFrigo);
   document.getElementById('frigo-back').addEventListener('click', closeFrigo);
   document.getElementById('inv-open').addEventListener('click', openInventory);
-  document.getElementById('panier-btn').addEventListener('click', openPanier);
   document.getElementById('panier-back').addEventListener('click', closePanier);
   document.getElementById('panier-clear').addEventListener('click', ()=>{
     panierVegs = []; savePanierVegs(); updatePanierBtn(); renderPanierChips(); renderPanierGrid();
@@ -4312,7 +4238,6 @@ async function init(){
     btn.addEventListener('click', ()=> addPanierSeason(btn.dataset.season));
   });
   updatePanierBtn();
-  document.getElementById('plan-btn').addEventListener('click', openPlan);
   document.getElementById('plan-back').addEventListener('click', closePlan);
   document.getElementById('plan-prev').addEventListener('click', ()=>{
     planWeekOffset--; if(_planTab==='week') renderPlanWeek(); else renderPlanCourses();
@@ -4325,7 +4250,6 @@ async function init(){
   });
   document.getElementById('plan-picker-close').addEventListener('click', closePlanPicker);
   document.getElementById('plan-picker-search').addEventListener('input', (e)=> renderPlanPicker(e.target.value));
-  document.getElementById('batch-btn').addEventListener('click', openBatch);
   document.getElementById('batch-back').addEventListener('click', closeBatch);
   document.getElementById('batch-clear').addEventListener('click', ()=>{
     batchSel.clear(); saveBatchSel(); updateBatchBtn(); renderBatchSel();
@@ -4338,7 +4262,7 @@ async function init(){
   document.getElementById('settings-btn').addEventListener('click', openSettings);
   document.getElementById('settings-back').addEventListener('click', closeSettings);
   document.getElementById('check-update-btn').addEventListener('click', checkUpdateNow);
-  document.getElementById('all-toggle').addEventListener('click', toggleAllRecipes);
+  document.getElementById('all-toggle').addEventListener('click', ()=>{ resetRecipes(); navTo('recipes'); });
   const offUser = document.getElementById('off-user'), offPass = document.getElementById('off-pass');
   if (offUser && offCreds()) offUser.value = offCreds().user;
   document.getElementById('off-save')?.addEventListener('click', ()=>{
@@ -4407,11 +4331,10 @@ async function init(){
     }
   }, true);
   syncRemote(false);
-  if (appMode === 'recipes') elSearch.hidden = !(searchOpen || elSearch.value);
-  elSearch.addEventListener('blur', ()=>{ if (appMode === 'recipes' && !elSearch.value){ searchOpen = false; elSearch.hidden = true; } });
+  initNav();
   elSearch.addEventListener('input', ()=>{
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(()=>{ state.q = elSearch.value; renderGrid(); }, 180);
+    searchTimer = setTimeout(()=>{ state.q = elSearch.value; renderChips(); renderGrid(); }, 180);
   });
   document.querySelectorAll('.mode-tab').forEach(btn=>{
     btn.addEventListener('click', ()=> switchMode(btn.dataset.mode));
@@ -4420,6 +4343,7 @@ async function init(){
     if(e.key!=='Escape') return;
     const ip=document.getElementById('ingpick');
     if(!elCocktailDetail.hidden) closeCocktailDetail();
+    else if(!elDetail.hidden && (navTab === 'stocks' || navTab === 'plan')) closeDetail();
     else if(ip && !ip.hidden) closeIngPick();
     else if(!document.getElementById('tl-panel').hidden) closeTimeline();
     else if(!document.getElementById('menu-panel').hidden) closeMenu();
@@ -5038,16 +4962,20 @@ function setupAndroidBack(){
     ['edit',         closeEdit],
     ['import',       closeImport],
     ['cook',         closeCook],
-    ['frigo',        closeFrigo],
+    ['scan-overlay', closeScanOverlay],
+    ['quick',        closeQuick],
+    ['wizard',       closeWizard],
+    ['inventory',    closeInventory],
+    ['frigo',        ()=>{ if (!elDetail.hidden && navTab === 'stocks') closeDetail(); else closeFrigo(); }],
     ['settings',     closeSettings],
     ['plan-picker',  closePlanPicker],
-    ['plan',         closePlan],
-    ['wizard',       closeWizard],
+    ['plan',         ()=>{ if (!elDetail.hidden) closeDetail(); else closePlan(); }],
     ['batch',        closeBatch],
     ['panier',       closePanier],
     ['detail',       closeDetail],
     ['tri-panel',    closeTri],
     ['scroll',       closeScroll],
+    ['nav-back',     ()=> navTo('home')],
   ];
   const isOpen   = id => { const el = document.getElementById(id); return !!el && !el.hidden; };
   const anyOpen  = () => CLOSERS.some(([id]) => isOpen(id));
@@ -5075,5 +5003,9 @@ function setupAndroidBack(){
     if (anyOpen() && !hasTrap())      history.pushState({ alxBack: 1 }, '');
     else if (!anyOpen() && hasTrap()) history.back();
   });
-  CLOSERS.forEach(([id]) => { const el = document.getElementById(id); if (el) mo.observe(el, { attributes: true, attributeFilter: ['hidden'] }); });
+  const watch = el => { if (CLOSERS.some(([id]) => id === el.id)) mo.observe(el, { attributes: true, attributeFilter: ['hidden'] }); };
+  CLOSERS.forEach(([id]) => { const el = document.getElementById(id); if (el) watch(el); });
+  // Panneaux créés à la première ouverture (recherche express, inventaire, doublons…).
+  mo.observe(document.body, { childList: true });
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => { if (n.id) watch(n); }))).observe(document.body, { childList: true });
 }

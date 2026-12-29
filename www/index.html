@@ -9,72 +9,76 @@
 <link rel="icon" href="img/icon-192.png" />
 <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-nav="home">
+  <div id="hero">
+    <div>
+      <div id="hero-title" class="on-home">Bonjour 👋</div>
+      <div id="hero-sub" class="on-home"></div>
+      <div class="hero-title on-recipes">Recettes</div>
+    </div>
+    <button id="settings-btn" aria-label="Paramètres">⚙️</button>
+  </div>
   <header id="topbar">
-    <div id="hero">
-      <div>
-        <div id="hero-title">🍲 Recettes</div>
-        <div id="hero-sub"></div>
-      </div>
-      <button id="frigo-btn" title="Analyser le frigo" aria-label="Frigo">🧊</button>
-      <button id="batch-btn" title="Batch cooking" aria-label="Batch cooking">🍱</button>
-      <button id="panier-btn" title="Panier légumes" aria-label="Panier légumes">🧺</button>
-      <button id="plan-btn" title="Planning des repas" aria-label="Planning">📅</button>
-      <div class="more-wrap">
-        <button id="more-btn" title="Plus d'options" aria-label="Plus">⋯</button>
-        <div class="more-menu" id="more-menu" hidden>
-          <button id="photos-btn" class="more-menu-item">📷 Photos</button>
-          <button id="import-btn" class="more-menu-item">⬇ Importer</button>
-          <button id="search-menu-btn" class="more-menu-item">🔍 Rechercher</button>
-          <button id="cat-menu-btn" class="more-menu-item">🏷️ Catégories et filtres</button>
-          <button id="ing-menu-btn" class="more-menu-item">🥕 Recherche par ingrédient</button>
-          <button id="stock-menu-btn" class="more-menu-item">🧺 Trier par mes stocks</button>
-          <button id="rate-menu-btn" class="more-menu-item">⭐ Trier par note (mieux notées)</button>
-          <button id="tri-menu-btn" class="more-menu-item">🧹 Trier les recettes sans source</button>
-          <button id="dup-menu-btn" class="more-menu-item">🔁 Doublons possibles</button>
-          <button id="wizard-btn" class="more-menu-item">🔎 Recherche express</button>
-          <button id="menu-menu-btn" class="more-menu-item">🍽️ Menu complet</button>
-          <button id="scroll-menu-btn" class="more-menu-item">📱 Mode Scroll (mes stocks d'abord)</button>
-          <div class="more-menu-sep"></div>
-          <button id="sync-btn" class="more-menu-item" title="Synchroniser les recettes" aria-label="Synchroniser">↻ Synchroniser</button>
-          <button id="settings-btn" class="more-menu-item" title="Paramètres" aria-label="Paramètres">⚙️ Paramètres</button>
-        </div>
-      </div>
-    </div>
-    <div id="mode-tabs">
-      <button class="mode-tab active" data-mode="recipes">🍽️ Recettes</button>
-      <button class="mode-tab" data-mode="pizza">🍕 Pizza</button>
-      <button class="mode-tab" data-mode="desserts">🍰 Desserts</button>
-      <button class="mode-tab" data-mode="soupes">🥣 Soupes & salades</button>
-      <button class="mode-tab" data-mode="poissons">🐟 Poissons & fruits de mer</button>
-      <button class="mode-tab" data-mode="crepes_cakes">🥞 Crêpes, cakes & tatins salés</button>
-      <button class="mode-tab" data-mode="regions">🌍 Régions</button>
-      <button class="mode-tab" data-mode="ustensiles">🔧 Ustensiles</button>
-      <button class="mode-tab" data-mode="aperitif">🥂 Apéritif</button>
-      <button class="mode-tab" data-mode="boissons">🥤 Boissons</button>
-      <button class="mode-tab" data-mode="accompagnements">🫙 Sauces & marinades</button>
-      <button class="mode-tab" data-mode="accomp">🥔 Accompagnements</button>
-      <button class="mode-tab" data-mode="cocktails">🍹 Cocktails</button>
-      <button class="mode-tab" data-mode="oeufs">🥚 Œufs</button>
-      <button class="mode-tab" data-mode="junior">🧒 Junior</button>
-      <button class="mode-tab" data-mode="techniques">👨‍🍳 Techniques</button>
-      <button class="mode-tab" data-mode="sante">🥗 Santé</button>
-    </div>
-    <div id="sub-tabs" hidden></div>
-    <input id="search" type="search" placeholder="Rechercher (titre, ingrédient…)" autocomplete="off" />
-    <div id="cats"></div>
+    <input id="search" type="search" placeholder="🔍 Une recette, un ingrédient…" aria-label="Rechercher une recette ou un ingrédient" autocomplete="off" enterkeyhint="search" />
+    <div id="cats" class="on-recipes"></div>
+    <div id="sub-tabs" class="on-recipes" hidden></div>
   </header>
 
   <main id="main">
-    <div id="qi-home" class="qi-home"><button id="qi-home-btn" class="qi-home-btn">⚡ Vite, une idée !<small>Une recette rapide, choisie pour toi</small></button><button id="qi-dice-btn" class="qi-dice-btn" aria-label="Surprends-moi">🎲</button><button id="menu-home-btn" class="menu-home-btn">🍽️ Compose-moi un menu <small>entrée, plat, dessert</small></button></div>
-    <div id="daily"></div>
-    <div id="cellar-home"></div>
-    <div id="home-feeds"></div>
-    <button id="all-toggle" class="all-toggle" hidden aria-expanded="false"></button>
-    <div id="status" class="status"></div>
-    <div id="grid"></div>
-    <div id="cocktail-grid" hidden></div>
+    <div id="home-view" class="on-home">
+      <h2 class="home-h">On mange quoi ?</h2>
+      <div id="qi-home" class="home-tiles">
+        <button id="qi-home-btn" class="hot"><span>⚡</span>Vite, une idée</button>
+        <button id="home-stock"><span>🧊</span>Avec mes stocks</button>
+        <button id="menu-home-btn"><span>🍽️</span>Un menu complet</button>
+        <button id="home-batch"><span>🍱</span>Batch cooking</button>
+      </div>
+      <div id="daily"></div>
+      <div id="cellar-home"></div>
+      <div id="home-feeds"></div>
+      <h2 class="home-h">D’autres façons de choisir</h2>
+      <div class="home-more">
+        <button class="chip" id="quick-btn">🔎 Recherche express</button>
+        <button class="chip" id="scroll-btn">📱 Mode Scroll</button>
+        <button class="chip" id="qi-dice-btn">🎲 Surprise</button>
+        <button class="chip" id="home-panier">🧺 Panier du producteur</button>
+        <span id="home-shortcuts"></span>
+      </div>
+      <button id="all-toggle" class="all-toggle"></button>
+    </div>
+    <div id="recipes-view" class="on-recipes">
+      <div id="mode-tabs" aria-label="Rubriques">
+      <button class="mode-tab" data-mode="pizza"><span>🍕</span>Pizza</button>
+      <button class="mode-tab" data-mode="desserts"><span>🍰</span>Desserts</button>
+      <button class="mode-tab" data-mode="soupes"><span>🥣</span>Soupes &amp; salades</button>
+      <button class="mode-tab" data-mode="poissons"><span>🐟</span>Poissons</button>
+      <button class="rub-more" id="rub-more"><span>➕</span>Tout voir</button>
+      <button class="mode-tab" data-mode="aperitif"><span>🥂</span>Apéritif</button>
+      <button class="mode-tab" data-mode="regions"><span>🌍</span>Régions</button>
+      <button class="mode-tab" data-mode="accomp"><span>🥔</span>Accompa&shy;gnements</button>
+      <button class="mode-tab" data-mode="oeufs"><span>🥚</span>Œufs</button>
+      <button class="mode-tab" data-mode="crepes_cakes"><span>🥞</span>Crêpes &amp; cakes salés</button>
+      <button class="mode-tab" data-mode="ustensiles"><span>🔧</span>Ustensiles</button>
+      <button class="mode-tab" data-mode="sante"><span>🥗</span>Santé</button>
+      <button class="mode-tab" data-mode="junior"><span>🧒</span>Junior</button>
+      <button class="mode-tab" data-mode="accompagnements"><span>🫙</span>Sauces &amp; marinades</button>
+      <button class="mode-tab" data-mode="boissons"><span>🥤</span>Boissons</button>
+      <button class="mode-tab" data-mode="cocktails"><span>🍹</span>Cocktails</button>
+      <button class="mode-tab" data-mode="techniques"><span>👨‍🍳</span>Techniques</button>
+      </div>
+      <div id="status" class="status"></div>
+      <div id="grid"></div>
+      <div id="cocktail-grid" hidden></div>
+    </div>
   </main>
+  <i id="nav-back" hidden></i>
+  <nav id="nav" aria-label="Navigation principale">
+    <button data-nav="home" class="on" aria-current="page"><span>🏠</span>Accueil</button>
+    <button data-nav="recipes"><span>🔍</span>Recettes</button>
+    <button data-nav="stocks"><span>🧊</span>Stocks</button>
+    <button data-nav="plan"><span>📅</span>Planning</button>
+    <button data-nav="courses"><span>🛒</span>Courses</button>
+  </nav>
 
   <div id="detail" class="detail" hidden></div>
   <div id="cocktail-detail" class="detail" hidden></div>
@@ -205,7 +209,7 @@
   <div id="plan" class="plan-panel" hidden>
     <div class="plan-head">
       <button class="plan-head-back" id="plan-back" aria-label="Retour">←</button>
-      <div class="plan-head-title">📅 Planning</div>
+      <div class="plan-head-title" id="plan-title">📅 Planning</div>
       <div class="plan-week-nav">
         <button id="plan-prev" class="plan-nav-btn" aria-label="Semaine précédente">‹</button>
         <span id="plan-week-label"></span>
@@ -263,6 +267,14 @@
         <p class="settings-note">Version installée : <strong id="settings-version"></strong></p>
         <button id="check-update-btn" class="settings-check-update-btn">Vérifier les mises à jour</button>
         <div id="check-update-status" class="settings-note" style="min-height:1.2em"></div>
+        <div class="settings-section-title">📚 Gérer mes recettes</div>
+        <div class="manage-list">
+          <button id="import-btn">⬇️ Importer une recette</button>
+          <button id="tri-menu-btn">🧹 Trier les recettes sans source</button>
+          <button id="dup-menu-btn">🔁 Doublons possibles</button>
+          <button id="photos-btn">📷 Récupérer les photos manquantes</button>
+          <button id="sync-btn">↻ Synchroniser les recettes</button>
+        </div>
         <div class="settings-section-title">📷 Photos hors ligne</div>
         <p class="settings-note">Les photos déjà vues restent sur le téléphone, même après une mise à jour. Tu peux aussi les télécharger à l'avance, de préférence en Wi-Fi.</p>
         <div id="photo-panel"></div>
@@ -280,6 +292,7 @@
   <script src="import-plus.js"></script>
   <script src="photos.js"></script>
   <script src="menu.js"></script>
+  <script src="nav.js"></script>
   <script src="app.js"></script>
   <script>window.UPDATE_REPO='laurentsar/recettes';window.APP_VERSION=APP_VERSION;</script>
   <script src="update-check.js" defer></script>

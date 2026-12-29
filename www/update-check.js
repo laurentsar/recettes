@@ -146,7 +146,7 @@
 
     var css = document.createElement('style');
     css.textContent =
-      '#update-banner{position:fixed;left:10px;right:10px;bottom:10px;z-index:99999;' +
+      '#update-banner{position:fixed;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 76px);z-index:99999;' +
       'border-radius:16px;background:#1a2332;color:#e5e7eb;' +
       'box-shadow:0 8px 32px rgba(0,0,0,.5);' +
       'font:14px/1.45 system-ui,-apple-system,Roboto,sans-serif;' +
