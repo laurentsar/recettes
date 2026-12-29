@@ -1113,7 +1113,8 @@
     },
     {
       "id": "dropbox:1890171165",
-      "t": "Chakalaka (plat sud africain)"
+      "t": "Chakalaka (plat sud africain)",
+      "serv": "6 personnes"
     },
     {
       "id": "dropbox:1290192065",
@@ -1143,7 +1144,8 @@
       "id": "dropbox:1445166428",
       "t": "Chocolat chaud au thermomix",
       "cat": "Thermomix, Boissons",
-      "serv": 2
+      "serv": 2,
+      "min": 14
     },
     {
       "id": "dropbox:-1926016397",
@@ -1154,11 +1156,13 @@
       "t": "Churros au four au Thermomix",
       "cat": "Dessert, Thermomix, Biscuit",
       "af": "https://www.moulinex.fr/recette/detail/PRO/Churros/2816704",
-      "serv": "35 churros"
+      "serv": "35 churros",
+      "min": 40
     },
     {
       "id": "dropbox:1598849039",
-      "t": "Clafoutis à la courgette, chorizo et parmesan"
+      "t": "Clafoutis à la courgette, chorizo et parmesan",
+      "serv": "6 ramequins"
     },
     {
       "id": "dropbox:-702871618",
@@ -1175,7 +1179,8 @@
     },
     {
       "id": "dropbox:2137136955",
-      "t": "Gratin de riz aux courgettes râpées et jambon"
+      "t": "Gratin de riz aux courgettes râpées et jambon",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:680266388",
@@ -1206,11 +1211,13 @@
     },
     {
       "id": "dropbox:1727278756",
-      "t": "One pot quinoa mexicain"
+      "t": "One pot quinoa mexicain",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:2073812807",
-      "t": "One pot rice: poulet, courgettes et carotte"
+      "t": "One pot rice: poulet, courgettes et carotte",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:34ded57f-919c-415d-8d98-3aba31d8fe98",
@@ -1246,7 +1253,8 @@
     {
       "id": "dropbox:1865427671",
       "t": "Poulet marengo au Thermomix",
-      "serv": 4
+      "serv": 4,
+      "min": 45
     },
     {
       "id": "dropbox:1581859705",
@@ -1264,12 +1272,14 @@
     {
       "id": "dropbox:1579931014",
       "t": "Risotto aux courgettes et carottes au Thermomix",
-      "serv": 6
+      "serv": 6,
+      "min": 40
     },
     {
       "id": "dropbox:-1193241484",
       "t": "Risotto aux petits-pois et chèvre frais",
-      "cat": "Risotto, Italie, Riz, Plat"
+      "cat": "Risotto, Italie, Riz, Plat",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:-1677082054",
@@ -1278,23 +1288,27 @@
     },
     {
       "id": "dropbox:-1693180694",
-      "t": "Risotto façon mexicaine"
+      "t": "Risotto façon mexicaine",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:1265967939",
       "t": "Risotto Léger aux Légumes WW",
-      "serv": 4
+      "serv": 4,
+      "min": 45
     },
     {
       "id": "dropbox:-410506130",
       "t": "Risotto petits pois et carottes au thermomix",
-      "serv": 6
+      "serv": 6,
+      "min": 34
     },
     {
       "id": "dropbox:1513175493",
       "t": "Sangria espagnole au Thermomix",
       "cat": "Thermomix, Espagne, Boissons",
-      "serv": "2 litres (environ 8 verres)"
+      "serv": "2 litres (environ 8 verres)",
+      "min": 130
     },
     {
       "id": "dropbox:c9604a28-c9fa-4835-95c9-039767b2de3d",
@@ -1319,7 +1333,8 @@
       "id": "dropbox:50051132",
       "t": "Soubressade fait maison au thermomix",
       "cat": "Thermomix, Plat",
-      "serv": 6
+      "serv": 6,
+      "min": 10
     },
     {
       "id": "dropbox:1621846856",
@@ -1331,7 +1346,8 @@
     {
       "id": "dropbox:124568998",
       "t": "Tajine de carottes et pois chiches au thermomix",
-      "serv": 4
+      "serv": 4,
+      "min": 42
     },
     {
       "id": "dropbox:1779252120",
@@ -1392,7 +1408,8 @@
     {
       "id": "dropbox:b933c545-051d-45c4-a9dd-13d750a2f4dc",
       "cat": "Légumes, Plat",
-      "serv": 4
+      "serv": 4,
+      "min": 45
     },
     {
       "id": "dropbox:53b5657d-8918-4a23-a9ad-eaa5cfc7548d",
@@ -1540,7 +1557,45 @@
       "id": "dropbox:-622542989",
       "img": "img/illus/dropbox-622542989.jpg",
       "t": "Butter chicken",
-      "url": "https://www.mesinspirationsculinaires.com/article-le-butter-chicken-recette-indienne.html"
+      "url": "https://www.mesinspirationsculinaires.com/article-le-butter-chicken-recette-indienne.html",
+      "serv": "4 personnes",
+      "min": 1545,
+      "ing": [
+        "Pour la marinade :",
+        "500 g d'escalopes de poulet",
+        "1 pot de yaourt nature (grec de préférence)",
+        "1 c. à s. de jus de citron",
+        "1/2 c. à c. de curcuma",
+        "1 c. à s. de cumin",
+        "1 c. à c. de garam masala",
+        "Pour la sauce :",
+        "50 g de beurre",
+        "1 c. à s. d'huile végétale",
+        "1 oignon",
+        "2 gousses d'ail",
+        "1 c. à c. de gingembre frais râpé finement",
+        "1 c. à c. de cumin en grains",
+        "1/2 bâton de cannelle",
+        "1 tomate moyenne en dés",
+        "1/2 piment jalapeño (ou piment du Cachemire)",
+        "Sel",
+        "6 cl de bouillon de poulet",
+        "12,5 cl de crème liquide",
+        "1/2 c. à c. de concentré de tomate",
+        "1 poignée de noix de cajou",
+        "1 poignée de feuilles de fenugrec séchées (ou de coriandre)"
+      ],
+      "steps": [
+        "Mélanger le yaourt, le jus de citron, le curcuma, le garam masala et le cumin. Enrober le poulet de cette marinade, filmer et laisser 24 heures au réfrigérateur.",
+        "Dans une grande casserole à feu moyen, fondre le beurre dans l'huile jusqu'à ce qu'il mousse. Ajouter l'oignon et cuire en remuant jusqu'à ce qu'il soit translucide.",
+        "Ajouter l'ail, le gingembre et le cumin en grains et cuire jusqu'à ce que l'oignon commence à dorer.",
+        "Ajouter la cannelle, la tomate, le piment et le sel. Cuire environ 15 minutes en remuant, jusqu'à ce que le piment soit tendre.",
+        "Ajouter le poulet et sa marinade et cuire 15 à 20 minutes en raclant le fond pour que le yaourt n'attache pas.",
+        "Ajouter le bouillon, porter à ébullition, puis laisser mijoter environ 45 minutes à découvert. Rajouter du bouillon ou de l'eau si besoin.",
+        "Incorporer le concentré de tomate et la crème et laisser mijoter jusqu'à ce que le poulet soit bien cuit.",
+        "Ajouter les noix de cajou et cuire encore 5 minutes.",
+        "Parsemer de fenugrec ou de coriandre et servir avec du riz."
+      ]
     },
     {
       "id": "dropbox:178669351",
@@ -2364,7 +2419,7 @@
         "Enfournez et faites cuire pendant environ 50 minutes, en couvrant de papier d'aluminium en cours de cuisson si la surface colore trop rapidement. Laissez refroidir et saupoudrez la surface de sucre glace. Bon appétit !"
       ],
       "url": "https://www.recettes-et-terroirs.com/tarte-aux-noisettes-de-thomas-48632/",
-      "serv": null
+      "serv": "6 personnes"
     },
     {
       "id": "corse:066",
@@ -3831,7 +3886,8 @@
     },
     {
       "id": "dropbox:745c35ae-1943-4aeb-a7a6-78c527e96b33",
-      "cat": "Thermomix, Boissons"
+      "cat": "Thermomix, Boissons",
+      "gone": true
     },
     {
       "id": "dropbox:-1862412118",
@@ -3894,7 +3950,8 @@
     },
     {
       "id": "dropbox:-524445980",
-      "t": "Baba ganoush aux courgettes (Ottolenghi)"
+      "t": "Baba ganoush aux courgettes (Ottolenghi)",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:7b2ff025-5f27-457e-9389-03f406ef0751",
@@ -3924,7 +3981,8 @@
     {
       "id": "dropbox:085ff5be-96b9-469a-9f4f-f2cfa51a2e9c",
       "cat": "Plat, Airfryer, Légumes",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/pommes-de-terre-roties/2795564"
+      "af": "https://www.moulinex.fr/recette/detail/PRO/pommes-de-terre-roties/2795564",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:1700e428-7df5-4bb5-842c-ddb17ab6b511",
@@ -3967,16 +4025,19 @@
     },
     {
       "id": "dropbox:eae14f8a-456e-406b-b7fc-7c321a050a71",
-      "cat": "Dessert, Thermomix, Viennoiserie"
+      "cat": "Dessert, Thermomix, Viennoiserie",
+      "serv": "Environ 20 chouquettes"
     },
     {
       "id": "dropbox:370b649a-430b-4219-b238-2ccf4eb55a4b",
       "cat": "Dessert, Airfryer, Biscuit",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/cookies-chocolat/2764724"
+      "af": "https://www.moulinex.fr/recette/detail/PRO/cookies-chocolat/2764724",
+      "serv": "12 cookies"
     },
     {
       "id": "dropbox:eb7bfdad-c0c4-4b70-8fec-15ed51f701eb",
-      "cat": "Dessert, Airfryer, Crème dessert"
+      "cat": "Dessert, Airfryer, Crème dessert",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:3f3a8eec-c4e9-4b41-b7bc-63eba556854f",
@@ -4048,15 +4109,18 @@
       "pair": [
         "tmx:005",
         "dropbox:9c178259-af6e-4286-9303-1927cdba54d5"
-      ]
+      ],
+      "serv": "6 personnes"
     },
     {
       "id": "dropbox:e6b7d411-158b-44e9-b470-b0a7da357803",
-      "cat": "Dessert, Airfryer, Biscuit"
+      "cat": "Dessert, Airfryer, Biscuit",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:0df0a8dc-f540-4a74-9991-795c25c212f8",
-      "cat": "Dessert, Airfryer, Gâteaux"
+      "cat": "Dessert, Airfryer, Gâteaux",
+      "serv": "8 muffins"
     },
     {
       "id": "dropbox:3072d049-d557-48b1-a56b-e71026e1b1a3",
@@ -4075,12 +4139,14 @@
     },
     {
       "id": "dropbox:3e409306-7be1-489c-832e-5ab1f097df11",
-      "cat": "Dessert, Thermomix, Portugal, Tarte sucrée"
+      "cat": "Dessert, Thermomix, Portugal, Tarte sucrée",
+      "serv": "14 pastéis"
     },
     {
       "id": "dropbox:bae6f1f6-0dae-4652-aeb6-ec80869ab6f1",
       "cat": "Dessert, Viennoiserie",
-      "serv": "10 brioches"
+      "serv": "10 brioches",
+      "min": 125
     },
     {
       "id": "dropbox:1284418300",
@@ -4090,7 +4156,8 @@
     {
       "id": "dropbox:0c0ff256-14a3-48ae-ae05-3852d1b57cbb",
       "cat": "Dessert, Airfryer, Gâteaux",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/Brownie/2774947"
+      "af": "https://www.moulinex.fr/recette/detail/PRO/Brownie/2774947",
+      "serv": "6 personnes"
     },
     {
       "id": "dropbox:1123726471",
@@ -4214,7 +4281,8 @@
     },
     {
       "id": "dropbox:7d168342-eebd-4c12-b912-5201dbac798f",
-      "cat": "Airfryer, Dessert, Petit-déjeuner, Viennoiserie"
+      "cat": "Airfryer, Dessert, Petit-déjeuner, Viennoiserie",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:a71f6557-49cf-4e3b-a643-53087f643b9c",
@@ -4236,7 +4304,8 @@
     {
       "id": "dropbox:9f76942f-eca9-403f-967c-e64ae5e1161b",
       "cat": "Apéritif, Accompagnement, Airfryer, Courgette, Légumes",
-      "af": "https://www.moulinex.fr/recette/detail/PRO/beignets-de-courgette/2889131"
+      "af": "https://www.moulinex.fr/recette/detail/PRO/beignets-de-courgette/2889131",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:7e45f7aa-99b9-4b53-a52d-b16c7e645341",
@@ -4336,7 +4405,8 @@
     },
     {
       "id": "dropbox:9d51417b-4b45-40d9-80f7-fda19e11d1d3",
-      "cat": "Risotto, Airfryer, Italie, Riz, Plat"
+      "cat": "Risotto, Airfryer, Italie, Riz, Plat",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:d6c0f179-c0f8-4cc4-9ed1-dfa3ba014930",
@@ -4353,7 +4423,8 @@
     },
     {
       "id": "dropbox:c83d6aa8-26fe-4269-b604-5ff12c8250c9",
-      "cat": "Airfryer, Plat, Poisson"
+      "cat": "Airfryer, Plat, Poisson",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:111963522",
@@ -4413,7 +4484,8 @@
     {
       "id": "dropbox:99cbaae6-413b-44f2-a30c-a18d9cbc5d2a",
       "af": "https://www.moulinex.fr/recette/detail/PRO/chips-de-courgettes-panees/2767281",
-      "cat": "Apéritif, Courgette, Légumes"
+      "cat": "Apéritif, Courgette, Légumes",
+      "serv": "4 personnes"
     },
     {
       "id": "dropbox:3ccc4864-cd86-4afc-b665-efdc8ede033b",
@@ -4429,7 +4501,8 @@
     },
     {
       "id": "dropbox:f6e65199-90c5-4813-9f5f-8ab54dfd9d88",
-      "cat": "Plat, Poisson, Airfryer"
+      "cat": "Plat, Poisson, Airfryer",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:9ec6c880-7862-45b7-b64e-4d2b23aaef1a",
@@ -4509,7 +4582,8 @@
     },
     {
       "id": "dropbox:9e64962d-59cd-4bf9-b104-4a5cacb08c7d",
-      "cat": "Plat, Poisson, Airfryer"
+      "cat": "Plat, Poisson, Airfryer",
+      "serv": "2 personnes"
     },
     {
       "id": "dropbox:5d4a35a9-cd75-4adc-950a-c3e286ad9ab1",
@@ -4544,7 +4618,8 @@
         "Poser les rouleaux dans le panier, jointure dessous, et cuire 5 minutes jusqu'à ce qu'ils soient dorés.",
         "Laisser tiédir et servir avec un peu de sauce à pizza pour tremper.",
         "Pour réchauffer : 1 à 2 minutes à 180 °C dans l'Air Fryer."
-      ]
+      ],
+      "serv": "4 rouleaux"
     },
     {
       "id": "dropbox:a3e895dd-0b88-4787-a23b-566b0934006e",
@@ -4726,7 +4801,8 @@
         "Pour finir",
         "Servez très chaud avec le reste du parmesan."
       ],
-      "serv": 4
+      "serv": 4,
+      "min": 35
     },
     {
       "id": "dropbox:608f5332-88ec-4138-9a32-39678f197a39",
@@ -4738,7 +4814,8 @@
     },
     {
       "id": "dropbox:32e9ab11-bb1a-4a1c-a96a-ef306f98a477",
-      "serv": 4
+      "serv": 4,
+      "min": 55
     },
     {
       "id": "dropbox:d69f6b0f-0d93-4884-ac5b-505554cac104",
@@ -4942,6 +5019,72 @@
       ],
       "url": "https://cuisine.journaldesfemmes.fr/recette/3096243-blanquette-de-veau-au-thermomix",
       "img": "https://img-3.journaldesfemmes.fr/I8J925eMVJZbfAo_F_JD66TPIF4=/750x500/227cf5366a574c2fa6d2588bbe86fea3/ccmcms-jdf/39686200.jpg"
+    },
+    {
+      "id": "dropbox:291704244",
+      "serv": "6 personnes",
+      "min": 170
+    },
+    {
+      "id": "dropbox:532612616",
+      "serv": "8 personnes"
+    },
+    {
+      "id": "dropbox:26ed7a7a-945f-4a93-9115-34fb49d76bc7",
+      "serv": "6 personnes"
+    },
+    {
+      "id": "dropbox:11498d86-d7c5-4887-b489-0389025c38d5",
+      "serv": "4 personnes"
+    },
+    {
+      "id": "dropbox:c46f4463-1415-4b27-8b34-733d9329ce15",
+      "serv": "4 personnes"
+    },
+    {
+      "id": "dropbox:1239340320",
+      "serv": "4 personnes"
+    },
+    {
+      "id": "dropbox:e469a85b-8d53-4773-9af1-c9ac7467d5c7",
+      "serv": "8 personnes"
+    },
+    {
+      "id": "dropbox:969681121",
+      "serv": "3 personnes"
+    },
+    {
+      "id": "dropbox:-1465070625",
+      "serv": "4 personnes"
+    },
+    {
+      "id": "dropbox:1d0bc283-2777-48c8-9c8e-b2125d0007e4",
+      "serv": "6 parts"
+    },
+    {
+      "id": "dropbox:4eafea61-3437-4d42-a39b-64d857dc4f90",
+      "serv": "2 personnes"
+    },
+    {
+      "id": "dropbox:9c178259-af6e-4286-9303-1927cdba54d5",
+      "serv": "7 personnes"
+    },
+    {
+      "id": "dropbox:bab1431a-2c5e-410a-8866-3682eddc758f",
+      "serv": "4 personnes",
+      "min": 50
+    },
+    {
+      "id": "dropbox:420313176",
+      "serv": "3 personnes"
+    },
+    {
+      "id": "dropbox:1365396750",
+      "serv": "4 personnes"
+    },
+    {
+      "id": "dropbox:1ed67d2a-3995-4fef-a362-1e7a9fc2b231",
+      "serv": "Environ 20 boulettes"
     }
   ],
   "recipes": [
@@ -22011,7 +22154,7 @@
       "cat": "Espagne, Majorque, Dessert, Viennoiserie, Europe",
       "desc": "L'ensaimada est une pâtisserie typique de Majorque. Qui se déguste nature où fourré avec la confiture de cheveux d'ange, ou confiture de courge spaghetti . Ayant fait de la confiture de courge spaghetti j'ai fourré ces brioches avec. C'est vraiment très bon, mais comme toutes brioches ça sèche vite.\n\n📌 Recette 750g de Carmencita.",
       "min": 45,
-      "serv": null,
+      "serv": "15 ensaimadas",
       "ing": [
         "150g de beurre mou",
         "1 c à s de fleurs d'oranger",
@@ -24141,7 +24284,8 @@
       ],
       "min": 40,
       "t": "Tortillas Vertes aux Épinards",
-      "img": "img/illus/tortilla-003.jpg"
+      "img": "img/illus/tortilla-003.jpg",
+      "serv": "6 à 8 tortillas"
     },
     {
       "id": "tortilla:004",
@@ -24163,7 +24307,8 @@
       ],
       "min": 40,
       "t": "Tortillas Roses à la Betterave",
-      "img": "img/illus/tortilla-004.jpg"
+      "img": "img/illus/tortilla-004.jpg",
+      "serv": "6 à 8 tortillas"
     },
     {
       "id": "tortilla:005",

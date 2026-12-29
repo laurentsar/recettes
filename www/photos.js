@@ -120,23 +120,85 @@ function yieldFromHtml(html){
     if (y) return y;
   }
   const m = html.match(/itemprop=["']recipeYield["'][^>]*?(?:content=["']([^"']+)["'][^>]*>|>([\s\S]{1,120}?)<\/)/i);
-  return m ? cleanYield(m[1] || m[2]) : '';
+  if (m && (y = cleanYield(m[1] || m[2]))) return y;
+  // Blogs : « Ingrédients : (pour 6 personnes) »
+  const txt = decodeEntities(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  const t = txt.match(/ingr[ée]dients?[\s:(–-]{0,6}(?:pour\s+)?(\d+(?:\s*(?:à|-|–)\s*\d+)?\s*(?:personnes|pers|parts|portions|ramequins|verrines|verres|muffins|cookies|crêpes|burgers)\b)/i);
+  return t ? cleanYield(t[1]) : '';
+}
+// Temps total annoncé par la page, en minutes (0 si absent ou douteux).
+function isoMinutes(v){
+  const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:\d+S)?)?$/i.exec(String(v || '').trim());
+  return m ? (+m[1] || 0) * 1440 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0;
+}
+function timeFromHtml(html){
+  for (const m of html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+    try {
+      const f = findSchema(JSON.parse(m[1]), 'Recipe')[0]; if (!f) continue;
+      const prep = isoMinutes(f.prepTime), cook = isoMinutes(f.cookTime), t = Math.max(isoMinutes(f.totalTime), prep && cook ? prep + cook : 0);
+      if (t >= 2 && t <= 5 * 1440) return t;
+    } catch(e){}
+  }
+  return 0;
 }
 const SERV_SKIP = /guide|technique/;
 function needServ(r){ return !baseServ(r) && !SERV_SKIP.test(norm(r.cat || '')) && (r.ing || []).length; }
 let servTried = JSON.parse(localStorage.getItem('servTried') || '{}');   // id → date du dernier essai sans résultat
 function setServ(r, serv){ edits[r.id] = Object.assign({}, edits[r.id] || {}, { serv }); r.serv = serv; saveEdits(); }
-async function lookupServ(r){
-  if (!isRemoteImg(r.url)) return '';
-  try { const res = await fetch(r.url, { cache: 'no-store' }); return res.ok ? yieldFromHtml(await res.text()) : ''; } catch(e){ return ''; }
+const needTime = (r)=> !!r.minEst && !SERV_SKIP.test(norm(r.cat || ''));
+const canLookup = (r)=> (needServ(r) || needTime(r)) && isRemoteImg(r.url) && !r.gone;
+const lookKey = (r)=> String(r.id) + '#2';
+const lookTried = (r)=> Date.now() - (servTried[lookKey(r)] || 0) < 30 * 86400000;
+// Lit la page d'origine : remplit les portions et le temps s'ils manquent. Renvoie ce qui a été trouvé.
+async function lookupInfo(r){
+  const got = { serv: '', min: 0 };
+  let html = '';
+  const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 20000);
+  try { const res = await fetch(r.url, { cache: 'no-store', signal: ctl.signal }); if (res.ok) html = await res.text(); } catch(e){}
+  clearTimeout(to);
+  if (needServ(r)) got.serv = yieldFromHtml(html);
+  if (needTime(r)){
+    const t = timeFromHtml(html);
+    if (t && t >= stepTimes(r).cook * 0.8) got.min = t;                    // incohérent avec les étapes : on garde l'estimation
+  }
+  if (got.serv) setServ(r, got.serv);
+  if (got.min){ edits[r.id] = Object.assign({}, edits[r.id] || {}, { min: got.min }); r.min = got.min; r.minEst = false; saveEdits(); }
+  if (needServ(r) || needTime(r)){ servTried[lookKey(r)] = Date.now(); try { localStorage.setItem('servTried', JSON.stringify(servTried)); } catch(e){} }
+  return got;
 }
-// À l'ouverture d'une fiche sans portions : on regarde une fois sur la page d'origine (puis au plus une fois par mois).
+const foundTxt = (g)=> [g.serv, g.min ? fmtMin(g.min) : ''].filter(Boolean).join(' · ');
+// À l'ouverture d'une fiche incomplète : on regarde une fois sur la page d'origine (puis au plus une fois par mois).
 async function autoServ(r){
-  const id = String(r.id);
-  if (!needServ(r) || !r.url || r.gone || navigator.onLine === false || Date.now() - (servTried[id] || 0) < 30 * 86400000) return;
-  const s = await lookupServ(r);
-  if (s && needServ(r)){ setServ(r, s); refreshServ(r); toast('🍽️ Portions lues sur la page d\'origine : ' + s); }
-  else if (!s){ servTried[id] = Date.now(); try { localStorage.setItem('servTried', JSON.stringify(servTried)); } catch(e){} }
+  if (_infoRun || !canLookup(r) || lookTried(r) || navigator.onLine === false) return;
+  const g = await lookupInfo(r);
+  if (foundTxt(g)){ refreshServ(r); toast('🍽️ Lu sur la page d\'origine : ' + foundTxt(g)); }
+}
+/* Tout compléter d'un coup (Paramètres), une page à la fois. */
+let _infoRun = null;
+function renderInfoPanel(msg){
+  const el = document.getElementById('info-panel'); if (!el) return;
+  const miss = ALL.filter(r => needServ(r) || needTime(r)), todo = miss.filter(r => canLookup(r) && !lookTried(r));
+  el.innerHTML = `<p class="settings-note"><strong>${miss.length}</strong> recette${miss.length > 1 ? 's' : ''} sans portions ou avec un temps estimé${todo.length ? `, dont ${todo.length} dont la page d'origine peut être consultée` : ''}.</p>
+    ${_infoRun ? '<button class="settings-check-update-btn" data-in="stop">⏹ Arrêter</button>' : todo.length ? `<button class="settings-check-update-btn" data-in="go">🔎 Lire les pages d'origine (≈ ${Math.max(1, Math.round(todo.length * 2.5 / 60))} min)</button>` : ''}
+    <div class="settings-note" id="info-status" role="status">${msg || ''}</div>`;
+  const go = el.querySelector('[data-in=go]'), stop = el.querySelector('[data-in=stop]');
+  if (go) go.onclick = () => completeInfo(todo);
+  if (stop) stop.onclick = () => { if (_infoRun) _infoRun.stop = true; };
+}
+async function completeInfo(list){
+  if (_infoRun) return;
+  if (navigator.onLine === false){ renderInfoPanel('Pas de connexion.'); return; }
+  const run = _infoRun = { stop: false }; let done = 0, ok = 0;
+  renderInfoPanel();
+  for (const r of list){
+    if (run.stop || navigator.onLine === false) break;
+    const s = document.getElementById('info-status'); if (s) s.textContent = `Lecture… ${done} / ${list.length} · ${ok} complétée${ok > 1 ? 's' : ''}`;
+    if (foundTxt(await lookupInfo(r))) ok++;
+    done++;
+    await new Promise(f => setTimeout(f, 800));                             // sans surcharger les sites
+  }
+  _infoRun = null; refreshAll();
+  renderInfoPanel(`${done < list.length ? 'Arrêté' : 'Terminé'} : ${done} page${done > 1 ? 's' : ''} lue${done > 1 ? 's' : ''}, ${ok} recette${ok > 1 ? 's' : ''} complétée${ok > 1 ? 's' : ''}.`);
 }
 function refreshServ(r){
   const el = document.getElementById('detail');

@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.32';
+const APP_VERSION = '4.33';
 
 let ALL = [];
 let BASE = [];
@@ -2497,7 +2497,7 @@ function switchFrigoTab(tab){
 }
 
 function openSettings(){
-  renderPhotoPanel();
+  renderPhotoPanel(); renderInfoPanel();
   document.getElementById('settings').hidden = false;
   const vEl = document.getElementById('settings-version');
   if (vEl) vEl.textContent = 'v' + APP_VERSION;
