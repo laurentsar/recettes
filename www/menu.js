@@ -156,7 +156,7 @@ let _mnPool = null, _mnKey = '';
 function mnPool(){
   const key = mn.time + '|' + mn.mood + '|' + ALL.length;
   if (_mnPool && _mnKey === key) return _mnPool;
-  const sk = SEASON[monthNow()] || [], P = { e: [], p: [], d: [] };
+  const mo = monthNow(), P = { e: [], p: [], d: [] };
   for (const r of ALL){
     if (!r.min || !homeEligible(r) || MN_NOT.test(norm(r.cat || ''))) continue;
     const k = mnCourse(r); if (!k) continue;
@@ -164,7 +164,7 @@ function mnPool(){
     if (mn.mood === 'gf' && !checkDiet(r, 'sansgluten')) continue;
     const w = mnWork(r);
     if (w.prep + w.cook > mn.time || w.rest > 24 * 60) continue;
-    const s = Math.max(ratingScore(r), 3.6) + (favs.has(r.id) ? 0.5 : 0) + (seasonHitsInText((r.ing || []).join(' '), sk).length ? 0.6 : 0) + (sourceInfo(r).ok ? 0.3 : 0) - backSeat(r) * 3;
+    const s = Math.max(ratingScore(r), 3.6) + (favs.has(r.id) ? 0.5 : 0) + seasonFit(r, mo) * 1.2 + (sourceInfo(r).ok ? 0.3 : 0) - backSeat(r) * 3;
     P[k].push({ r, s });
   }
   _mnKey = key; return (_mnPool = P);

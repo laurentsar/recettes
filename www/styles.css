@@ -1120,3 +1120,11 @@ body:not([data-nav=home]):not([data-nav=recipes]) #hero,body:not([data-nav=home]
 @media (max-width:350px){.d-plan-btn,.d-shop-btn{flex-basis:72px;font-size:.7em}.ps-day{grid-template-columns:78px 1fr 1fr}}
 #cocktail-detail .d-edit{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:62px;width:42px;height:42px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:1.05em;cursor:pointer;backdrop-filter:blur(4px);z-index:2}
 #cocktail-detail .d-scroll{bottom:0}
+.status-row{display:flex;align-items:center;gap:10px;min-height:52px}.status-row .status{flex:1}#season-btn{min-height:42px}
+.season-chip{display:inline-flex;align-items:center;padding:0 0 0 12px!important}.season-chip select{background:none;border:none;color:inherit;font:inherit;height:40px}.season-chip option{background:var(--bg2);color:var(--text)}
+.season-chip button{border:none;background:none;color:inherit;font:inherit;width:42px;height:40px;cursor:pointer}
+.feed-label{display:flex;align-items:center;gap:8px}.feed-more{margin-left:auto;min-height:40px;border:none;background:none;color:var(--accent);font:inherit;font-weight:700;text-transform:none;cursor:pointer}
+.ps-note{color:var(--muted);font-size:.86em;margin-bottom:6px}.plan-picker-grid .ps-note{grid-column:1/-1}
+.plan-pick-name small{display:block;font-weight:500;color:#a8cf7a;margin-top:2px}.plan-pick-name small.late{color:var(--muted)}
+.plan-fill{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 14px 4px}.plan-fill b{grid-column:1/-1;font-size:.9em}.plan-fill .plan-gaspi-btn{margin:0;min-height:46px}
+.plan-picker-grid{grid-auto-rows:max-content}.plan-pick-name{display:block;-webkit-line-clamp:none}.plan-picker-close{width:44px;height:44px}

@@ -334,9 +334,9 @@ function feedCardHtml(r, sub){
     <img src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=feed-ph>🍲</div>'">
     <div class="feed-info"><div class="feed-t">${esc(r.t)}</div><div class="feed-cat">${sub || ''}</div></div></div>`;
 }
-function feedSection(key, title, list, sub){
+function feedSection(key, title, list, sub, more){
   if (!list.length) return '';
-  return `<div class="hf-sec" data-k="${key}"><div class="feed-label">${title} <span class="feed-count">${list.length}</span></div>
+  return `<div class="hf-sec" data-k="${key}"><div class="feed-label">${title} ${more ? `<button class="feed-more">${more} ›</button>` : `<span class="feed-count">${list.length}</span>`}</div>
     <div class="feed-strip">${list.map(r => feedCardHtml(r, sub(r))).join('')}</div></div>`;
 }
 function renderHomeFeeds(){
@@ -352,17 +352,21 @@ function renderHomeFeeds(){
   const discover = [];
   liked.forEach(f => f.ids.forEach(id => { const r = recipeById(id); if (r && !cookedInfo(r) && r.img) discover.push(r); }));
   discover.sort((a, b) => backSeat(a) - backSeat(b));
-  const quick = dayShuffle(pool.filter(r => { const t = totalMinutes(r); return t && t <= 30; }), 7)
-    .sort((a, b) => backSeat(a) - backSeat(b) || (recipeRating(b) ? 1 : 0) - (recipeRating(a) ? 1 : 0)).slice(0, 15);
-  const best = pool.filter(r => { const x = recipeRating(r); return x && x.n >= 20 && x.v >= 4.3; })
+  const mo = monthNow();
+  const quick = dayShuffle(pool.filter(r => { const t = totalMinutes(r); return t && t <= 30 && seasonFit(r, mo) >= 0; }), 7)
+    .sort((a, b) => backSeat(a) - backSeat(b) || seasonFit(b, mo) - seasonFit(a, mo) || (recipeRating(b) ? 1 : 0) - (recipeRating(a) ? 1 : 0)).slice(0, 15);
+  const best = pool.filter(r => { const x = recipeRating(r); return x && x.n >= 20 && x.v >= 4.3 && seasonFit(r, mo) >= 0; })
     .sort((a, b) => ratingScore(b) - ratingScore(a));
   const bestToday = dayShuffle(best.slice(0, 60), 3).slice(0, 15);
+  const mth = monthNow();
   el.innerHTML =
+    feedSection('season', `🌿 De saison ${enMois(mth)}`, seasonFeed(pool), r => '🌿 ' + seasonList(seasonStars(r, mth)), 'Tout voir') +
     feedSection('redo', '🔁 À refaire', redo, r => { const c = cookedInfo(r); return `${'★'.repeat(c.stars)} · ${agoTxt(c.last)}`; }) +
     feedSection('quick', '⚡ Prêt en 30 min', quick, timeSub) +
     feedSection('best', '⭐ Les mieux notées', bestToday, rateSub) +
     feedSection('disc', '🔀 À découvrir (familles que tu aimes)', discover.slice(0, 15), () => 'Jamais faite');
   el.querySelectorAll('.feed-card').forEach(c => c.addEventListener('click', () => openDetail(c.dataset.id)));
+  const sm = el.querySelector('[data-k=season] .feed-more'); if (sm) sm.addEventListener('click', () => openSeason());
 }
 
 /* ---------- tri « mieux notées » ---------- */
@@ -385,7 +389,7 @@ function stockUrgency(p){
   return 0.4;
 }
 const PLAN_SKIP = /\b(dessert|guide|technique|sauce|marinade|boisson|cocktail|mocktail|milkshake|punch|smoothie|jus|aperitif|tartinade|biscuit|cookie|gateau|patisserie|confiture|pain|brioche|gouter|petit dejeuner|entree|bouchee|canape)\b/;
-function antiGaspiPicks(n){
+function antiGaspiPicks(n, m = monthNow()){
   const have = stockHaveList();
   if (!have.length) return [];
   const w = new Map(have.map(p => [p.name, stockUrgency(p)]));
@@ -404,7 +408,7 @@ function antiGaspiPicks(n){
       if (picks.includes(c)) continue;
       let u = 0; c.used.forEach((_, name) => { u += w.get(name) || 0; });
       const miss = c.total - c.covered;
-      const s = u * 2 + c.pct * 4 - Math.min(miss, 6) * 0.6 + (recipeRating(c.r) ? 0.5 : 0) + (isRealPhoto(c.r) ? 0.3 : 0) - backSeat(c.r) * 3;
+      const s = u * 2 + c.pct * 4 - Math.min(miss, 6) * 0.6 + (recipeRating(c.r) ? 0.5 : 0) + (isRealPhoto(c.r) ? 0.3 : 0) - backSeat(c.r) * 3 + seasonFit(c.r, m);
       if (s > bs){ bs = s; best = c; }
     }
     if (!best) break;
@@ -426,7 +430,7 @@ function fillAntiGaspiWeek(){
   }
   if (!free.length){ toast('Tous les soirs de la semaine sont déjà prévus'); return; }
   const already = new Set(Object.values(mealPlan).flatMap(s => Object.values(s)));
-  const picks = antiGaspiPicks(Math.min(5, free.length) + already.size).filter(c => !already.has(String(c.r.id))).slice(0, Math.min(5, free.length));
+  const picks = antiGaspiPicks(Math.min(5, free.length) + already.size, monthOfKey(free[0])).filter(c => !already.has(String(c.r.id))).slice(0, Math.min(5, free.length));
   if (!picks.length){ toast('Pas assez de produits en stock pour proposer des repas'); return; }
   const before = JSON.stringify(mealPlan);
   picks.forEach((c, i) => { const dk = free[i]; (mealPlan[dk] = mealPlan[dk] || {}).dinner = String(c.r.id); });
@@ -814,8 +818,7 @@ function qiEligible(r){
 function qiBuild(){
   const have = stockHaveList();
   const urg = new Map(have.map(p => [p.name, stockUrgency(p)]));
-  const sk = SEASON[monthNow()] || [];
-  const list = [];
+  const mo = monthNow(), list = [];
   for (const r of ALL){
     if (!qiEligible(r)) continue;
     let s = Math.max(ratingScore(r), 3.6) + (isRealPhoto(r) ? 0.8 : 0) + (favs.has(r.id) ? 0.4 : 0);
@@ -828,7 +831,7 @@ function qiBuild(){
         s += u * 0.35 + cov.pct * 2 + (miss <= 2 ? 1.2 : 0);
       }
     }
-    if (seasonHitsInText((r.ing || []).join(' '), sk).length) s += 0.4;
+    s += seasonFit(r, mo) * 1.2;
     s += Math.random() * 1.4;                                 // varier d'une fois à l'autre
     list.push({ r, s, cov });
   }

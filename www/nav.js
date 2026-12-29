@@ -44,7 +44,7 @@ function goWithStocks(){
   resetRecipes(); setSort('stock'); navTo('recipes');
 }
 function resetRecipes(){
-  state.cats = []; state.fav = false; state.ing = null; state.diet = null; state.q = ''; elSearch.value = '';
+  state.cats = []; state.fav = false; state.ing = null; state.diet = null; state.season = null; state.q = ''; elSearch.value = '';
   _navY.recipes = 0;
   switchMode('recipes');
 }
@@ -61,14 +61,15 @@ function initNav(){
   on('home-panier', openPanier);
   on('quick-btn', () => openQuick());
   on('scroll-btn', openScroll);
+  on('season-btn', () => { state.season = monthNow(); renderChips(); renderGrid(); });
   document.getElementById('home-shortcuts').innerHTML = QK_SHORTCUTS.map((x, i) => x.answers.envie === 'stock' ? '' : `<button class="chip" data-i="${i}">${x.label}</button>`).join('');
-  document.querySelectorAll('#home-shortcuts [data-i]').forEach(b => b.addEventListener('click', () => openQuick(QK_SHORTCUTS[+b.dataset.i])));
+  document.querySelectorAll('#home-shortcuts [data-i]').forEach(b => b.addEventListener('click', () => { const x = QK_SHORTCUTS[+b.dataset.i]; if (x.answers.envie === 'saison') openSeason(); else openQuick(x); }));
   // Rubriques : les premières, puis toutes.
   on('rub-more', () => { const open = document.getElementById('mode-tabs').classList.toggle('open'); document.getElementById('rub-more').innerHTML = open ? '<span>➖</span>Réduire' : '<span>➕</span>Tout voir'; });
   // Chercher depuis l'accueil mène à l'écran Recettes.
   elSearch.addEventListener('focus', () => {
     if (navTab !== 'home') return;
-    state.fav = false; state.ing = null; switchMode('recipes');      // on cherche dans toutes les recettes
+    state.fav = false; state.ing = null; state.season = null; switchMode('recipes');      // on cherche dans toutes les recettes
     _navY.recipes = 0; navTo('recipes');
   });
   elSearch.addEventListener('keydown', e => { if (e.key === 'Enter') elSearch.blur(); });

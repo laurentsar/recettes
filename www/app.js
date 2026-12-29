@@ -8,7 +8,7 @@ let EXTRA = { delete: [], overrides: [], recipes: [] };
 let cats = [];
 let catCount = {};
 // state.cats = liste des catégories cochées dans le filtre (vide = toutes) ; state.fav = filtre favoris.
-let state = { q:'', cats:[], fav:false, ing:null, diet:null };
+let state = { q:'', cats:[], fav:false, ing:null, diet:null, season:null };
 // Tri de la liste par ingrédients déjà en stock (mémorisé).
 let stockSort = false;
 try { stockSort = localStorage.getItem('stockSort') === '1'; } catch(e){}
@@ -273,42 +273,14 @@ function saveFavs(){ localStorage.setItem('recetteFavs', JSON.stringify([...favs
 
 /* ---------- produits de saison (France, par mois) ---------- */
 const MONTHS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-const SEASON = {
-  1:['poireau','carotte','chou','chou-fleur','brocoli','navet','betterave','panais','endive','mache','epinard','courge','potiron','butternut','topinambour','oignon','echalote','pomme','poire','orange','clementine','mandarine','kiwi','citron'],
-  2:['poireau','carotte','chou','chou-fleur','endive','mache','epinard','betterave','navet','panais','topinambour','courge','oignon','echalote','pomme','poire','orange','clementine','kiwi','citron'],
-  3:['poireau','carotte','chou','chou-fleur','brocoli','epinard','blette','betterave','navet','endive','radis','oignon','echalote','pomme','poire','kiwi','citron','orange'],
-  4:['asperge','radis','epinard','blette','carotte','chou','navet','oignon','laitue','salade','petit pois','artichaut','rhubarbe','pomme','kiwi','citron'],
-  5:['asperge','radis','epinard','blette','courgette','concombre','petit pois','feve','artichaut','navet','carotte','oignon','laitue','salade','fraise','rhubarbe','cerise'],
-  6:['courgette','aubergine','tomate','concombre','poivron','haricot vert','petit pois','feve','artichaut','asperge','blette','betterave','carotte','fenouil','radis','laitue','salade','epinard','oignon','ail','echalote','fraise','cerise','abricot','framboise','groseille','melon','peche','nectarine','rhubarbe','cassis','myrtille'],
-  7:['courgette','aubergine','tomate','concombre','poivron','haricot vert','mais','fenouil','betterave','carotte','radis','laitue','salade','oignon','ail','fraise','cerise','abricot','framboise','groseille','melon','peche','nectarine','prune','mure','myrtille','cassis','pasteque','figue'],
-  8:['courgette','aubergine','tomate','concombre','poivron','haricot vert','mais','fenouil','betterave','carotte','radis','brocoli','laitue','salade','oignon','ail','peche','nectarine','prune','mirabelle','figue','raisin','melon','pasteque','framboise','mure','myrtille','abricot','pomme','poire'],
-  9:['courgette','aubergine','tomate','poivron','haricot vert','mais','brocoli','chou','fenouil','betterave','carotte','radis','blette','epinard','courge','potiron','oignon','ail','raisin','figue','prune','mirabelle','pomme','poire','peche','framboise','noisette','mure'],
-  10:['courge','potiron','butternut','citrouille','brocoli','chou','chou-fleur','poireau','carotte','betterave','navet','panais','epinard','blette','champignon','oignon','ail','pomme','poire','raisin','coing','chataigne','noix','kiwi','figue'],
-  11:['courge','potiron','butternut','poireau','carotte','chou','chou-fleur','brocoli','navet','panais','betterave','endive','mache','epinard','topinambour','champignon','oignon','echalote','pomme','poire','clementine','mandarine','orange','kiwi','coing','chataigne','noix'],
-  12:['poireau','carotte','chou','chou-fleur','endive','mache','betterave','navet','panais','courge','potiron','butternut','topinambour','champignon','oignon','echalote','ail','pomme','poire','orange','clementine','mandarine','kiwi','citron'],
-};
 const monthNow = ()=> new Date().getMonth()+1;
 const cap = (s)=> s ? s[0].toUpperCase()+s.slice(1) : s;
 // « pommes de terre » ne doit jamais compter comme « pomme » (le fruit).
 const stripPdt = (t)=> t.replace(/pommes?\s+de\s+terres?/g, ' ');
-function seasonalHits(r, m){
-  return seasonHitsInText((r.ing||[]).join(' ') + ' ' + (r.t||''), SEASON[m] || []);
-}
-// Mots entiers seulement : « ail » ≠ « volaille », « poire » ≠ « poireau ».
-function seasonHitsInText(txt, kws){
-  const text = stripPdt(norm(txt));
-  const hits = [];
-  for (const k of kws){
-    // Tolère les pluriels (« tomates », « haricots verts ») et « chou-fleur » / « chou fleur ».
-    const re = new RegExp('\\b' + k.split(/[\s-]+/).map(w => w + '[sx]?').join('[\\s-]+') + '\\b');
-    if (re.test(text) && !hits.includes(k)) hits.push(k);
-  }
-  return hits;
-}
 function todayKey(){ const d=new Date(); return d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate(); }
 function pickDaily(){
   const m = monthNow();
-  const scored = ALL.map(r=>({r, hits: seasonalHits(r,m), back: backSeat(r)})).filter(x=>x.hits.length>0)
+  const scored = ALL.map(r=>({r, hits: seasonStars(r,m), back: backSeat(r)})).filter(x=>x.hits.length>0 && !outOfSeason(x.r,m).length && homeEligible(x.r))
     .sort((a,b)=> a.back - b.back || (isRealPhoto(b.r)?1:0) - (isRealPhoto(a.r)?1:0) || b.hits.length - a.hits.length);
   const pool = scored.slice(0, 30);
   if (!pool.length) return null;
@@ -322,7 +294,7 @@ function renderDaily(){
   const img = r.img
     ? `<div class="d-banner-img"><img src="${esc(r.img)}" referrerpolicy="no-referrer" onerror="this.parentElement.outerHTML='<div class=ph>🍲</div>'"></div>`
     : `<div class="ph">🍲</div>`;
-  const chips = hits.slice(0,6).map(h=>`<span class="schip">🌿 ${esc(cap(h))}</span>`).join('');
+  const chips = hits.slice(0,6).map(h=>`<span class="schip">🌿 ${esc(cap(seasonName(h)))}</span>`).join('');
   el.innerHTML = `<div class="daily" data-id="${esc(r.id)}">
     ${img}
     <div class="d-banner-info">
@@ -542,6 +514,7 @@ function filtered(){
     if (groups.length && !matchCats(r, groups)) return false;
     if (state.ing && !matchKw(r, state.ing)) return false;
     if (!dietFilter(r)) return false;
+    if (state.season && !inSeason(r, state.season)) return false;
     if (!q) return true;
     // Phrase exacte d'abord, puis tous les mots (dans le désordre, au pluriel, avec une faute de frappe).
     const exact = norm(r.t).includes(q) ? 100 : 0;
@@ -550,7 +523,7 @@ function filtered(){
     scores.set(r, exact + sc + 0.1);
     return true;
   });
-  if (!q) return list;
+  if (!q) return state.season ? list.sort((a, b) => backSeat(a) - backSeat(b) || seasonStars(b, state.season).length - seasonStars(a, state.season).length) : list;
   return list.map((r, i) => ({ r, i, s: scores.get(r) || 0 })).sort((a, b) => b.s - a.s || a.i - b.i).map(x => x.r);
 }
 
@@ -574,6 +547,7 @@ function renderChips(){
   const on = [
     tab ? `<button class="chip active" id="mode-chip" title="Revenir à toutes les recettes">${tab.innerHTML} ✕</button>` : '',
     !inMode && state.diet ? `<button class="chip active" id="diet-chip" title="Retirer ce filtre">${SUB_TAB_LABELS[state.diet]} ✕</button>` : '',
+    state.season ? `<span class="chip active season-chip">🌿 <select id="season-sel" aria-label="Mois">${MONTHS.map((x, i) => `<option value="${i + 1}"${state.season === i + 1 ? ' selected' : ''}>${cap(x)}</option>`).join('')}</select><button id="season-x" aria-label="Retirer le filtre de saison">✕</button></span>` : '',
     state.ing ? `<button class="chip active" id="ing-filter-btn" title="Retirer ce filtre">🥕 ${esc(cap(state.ing))} ✕</button>` : '',
     ...(inMode ? [] : state.cats.map(c => `<button class="chip active cat-on" data-c="${esc(c)}" title="Retirer ce filtre">${esc(catShown(c))} ✕</button>`)),
   ].filter(Boolean);
@@ -585,15 +559,18 @@ function renderChips(){
       <option value="">Trier</option><option value="rate"${rateSort ? ' selected' : ''}>Mieux notées</option><option value="stock"${stockSort ? ' selected' : ''}>Mes stocks</option></select></label></div>`)
     + (on.length ? `<div class="ctl-on">${on.join('')}${on.length > 1 ? '<button class="chip chip-clear">Tout effacer</button>' : ''}</div>` : '');
   // Rubriques proposées tant que rien n'est choisi ; ensuite, place aux résultats.
-  document.getElementById('mode-tabs').hidden = !!(on.length || state.fav || state.q);
+  document.getElementById('mode-tabs').hidden = !!(on.length > (state.season ? 1 : 0) || state.fav || state.q);
+  const sb = document.getElementById('season-btn'); sb.hidden = !!state.season || appMode === 'cocktails';
   const click = (id, fn) => { const b = document.getElementById(id); if (b) b.addEventListener('click', fn); };
   const redo = () => { renderChips(); renderGrid(); };
   click('cat-btn', openFilters);
+  click('season-x', () => { state.season = null; redo(); });
+  const ss = document.getElementById('season-sel'); if (ss) ss.addEventListener('change', () => { state.season = +ss.value; redo(); });
   click('fav-chip', () => { state.fav = !state.fav; redo(); });
   click('mode-chip', () => switchMode('recipes'));
   click('diet-chip', () => { state.diet = null; redo(); });
   click('ing-filter-btn', () => { state.ing = null; redo(); });
-  const cl = elCats.querySelector('.chip-clear'); if (cl) cl.addEventListener('click', () => { state.ing = null; state.fav = false; switchMode('recipes'); });
+  const cl = elCats.querySelector('.chip-clear'); if (cl) cl.addEventListener('click', () => { state.ing = null; state.fav = false; state.season = null; switchMode('recipes'); });
   elCats.querySelectorAll('.cat-on').forEach(b => b.addEventListener('click', () => { state.cats = state.cats.filter(c => c !== b.dataset.c); redo(); }));
   const sel = document.getElementById('sort-sel');
   if (sel) sel.addEventListener('change', () => {
@@ -785,7 +762,7 @@ function renderGrid(keep){
   elStatus.textContent = `${_gList.length} recette${_gList.length>1?'s':''}`
     + (_nDecl ? ` (+ ${_nDecl} déclinaison${_nDecl>1?'s':''})` : '')
     + (_dietLabel ? ` ${_dietLabel}` : '')
-    + (state.fav?' en favoris':'')
+    + (state.fav?' en favoris':'') + (state.season ? ` de saison ${enMois(state.season)}` : '')
     + (_gCov ? ` · ${_gCov.size} avec des produits en stock, en tête` : '')
     + (rateSort ? ' · les mieux notées en tête' : '');
   if(_gObs){ _gObs.disconnect(); _gObs=null; }
@@ -956,11 +933,11 @@ function openDetail(id){
     ..._dietTags,
     sourceTag(r),
   ].join('');
-  const sk = SEASON[monthNow()] || [], _have = haveOf(r);
-  const ing = r.ing.length ? `${servCtlHtml(r)}${stockSummaryHtml(r)}<p class="d-hint">Coche ce que tu as déjà : le reste ira dans les courses.</p><ul class="ing d-ings">${
+  const _have = haveOf(r), _out = outOfSeason(r, monthNow());
+  const ing = r.ing.length ? `${servCtlHtml(r)}${stockSummaryHtml(r)}<p class="d-hint">Coche ce que tu as déjà : le reste ira dans les courses.</p>${_out.length ? `<p class="d-hint">🍂 Hors saison ${enMois(monthNow())} : ${esc(_out.map(seasonName).join(', '))}</p>` : ''}<ul class="ing d-ings">${
     ingDisplayItems(r).map((it,k)=>{
       if (it.head) return `<li class="ing-head">${esc(it.head)}</li>`;
-      const s = seasonHitsInText(it.text, sk).length > 0, hits = stockHitsForLine(it.text), ok = hasIt(_have, k, hits);
+      const s = leafFor(it.text, monthNow()), hits = stockHitsForLine(it.text), ok = hasIt(_have, k, hits);
       return `<li data-k="${k}" role="checkbox" aria-checked="${ok}" class="${ok?'done':''}"><span class="box"></span><span>${esc(it.text)}${s?'&nbsp;<span class="leaf" title="De saison">🌿</span>':''}</span>${stockBadgeHtml(hits)}</li>`;
     }).join('')}</ul>` : '';
   const stepIt = stepItems(r.steps);
@@ -1000,7 +977,7 @@ function openDetail(id){
   ${tabList.map((t,k)=>`<button class="d-variant-tab${t.id===r.id?' active':''}${t.off?' off':''}" data-k="${k}">${t.label}</button>`).join('\n  ')}
 </div>` : '';
   const meta = [r.min ? `⏱️ ${r.minEst ? '≈ ' : ''}${fmtMin(totalMinutes(r))}` : '', (()=>{ const d = difficulty(r); return `${d.ico} ${d.lbl}`; })(),
-    (()=>{ const x = recipeRating(r); return x ? `⭐ ${fmtRate(x.v)}` : ''; })(), (()=>{ const s = sourceInfo(r); return s.ok ? `✅ ${esc(s.name)}` : ''; })()].filter(Boolean).join(' · ');
+    (()=>{ const x = recipeRating(r); return x ? `⭐ ${fmtRate(x.v)}` : ''; })(), (()=>{ const s = sourceInfo(r); return s.ok ? `✅ ${esc(s.name)}` : ''; })(), inSeason(r, monthNow()) ? '🌿 De saison' : ''].filter(Boolean).join(' · ');
   const panes = [['ing', 'Ingrédients', ing], ['prep', 'Préparation', stepsHtml && stepsHtml + doneBtn],
     ['info', 'Infos', `${cookedBlockHtml(r)}${r.desc?`<div class="desc">${esc(r.desc)}</div>`:''}${timesHtml(r)}<div class="d-meta">${tags}</div>
         ${stepsHtml ? '' : doneBtn}${links?`<div class="d-links">${links}</div>`:''}${mergedOff}`]].filter(p => p[2]);
@@ -1339,11 +1316,10 @@ function ingDisplayItems(r){
   return out;
 }
 function cookIngListHtml(r){
-  const sk = SEASON[monthNow()] || [];
   return ingDisplayItems(r).map((it,k)=>{
     if (it.head) return `<li class="ing-head">${esc(it.head)}</li>`;
     const item = it.text;
-    const s = seasonHitsInText(item, sk).length > 0;
+    const s = leafFor(item, monthNow());
     const qm = item.match(ING_QTY_RE) || item.match(ING_NUM_RE);
     const txt = qm ? `<strong class="cook-qty">${esc(qm[1].trim())}</strong> ${esc(qm[2].trim())}` : esc(item);
     return `<li data-k="${k}" class="${s?'season':''}"><span class="box"></span><span>${txt}</span>${s?'<span class="leaf">🌿</span>':''}${stockBadgeHtml(stockHitsForLine(item))}</li>`;
@@ -2800,7 +2776,6 @@ function renderFrigoSuggestions(){
 /* Accueil : un seul bandeau de propositions à partir des stocks (frigo, congélo,
    cellier). Classement : produits en stock utilisés, stocks mélangés, produits
    de saison, puis couverture des ingrédients. */
-const HOME_SEASON_SKIP = new Set(['oignon','ail','echalote','citron','carotte']);
 /* Accueil « Avec mes stocks » : menu progressif.
    - Rangée de mes produits : en toucher un ne garde que les recettes qui l'utilisent ;
      on peut en cumuler plusieurs pour affiner pas à pas.
@@ -2824,7 +2799,7 @@ function homeStockCandidates(){
     if (catList(r).some(c => c === 'Sauce' || c === 'Marinade')) continue;  // sauces et marinades : pas des recettes à proposer
     const c = recipeStockCoverage(r, have);
     if (!c || !c.covered) continue;
-    const hits = seasonalHits(r, m).filter(h => !HOME_SEASON_SKIP.has(h));
+    const hits = outOfSeason(r, m).length ? [] : seasonStars(r, m);
     out.push({ ...c, hits, miss: c.total - c.covered });
   }
   return out;
@@ -3877,7 +3852,7 @@ function renderPlanWeek(){
   const fmt = d => d.toLocaleDateString('fr-FR', {day:'numeric', month:'short'});
   document.getElementById('plan-week-label').textContent = `${fmt(mon)} – ${fmt(end)}`;
   const todayKey = dateKey(new Date());
-  let html = `<button class="plan-gaspi-btn" id="plan-gaspi-btn">♻️ Remplir les soirs libres avec mes stocks (anti-gaspi)</button><div class="plan-grid">`;
+  let html = `<div class="plan-fill"><b>Remplir les soirs libres</b><button class="plan-gaspi-btn" id="plan-season-btn">🌿 De saison</button><button class="plan-gaspi-btn" id="plan-gaspi-btn">♻️ Avec mes stocks</button></div><div class="plan-grid">`;
   for (let i = 0; i < 7; i++){
     const d = new Date(mon); d.setDate(mon.getDate() + i);
     const dk = dateKey(d);
@@ -3893,6 +3868,7 @@ function renderPlanWeek(){
   html += '</div>';
   pane.innerHTML = html;
   pane.querySelector('#plan-gaspi-btn').addEventListener('click', fillAntiGaspiWeek);
+  pane.querySelector('#plan-season-btn').addEventListener('click', fillSeasonWeek);
   pane.querySelectorAll('.plan-add-btn').forEach(btn=>{
     btn.addEventListener('click', ()=> openPlanPicker(btn.dataset.date, btn.dataset.meal));
   });
@@ -4034,6 +4010,8 @@ function openPlanPicker(date, meal){
   if (!el) return;
   el.hidden = false;
   document.getElementById('plan-picker-search').value = '';
+  const d = new Date(date + 'T12:00');
+  document.querySelector('.plan-picker-title').textContent = `${cap(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }))}, ${meal === 'lunch' ? 'midi' : 'soir'}`;
   renderPlanPicker('');
 }
 function closePlanPicker(){
@@ -4045,14 +4023,17 @@ function renderPlanPicker(q){
   const grid = document.getElementById('plan-picker-grid');
   if (!grid) return;
   const lq = q.trim().toLowerCase();
-  const list = lq
+  // Les recettes de saison à la date choisie d'abord ; sans recherche, seulement des repas de saison.
+  const m = monthOfKey(planPickerSlot.date);
+  const list = (lq
     ? ALL.filter(r=> (r.t||'').toLowerCase().includes(lq) || (r.ing||[]).some(i=> i.toLowerCase().includes(lq)))
-    : ALL;
-  grid.innerHTML = list.slice(0, 80).map(r=>{
+    : dayShuffle(ALL.filter(r => homeEligible(r) && !PLAN_SKIP.test(norm(r.cat || '')) && inSeason(r, m)), m))
+    .map(r => ({ r, s: seasonFit(r, m) * 2 + ratingScore(r) - backSeat(r) * 3 })).sort((a, b) => b.s - a.s).map(x => x.r);
+  grid.innerHTML = `<div class="ps-note">${lq ? `${list.length} recette${list.length > 1 ? 's' : ''}, celles de saison ${enMois(m)} d'abord` : `🌿 De saison ${enMois(m)}. Pour une autre recette, cherche-la.`}</div>` + list.slice(0, 80).map(r=>{
     const img = r.img
       ? `<img src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.parentNode.innerHTML='<div class=ph>🍲</div>'">`
       : `<div class="ph">🍲</div>`;
-    return `<div class="plan-pick-card" data-pid="${esc(String(r.id))}">${img}<div class="plan-pick-name">${esc(r.t)}</div></div>`;
+    return `<div class="plan-pick-card" data-pid="${esc(String(r.id))}">${img}<div class="plan-pick-name">${esc(r.t)}${inSeason(r, m) ? `<small>🌿 ${esc(seasonList(seasonStars(r, m)))}</small>` : outOfSeason(r, m).length ? `<small class="late">🍂 hors saison : ${esc(seasonList(outOfSeason(r, m)))}</small>` : ''}</div></div>`;
   }).join('');
   grid.querySelectorAll('.plan-pick-card').forEach(card=>{
     card.addEventListener('click', ()=>{
@@ -4475,7 +4456,7 @@ const QK_QUESTIONS = [
     { v:'reconfort', label:'🍲 Réconfortant', f: r => QK.reconfort.test(qkHay(r).title) },
     { v:'recevoir', label:'🎉 Recevoir', f: r => QK.recevoir.test(qkHay(r).title) || qkCat(r,'Noël') },
     { v:'stock', label:'🧺 Mes stocks', f: r => { if (qkCat(r,'Sauce','Marinade')) return false; const c = qkStockCov(r); return c && c.total - c.covered <= 2; } },
-    { v:'saison', label:'🌿 De saison', f: r => { const sk = (SEASON[monthNow()]||[]).filter(k => !WZ_BASIC.has(k)); return seasonHitsInText((r.ing||[]).join(' '), sk).length > 0; } },
+    { v:'saison', label:'🌿 De saison', f: r => inSeason(r, monthNow()) },
     { v:'*', label:'😋 Peu importe', f: () => true },
   ]},
 ];

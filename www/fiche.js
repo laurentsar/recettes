@@ -76,12 +76,12 @@ function openPlanSheet(r){
     const cur = (mealPlan[dk] || {})[meal], x = cur && recipeById(cur), me = String(cur) === id;
     return `<button class="ps-slot${me ? ' on' : ''}" data-d="${dk}" data-m="${meal}">${ico} ${me ? 'Prévue ✓' : lbl}${x && !me ? `<small>${esc(x.t)}</small>` : ''}</button>`;
   };
-  const el = bottomSheet('plan-sheet', `<div class="ck-t">📅 Quand cuisiner « ${esc(r.t)} » ?</div><div class="ps-list">${days.map((d, i) => {
+  const el = bottomSheet('plan-sheet', `<div class="ck-t">📅 Quand cuisiner « ${esc(r.t)} » ?</div>${[...new Set(days.map(d => d.getMonth() + 1))].map(m => outOfSeason(r, m).length ? `<div class="ps-note">🍂 Hors saison ${enMois(m)} : ${esc(seasonList(outOfSeason(r, m)))}</div>` : inSeason(r, m) ? `<div class="ps-note">🌿 De saison ${enMois(m)} : ${esc(seasonList(seasonStars(r, m)))}</div>` : '').join('')}<div class="ps-list">${days.map((d, i) => {
     const dk = dateKey(d), n = i === 0 ? 'Aujourd’hui' : i === 1 ? 'Demain' : cap(d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric' }));
-    return `<div class="ps-day"><b>${n}</b>${cell(dk, 'lunch', '🍽️', 'Midi')}${cell(dk, 'dinner', '🌙', 'Soir')}</div>`; }).join('')}</div>`);
+    return `<div class="ps-day"><b>${n}${inSeason(r, monthOfKey(dk)) ? ' 🌿' : ''}</b>${cell(dk, 'lunch', '🍽️', 'Midi')}${cell(dk, 'dinner', '🌙', 'Soir')}</div>`; }).join('')}</div>`);
   el.querySelectorAll('.ps-slot').forEach(b => b.onclick = () => {
     const { d, m } = b.dataset, before = JSON.stringify(mealPlan), cur = (mealPlan[d] || {})[m], old = cur && recipeById(cur);
-    const when = b.parentElement.querySelector('b').textContent.toLowerCase() + (m === 'lunch' ? ' midi' : ' soir');
+    const when = b.parentElement.querySelector('b').textContent.replace(' 🌿', '').toLowerCase() + (m === 'lunch' ? ' midi' : ' soir');
     const done = () => { saveMealPlan(); updateFicheBar(r); if (navTab === 'plan') renderPlanWeek(); if (navTab === 'courses') renderPlanCourses(); };
     if (String(cur) === id){
       delete mealPlan[d][m]; if (!mealPlan[d].lunch && !mealPlan[d].dinner) delete mealPlan[d];

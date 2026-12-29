@@ -303,7 +303,7 @@ function renderFilters(){
   const el = document.getElementById('filter-sheet');
   const scroll = el.querySelector('.fs-body') ? el.querySelector('.fs-body').scrollTop : 0;
   const total = collapseVariants(filtered()).length;
-  const all = state.cats, any = all.length || state.fav || state.ing || state.diet;
+  const all = state.cats, any = all.length || state.fav || state.ing || state.diet || state.season;
   const secHtml = FILTER_SECTIONS.map(s => {
     const mine = all.filter(c => SECTION_OF[c] === s), open = _fsOpen.has(s.k);
     let body = '';
@@ -319,7 +319,7 @@ function renderFilters(){
   el.innerHTML = `<div class="fs-box" role="dialog" aria-label="Filtres">
     <div class="fs-top"><b>🏷️ Catégories et filtres</b>${any ? '<button class="fs-clear">Tout effacer</button>' : ''}<button class="fs-x" aria-label="Fermer">✕</button></div>
     <div class="fs-body">
-      <div class="fs-chips fs-fav"><button class="fs-chip${state.fav ? ' on' : ''}" id="fs-fav">❤️ Favoris <small>${favs.size}</small></button><button class="fs-chip${state.ing ? ' on' : ''}" id="fs-ing">🥕 ${state.ing ? esc(cap(state.ing)) + ' ✕' : 'Un ingrédient précis…'}</button></div>
+      <div class="fs-chips fs-fav"><button class="fs-chip${state.fav ? ' on' : ''}" id="fs-fav">❤️ Favoris <small>${favs.size}</small></button><button class="fs-chip${state.season ? ' on' : ''}" id="fs-season">🌿 De saison</button><button class="fs-chip${state.ing ? ' on' : ''}" id="fs-ing">🥕 ${state.ing ? esc(cap(state.ing)) + ' ✕' : 'Un ingrédient précis…'}</button></div>
       ${secHtml}
     </div>
     <div class="fs-foot"><button class="fs-go"${total ? '' : ' disabled'}>${total ? `Voir ${total} recette${total > 1 ? 's' : ''}` : 'Aucune recette : retire un filtre'}</button></div></div>`;
@@ -327,8 +327,9 @@ function renderFilters(){
   el.onclick = (e) => { if (e.target === el) applyFilters(); };
   el.querySelector('.fs-x').onclick = applyFilters;
   el.querySelector('.fs-go').onclick = applyFilters;
-  const cl = el.querySelector('.fs-clear'); if (cl) cl.onclick = () => { state.cats = []; state.fav = false; state.ing = null; state.diet = null; renderFilters(); };
+  const cl = el.querySelector('.fs-clear'); if (cl) cl.onclick = () => { state.cats = []; state.fav = false; state.ing = null; state.diet = null; state.season = null; renderFilters(); };
   el.querySelector('#fs-fav').onclick = () => { state.fav = !state.fav; renderFilters(); };
+  el.querySelector('#fs-season').onclick = () => { state.season = state.season ? null : monthNow(); renderFilters(); };
   el.querySelector('#fs-ing').onclick = () => { if (state.ing){ state.ing = null; renderFilters(); } else { closeFilters(); openIngPick(); } };
   el.querySelectorAll('.fs-head').forEach(b => b.onclick = () => { const k = b.dataset.s; _fsOpen.has(k) ? _fsOpen.delete(k) : _fsOpen.add(k); renderFilters(); });
   el.querySelectorAll('.fs-chip[data-c]').forEach(b => b.onclick = () => { state.cats = toggleCat(state.cats, b.dataset.c); renderFilters(); });
