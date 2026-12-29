@@ -15,28 +15,61 @@ const SEASON = {
   11:['courge','potiron','butternut','poireau','carotte','chou','chou-fleur','brocoli','navet','panais','betterave','endive','mache','epinard','topinambour','champignon','oignon','echalote','pomme','poire','clementine','mandarine','orange','kiwi','coing','chataigne','noix'],
   12:['poireau','carotte','chou','chou-fleur','endive','mache','betterave','navet','panais','courge','potiron','butternut','topinambour','champignon','oignon','echalote','ail','pomme','poire','orange','clementine','mandarine','kiwi','citron'],
 };
+/* Produits de la mer : affiches « espèces sauvages recommandées » de Mr.Goodfish (Nausicaá) pour le printemps, l'été
+   et l'automne 2026 et l'hiver 2026-2027 (mrgoodfish.com/ressources) ; coquille Saint-Jacques : d'octobre à mai
+   (aussi Pavillon France). Un mois à cheval sur deux saisons prend les deux affiches.
+   m = mois de saison, absent = recommandé aux quatre saisons. Sans calendrier publié (saumon, truite, cabillaud,
+   huître, crevettes d'élevage…) : aucun avis. */
+const SEA = {
+  'saint-jacques': { m: [10, 11, 12, 1, 2, 3, 4, 5], w: 'jacques', re: /\b(?:saint|st)e?s?[\s-]jacques\b/ },
+  'moule': { m: [6, 7, 8, 9, 10, 11, 12], w: 'moule', re: /\bmoules? de bouchot|(?:\d|\bk?g|\bl|\blitres?|\bet)\s*(?:de )?moules\b(?! (?:a|en|ronds?|carres?|individuels?|pour)\b)/ },
+  'sardine': { m: [6, 7, 8, 9, 10, 11, 12, 1, 2, 3], w: 'sardine', re: /\bsardines?\b/ },
+  'anchois': { m: [6, 7, 8, 9, 10, 11, 12, 1, 2, 3], w: 'anchois', re: /\banchois frais\b/ },
+  'rouget': { m: [6, 7, 8, 9, 10, 11, 12, 1, 2, 3], w: 'rouget', re: /\brougets?\b/ },
+  'limande': { m: [9, 10, 11, 12, 1, 2, 3], w: 'limande', re: /\blimandes?\b/ },
+  'langouste': { m: [9, 10, 11, 12, 1, 2, 3, 4, 5, 6], w: 'langouste', re: /\blangoustes?\b/ },
+  'maquereau': { m: [9, 10, 11, 12], w: 'maquereau', re: /\bmaquereaux?\b/ },
+  'palourde': { w: 'palourde', re: /\bpalourdes?\b/ },
+  'calamar': { w: '', re: /\b(?:calamars?|calmars?|encornets?|chipirons?|chipirones)\b/ },
+  'seiche': { w: 'seiche', re: /(?<!encre de )\bseiches?\b/ },
+  'poulpe': { w: 'poulpe', re: /\bpoulpes?\b/ },
+  'homard': { w: 'homard', re: /\bhomards?\b/ },
+  'lotte': { w: 'lotte', re: /\blottes?\b/ },
+  'merlu': { w: 'merlu', re: /\bmerlus?\b/ },
+  'merlan': { w: 'merlan', re: /\bmerlans?\b/ },
+  'lieu noir': { w: '', re: /\b(?:lieux? noirs?|colins?)\b/ },
+  'bar': { w: '', re: /\bbars?\b|\bloups? de mer\b/ },
+  'daurade': { w: 'rade', re: /\b(?:daurades?|dorades?)\b/ },
+  'sole': { w: 'sole', re: /(?<!limandes?[\s-])\bsoles?\b/ },
+  'turbot': { w: 'turbot', re: /\bturbots?\b/ },
+  'thon rouge': { w: 'thon', re: /\bthon (?:rouge|frais)\b|\b(?:paves?|steaks?) de thon\b/ },
+};
+// Ni bisque, ni fumé, ni mélange « au choix » de poissons : on ne sait pas ce qu'il y aura dans l'assiette.
+const _notSea = /\b(bisque|fumet?s?|fumees?|surimi|varies|melanges?|poissons? (?:blancs?|fermes?|de roche)|fruits de mer|au naturel|pate d|en boite)\b/;
+for (const k in SEA) (SEA[k].m || [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]).forEach(m => SEASON[m].push(k));
 const _notFresh = /\b(boites?|conserves?|bocal|bocaux|surgele\w*|congele\w*|sec|secs|seche\w*|concentre\w*|coulis|passata|pulpe|pelees?|concassees?|sauces?|ketchup|confitures?|compotes?|gelee|jus|sirop|vinaigre|liqueur|creme de|eau de vie|poudre|aromes?|extrait|essence|graines?|huile|bouillon|chips|confit\w*|soupe|tonka|cacao|appertise\w*|farines?|fecule|semoule|polenta|glaces?|moulue?s?|marine\w*|beurre|chocolat|corinthe|rehydrate\w*|d eau|effiloche\w*)\b/;
 // Trop courants ou trouvés toute l'année : ils ne font pas une recette « de saison »…
-const SEASON_BASIC = new Set(['oignon', 'ail', 'echalote', 'citron', 'carotte', 'champignon', 'salade', 'laitue']);
+const SEASON_BASIC = new Set(['oignon', 'ail', 'echalote', 'citron', 'carotte', 'champignon', 'salade', 'laitue', ...Object.keys(SEA).filter(k => !SEA[k].m)]);
 // … et ceux-ci ne rendent jamais une recette « hors saison ».
-const SEASON_ALWAYS = new Set([...SEASON_BASIC, 'noix', 'noisette', 'chataigne', 'mais']);
-const SEASON_ALL = [...new Set(Object.values(SEASON).flat())].map(k => ({ k, w: k.split(/[\s-]/)[0], re: new RegExp(
+const SEASON_ALWAYS = new Set([...SEASON_BASIC, 'noix', 'noisette', 'chataigne', 'mais', 'moule', 'maquereau']);
+const SEASON_ALL = [...new Set(Object.values(SEASON).flat())].map(k => SEA[k] ? { k, sea: 1, w: SEA[k].w, re: SEA[k].re } : ({ k, w: k.split(/[\s-]/)[0], re: new RegExp(
   k === 'chou' ? '\\bchoux?\\b(?![\\s-]*(?:fleur|rave))' :
   k === 'cerise' ? '(?<!tomates?[\\s-])\\bcerises?\\b' :
   k === 'orange' ? '(?<!(?:poivrons?|carottes?|cheddar)(?: \\S+)? )\\boranges?\\b' :
   k === 'mure' ? '(?:^|\\b(?:de|g|kg)\\s)mures?\\b' :
   k === 'noix' ? '\\bnoix\\b(?! d)' :
   '\\b' + k.split(/[\s-]+/).map(w => w + '[sx]?').join('[\\s-]+') + '\\b') }));
-const SEASON_NAMES = { epinard: 'épinard', chataigne: 'châtaigne', mache: 'mâche', feve: 'fève', peche: 'pêche', mais: 'maïs', mure: 'mûre', clementine: 'clémentine' };
+const SEASON_NAMES = { 'saint-jacques': 'Saint-Jacques', epinard: 'épinard', chataigne: 'châtaigne', mache: 'mâche', feve: 'fève', peche: 'pêche', mais: 'maïs', mure: 'mûre', clementine: 'clémentine' };
 const seasonName = k => SEASON_NAMES[k] || k;
-// Tri rapide : la plupart des lignes (farine, beurre, viande…) ne citent aucun fruit ni légume.
-const _maybeFresh = new RegExp(SEASON_ALL.map(x => x.k.split(/[\s-]/)[0]).join('|'));
+// Tri rapide : la plupart des lignes (farine, beurre, viande…) ne citent aucun produit du calendrier.
+const _maybeFresh = new RegExp(SEASON_ALL.map(x => x.w).filter(Boolean).join('|') + '|cala?mar|encornet|chipiron|lieu|colin|\\bbar|\\bloup');
 function freshInText(txt){
   const out = [], low = norm(txt);
   if (!_maybeFresh.test(low)) return out;
+  const noSea = _notSea.test(low);
   for (const p of splitIngLine(txt)){
     const t = stripPdt(norm(p).replace(/[’']/g, ' ')); if (_notFresh.test(t)) continue;
-    SEASON_ALL.forEach(x => { if (t.includes(x.w) && !out.includes(x.k) && x.re.test(t)) out.push(x.k); });
+    SEASON_ALL.forEach(x => { if (!(x.sea && noSea) && t.includes(x.w) && !out.includes(x.k) && x.re.test(t)) out.push(x.k); });
   }
   return out;
 }
@@ -102,4 +135,6 @@ function fillSeasonWeek(){
 // Légumes du mois (sans les fruits, ni l'ail et l'oignon qui vont partout).
 const _notVeg = new Set(['oignon', 'ail', 'echalote', 'citron', 'pomme', 'poire', 'orange', 'clementine', 'mandarine', 'kiwi', 'rhubarbe', 'fraise', 'cerise', 'abricot', 'framboise', 'groseille', 'melon', 'peche',
   'nectarine', 'cassis', 'myrtille', 'prune', 'mure', 'pasteque', 'figue', 'mirabelle', 'raisin', 'coing', 'chataigne', 'noix', 'noisette']);
-const seasonVeg = m => (SEASON[m] || []).filter(k => !_notVeg.has(k)).sort((a, b) => SEASON_BASIC.has(a) - SEASON_BASIC.has(b));
+const seasonVeg = m => (SEASON[m] || []).filter(k => !_notVeg.has(k) && !SEA[k]).sort((a, b) => SEASON_BASIC.has(a) - SEASON_BASIC.has(b));
+// Produits de la mer du mois, ceux qui ont une vraie saison d'abord ; seulement ceux qu'une recette utilise.
+const seasonSea = m => { const used = new Set(ALL.flatMap(freshOf)); return (SEASON[m] || []).filter(k => SEA[k] && used.has(k)); };

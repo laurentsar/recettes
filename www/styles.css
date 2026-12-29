@@ -1130,3 +1130,8 @@ body:not([data-nav=home]):not([data-nav=recipes]) #hero,body:not([data-nav=home]
 .panier-panel{display:block;overflow-y:auto}.panier-panel .panier-head{position:sticky;top:0;z-index:2}.panier-panel .panier-scroll{overflow:visible}
 .panier-input-row{background:none;border:none}#panier-input{min-width:0}.panier-chips-row{gap:6px;padding:4px 14px 8px}.panier-chip{padding:6px 9px 6px 12px}
 #panier-more{width:calc(100% - 28px);margin:0 14px 24px;justify-content:center}
+/* ===== v4.38 : produits de la mer de saison ===== */
+.panier-sub{flex:1 0 100%;font-weight:700;padding:8px 0 2px}.panier-chip.sea{background:rgba(72,149,192,.2);border-color:#4895c0;color:var(--text)}
+.panier-src{color:var(--muted);font-size:.82em;line-height:1.45;padding:0 16px 24px;margin:0}.panier-src a{color:inherit}
+.panier-row{flex:1 0 100%;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px;min-width:0}.panier-row::-webkit-scrollbar{display:none}
+.panier-chips-row{display:block}.panier-row .panier-chip{flex:0 0 auto}#panier-restore{margin-top:8px}

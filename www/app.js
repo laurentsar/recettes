@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '4.37';
+const APP_VERSION = '4.38';
 
 let ALL = [];
 let BASE = [];
@@ -3736,14 +3736,19 @@ let panierMonth = monthNow(), panierShown = 40;
 let panierOff = JSON.parse(localStorage.getItem('panierOff') || '{}');   // { m: mois, l: [légumes retirés] }
 const panierOffList = () => panierOff.m === panierMonth ? panierOff.l : [];
 function setPanierOff(l){ panierOff = { m: panierMonth, l }; try { localStorage.setItem('panierOff', JSON.stringify(panierOff)); } catch(e){} }
-function panierAuto(){ const off = panierOffList(); return seasonVeg(panierMonth).filter(k => !off.includes(k) && !panierVegs.some(v => norm(v) === k)); }
+function panierAuto(){ const off = panierOffList(); return [...seasonVeg(panierMonth), ...seasonSea(panierMonth)].filter(k => !off.includes(k) && !panierVegs.some(v => norm(v) === k)); }
 function renderPanierChips(){
   const el = document.getElementById('panier-chips'); if (!el) return;
   const off = panierOffList().length;
   document.getElementById('panier-month').innerHTML = MONTHS.map((x, i) => `<option value="${i + 1}"${panierMonth === i + 1 ? ' selected' : ''}>${cap(x)}</option>`).join('');
-  el.innerHTML = panierVegs.map((v, i)=> `<button class="panier-chip mine" data-pidx="${i}" aria-label="Retirer ${esc(v)}">🧺 ${esc(v)} <span class="panier-chip-x">✕</span></button>`).join('')
-    + panierAuto().map(k => `<button class="panier-chip" data-k="${esc(k)}" aria-label="Retirer ${esc(seasonName(k))}">${esc(cap(seasonName(k)))} <span class="panier-chip-x">✕</span></button>`).join('')
-    + (off ? `<button class="panier-chip back" id="panier-restore">↺ Remettre ${off > 1 ? `les ${off} retirés` : 'le légume retiré'}</button>` : '');
+  const auto = panierAuto(), sea = auto.filter(k => SEA[k]);
+  const chip = k => `<button class="panier-chip${SEA[k] ? ' sea' : ''}" data-k="${esc(k)}" aria-label="Retirer ${esc(seasonName(k))}">${esc(cap(seasonName(k)))} <span class="panier-chip-x">✕</span></button>`;
+  const keep = [...el.querySelectorAll('.panier-row')].map(x => x.scrollLeft);
+  el.innerHTML = '<div class="panier-row">' + panierVegs.map((v, i)=> `<button class="panier-chip mine" data-pidx="${i}" aria-label="Retirer ${esc(v)}">🧺 ${esc(v)} <span class="panier-chip-x">✕</span></button>`).join('')
+    + auto.filter(k => !SEA[k]).map(chip).join('') + '</div>'
+    + (sea.length ? `<div class="panier-sub">🐟 Poissons et fruits de mer</div><div class="panier-row">${sea.map(chip).join('')}</div>` : '')
+    + (off ? `<button class="panier-chip back" id="panier-restore">↺ Remettre ${off > 1 ? `les ${off} retirés` : 'le produit retiré'}</button>` : '');
+  el.querySelectorAll('.panier-row').forEach((x, i) => { x.scrollLeft = keep[i] || 0; });
   el.querySelectorAll('[data-pidx]').forEach(btn=> btn.addEventListener('click', ()=> removePanierVeg(parseInt(btn.dataset.pidx))));
   const redo = l => { setPanierOff(l); renderPanierChips(); renderPanierGrid(); };
   el.querySelectorAll('[data-k]').forEach(btn=> btn.addEventListener('click', ()=> redo([...panierOffList(), btn.dataset.k])));
@@ -3760,7 +3765,7 @@ function panierPicks(){
     if (/\b(guide|technique)\b/.test(norm(r.cat || ''))) continue;
     const corpus = panierVegs.length ? norm((r.ing || []).join(' ')) : '';
     const mine = panierVegs.filter((_, i) => words[i].some(w => corpus.includes(w)));
-    const f = freshOf(r), veg = auto.filter(k => f.includes(k)), main = veg.filter(k => !SEASON_BASIC.has(k));
+    const f = freshOf(r), veg = auto.filter(k => f.includes(k)), main = veg.filter(k => SEA[k] || !SEASON_BASIC.has(k));
     const late = outOfSeason(r, panierMonth).length;
     if (!mine.length && (!main.length || late)) continue;
     out.push({ r, mine, veg, s: mine.length * 10 + Math.min(main.length, 4) * 1.5 + ratingScore(r) + (isRealPhoto(r) ? 0.5 : 0) - late - backSeat(r) * 3 });
@@ -3772,16 +3777,16 @@ function renderPanierGrid(){
   if (!el) return;
   const all = panierPicks();
   if (!all.length){
-    el.innerHTML = '<div class="panier-empty">Aucune recette avec ces légumes.<br>Remets un légume ou choisis un autre mois.</div>';
+    el.innerHTML = '<div class="panier-empty">Aucune recette avec ces produits.<br>Remets un produit ou choisis un autre mois.</div>';
     return;
   }
   el.innerHTML = `
-    <div class="panier-results-header">${all.length} recette${all.length>1?'s':''} avec ${panierVegs.length ? 'tes légumes et ' : ''}les légumes de saison ${enMois(panierMonth)}</div>
+    <div class="panier-results-header">${all.length} recette${all.length>1?'s':''} avec ${panierVegs.length ? 'tes produits et ' : ''}les produits de saison ${enMois(panierMonth)}</div>
     <div class="panier-rcards">${all.slice(0, panierShown).map(({r, mine, veg})=>{
       const img = r.img
         ? `<img class="thumb" src="${esc(r.img)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.outerHTML='<div class=ph>🍲</div>'">`
         : `<div class="ph">🍲</div>`;
-      const names = [...mine.map(m => '🧺 ' + m), ...veg.map(k => '🌿 ' + seasonName(k))];
+      const names = [...mine.map(m => '🧺 ' + m), ...veg.filter(k => SEA[k]).map(k => '🐟 ' + seasonName(k)), ...veg.filter(k => !SEA[k]).map(k => '🌿 ' + seasonName(k))];
       return `<div class="panier-rcard" data-pid="${esc(String(r.id))}">
         ${img}
         <div class="info">
@@ -3789,7 +3794,8 @@ function renderPanierGrid(){
           <div class="panier-veg-badges">${names.slice(0,5).map(m=> `<span class="panier-veg-badge">${esc(m)}</span>`).join('')}${names.length > 5 ? `<span class="panier-veg-badge">+${names.length-5}</span>` : ''}</div>
         </div>
       </div>`;
-    }).join('')}</div>${all.length > panierShown ? '<button class="all-toggle" id="panier-more">Voir plus de recettes</button>' : ''}`;
+    }).join('')}</div>${all.length > panierShown ? '<button class="all-toggle" id="panier-more">Voir plus de recettes</button>' : ''}
+    <p class="panier-src">Saison des poissons : espèces sauvages recommandées par <a href="https://www.mrgoodfish.com/especes/" target="_blank" rel="noopener">Mr.Goodfish</a> (Nausicaá), 2026-2027. Saumon, truite, cabillaud et huîtres n’y figurent pas : ils ne comptent ni pour ni contre.</p>`;
   el.querySelectorAll('.panier-rcard').forEach(card=>{
     card.addEventListener('click', ()=>{ closePanier(); openDetail(card.dataset.pid); });
   });
@@ -4610,7 +4616,7 @@ function wizardNext(){
 }
 
 function wzSeasonItems(){
-  return (SEASON[monthNow()]||[]).filter(k=> !WZ_BASIC.has(k)).slice(0,18);
+  return (SEASON[monthNow()]||[]).filter(k=> !WZ_BASIC.has(k) && !SEA[k]).slice(0,18);
 }
 function wzStepsCount(r){
   return stepTexts(r.steps).length;
